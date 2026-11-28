@@ -265,13 +265,16 @@ def main():
 
     idx = bulk_closes(["SPY", "QQQ", "DIA"], "15d")
     past = [x for x in tdays if x <= d]
+    # weekly base = last close before the Monday of the latest trading week (handles short holiday weeks)
+    week_monday = past[-1] - dt.timedelta(days=past[-1].weekday())
+    week_base = [x for x in past if x < week_monday][-1]
     out["indexes"] = {}
     for t in ["SPY", "QQQ", "DIA"]:
         s = idx[t].dropna()
         out["indexes"][t] = {"last_close": round(float(s.iloc[-1]), 2), "last_date": s.index[-1].isoformat(),
                              "day_change_pct": round(float((s.iloc[-1] / s.iloc[-2] - 1) * 100), 2)}
-        if len(past) >= 6 and past[-6] in s.index:
-            out["indexes"][t]["week_change_pct"] = round(float((s.iloc[-1] / s.loc[past[-6]] - 1) * 100), 2)
+        if week_base in s.index:
+            out["indexes"][t]["week_change_pct"] = round(float((s.iloc[-1] / s.loc[week_base] - 1) * 100), 2)
 
     if day_type == "trading":
         closes = bulk_closes(tickers, "10d")
@@ -321,7 +324,7 @@ def main():
 
     elif day_type == "saturday":
         closes = bulk_closes(tickers, "20d")
-        last, base = past[-1], past[-6]
+        last, base = past[-1], week_base
         wk = {}
         for t in tickers:
             if t in closes.columns:
