@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-28",
+  "date_th": "28 พ.ย. 2569",
+  "day_type": "saturday",
+  "title": "สรุปสัปดาห์: หุ้นเทคพุ่ง NVIDIA บวกเกือบ 20% 🚀 #shorts",
+  "description": "สรุปหุ้นในดัชนี S&P 500 ที่ขึ้นและลงแรงที่สุดในสัปดาห์ (20–27 พ.ย.)\nแหล่งข้อมูล: Yahoo Finance\n\nไม่ใช่คำแนะนำการลงทุน",
+  "tags": [
+    "หุ้นอเมริกา",
+    "หุ้นสหรัฐ",
+    "สรุปสัปดาห์",
+    "NVDA",
+    "PLTR",
+    "AXON",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "type": "stats",
+      "title": "สัปดาห์นี้ตลาดเป็นอย่างไร",
+      "items": [
+        {
+          "label": "ดัชนี Nasdaq 100 (QQQ)",
+          "value": "▲7.0%",
+          "sub": "ทั้งสัปดาห์",
+          "trend": "up"
+        },
+        {
+          "label": "ดัชนี S&P 500 (SPY)",
+          "value": "▲5.6%",
+          "sub": "ทั้งสัปดาห์",
+          "trend": "up"
+        }
+      ],
+      "narration": "สัปดาห์วันขอบคุณพระเจ้า ตลาดหุ้นอเมริกา คึกคักมาก แนสแด็กร้อย บวกเกือบเจ็ดเปอร์เซ็นต์ ใครพุ่งแรงสุด?"
+    },
+    {
+      "type": "list",
+      "title": "ขึ้นแรงสุดสัปดาห์",
+      "items": [
+        {
+          "ticker": "AXON",
+          "name": "Axon",
+          "value": "▲24.9%",
+          "trend": "up"
+        },
+        {
+          "ticker": "PLTR",
+          "name": "Palantir",
+          "value": "▲20.0%",
+          "trend": "up"
+        },
+        {
+          "ticker": "NVDA",
+          "name": "NVIDIA",
+          "value": "▲19.9%",
+          "trend": "up"
+        },
+        {
+          "ticker": "QCOM",
+          "name": "Qualcomm",
+          "value": "▲19.6%",
+          "trend": "up"
+        },
+        {
+          "ticker": "COHR",
+          "name": "Coherent",
+          "value": "▲19.5%",
+          "trend": "up"
+        }
+      ],
+      "narration": "แชมป์คือ แอกซอน บวกเกือบยี่สิบห้าเปอร์เซ็นต์ ตามด้วย พาลันเทียร์ และ เอ็นวิเดีย ที่บวกเกือบยี่สิบเปอร์เซ็นต์"
+    },
+    {
+      "type": "list",
+      "title": "ลงแรงสุดสัปดาห์",
+      "items": [
+        {
+          "ticker": "WST",
+          "name": "West Pharma",
+          "value": "▼6.2%",
+          "trend": "down"
+        },
+        {
+          "ticker": "CRWD",
+          "name": "CrowdStrike",
+          "value": "▼5.3%",
+          "trend": "down"
+        },
+        {
+          "ticker": "SJM",
+          "name": "J.M. Smucker",
+          "value": "▼5.1%",
+          "trend": "down"
+        },
+        {
+          "ticker": "MDT",
+          "name": "Medtronic",
+          "value": "▼4.5%",
+          "trend": "down"
+        },
+        {
+          "ticker": "HRL",
+          "name": "Hormel Foods",
+          "value": "▼3.5%",
+          "trend": "down"
+        }
+      ],
+      "narration": "ฝั่งที่ร่วงหนักสุด คือ เวสต์ ฟาร์มา ติดลบราวหกเปอร์เซ็นต์ และ คราวด์สไตรก์ ลบห้าเปอร์เซ็นต์"
+    },
+    {
+      "type": "outro",
+      "narration": "กดติดตามช่อง หุ้นอเมริกา ไว้ สรุปให้ทุกเช้า"
+    }
+  ]
+}
