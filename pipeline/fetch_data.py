@@ -1,6 +1,7 @@
 """Collect and cross-check US stock data for today's short. Runs in GitHub Actions after US close.
 
 Output: episodes/<US date>/data.json
+Pushing a change to this file on a non-main branch runs it once as a test.
 Env: FINNHUB_API_KEY (needed for earnings/news/cross-check), SEC_USER_AGENT (optional), FORCE_DATE (YYYY-MM-DD, optional)
 """
 import datetime as dt

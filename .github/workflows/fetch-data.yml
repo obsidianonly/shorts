@@ -3,6 +3,10 @@ name: 1 - Fetch stock data
 on:
   schedule:
     - cron: "30 21 * * *"
+  push:
+    branches-ignore: [main]
+    paths:
+      - "pipeline/fetch_data.py"
   workflow_dispatch:
     inputs:
       date:
