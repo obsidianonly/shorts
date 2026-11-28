@@ -1,0 +1,100 @@
+name: 2 - Make video and upload
+# Starts when Claude pushes episodes/<date>/script.json, or manually.
+on:
+  push:
+    paths:
+      - "episodes/**/script.json"
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Folder in episodes/ (e.g. 2026-11-27, or _sample for a test)"
+        required: true
+        default: "_sample"
+      upload:
+        description: "Upload to YouTube?"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: make-video
+  cancel-in-progress: false
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Which episode?
+        id: ep
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "dir=episodes/${{ inputs.episode }}" >> "$GITHUB_OUTPUT"
+            echo "upload=${{ inputs.upload }}" >> "$GITHUB_OUTPUT"
+          else
+            f=$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" -- 'episodes/*/script.json' 2>/dev/null | grep -v _sample | tail -1)
+            [ -z "$f" ] && f=$(git show --name-only --pretty= HEAD -- 'episodes/*/script.json' | grep -v _sample | tail -1)
+            if [ -z "$f" ] && git log -1 --pretty=%B | grep -q "\[test-video\]"; then
+              echo "dir=episodes/_sample" >> "$GITHUB_OUTPUT"; echo "upload=false" >> "$GITHUB_OUTPUT"; exit 0
+            fi
+            if [ -z "$f" ]; then echo "no new script"; echo "dir=" >> "$GITHUB_OUTPUT"; exit 0; fi
+            echo "dir=$(dirname "$f")" >> "$GITHUB_OUTPUT"
+            echo "upload=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.ep.outputs.dir != ''
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - if: steps.ep.outputs.dir != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - if: steps.ep.outputs.dir != ''
+        name: Install tools
+        run: |
+          pip install -r requirements.txt
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-thai-tlwg
+          npm install --no-save playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - if: steps.ep.outputs.dir != ''
+        name: Check script
+        run: python pipeline/validate_script.py "${{ steps.ep.outputs.dir }}"
+      - if: steps.ep.outputs.dir != ''
+        name: Make video (voice + render)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then python pipeline/make_video.py "${{ steps.ep.outputs.dir }}" --silent
+          else python pipeline/make_video.py "${{ steps.ep.outputs.dir }}"; fi
+      - if: steps.ep.outputs.dir != ''
+        name: Keep a copy of the video (downloadable for 7 days)
+        uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: ${{ steps.ep.outputs.dir }}/final.mp4
+          retention-days: 7
+      - if: steps.ep.outputs.dir != '' && steps.ep.outputs.upload == 'true'
+        name: Upload to YouTube (private)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: private
+        run: python pipeline/upload_youtube.py "${{ steps.ep.outputs.dir }}"
+      - if: steps.ep.outputs.dir != '' && steps.ep.outputs.upload == 'true'
+        name: Save script + upload record on main
+        run: |
+          D="${{ steps.ep.outputs.dir }}"
+          mkdir -p /tmp/ep && cp "$D/script.json" "$D/youtube.json" /tmp/ep/
+          git config user.name "shorts-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git stash -u -q || true
+          git fetch -q origin main && git checkout -q -B main origin/main
+          mkdir -p "$D" && cp /tmp/ep/* "$D/"
+          git add "$D/script.json" "$D/youtube.json"
+          git diff --cached --quiet && exit 0
+          git commit -m "uploaded: $D [skip ci]"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push origin main && break; sleep 5; done

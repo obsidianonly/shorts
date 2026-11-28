@@ -1,0 +1,187 @@
+"""Build the final short from episodes/<date>/script.json.
+
+Steps: Gemini TTS voice -> scene/subtitle timing -> Playwright render -> mix voice + music.
+Usage: python pipeline/make_video.py episodes/2026-11-27 [--silent]
+Env: GEMINI_API_KEY, GEMINI_TTS_MODELS (comma list), GEMINI_VOICE
+"""
+import base64
+import random
+import re
+import subprocess
+import sys
+import time
+import wave
+from pathlib import Path
+
+import requests
+
+from common import ROOT, env, logo_file, read_json, write_json
+
+VOICE = env("GEMINI_VOICE", "Charon")
+MODELS = env("GEMINI_TTS_MODELS", "gemini-2.5-flash-preview-tts,gemini-2.5-flash-tts,gemini-3.1-flash-tts-preview").split(",")
+STYLE = ("อ่านเป็นภาษาไทยด้วยเสียงผู้ชาย โทนเล่าเรื่องสนุก ฟังสบาย เหมือนพิธีกรสารคดีสั้น "
+         "พูดกระชับ จังหวะค่อนข้างเร็ว และหยุดสั้น ๆ ระหว่างแต่ละย่อหน้า:")
+TAIL = 0.7   # seconds of silence kept at the end
+LEAD = 0.25  # voice starts slightly after the first frame
+
+
+def logo_background(path):
+    """Dark paper behind logos that are mostly white/light, white paper otherwise."""
+    from PIL import Image
+    im = Image.open(path).convert("RGBA").resize((64, 64))
+    px = [(r, g, b) for r, g, b, a in im.getdata() if a > 128]
+    if not px:
+        return "var(--white)"
+    lum = sum(0.299 * r + 0.587 * g + 0.114 * b for r, g, b in px) / len(px)
+    return "var(--ink)" if lum > 215 else "var(--white)"
+
+
+def run(cmd):
+    print("+", " ".join(map(str, cmd)))
+    subprocess.run(cmd, check=True)
+
+
+def tts(text, out_wav):
+    key = env("GEMINI_API_KEY")
+    if not key:
+        raise SystemExit("GEMINI_API_KEY missing")
+    body = {"contents": [{"parts": [{"text": f"{STYLE}\n\n{text}"}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
+    last = None
+    for model in [m.strip() for m in MODELS if m.strip()]:
+        for attempt in range(4):
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                              headers={"x-goog-api-key": key}, json=body, timeout=180)
+            if r.status_code == 200:
+                try:
+                    data = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]
+                except (KeyError, IndexError):
+                    last = f"{model}: unexpected response {r.text[:300]}"
+                    break
+                pcm = base64.b64decode(data)
+                with wave.open(str(out_wav), "wb") as w:
+                    w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
+                print("TTS ok with", model)
+                return
+            last = f"{model}: HTTP {r.status_code} {r.text[:300]}"
+            print("TTS failed:", last)
+            if r.status_code in (429, 500, 503):
+                time.sleep(30 * (attempt + 1))
+                continue
+            break  # 400/403/404 -> try next model
+    raise SystemExit(f"TTS failed on all models. Last error: {last}")
+
+
+def duration(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                         capture_output=True, text=True, check=True).stdout
+    return float(out.strip())
+
+
+def silences(path):
+    p = subprocess.run(["ffmpeg", "-i", str(path), "-af", "silencedetect=noise=-32dB:d=0.25", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", p.stderr)]
+    ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", p.stderr)]
+    return [((s + e) / 2) for s, e in zip(starts, ends)]
+
+
+def chunk_phrases(text, maxlen=26):
+    words = text.split()
+    chunks, cur = [], ""
+    for w in words:
+        if cur and len(cur) + 1 + len(w) > maxlen:
+            chunks.append(cur); cur = w
+        else:
+            cur = f"{cur} {w}".strip()
+    if cur:
+        chunks.append(cur)
+    return chunks or [text]
+
+
+def timing(scenes, voice_len, sil):
+    n = len(scenes)
+    lens = [max(1, len(s["narration"])) for s in scenes]
+    tot = sum(lens)
+    # expected boundaries (proportional), snapped to nearest detected pause
+    bounds, acc = [], 0
+    for L in lens[:-1]:
+        acc += L
+        est = voice_len * acc / tot
+        near = min(sil, key=lambda x: abs(x - est)) if sil else None
+        b = near if near is not None and abs(near - est) < 1.6 and (not bounds or near > bounds[-1] + 0.8) else est
+        bounds.append(b)
+    edges = [0.0] + bounds + [voice_len]
+    total = LEAD + voice_len + TAIL
+    sc = []
+    for i in range(n):
+        start = 0.0 if i == 0 else LEAD + edges[i]
+        end = total if i == n - 1 else LEAD + edges[i + 1]
+        sc.append({"start": round(start, 3), "end": round(end, 3)})
+    subs = []
+    for i, s in enumerate(scenes):
+        a, b = LEAD + edges[i], LEAD + edges[i + 1]
+        parts = chunk_phrases(s["narration"])
+        w = [len(p) for p in parts]
+        t = a
+        for p, L in zip(parts, w):
+            d = (b - a) * L / sum(w)
+            subs.append({"start": round(t, 3), "end": round(t + d, 3), "text": p})
+            t += d
+    return {"scenes": sc, "subs": subs, "total": round(total, 3)}
+
+
+def main():
+    ep = Path(sys.argv[1]).resolve()
+    silent = "--silent" in sys.argv
+    script = read_json(ep / "script.json")
+    scenes = script["scenes"]
+    work = ep / "build"
+    work.mkdir(exist_ok=True)
+    voice = work / "voice.wav"
+    if silent:
+        est = sum(len(s["narration"]) for s in scenes) / 11.0
+        run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", f"{est:.2f}", str(voice)])
+    else:
+        # blank line between scenes encourages a pause we can detect
+        tts("\n\n".join(s["narration"] for s in scenes), voice)
+    vlen = duration(voice)
+    tm = timing(scenes, vlen, [] if silent else silences(voice))
+    print("voice", round(vlen, 2), "s; video", tm["total"], "s")
+    tickers = set()
+    for s in scenes:
+        if s.get("ticker"):
+            tickers.add(s["ticker"])
+        for it in s.get("items", []) or []:
+            if isinstance(it, dict) and it.get("ticker"):
+                tickers.add(it["ticker"])
+    logos = {t: logo_file(t).as_uri() for t in tickers if logo_file(t)}
+    logo_bg = {t: logo_background(logo_file(t)) for t in logos}
+    channel = ROOT / "assets" / "channel.png"
+    show = {"script": script, "timing": tm, "logos": logos, "logo_bg": logo_bg, "channel": channel.as_uri() if channel.exists() else None}
+    write_json(work / "show.json", show)
+    silent_mp4 = work / "video_silent.mp4"
+    run(["node", str(ROOT / "render" / "render.js"), str(work / "show.json"), str(silent_mp4)])
+
+    final = ep / "final.mp4"
+    music = sorted([p for p in (ROOT / "assets" / "music").glob("*") if p.suffix.lower() in (".mp3", ".wav", ".m4a", ".ogg")])
+    T = tm["total"]
+    vf = f"adelay={int(LEAD * 1000)}|{int(LEAD * 1000)},apad,atrim=0:{T}"
+    if music:
+        track = random.Random(script.get("date", "")).choice(music)
+        print("music:", track.name)
+        fc = (f"[1:a]aresample=44100,{vf}[v];"
+              f"[2:a]aresample=44100,volume=0.13,atrim=0:{T},afade=t=in:d=0.5,afade=t=out:st={max(0, T - 1.5)}:d=1.5[m];"
+              f"[v][m]amix=inputs=2:duration=first:normalize=0[a]")
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent_mp4), "-i", str(voice), "-stream_loop", "-1", "-i", str(track),
+             "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", str(T), str(final)])
+    else:
+        print("no music in assets/music - voice only")
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent_mp4), "-i", str(voice), "-filter_complex", f"[1:a]aresample=44100,{vf}[a]",
+             "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", str(T), str(final)])
+    print("done:", final, round(duration(final), 2), "s")
+
+
+if __name__ == "__main__":
+    main()

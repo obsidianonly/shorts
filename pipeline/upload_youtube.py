@@ -1,0 +1,51 @@
+"""Upload episodes/<date>/final.mp4 to YouTube (private by default).
+
+Usage: python pipeline/upload_youtube.py episodes/2026-11-27
+Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN, YT_PRIVACY (private|unlisted|public, default private)
+Writes episodes/<date>/youtube.json so the same episode is never uploaded twice.
+"""
+import sys
+from pathlib import Path
+
+from google.oauth2.credentials import Credentials
+from googleapiclient.discovery import build
+from googleapiclient.http import MediaFileUpload
+
+from common import env, read_json, write_json
+
+
+def main():
+    ep = Path(sys.argv[1])
+    done = ep / "youtube.json"
+    if done.exists():
+        print("already uploaded:", read_json(done))
+        return
+    s = read_json(ep / "script.json")
+    creds = Credentials(None, refresh_token=env("YT_REFRESH_TOKEN"), client_id=env("YT_CLIENT_ID"),
+                        client_secret=env("YT_CLIENT_SECRET"), token_uri="https://oauth2.googleapis.com/token",
+                        scopes=["https://www.googleapis.com/auth/youtube.upload"])
+    yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
+    title = s["title"][:100]
+    desc = s["description"]
+    if "ไม่ใช่คำแนะนำการลงทุน" not in desc:
+        desc += "\n\n⚠️ ไม่ใช่คำแนะนำการลงทุน ข้อมูลเพื่อการศึกษาเท่านั้น"
+    tags = " ".join("#" + t.replace(" ", "") for t in s.get("tags", [])[:6])
+    if "#shorts" not in desc.lower():
+        desc += "\n\n" + tags + (" #shorts" if "shorts" not in tags.lower() else "")
+    body = {"snippet": {"title": title, "description": desc[:4900], "tags": s.get("tags", [])[:15], "categoryId": "25",
+                        "defaultLanguage": "th", "defaultAudioLanguage": "th"},
+            "status": {"privacyStatus": env("YT_PRIVACY", "private"), "selfDeclaredMadeForKids": False}}
+    req = yt.videos().insert(part="snippet,status", body=body,
+                             media_body=MediaFileUpload(str(ep / "final.mp4"), mimetype="video/mp4", chunksize=-1, resumable=True))
+    resp = None
+    while resp is None:
+        status, resp = req.next_chunk()
+        if status:
+            print(f"uploaded {int(status.progress() * 100)}%")
+    info = {"video_id": resp["id"], "url": f"https://youtube.com/shorts/{resp['id']}", "privacy": body["status"]["privacyStatus"], "title": title}
+    write_json(done, info)
+    print("UPLOADED:", info["url"])
+
+
+if __name__ == "__main__":
+    main()

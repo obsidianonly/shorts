@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8">
+<style>
+  @font-face{font-family:'Mitr';font-weight:500;src:url('../assets/fonts/Mitr-Medium.ttf')}
+  @font-face{font-family:'Mitr';font-weight:700;src:url('../assets/fonts/Mitr-Bold.ttf')}
+  @font-face{font-family:'Itim';src:url('../assets/fonts/Itim-Regular.ttf')}
+  :root{--cream:#f3ead8;--red:#d62828;--dred:#9e1b1b;--ink:#1d1a17;--green:#2a9d55;--white:#fffdf7;--kraft:#e0a96d;--muted:#5b524a}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:var(--cream)}
+  #stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--cream)}
+  .tex{position:absolute;inset:0;opacity:.55;mix-blend-mode:multiply;pointer-events:none;z-index:50}
+  .layer{position:absolute;inset:0;display:none}
+  .piece{position:absolute;filter:drop-shadow(6px 9px 0 rgba(0,0,0,.18)) drop-shadow(2px 3px 2px rgba(0,0,0,.25));transform-origin:50% 50%}
+  .paper{position:relative;overflow:hidden}
+  .tape{position:absolute;width:150px;height:46px;background:rgba(240,225,170,.78);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+  .mitr{font-family:'Mitr',sans-serif}
+  .itim{font-family:'Itim',cursive}
+  .up{color:var(--green)} .down{color:var(--red)}
+  .logo{width:100%;height:100%;object-fit:contain}
+</style></head>
+<body>
+<div id="stage">
+  <svg class="tex" width="1080" height="1920"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="4"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .3  0 0 0 .5 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+  <div id="layers"></div>
+  <div id="global"></div>
+</div>
+<script src="engine.js"></script>
+</body></html>

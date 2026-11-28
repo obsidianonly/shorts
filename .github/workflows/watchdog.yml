@@ -1,0 +1,18 @@
+name: 3 - Morning check
+# 23:45 UTC = 06:45 Thai time. Fails (and GitHub emails you) if today's video was not uploaded.
+on:
+  schedule:
+    - cron: "45 23 * * *"
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          d=$(TZ=America/New_York date -d '-3 hours' +%F)
+          echo "checking episodes/$d"
+          [ -f "episodes/$d/data.json" ] || { echo "::error::ไม่มีข้อมูลหุ้นของวันนี้ (ขั้นที่ 1 ล้มเหลว)"; exit 1; }
+          [ -f "episodes/$d/script.json" ] || { echo "::error::Claude ยังไม่ได้เขียนบท (งานตั้งเวลาของ Claude ไม่ทำงาน)"; exit 1; }
+          [ -f "episodes/$d/youtube.json" ] || { echo "::error::ยังไม่ได้อัปโหลดคลิปขึ้น YouTube (ขั้นที่ 2 ล้มเหลว)"; exit 1; }
+          cat "episodes/$d/youtube.json"

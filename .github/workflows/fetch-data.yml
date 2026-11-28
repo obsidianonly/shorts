@@ -1,0 +1,42 @@
+name: 1 - Fetch stock data
+# Runs every day at 21:30 UTC (04:30 Thai time), after the US market closes.
+on:
+  schedule:
+    - cron: "30 21 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "US date YYYY-MM-DD (leave empty for today)"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Fetch and cross-check data
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          FORCE_DATE: ${{ inputs.date }}
+        run: |
+          for i in 1 2 3; do python pipeline/fetch_data.py && break; echo "retry in 5 min"; sleep 300; done
+          ls episodes/*/data.json | tail -1
+      - name: Commit data
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add episodes assets/logos
+          git diff --cached --quiet && exit 0
+          git commit -m "data: $(ls -d episodes/2*/ | tail -1)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
