@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-28",
+  "date_th": "28 พ.ย. 2569",
+  "day_type": "saturday",
+  "generated_at": "2026-11-28T06:10:20.859597+00:00",
+  "finnhub_available": false,
+  "indexes": {
+    "SPY": {
+      "last_close": 728.32,
+      "last_date": "2026-11-27",
+      "day_change_pct": 1.62,
+      "week_change_pct": 5.58
+    },
+    "QQQ": {
+      "last_close": 650.99,
+      "last_date": "2026-11-27",
+      "day_change_pct": 2.69,
+      "week_change_pct": 6.99
+    },
+    "DIA": {
+      "last_close": 507.6,
+      "last_date": "2026-11-27",
+      "day_change_pct": 1.26,
+      "week_change_pct": 5.51
+    }
+  },
+  "week": {
+    "from_close": "2026-11-20",
+    "to_close": "2026-11-27",
+    "gainers": [
+      {
+        "ticker": "AXON",
+        "name": "Axon Enterprise",
+        "week_change_pct": 24.85
+      },
+      {
+        "ticker": "PLTR",
+        "name": "Palantir Technologies",
+        "week_change_pct": 19.99
+      },
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "week_change_pct": 19.88
+      },
+      {
+        "ticker": "QCOM",
+        "name": "Qualcomm",
+        "week_change_pct": 19.56
+      },
+      {
+        "ticker": "COHR",
+        "name": "Coherent Corp.",
+        "week_change_pct": 19.53
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "WST",
+        "name": "West Pharmaceutical Services",
+        "week_change_pct": -6.18
+      },
+      {
+        "ticker": "CRWD",
+        "name": "CrowdStrike",
+        "week_change_pct": -5.33
+      },
+      {
+        "ticker": "SJM",
+        "name": "J.M. Smucker Company (The)",
+        "week_change_pct": -5.1
+      },
+      {
+        "ticker": "MDT",
+        "name": "Medtronic",
+        "week_change_pct": -4.53
+      },
+      {
+        "ticker": "HRL",
+        "name": "Hormel Foods",
+        "week_change_pct": -3.48
+      }
+    ]
+  },
+  "market_news": [],
+  "notes": [
+    "FINNHUB_API_KEY missing: no earnings calendar, news or price cross-check"
+  ]
+}
