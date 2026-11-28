@@ -29,7 +29,7 @@ def logo_background(path):
     """Dark paper behind logos that are mostly white/light, white paper otherwise."""
     from PIL import Image
     im = Image.open(path).convert("RGBA").resize((64, 64))
-    px = [(r, g, b) for r, g, b, a in im.getdata() if a > 128]
+    px = [(r, g, b) for r, g, b, a in (im.get_flattened_data() if hasattr(im, 'get_flattened_data') else im.getdata()) if a > 128]
     if not px:
         return "var(--white)"
     lum = sum(0.299 * r + 0.587 * g + 0.114 * b for r, g, b in px) / len(px)
@@ -141,7 +141,7 @@ def main():
     work.mkdir(exist_ok=True)
     voice = work / "voice.wav"
     if silent:
-        est = sum(len(s["narration"]) for s in scenes) / 11.0
+        est = sum(len(s["narration"]) for s in scenes) / 14.0
         run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", f"{est:.2f}", str(voice)])
     else:
         # blank line between scenes encourages a pause we can detect
@@ -149,6 +149,10 @@ def main():
     vlen = duration(voice)
     tm = timing(scenes, vlen, [] if silent else silences(voice))
     print("voice", round(vlen, 2), "s; video", tm["total"], "s")
+    if not silent and not 27 <= tm["total"] <= 50:
+        print(f"::warning::video is {tm['total']:.1f} s, outside the 30-45 s target")
+    if tm["total"] > 58:
+        raise SystemExit(f"video too long ({tm['total']:.1f} s) - shorten the script")
     tickers = set()
     for s in scenes:
         if s.get("ticker"):
