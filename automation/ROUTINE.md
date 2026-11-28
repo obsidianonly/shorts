@@ -12,12 +12,43 @@ This runs unattended every day at 05:00 Thai time. Nobody is awake to answer que
    - `saturday`: weekly recap from `week.gainers` / `week.losers` (use `list` scenes).
    - `sunday`: what to watch next week from `upcoming_earnings` (a `list` scene). You may use web search for major economic events next week (Fed, CPI, jobs report).
    - `holiday`: the biggest story in `market_news` (use web search to understand it).
-3. Use web search to understand *why* (the reason behind the move or the news). Prefer major outlets (Reuters, CNBC, Bloomberg, WSJ, company press releases).
-4. Write `episodes/<date>/script.json` following the format below.
+3. **Research the real reason** (see "Research protocol" below). This is the most important step: a vague reason makes a bad video.
+4. Write `episodes/<date>/script.json` following the format below, including `sources`.
+4b. **Self-review** the draft against the "Quality checklist" below. If any answer is "no", rewrite and check again.
 5. Run `python3 pipeline/validate_script.py episodes/<date>` and fix every problem it lists until it prints `script OK`.
 6. `git add episodes/<date>/script.json && git commit -m "script: <date>"` and push it: to `main` if you are allowed to,
    otherwise to the branch this session is told to use. Pushing this file to any branch starts the video workflow on GitHub,
    which also copies the script to `main` after uploading. Do not open a pull request.
+
+## Research protocol
+
+Goal: find the **specific, dated catalyst**, never settle for a generic line like "investors worried the stock is expensive".
+
+1. Start from `primary.news` in `data.json` (headlines from the last 3 days), then run **at least 4 web searches**, for example:
+   - `<Company> stock <date>` and `<Company> shares fall/rise why`
+   - `<Company> earnings guidance <quarter>` (for earnings days: what did management guide for next quarter? margins? segment results?)
+   - `<Company> investigation OR lawsuit OR antitrust OR regulator` (government probes, export rules, court cases)
+   - `<Company> analyst downgrade OR upgrade OR price target`
+2. Go through these possible causes and note which ones actually apply (with the date and source):
+   guidance vs expectations · margins / costs · a key business segment · government / regulator / legal action · export rules, tariffs, politics ·
+   analyst rating changes · big customer or partner news · management change · sector-wide or market-wide move · macro (Fed, rates, inflation data).
+3. Use `peers_today` and `sector_avg_change_pct`: if peers moved the same way, the move is probably **sector-wide**, so say so and explain the sector cause.
+   If the company moved alone, the cause is **company-specific**.
+4. Use `analyst_recommendations` only as background (e.g. "นักวิเคราะห์ส่วนใหญ่ยังให้ซื้อ").
+5. Only use news published **on or just before the episode date**. Check the article date; skip old stories.
+6. If two sources disagree, or the only source is a blog/forum, do not present it as fact. Use "มีรายงานว่า…" and name the outlet, or leave it out.
+7. If after all this the reason is still unclear, say so honestly ("ยังไม่มีข่าวชัดเจน แต่…") and show what is known (sector move, earnings numbers). Never invent a reason.
+8. Record every article you used in `sources` (outlet name, headline, URL). Prefer Reuters, AP, CNBC, Bloomberg, WSJ, FT, MarketWatch, Barron's, the company's own press release or SEC filing.
+
+## Quality checklist (self-review before saving)
+
+- Does the video name the **specific** cause (who did what, when)? E.g. "กระทรวงพาณิชย์สหรัฐฯ สอบสวน…", "บริษัทคาดรายได้ไตรมาสหน้าต่ำกว่าที่ตลาดคาด…"
+- Is the main reason backed by at least one major outlet in `sources`?
+- Does it say whether the move is company-specific or sector-wide?
+- Would a beginner understand every word? (jargon explained)
+- Is there one surprising fact or contrast in the first 3 seconds?
+- Does it end with what to watch next (a date, an event, a number) before the outro, when relevant?
+- Are all numbers from `data.json`, and no buy/sell advice?
 
 ## Accuracy rules (most important)
 
@@ -38,7 +69,7 @@ This runs unattended every day at 05:00 Thai time. Nobody is awake to answer que
 - Company names in narration in Thai pronunciation (เอ็นวิเดีย, แอปเปิล, ไมโครซอฟท์, อเมซอน, เทสลา…). On screen use English name + ticker.
 - Last scene is always `outro` with narration like "กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดทุกเช้า" (vary it a little).
 - `title`: Thai, catchy, ≤ 90 characters, include the company name or theme and one emoji. Add ` #shorts` at the end.
-- `description`: 2–4 short Thai lines summarising the story, then the sources you used (outlet names). Keep it under 1000 characters.
+- `description`: 2–4 short Thai lines summarising the story. Keep it under 1000 characters (sources are added automatically).
 - `tags`: 5–10, e.g. `["หุ้นอเมริกา","หุ้นสหรัฐ","NVDA","NVIDIA","งบการเงิน","shorts"]`.
 
 ## script.json format
@@ -49,9 +80,21 @@ This runs unattended every day at 05:00 Thai time. Nobody is awake to answer que
   "date_th": "27 พ.ย. 2569",          // copy from data.json
   "day_type": "trading",
   "title": "...", "description": "...", "tags": ["..."],
+  "sources": [
+    {"name": "Reuters", "title": "Nvidia shares fall after ...", "url": "https://www.reuters.com/..."},
+    {"name": "CNBC", "title": "...", "url": "https://www.cnbc.com/..."}
+  ],
   "scenes": [ ...3 to 7 scenes, last one is outro... ]
 }
 ```
+
+`sources` is required: at least 2 entries on trading days and holidays, at least 1 on weekends (for weekly recaps the data
+itself is the source, e.g. `{"name": "Yahoo Finance", "title": "S&P 500 weekly prices", "url": "https://finance.yahoo.com/"}`).
+They are listed under the YouTube video and in `episodes/<date>/ที่มา.md` automatically. Do not repeat them in `description`.
+
+A good story usually has this shape:
+`hook` (surprise/contrast) → `stats` (the numbers) → `news` (the specific cause, with source) → optional `bars` or a second `news`
+(context: sector move, guidance, what to watch next) → `outro`.
 
 Scene types (every scene needs `"narration"`; the scene lasts as long as its narration):
 

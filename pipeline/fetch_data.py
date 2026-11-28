@@ -224,7 +224,10 @@ def verify_candidate(t, meta, pct_yf, earn=None):
         c["earnings"] = e
     c["checks"] = checks
     today = dt.date.fromisoformat(DATE)
-    c["news"] = clean_news(fh("company-news", symbol=t, **{"from": (today - dt.timedelta(days=3)).isoformat(), "to": today.isoformat()}), 6)
+    c["news"] = clean_news(fh("company-news", symbol=t, **{"from": (today - dt.timedelta(days=3)).isoformat(), "to": today.isoformat()}), 12)
+    rec = fh("stock/recommendation", symbol=t)
+    if rec:
+        c["analyst_recommendations"] = rec[:2]  # latest months: strongBuy/buy/hold/sell/strongSell counts
     return c
 
 
@@ -320,6 +323,12 @@ def main():
         if not chosen:
             print("ERROR: no candidate passed verification")
             sys.exit(1)
+        for c in chosen:  # how did similar companies move today? (sector-wide vs company-specific)
+            peers = [p for p in (fh("stock/peers", symbol=c["ticker"]) or []) if p != c["ticker"] and p in pcts][:6]
+            c["peers_today"] = [{"ticker": p, "name": meta[p]["name"], "change_pct": round(pcts[p], 2)} for p in peers]
+            sector = [pcts[t] for t in pcts if meta[t]["sector"] == meta[c["ticker"]]["sector"]]
+            if sector:
+                c["sector_avg_change_pct"] = round(sum(sector) / len(sector), 2)
         out["primary"], out["backups"] = chosen[0], chosen[1:]
 
     elif day_type == "saturday":
