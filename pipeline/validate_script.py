@@ -58,9 +58,9 @@ def main():
                 errs.append(f"scene {i}: ticker {tk} is not a verified candidate in data.json")
             elif allowed[tk] is not None and abs(allowed[tk] - sc["change_pct"]) > 0.05:
                 errs.append(f"scene {i}: change_pct {sc['change_pct']} differs from data.json {allowed[tk]}")
-    # Thai narration speed is roughly 10-12 characters per second
-    if not 200 <= total_chars <= 400:
-        errs.append(f"narration is {total_chars} characters; aim for 260-340 (about 30 seconds)")
+    # Gemini Thai voice speaks about 14 characters per second (measured): 30-45 s video = ~400-600 characters
+    if not s.get("is_sample") and not 400 <= total_chars <= 600:
+        errs.append(f"narration is {total_chars} characters; need 400-600 (30-45 seconds). Normal day ~420-480, big news day up to 600")
     if errs:
         print("PROBLEMS:\n- " + "\n- ".join(errs))
         sys.exit(1)

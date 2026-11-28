@@ -62,7 +62,9 @@ Goal: find the **specific, dated catalyst**, never settle for a generic line lik
 ## Writing style
 
 - Thai, casual and fun, like a short documentary host. Clear for beginners: explain jargon in a few words (e.g. "กำไรต่อหุ้น หรือ EPS").
-- Total narration about **260–340 Thai characters** (≈30 seconds). The validator enforces 200–400.
+- Length: the video must be **30–45 seconds**. The Thai voice speaks about 14 characters per second, so total narration must be **400–600 Thai characters** (the validator enforces this).
+  - Normal day: about **420–480 characters** (≈30–35 s).
+  - Only when there is genuinely more important content (several key numbers + a specific cause + what to watch next): up to **600 characters** (≈45 s). Do not pad to reach 45 s.
 - First scene is a hook that makes people stop scrolling: a surprise, a contrast, or a question.
 - Put spaces between phrases (Thai style) so subtitles can be split, e.g. `"รายได้โต หกสิบสองเปอร์เซ็นต์ เกินคาด"`.
 - Write numbers in narration as Thai words, the way they should be spoken (e.g. "สามจุดสองเปอร์เซ็นต์", "ห้าหมื่นเจ็ดพันล้านดอลลาร์"). On screen (values, labels) use digits.
