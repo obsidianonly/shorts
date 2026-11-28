@@ -40,6 +40,10 @@ jobs:
               echo "dir=episodes/_sample" >> "$GITHUB_OUTPUT"; echo "upload=false" >> "$GITHUB_OUTPUT"; exit 0
             fi
             if [ -z "$f" ]; then echo "no new script"; echo "dir=" >> "$GITHUB_OUTPUT"; exit 0; fi
+            git fetch -q origin main || true
+            if git cat-file -e "origin/main:$(dirname "$f")/youtube.json" 2>/dev/null; then
+              echo "already uploaded (youtube.json on main) - nothing to do"; echo "dir=" >> "$GITHUB_OUTPUT"; exit 0
+            fi
             echo "dir=$(dirname "$f")" >> "$GITHUB_OUTPUT"
             echo "upload=true" >> "$GITHUB_OUTPUT"
           fi
@@ -83,7 +87,13 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_PRIVACY: private
-        run: python pipeline/upload_youtube.py "${{ steps.ep.outputs.dir }}"
+        run: |
+          D="${{ steps.ep.outputs.dir }}"
+          git fetch -q origin main || true
+          if [ "$D" != "episodes/_sample" ] && git cat-file -e "origin/main:$D/youtube.json" 2>/dev/null; then
+            git show "origin/main:$D/youtube.json" > "$D/youtube.json"; echo "already uploaded - skipping"; exit 0
+          fi
+          python pipeline/upload_youtube.py "$D"
       - if: steps.ep.outputs.dir != '' && steps.ep.outputs.upload == 'true'
         name: Save script + upload record on main
         run: |

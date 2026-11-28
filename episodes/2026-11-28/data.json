@@ -2,8 +2,8 @@
   "date": "2026-11-28",
   "date_th": "28 พ.ย. 2569",
   "day_type": "saturday",
-  "generated_at": "2026-11-28T06:10:20.859597+00:00",
-  "finnhub_available": false,
+  "generated_at": "2026-11-28T12:12:56.211032+00:00",
+  "finnhub_available": true,
   "indexes": {
     "SPY": {
       "last_close": 728.32,
@@ -82,8 +82,77 @@
       }
     ]
   },
-  "market_news": [],
-  "notes": [
-    "FINNHUB_API_KEY missing: no earnings calendar, news or price cross-check"
-  ]
+  "market_news": [
+    {
+      "headline": "Israeli strike killed two staff outside Gaza clinic, MSF says - Reuters",
+      "summary": "Israeli strike killed two staff outside Gaza clinic, MSF says  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
+      "time": "2026-11-28T08:05:43+00:00"
+    },
+    {
+      "headline": "Explosion reported at school in Afghanistan, official says - Reuters",
+      "summary": "Explosion reported at school in Afghanistan, official says  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5",
+      "time": "2026-11-28T08:05:25+00:00"
+    },
+    {
+      "headline": "Iran's flogging of singer was warning from anxious hardliners, insiders say - Reuters",
+      "summary": "Iran's flogging of singer was warning from anxious hardliners, insiders say  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHEwNVJXaUs1bXFUR0FoQUQ2TTJWNThDakwyUkMxZk41VlYwYUthWVdNck1vT3pIY1BZdjQ4S3RIOFZuUlRjRUZoRUxxTmRaOVI1ZjU2RURfVzJMSGo0RVpnZ29XTmlXeV9zbExvOWMwdEZ6a0ozQzBZNkhsQWpsamFrTnlLMUgwTnpHd2htUTdrRUw3a0F5V1lTUDI2dDRTbjQ1UjBObzdKUm50N2hfTHNzVE1hSDNGMng0?oc=5",
+      "time": "2026-11-28T07:14:00+00:00"
+    },
+    {
+      "headline": "US military repelled drones at UK airbase this month, FT reports - Reuters",
+      "summary": "US military repelled drones at UK airbase this month, FT reports  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLVBLa19DdUlDcGg5RVY2bjFfYS1QYXJRQmE0Z1ZfNm02WmI5RnBhcEhKSGdRR01XdUJhandJSzQ0SEF5bWRlZlBUbUJPbVJLbjROSUozYnJseGhLekl6bEhTTU5tbEVQMWtCU3Z1YzJiTTZNcnBrdVNYQ3ZudHpLVFREbWhkcUNWSVQ0bHdCVUF5RU0?oc=5",
+      "time": "2026-11-28T05:18:00+00:00"
+    },
+    {
+      "headline": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters",
+      "summary": "Son of Hamas chief survives Israeli strike, Hamas says  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXhxUTlzbVROVWJBME9JOGtIQnZUczNMMXdBTUV0QlByWWRCWThyeXlfcDA0T2MyaHlVbFlFSW0wbkpjbGd1WXVjQkZQaDNuZFM1VFkxaU9fN2lXUGtwa0xmQ0xHZHVaYko0M3FfVmdmd0l1LUpJOVhrNF9vTzk2OUJ0bVB4MU9JNnFCWFdESncyd0NBbHJodGpyUlRLNXRRRjhDYXJTRQ?oc=5",
+      "time": "2026-11-27T23:26:36+00:00"
+    },
+    {
+      "headline": "US disables ship trying to leave Iran, as Tehran vows to confront blockade - Reuters",
+      "summary": "US disables ship trying to leave Iran, as Tehran vows to confront blockade  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc?oc=5",
+      "time": "2026-11-27T20:06:57+00:00"
+    },
+    {
+      "headline": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
+      "summary": "Jensen Huang's return sparked a fleeting AI rally, but persistent market volatility gave us another opportunity to put cash to work.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
+      "time": "2026-11-27T18:46:20+00:00"
+    },
+    {
+      "headline": "Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction - Reuters",
+      "summary": "Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0xwNFVEWnAyNUxEdzNWcUR2X2tPbDZtLTZyTUNKMFY0VlpIaHFMV2ZuT2ZfeEJCcHpjQk9JU1dyeEpRZDZQSnJIbWRGWEZqZEJfQnZyYmNadGJneDNhUnVoUVFYOC1PZXVydXFQOFVvdFVDTjN4QjhhRU5WbTdEZzZCTkFfd2ZtdmZTVWw0YWhhYTFLU05iZUpNMFR3dk9uUXZnLTQxUUxrYW1rM1RBZDBwYk9FWFJscWF2MS1CN2xjY3FYWHc?oc=5",
+      "time": "2026-11-27T18:26:56+00:00"
+    },
+    {
+      "headline": "Britain's FTSE 100 posts biggest weekly gain in eight months as miners, banks rally - Reuters",
+      "summary": "Britain's FTSE 100 posts biggest weekly gain in eight months as miners, banks rally  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFRCSGhuNWlueUFObDgwZDBGenpUODhVdkhrQWtra2lxOWdNVldJZXNLVnRQNldMVTdaTmtRNUNjM3hndjJRYmtUNXE5c2p1TmMyaVVZY1M1a2dSX1Bfbm00ck8zamF0SkVUc0p2ZkM0Z0pfVVIyU0VzeU5vYklZRkxDUnBxZ3cwbktSQmROQVVacnlWekpNY3hLS2IyampaZEJPMFJ0X2dIQQ?oc=5",
+      "time": "2026-11-27T17:16:14+00:00"
+    },
+    {
+      "headline": "Mexico files complaint with US over DEA tip line on alleged traffickers, official corruption - Reuters",
+      "summary": "Mexico files complaint with US over DEA tip line on alleged traffickers, official corruption  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd2lSdWtGZDVPZzFmZWxiRm9aZ2ZkcDhYV2lDUHRfRjhpcVpyNk80a2JRSUdhUXBMT0MyUUFZUDFpUi1LRzVDLTBrTTZaYjhyeDh6OVNmSUhKWlZNdUhQZmZ1U2NBcWhoSE1VSFNRMTRlR2VHa1Zwbm9jcDJPdzRMMEJSSFdsaXVfOGZwRjkxOFp6d1YxdXlJZUdza3oyM21fMnQtTE1SZ01xS094NS1TY1pRRXFmMFE1b1VoN2c5cWI4dw?oc=5",
+      "time": "2026-11-27T16:48:09+00:00"
+    }
+  ],
+  "notes": []
 }
