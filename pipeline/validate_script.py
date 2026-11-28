@@ -26,6 +26,11 @@ def main():
         errs.append("need 3-7 scenes")
     if scenes and scenes[-1].get("type") != "outro":
         errs.append("last scene must be outro")
+    srcs = s.get("sources", [])
+    need = 0 if s.get("is_sample") else (1 if s.get("day_type") in ("saturday", "sunday") else 2)
+    good = [x for x in srcs if isinstance(x, dict) and x.get("name") and str(x.get("url", "")).startswith("http")]
+    if len(good) < need:
+        errs.append(f"sources: need at least {need} entries with name + url (got {len(good)})")
     total_chars = 0
     for i, sc in enumerate(scenes):
         t = sc.get("type")

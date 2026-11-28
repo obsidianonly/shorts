@@ -17,7 +17,7 @@ from common import env, read_json, write_json
 def main():
     ep = Path(sys.argv[1])
     done = ep / "youtube.json"
-    if done.exists():
+    if done.exists() and not read_json(ep / "script.json").get("is_sample"):
         print("already uploaded:", read_json(done))
         return
     s = read_json(ep / "script.json")
@@ -30,6 +30,11 @@ def main():
     yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
     title = s["title"][:100]
     desc = s["description"]
+    srcs = [x for x in s.get("sources", []) if x.get("url")]
+    desc += "\n\n📚 แหล่งข้อมูล"
+    for x in srcs[:6]:
+        desc += f"\n• {x.get('name', '')}: {x['url']}"
+    desc += "\n• ตัวเลขราคาและงบการเงิน: Yahoo Finance, Finnhub, SEC EDGAR (ตรวจซ้ำ 2 แหล่ง)"
     if "ไม่ใช่คำแนะนำการลงทุน" not in desc:
         desc += "\n\n⚠️ ไม่ใช่คำแนะนำการลงทุน ข้อมูลเพื่อการศึกษาเท่านั้น"
     tags = " ".join("#" + t.replace(" ", "") for t in s.get("tags", [])[:6])
