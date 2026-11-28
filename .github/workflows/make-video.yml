@@ -88,6 +88,7 @@ jobs:
         name: Save script + upload record on main
         run: |
           D="${{ steps.ep.outputs.dir }}"
+          [ -f "$D/youtube.json" ] || { echo "not uploaded, nothing to save"; exit 0; }
           mkdir -p /tmp/ep && cp "$D/script.json" "$D/youtube.json" /tmp/ep/
           git config user.name "shorts-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

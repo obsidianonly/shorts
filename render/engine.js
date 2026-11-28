@@ -140,7 +140,7 @@
   B.outro = (L, s, i) => {
     const ch = window.SHOW.channel;
     piece(L, { x: 290, y: 400, w: 500, h: 500, enter: 'pop', delay: 0.2, rot: -3, scene: i, style: 'padding:24px;border-radius:0',
-      html: ch ? `<img class="logo" src="${ch}" style="border-radius:50%">` : `<div class="mitr" style="height:100%;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:110px;font-weight:700">หุ้น<br>US</div>`, tape: ['left:170px;top:-20px;transform:rotate(-4deg)'] });
+      html: ch ? `<img class="logo" src="${ch}">` : `<div class="mitr" style="height:100%;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:110px;font-weight:700">หุ้น<br>US</div>`, tape: ['left:170px;top:-20px;transform:rotate(-4deg)'] });
     piece(L, { x: 120, y: 960, w: 750, h: 150, bg: 'var(--red)', enter: 'stamp', delay: 0.6, rot: 2, scene: i, cls: 'mitr', style: 'color:#fff;font-size:84px;font-weight:700;display:flex;align-items:center;justify-content:center', html: esc(s.cta || 'กดติดตาม') });
     piece(L, { x: 210, y: 1130, w: 570, h: 95, bg: 'var(--ink)', enter: 'rise', delay: 0.9, rot: -1.5, scene: i, cls: 'mitr', style: 'color:#fff;font-size:56px;font-weight:500;display:flex;align-items:center;justify-content:center', html: 'หุ้นอเมริกา' });
   };
@@ -159,8 +159,9 @@
       (B[s.type] || B.news)(L, s, i);
       root.appendChild(L); layers.push(L);
     });
-    // global header + date
-    piece(G, { x: 90, y: 185, w: 560, h: 115, bg: 'var(--red)', enter: 'drop', delay: 0.05, rot: -1.5, scene: -1, cls: 'mitr', style: 'color:#fff;font-size:68px;font-weight:700;display:flex;align-items:center;justify-content:center', html: 'หุ้นอเมริกา', tape: ['left:-36px;top:-12px;transform:rotate(-28deg)'] });
+    // global header: channel image chip + red strip + date
+    if (S.channel) piece(G, { x: 70, y: 170, w: 135, h: 135, enter: 'pop', delay: 0.05, rot: -4, scene: -1, style: 'padding:7px', html: `<img class="logo" src="${S.channel}">` });
+    piece(G, { x: S.channel ? 215 : 90, y: 185, w: S.channel ? 440 : 560, h: 110, bg: 'var(--red)', enter: 'drop', delay: 0.1, rot: -1.5, scene: -1, cls: 'mitr', style: 'color:#fff;font-size:62px;font-weight:700;display:flex;align-items:center;justify-content:center', html: 'หุ้นอเมริกา', tape: ['right:-36px;top:-12px;transform:rotate(28deg)'] });
     if (S.script.date_th) piece(G, { x: 670, y: 200, w: 230, h: 88, enter: 'drop', delay: 0.15, rot: 3, scene: -1, cls: 'itim', style: 'font-size:38px;display:flex;align-items:center;justify-content:center;color:var(--ink)', html: esc(S.script.date_th) });
     const sub = piece(G, { x: 60, y: 1250, w: 840, h: 150, bg: 'var(--ink)', enter: 'rise', delay: 0.2, rot: -0.8, scene: -1, cls: 'itim', style: 'color:#fff;font-size:60px;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 24px;line-height:1.2' });
     subEl = sub.inner;

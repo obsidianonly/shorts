@@ -21,6 +21,9 @@ def main():
         print("already uploaded:", read_json(done))
         return
     s = read_json(ep / "script.json")
+    if not env("YT_REFRESH_TOKEN"):
+        print("::warning::YouTube secrets not set yet - skipping upload (see SETUP.md step 3 and 5)")
+        return
     creds = Credentials(None, refresh_token=env("YT_REFRESH_TOKEN"), client_id=env("YT_CLIENT_ID"),
                         client_secret=env("YT_CLIENT_SECRET"), token_uri="https://oauth2.googleapis.com/token",
                         scopes=["https://www.googleapis.com/auth/youtube.upload"])
