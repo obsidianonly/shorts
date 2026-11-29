@@ -248,6 +248,9 @@ def main():
     ny = dt.datetime.now(ZoneInfo("America/New_York"))
     d = dt.date.fromisoformat(env("FORCE_DATE")) if env("FORCE_DATE") else ny.date()
     DATE = d.isoformat()
+    if (EPISODES / DATE / "script.json").exists():
+        print(f"episode {DATE} already has a script - not touching its data")
+        return
     meta = sp500()
     tickers = list(meta)
     nyse = mcal.get_calendar("NYSE")

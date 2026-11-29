@@ -100,13 +100,13 @@ jobs:
           D="${{ steps.ep.outputs.dir }}"
           [ -f "$D/youtube.json" ] || { echo "not uploaded, nothing to save"; exit 0; }
           python pipeline/sources_report.py "$D"
-          mkdir -p /tmp/ep && cp "$D/script.json" "$D/youtube.json" "$D/ที่มา.md" /tmp/ep/
+          mkdir -p /tmp/ep && cp "$D/script.json" "$D/youtube.json" "$D/ที่มา.md" /tmp/ep/ && { cp "$D/data.json" /tmp/ep/ 2>/dev/null || true; }
           git config user.name "shorts-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git stash -u -q || true
           git fetch -q origin main && git checkout -q -B main origin/main
           mkdir -p "$D" && cp /tmp/ep/* "$D/"
-          git add "$D/script.json" "$D/youtube.json" "$D/ที่มา.md"
+          git add "$D"
           git diff --cached --quiet && exit 0
           git commit -m "uploaded: $D [skip ci]"
           for i in 1 2 3; do git pull -q --rebase origin main && git push origin main && break; sleep 5; done
