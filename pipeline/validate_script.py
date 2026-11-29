@@ -40,6 +40,9 @@ def main():
         if not n:
             errs.append(f"scene {i}: empty narration")
         total_chars += len(n)
+        minlen = {"bars": 45, "list": 60, "stats": 45}.get(t, 20)
+        if n and len(n) < minlen:
+            errs.append(f"scene {i} ({t}): narration only {len(n)} characters; needs at least {minlen} so the animation has time to play")
         if sc.get("ticker") and not logo_file(sc["ticker"]):
             errs.append(f"scene {i}: no logo for {sc['ticker']}")
         for it in sc.get("items", []) or []:

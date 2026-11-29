@@ -108,7 +108,7 @@
       const last = k === n - 1, neg = v < 0;
       const bar = piece(L, { x: 125 + (n === 1 ? 300 : k * step), y: baseY - hgt, w: bw, h: hgt, bg: neg ? '#8c8c8c' : last && s.highlight_last !== false ? 'var(--red)' : 'var(--kraft)', enter: 'grow', delay: 0.6 + k * 0.22, rot: 0, scene: i, tornOff: true });
       bar.grow = true; bar.hgt = hgt;
-      const lab = (s.value_labels && s.value_labels[k]) || (Math.abs(v) >= 100 ? v.toFixed(0) : v.toFixed(1));
+      const lab = (s.value_labels && s.value_labels[k]) || (Math.abs(v) >= 100 ? v.toFixed(0) : max < 10 ? v.toFixed(2) : v.toFixed(1));
       piece(L, { x: 125 + (n === 1 ? 300 : k * step) - 30, y: baseY - hgt - 66, w: bw + 60, h: 60, bg: 'transparent', enter: 'pop', delay: 0.95 + k * 0.22, scene: i, tornOff: true,
         cls: 'mitr', style: 'font-size:44px;font-weight:700;text-align:center;color:var(--ink);overflow:visible', html: esc(lab) });
       piece(L, { x: 125 + (n === 1 ? 300 : k * step) - 30, y: baseY + 14, w: bw + 60, h: 56, bg: 'transparent', enter: 'none', delay: 0.6, scene: i, tornOff: true,
@@ -122,8 +122,8 @@
         <div style="height:6px;background:var(--ink);margin:22px 0 10px;opacity:.8"></div>
         <ul class="itim fit" style="font-size:46px;line-height:1.35;color:#3b342e;max-height:300px;overflow:hidden">${bullets}</ul>`,
       tape: ['left:-30px;top:30px;transform:rotate(-35deg)', 'right:-30px;bottom:40px;transform:rotate(-35deg)'] });
-    piece(L, { x: 60, y: 360, w: 360, h: 90, bg: 'var(--red)', enter: 'drop', delay: 0.5, rot: -4, scene: i, cls: 'mitr', fit: true,
-      style: 'color:#fff;font-size:46px;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0 16px', html: esc(s.source ? 'ข่าว · ' + s.source : 'ข่าวสำคัญ') });
+    piece(L, { x: 60, y: 360, w: 400, h: 90, bg: 'var(--red)', enter: 'drop', delay: 0.5, rot: -4, scene: i, cls: 'mitr', fit: true,
+      style: `color:#fff;font-size:${(s.source || '').length > 10 ? 36 : 46}px;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0 16px;white-space:nowrap`, html: esc(s.source ? 'ข่าว · ' + s.source : 'ข่าวสำคัญ') });
     if (s.ticker) logoChip(L, s.ticker, 720, 320, 170, 0.7, i);
   };
   B.list = (L, s, i) => {

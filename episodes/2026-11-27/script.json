@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-27",
+  "date_th": "27 พ.ย. 2569",
+  "day_type": "trading",
+  "title": "Coherent พุ่ง 14% วัน Black Friday หุ้นชิ้นส่วนแสง AI เด้งแรง 💡 #shorts",
+  "description": "Coherent (COHR) ผู้ผลิตชิ้นส่วนแสงสำหรับศูนย์ข้อมูล AI ขึ้น 14.1% ในวันที่ 27 พ.ย. 2569 หลังหุ้นกลุ่มออปติคัลเด้งกลับจากแรงขายวันพุธ\nพร้อมดูพื้นฐาน: รายได้ไตรมาสล่าสุดโตราว 50% จากปีก่อน",
+  "tags": [
+    "หุ้นอเมริกา",
+    "หุ้นสหรัฐ",
+    "COHR",
+    "Coherent",
+    "หุ้นAI",
+    "Lumentum",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "name": "Yahoo Finance",
+      "title": "Coherent Jumps 12% as Optical Stocks Rebound From Wednesday's AI Selloff",
+      "url": "https://finnhub.io/api/news?id=9532cb77ebe7bc819d9ded3fc36555a3ae63dc33a6cb1f108a7ebeaa615bb9a1"
+    },
+    {
+      "name": "Yahoo Finance",
+      "title": "Chip stocks lead a Black Friday rally, but Nvidia misses out",
+      "url": "https://finnhub.io/api/news?id=00f041207782412a959d2841b9a6467797afedac8c7e0e93fcaf0c44c8659a0c"
+    },
+    {
+      "name": "Yahoo Finance",
+      "title": "Coherent Targets $250 Million in Quarterly PhotonLink Sales. Can Capacity Keep Up?",
+      "url": "https://finnhub.io/api/news?id=e4c45aac5dca0a79e5e8cc421346e0ed5cf9f856a412b694f37eed78426f8f9e"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "ticker": "COHR",
+      "name": "Coherent · โคฮีเรนต์",
+      "change_pct": 14.07,
+      "headline": "หุ้นชิ้นส่วนแสง AI พุ่งแรง!",
+      "narration": "โคฮีเรนต์ ผู้ผลิตชิ้นส่วนแสง สำหรับศูนย์ข้อมูล AI หุ้นพุ่ง สิบสี่เปอร์เซ็นต์ ในวันแบล็กฟรายเดย์ ทำไม?"
+    },
+    {
+      "type": "news",
+      "ticker": "COHR",
+      "source": "Yahoo Finance",
+      "headline": "หุ้นกลุ่มชิ้นส่วนแสงเด้งกลับ หลังโดนเทขายวันพุธ",
+      "bullets": [
+        "Lumentum บวก 8.0% ไปด้วยกัน",
+        "หุ้นชิปนำตลาดวัน Black Friday"
+      ],
+      "narration": "สาเหตุหลัก คือหุ้นชิ้นส่วนแสงทั้งกลุ่ม เด้งกลับ หลังโดนเทขาย ตามหุ้น AI เมื่อวันพุธ คู่แข่งอย่าง ลูเมนตัม ก็บวกเกือบแปดเปอร์เซ็นต์"
+    },
+    {
+      "type": "stats",
+      "title": "พื้นฐานไตรมาสล่าสุด (ก.ย. 2569)",
+      "items": [
+        {
+          "label": "รายได้",
+          "value": "$2.37B",
+          "sub": "+50% จากปีก่อน",
+          "trend": "up"
+        },
+        {
+          "label": "กำไรต่อหุ้น (EPS)",
+          "value": "$1.90",
+          "sub": "ปีก่อน $1.19",
+          "trend": "up"
+        },
+        {
+          "label": "นักวิเคราะห์",
+          "value": "26 จาก 32",
+          "sub": "ให้ซื้อ",
+          "trend": ""
+        }
+      ],
+      "narration": "พื้นฐานก็แข็งแรง รายได้ไตรมาสล่าสุด โตราวห้าสิบเปอร์เซ็นต์ จากปีก่อน และนักวิเคราะห์ ยี่สิบหก จากสามสิบสองราย ให้ซื้อ"
+    },
+    {
+      "type": "bars",
+      "title": "รายได้รายไตรมาส",
+      "unit": "พันล้านดอลลาร์",
+      "labels": [
+        "ก.ย.68",
+        "ธ.ค.68",
+        "มี.ค.69",
+        "มิ.ย.69",
+        "ก.ย.69"
+      ],
+      "values": [
+        1.58,
+        1.69,
+        1.81,
+        2.05,
+        2.37
+      ],
+      "narration": "และถ้าดูย้อนหลัง รายได้โตขึ้นต่อเนื่อง ห้าไตรมาสติด จากหนึ่งจุดหกพันล้าน เป็นสองจุดสี่พันล้านดอลลาร์"
+    },
+    {
+      "type": "news",
+      "ticker": "COHR",
+      "source": "Yahoo Finance",
+      "headline": "จับตา: กำลังผลิตจะทันความต้องการไหม?",
+      "bullets": [
+        "บริษัทตั้งเป้ายอดขายสินค้าใหม่ PhotonLink สูง",
+        "คำถามคือโรงงานผลิตทันหรือไม่"
+      ],
+      "narration": "ที่ต้องจับตาต่อ คือสินค้าใหม่ โฟตอนลิงก์ ที่มีรายงานว่าตั้งเป้ายอดขายไว้สูง กำลังผลิตจะทันไหม"
+    },
+    {
+      "type": "outro",
+      "narration": "กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดทุกเช้า"
+    }
+  ]
+}

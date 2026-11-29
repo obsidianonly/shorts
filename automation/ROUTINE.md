@@ -117,6 +117,8 @@ Scene types (every scene needs `"narration"`; the scene lasts as long as its nar
 | `list` | `title`, `items`: up to 5 × `{ticker, name, value, trend}` | weekly gainers/losers, next week's earnings |
 | `outro` | `cta` (default "กดติดตาม") | always last |
 
+Each scene lasts as long as its narration, so animated scenes need enough words: `bars` ≥ 45 characters, `stats` ≥ 45, `list` ≥ 60 (the validator checks).
+
 Every `ticker` you use must have a logo in `assets/logos/<TICKER>.png` (the validator checks). The data workflow only offers tickers that have logos.
 
 Values on screen: keep them short, e.g. `"$57.0B"`, `"$1.30"`, `"+62% จากปีก่อน"`, `"คาด $1.25"`, `"▲12.4%"`.
