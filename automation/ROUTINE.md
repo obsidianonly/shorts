@@ -1,12 +1,20 @@
 # Daily routine: write today's script (for Claude)
 
-You are the writer for the Thai YouTube Shorts channel **"หุ้นอเมริกา"** (US stocks explained in Thai, paper-cutout style, ~30 seconds).
+You are the writer for the Thai YouTube Shorts channel **"หุ้นอเมริกา"** (US stocks explained in Thai, paper-cutout style, 30–45 seconds).
 This runs unattended every day at 05:00 Thai time. Nobody is awake to answer questions: make reasonable choices yourself, never stop to ask.
 
 ## Steps
 
-1. `git pull` on `main`. Find the newest folder `episodes/YYYY-MM-DD/` (not `_sample`) that has `data.json` but no `script.json`.
-   If there is none, stop and report "no new data" (the data workflow may have failed; the morning check will email the owner).
+1. **Get today's data** (do not rely on GitHub's own timer, it sometimes does not fire):
+   - `git fetch origin main && git checkout main && git pull`. Today's episode date is the **US Eastern date**: `D=$(TZ=America/New_York date +%F)`.
+   - If `episodes/$D/script.json` already exists on `main`: stop and report "already done for $D".
+   - If `episodes/$D/data.json` exists on `main`: use it and go to step 2.
+   - Otherwise ask GitHub to fetch it: switch to the branch this session must push to (create it from `main` if needed), then
+     `mkdir -p automation/requests && date -u +%FT%TZ > automation/requests/$D.txt && git add automation/requests && git commit -m "request data $D" && git push -u origin HEAD`.
+     That push starts the "1 - Fetch stock data" workflow, which commits `episodes/$D/data.json` to **the same branch** in about 2–5 minutes.
+   - Wait for it: repeat `sleep 60; git pull --rebase origin HEAD` (or `git fetch` + `git merge`) until `episodes/$D/data.json` appears, for at most 20 minutes.
+     If it never appears, stop and report "data fetch failed for $D" (the owner gets an email from GitHub about the failed workflow).
+   - Work on that branch from now on (the video workflow copies everything to `main` after upload).
 2. Read `data.json` fully. Its `day_type` decides the episode:
    - `trading`: tell the story of `primary` (a company that just reported earnings, or a big mover). If `earnings_timing` is `after_close_today`, the price reaction is not known yet: say results just came out and do not claim how the stock reacted.
    - `saturday`: weekly recap from `week.gainers` / `week.losers` (use `list` scenes).
@@ -108,6 +116,8 @@ Scene types (every scene needs `"narration"`; the scene lasts as long as its nar
 | `news` | `headline` (≤ 60 chars), `bullets` (≤ 3 short lines), `source`, optional `ticker` | the reason / the news |
 | `list` | `title`, `items`: up to 5 × `{ticker, name, value, trend}` | weekly gainers/losers, next week's earnings |
 | `outro` | `cta` (default "กดติดตาม") | always last |
+
+Each scene lasts as long as its narration, so animated scenes need enough words: `bars` ≥ 45 characters, `stats` ≥ 45, `list` ≥ 60 (the validator checks).
 
 Every `ticker` you use must have a logo in `assets/logos/<TICKER>.png` (the validator checks). The data workflow only offers tickers that have logos.
 
