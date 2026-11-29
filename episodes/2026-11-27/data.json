@@ -1,0 +1,431 @@
+{
+  "date": "2026-11-27",
+  "date_th": "27 พ.ย. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-11-29T01:12:24.413106+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 728.32,
+      "last_date": "2026-11-27",
+      "day_change_pct": 1.62,
+      "week_change_pct": 5.58
+    },
+    "QQQ": {
+      "last_close": 650.99,
+      "last_date": "2026-11-27",
+      "day_change_pct": 2.69,
+      "week_change_pct": 6.99
+    },
+    "DIA": {
+      "last_close": 507.6,
+      "last_date": "2026-11-27",
+      "day_change_pct": 1.26,
+      "week_change_pct": 5.51
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "change_pct": 14.07
+    },
+    {
+      "ticker": "LITE",
+      "name": "Lumentum",
+      "change_pct": 7.98
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "change_pct": 7.9
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "change_pct": 7.6
+    },
+    {
+      "ticker": "GNRC",
+      "name": "Generac",
+      "change_pct": 7.44
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "change_pct": 7.34
+    },
+    {
+      "ticker": "WDC",
+      "name": "Western Digital",
+      "change_pct": 7.22
+    },
+    {
+      "ticker": "P",
+      "name": "Everpure",
+      "change_pct": 7.15
+    },
+    {
+      "ticker": "IP",
+      "name": "International Paper",
+      "change_pct": 6.89
+    },
+    {
+      "ticker": "DELL",
+      "name": "Dell Technologies",
+      "change_pct": 6.7
+    }
+  ],
+  "earnings_today": [],
+  "primary": {
+    "ticker": "COHR",
+    "reason": "mover",
+    "change_pct": 14.07,
+    "name": "Coherent Corp.",
+    "sector": "Information Technology",
+    "price": 223.79,
+    "market_cap_usd": 44077379213.155655,
+    "trailingPE": 40.615242,
+    "forwardPE": 14.207634,
+    "dividendYield": 0.0,
+    "fiftyTwoWeekHigh": 440.0,
+    "fiftyTwoWeekLow": 158.21,
+    "longBusinessSummary": "Coherent Corp. develops, manufactures, and markets lasers, transceivers, other optical and optoelectronic devices, modules, and systems worldwide. Its products include critical components consisting of detectors, passive optics, thermal solutions, and PICS; silicon photonics and other advanced optical technologies; and coherent transmission components, transport products, optical amplifiers, passive optical components, optical line systems, and multi-rail platform. The company's Datacenter and C",
+    "quarters": {
+      "period_end": [
+        "2025-09-30",
+        "2025-12-31",
+        "2026-03-31",
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "revenue": [
+        1581378000.0,
+        1685629000.0,
+        1805641000.0,
+        2045533000.0,
+        2370324000.0
+      ],
+      "net_income": [
+        226349000.0,
+        146717000.0,
+        191402000.0,
+        240530000.0,
+        384673000.0
+      ],
+      "eps_diluted": [
+        1.19,
+        0.76,
+        0.97,
+        1.19,
+        1.9
+      ],
+      "revenue_check": "ok",
+      "revenue_sec_latest": 2370324000
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "ok"
+    },
+    "news": [
+      {
+        "headline": "S&P 500 Top Movers: Gainers and Decliners in Today's US Session",
+        "summary": "S&P 500 top movers for today's US session: SNDK led gainers at 15.96%, while VRTX led decliners at -5.24% after an FDA PDUFA date extension.",
+        "source": "ChartMill",
+        "url": "https://finnhub.io/api/news?id=e788036fed1f195b48e92257128877a7b601d4c64fb3df5ee55d94afb3b7e490",
+        "time": "2026-11-27T20:06:15+00:00"
+      },
+      {
+        "headline": "S&P 500 Top Movers: Semiconductor and Tech Stocks Lead Today's Session",
+        "summary": "S&P 500 top movers for today's US session: Sandisk and Coherent led gainers, while Vertex Pharmaceuticals fell after a PDUFA date extension.",
+        "source": "ChartMill",
+        "url": "https://finnhub.io/api/news?id=2e66300af99b2d08ba57abe526a1050a165e4d5d4ae90ba8011b81eacab8af66",
+        "time": "2026-11-27T17:35:48+00:00"
+      },
+      {
+        "headline": "Coherent Jumps 12% as Optical Stocks Rebound From Wednesday’s AI Selloff; Applied Optoelectronics and Lumentum Rise 7%",
+        "summary": "A director bought $15 million of Coherent stock days before Wednesday's AI selloff buried it below his entry price. Now the shares have clawed back, but the real question is whether this optical bounce survives the next rate scare.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=9532cb77ebe7bc819d9ded3fc36555a3ae63dc33a6cb1f108a7ebeaa615bb9a1",
+        "time": "2026-11-27T17:06:38+00:00"
+      },
+      {
+        "headline": "S&P 500 Gap Movers: Upside and Downside Stocks on November 27, 2026",
+        "summary": "S&P 500 opening gap movers for November 27, 2026, including notable gap-up stocks such as COHR, SNDK, and DELL and gap-down names such as VRTX, PODD, and DLTR.",
+        "source": "ChartMill",
+        "url": "https://finnhub.io/api/news?id=13b6451702c8bca2930ed8d41af476cc7696e48c924ee4efe6fb5118f4439b82",
+        "time": "2026-11-27T15:36:21+00:00"
+      },
+      {
+        "headline": "Anthropic Stock Jumps to Reveal Its True Place in the AI Trade",
+        "summary": "By now, we’re all familiar with how an artificial-intelligence rally works. Less so, when it comes to Anthropic's role in it all.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=48f1860bf2ce95add277d431064487c3e8dd64fbefee27c68f2eea72cb800446",
+        "time": "2026-11-27T15:32:00+00:00"
+      },
+      {
+        "headline": "Chip stocks lead a Black Friday rally, but Nvidia misses out: AlphaCheck",
+        "summary": "Stocks rose on Friday as the AI trade rebounded amid a low-volume trading day.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=00f041207782412a959d2841b9a6467797afedac8c7e0e93fcaf0c44c8659a0c",
+        "time": "2026-11-27T14:57:27+00:00"
+      },
+      {
+        "headline": "S&P 500 Premarket Gainers on Nov. 27 Led by Technology and Semiconductor Stocks",
+        "summary": "S&P 500 premarket gainers on Nov. 27 were led by technology and semiconductor stocks, including SNDK, COHR, LITE, STLD, BE, STX, WDC, LRCX, TER and MRVL.",
+        "source": "ChartMill",
+        "url": "https://finnhub.io/api/news?id=8c142413e577dbf403b2be407b869aae5dc7acca17e61db7254bd7d2825f35dd",
+        "time": "2026-11-27T13:36:08+00:00"
+      },
+      {
+        "headline": "What To Expect From November 2026's Job Report",
+        "summary": "Markets put December Fed hike odds at 98.1% after core PCE rose to 3.3%; a severe November jobs decline could avert the 25-basis-point move.",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=1477a1141141434681f03409dc8c281f2fa12b6af8e14d602be4a52ab29721c7",
+        "time": "2026-11-27T09:00:00+00:00"
+      },
+      {
+        "headline": "3 Tech Stocks To Buy And 2 To Avoid Amid AI Uncertainty",
+        "summary": "The bull case for Taiwan Semiconductor, Broadcom, and Coherent: improved guidance and PEG ratios below half the sector median support long-term AI holdings.",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=fe615790e43266667e45004f5d41a5241f8a49f39052c05e14d4b9c6f8ad7eb3",
+        "time": "2026-11-27T08:42:18+00:00"
+      },
+      {
+        "headline": "Coherent Targets $250 Million in Quarterly PhotonLink Sales. Can Capacity Keep Up?",
+        "summary": "We just published our list of Morgan Stanley’s 8 Best Networking & Optical Communications Stocks to Buy for 2027, and Coherent Corp. (NYSE:COHR) ranked fifth. Cloud operators sharply increased purchases of optical transport equipment in the third quarter of 2026. In its recent market update, Dell’Oro Group reported that vendors grew revenue from large North […]",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=e4c45aac5dca0a79e5e8cc421346e0ed5cf9f856a412b694f37eed78426f8f9e",
+        "time": "2026-11-27T04:07:35+00:00"
+      },
+      {
+        "headline": "Coherent’s Director Has Now Bought $50 Million of COHR Stock in 3 Trading Days",
+        "summary": "A Coherent director keeps adding shares while the stock tumbles, and the filings offer no explanation. Booming AI demand clashes with negative cash flow, so what is he betting the rest of the market is missing?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=0ed3ca7ac448a7c9a0099c9c76e211d6f15c7cb2036a7563a015dd22c556139d",
+        "time": "2026-11-26T17:22:22+00:00"
+      },
+      {
+        "headline": "Lumentum Surges 55% in a Year: Should You Buy, Sell, or Hold the Stock?",
+        "summary": "LITE stock soars 55% in a year on strong AI-driven optical networking demand, but rising costs, premium valuation, and acquisition uncertainty cloud its outlook.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=0df6cbd623d96a018581f02d25745574aef4c6871827c7a50171c23a691d64c6",
+        "time": "2026-11-26T16:20:00+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "COHR",
+        "period": "2026-11-01",
+        "strongBuy": 8,
+        "buy": 18,
+        "hold": 6,
+        "sell": 0,
+        "strongSell": 0
+      },
+      {
+        "symbol": "COHR",
+        "period": "2026-10-01",
+        "strongBuy": 8,
+        "buy": 17,
+        "hold": 6,
+        "sell": 0,
+        "strongSell": 0
+      }
+    ],
+    "peers_today": [
+      {
+        "ticker": "APH",
+        "name": "Amphenol",
+        "change_pct": 2.82
+      },
+      {
+        "ticker": "GLW",
+        "name": "Corning Inc.",
+        "change_pct": 4.83
+      }
+    ],
+    "sector_avg_change_pct": 3.42
+  },
+  "backups": [
+    {
+      "ticker": "LITE",
+      "reason": "mover",
+      "change_pct": 7.98,
+      "name": "Lumentum",
+      "sector": "Information Technology",
+      "price": 514.63,
+      "market_cap_usd": 46669177734.61743,
+      "forwardPE": 12.822625,
+      "dividendYield": 0.0,
+      "fiftyTwoWeekHigh": 1143.0,
+      "fiftyTwoWeekLow": 288.5,
+      "longBusinessSummary": "Lumentum Holdings Inc. manufactures and sells optical and photonic products in the Americas, the Asia-Pacific, Europe, the Middle East, and Africa. It offers component products, including semiconductor laser chips, laser sub-assemblies, line subsystems, and wavelength management systems. The company also offers system products, such as optical modules, optical circuit switches, and industrial lasers, including short-pulse solid-state lasers and kilowatt-class fiber lasers. Its products and solut",
+      "quarters": {
+        "period_end": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "revenue": [
+          533800000.0,
+          665500000.0,
+          808400000.0,
+          1006300000.0,
+          1262600000.0
+        ],
+        "net_income": [
+          4200000.0,
+          78200000.0,
+          144200000.0,
+          -7161700000.0,
+          360300000.0
+        ],
+        "eps_diluted": [
+          0.05,
+          0.89,
+          1.5,
+          -84.65,
+          3.54
+        ],
+        "revenue_check": "sec_not_found"
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "sec_not_found"
+      },
+      "news": [
+        {
+          "headline": "S&P 500 Top Movers: Gainers and Decliners in Today's US Session",
+          "summary": "S&P 500 top movers for today's US session: SNDK led gainers at 15.96%, while VRTX led decliners at -5.24% after an FDA PDUFA date extension.",
+          "source": "ChartMill",
+          "url": "https://finnhub.io/api/news?id=e788036fed1f195b48e92257128877a7b601d4c64fb3df5ee55d94afb3b7e490",
+          "time": "2026-11-27T20:06:15+00:00"
+        },
+        {
+          "headline": "Marvell's ASIC Boom Stalled, Yet Lumentum Changes The Game",
+          "summary": "Analyst rates Marvell Technology a Hold at 30x forward earnings, seeing fair value without super-growth as custom silicon could scale in 2028-2029.",
+          "source": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=98a477d35f58c34ca8524cfe86561f86006d6be7858c3a1ae07e94b814a72aef",
+          "time": "2026-11-27T19:54:41+00:00"
+        },
+        {
+          "headline": "Astera Labs is suddenly back in the AI spotlight after rough patch",
+          "summary": "The AI connectivity chipmaker’s stock is making moves that have Wall Street watching.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=8ad8b70241a8b37274e105917b08c2e57c2d65455c62506e7cc9d1adc5a32409",
+          "time": "2026-11-27T19:17:00+00:00"
+        },
+        {
+          "headline": "Marvell Technology (MRVL) Could Be 58% Undervalued Following Its Penguin Solutions Tie Up",
+          "summary": "Marvell Technology (MRVL) has moved into focus after its new collaboration with Penguin Solutions, aimed at tackling AI memory bottlenecks in data centers using CXL-based expansion and photonic interconnect technology. For context, Marvell Technology shares trade at US$130.93, with the stock down 47.97% on a 30-day share price basis and 39.56% over 90 days, yet still showing a 46.47% year to date share price return and a 46.70% 1-year total shareholder return. Momentum has cooled sharply in...",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=54e3273e938108f4ee02f8dacd701b612b978eb5adb3182752152333214868b4",
+          "time": "2026-11-27T19:09:52+00:00"
+        },
+        {
+          "headline": "Coherent Jumps 12% as Optical Stocks Rebound From Wednesday’s AI Selloff; Applied Optoelectronics and Lumentum Rise 7%",
+          "summary": "A director bought $15 million of Coherent stock days before Wednesday's AI selloff buried it below his entry price. Now the shares have clawed back, but the real question is whether this optical bounce survives the next rate scare.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=9532cb77ebe7bc819d9ded3fc36555a3ae63dc33a6cb1f108a7ebeaa615bb9a1",
+          "time": "2026-11-27T17:06:38+00:00"
+        },
+        {
+          "headline": "This Semiconductor Stock Could Have Its Biggest Year Yet in 2027",
+          "summary": "Marvell stock has plunged in a month yet analysts keep raising their estimates and still see huge upside. What would it take for this AI chip supplier to leap past its own peak, and why is only one year in its history comparable?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=70868d680d2a1c0ea55204bdc5f59489fd2d8a679f5cbe543da3afa3e64bbc3e",
+          "time": "2026-11-27T16:04:52+00:00"
+        },
+        {
+          "headline": "S&P 500 Gap Movers: Upside and Downside Stocks on November 27, 2026",
+          "summary": "S&P 500 opening gap movers for November 27, 2026, including notable gap-up stocks such as COHR, SNDK, and DELL and gap-down names such as VRTX, PODD, and DLTR.",
+          "source": "ChartMill",
+          "url": "https://finnhub.io/api/news?id=13b6451702c8bca2930ed8d41af476cc7696e48c924ee4efe6fb5118f4439b82",
+          "time": "2026-11-27T15:36:21+00:00"
+        },
+        {
+          "headline": "Anthropic Stock Jumps to Reveal Its True Place in the AI Trade",
+          "summary": "By now, we’re all familiar with how an artificial-intelligence rally works. Less so, when it comes to Anthropic's role in it all.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=48f1860bf2ce95add277d431064487c3e8dd64fbefee27c68f2eea72cb800446",
+          "time": "2026-11-27T15:32:00+00:00"
+        },
+        {
+          "headline": "S&P 500 Premarket Gainers on Nov. 27 Led by Technology and Semiconductor Stocks",
+          "summary": "S&P 500 premarket gainers on Nov. 27 were led by technology and semiconductor stocks, including SNDK, COHR, LITE, STLD, BE, STX, WDC, LRCX, TER and MRVL.",
+          "source": "ChartMill",
+          "url": "https://finnhub.io/api/news?id=8c142413e577dbf403b2be407b869aae5dc7acca17e61db7254bd7d2825f35dd",
+          "time": "2026-11-27T13:36:08+00:00"
+        },
+        {
+          "headline": "Corning shares are trading lower after the company reported Q1 financial results and issued Q2 sales guidance below estimates.",
+          "summary": "",
+          "source": "Benzinga",
+          "url": "https://finnhub.io/api/news?id=c954b68e7a6d5cb8146fc4a50d3bc8b5fac59d105af5c70d152432b65a3f784e",
+          "time": "2026-11-27T12:20:52+00:00"
+        },
+        {
+          "headline": "The Next Phase of AI Spending Could Put This Overlooked Stock in the Spotlight",
+          "summary": "Marvell lost nearly half its value in a month, even as record revenue rolled in. A $115 billion all-stock bet on Lumentum and a chip rout set the stage for a showdown between custom silicon promise and dilution fear.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=81fbdecdd05d4a6ea43f3fdb94d7fc4e4d6ca8cd39933f71e5cbe6cd6a3ca008",
+          "time": "2026-11-27T12:17:49+00:00"
+        },
+        {
+          "headline": "Cisco Short Interest Rises After Q1 2027 Results",
+          "summary": "Cisco Systems Inc. (NASDAQ:CSCO) short sellers added to their positions in the latest reporting period.Short interest rose 8.51% to 66.20 million shares as of the Nov. 13 settlement date, from 61.01 million at the Oct.",
+          "source": "Benzinga",
+          "url": "https://finnhub.io/api/news?id=76c8f074ad3491064ea9410efefe8984b06dfbd0811cd18dfde8bc4139896b38",
+          "time": "2026-11-27T12:00:19+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "LITE",
+          "period": "2026-11-01",
+          "strongBuy": 9,
+          "buy": 22,
+          "hold": 5,
+          "sell": 0,
+          "strongSell": 0
+        },
+        {
+          "symbol": "LITE",
+          "period": "2026-10-01",
+          "strongBuy": 8,
+          "buy": 21,
+          "hold": 5,
+          "sell": 0,
+          "strongSell": 0
+        }
+      ],
+      "peers_today": [
+        {
+          "ticker": "CSCO",
+          "name": "Cisco",
+          "change_pct": 3.01
+        },
+        {
+          "ticker": "ANET",
+          "name": "Arista Networks",
+          "change_pct": 6.55
+        },
+        {
+          "ticker": "MSI",
+          "name": "Motorola Solutions",
+          "change_pct": 0.71
+        },
+        {
+          "ticker": "CIEN",
+          "name": "Ciena",
+          "change_pct": 5.68
+        }
+      ],
+      "sector_avg_change_pct": 3.42
+    }
+  ],
+  "notes": []
+}
