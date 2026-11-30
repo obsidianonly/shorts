@@ -4,11 +4,32 @@
   "day_type": "sunday",
   "title": "สัปดาห์หน้าหุ้นสหรัฐฯ ต้องจับตา! งบ Marvell-Salesforce + ตัวเลขจ้างงาน 🔥 #shorts",
   "description": "ตลาดหุ้นสหรัฐฯ เพิ่งขึ้นแรงสุดในรอบหลายเดือน แต่สัปดาห์หน้ามีบททดสอบสำคัญ\n\nงบ Marvell, Okta (1 ธ.ค.) และ Salesforce (2 ธ.ค.) ก่อนรายงานตัวเลขจ้างงานสหรัฐฯ วันศุกร์ที่ 4 ธ.ค. และการประชุมเฟดวันที่ 8-9 ธ.ค.",
-  "tags": ["หุ้นอเมริกา", "หุ้นสหรัฐ", "MRVL", "CRM", "OKTA", "งบการเงิน", "ตัวเลขจ้างงาน", "shorts"],
+  "tags": [
+    "หุ้นอเมริกา",
+    "หุ้นสหรัฐ",
+    "MRVL",
+    "CRM",
+    "OKTA",
+    "งบการเงิน",
+    "ตัวเลขจ้างงาน",
+    "shorts"
+  ],
   "sources": [
-    {"name": "CNBC", "title": "4 big things we're watching in the stock market in the week ahead", "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"},
-    {"name": "JBizNews", "title": "Week ahead: jobs report and Fed meeting test Wall Street's rally", "url": "https://jbiznews.com/week-ahead-jobs-report-and-fed-meeting-test-wall-streets-rally/"},
-    {"name": "Yahoo Finance", "title": "SPY, QQQ, DIA weekly prices and earnings calendar", "url": "https://finance.yahoo.com/"}
+    {
+      "name": "CNBC",
+      "title": "4 big things we're watching in the stock market in the week ahead",
+      "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
+    },
+    {
+      "name": "JBizNews",
+      "title": "Week ahead: jobs report and Fed meeting test Wall Street's rally",
+      "url": "https://jbiznews.com/week-ahead-jobs-report-and-fed-meeting-test-wall-streets-rally/"
+    },
+    {
+      "name": "Yahoo Finance",
+      "title": "SPY, QQQ, DIA weekly prices and earnings calendar",
+      "url": "https://finance.yahoo.com/"
+    }
   ],
   "scenes": [
     {
@@ -16,15 +37,33 @@
       "name": "ตลาดหุ้นสหรัฐฯ · สัปดาห์หน้า",
       "change_pct": null,
       "headline": "ขึ้นแรงมาแล้ว สัปดาห์หน้าเจอบททดสอบ",
-      "narration": "ตลาดหุ้นสหรัฐฯ เพิ่งพุ่งแรงทั้งสัปดาห์ แต่สัปดาห์หน้า มีบททดสอบสำคัญรออยู่ เรามาดูกัน"
+      "narration": "ตลาดหุ้นสหรัฐฯ เพิ่งพุ่งแรงทั้งสัปดาห์ แต่สัปดาห์หน้า มีบททดสอบสำคัญรออยู่ เรามาดูกัน",
+      "kicker": "สัปดาห์หน้า",
+      "badge": "S&P ▲5.6%",
+      "icon": "calendar"
     },
     {
       "type": "stats",
       "title": "สัปดาห์ที่ผ่านมา",
       "items": [
-        {"label": "S&P 500 (SPY)", "value": "+5.58%", "sub": "ทั้งสัปดาห์", "trend": "up"},
-        {"label": "Nasdaq 100 (QQQ)", "value": "+6.99%", "sub": "ทั้งสัปดาห์", "trend": "up"},
-        {"label": "Dow (DIA)", "value": "+5.51%", "sub": "ทั้งสัปดาห์", "trend": "up"}
+        {
+          "label": "S&P 500 (SPY)",
+          "value": "+5.58%",
+          "sub": "ทั้งสัปดาห์",
+          "trend": "up"
+        },
+        {
+          "label": "Nasdaq 100 (QQQ)",
+          "value": "+6.99%",
+          "sub": "ทั้งสัปดาห์",
+          "trend": "up"
+        },
+        {
+          "label": "Dow (DIA)",
+          "value": "+5.51%",
+          "sub": "ทั้งสัปดาห์",
+          "trend": "up"
+        }
       ],
       "narration": "สัปดาห์ที่แล้ว ดัชนี เอสแอนด์พี ห้าร้อย ขึ้นห้าจุดห้าแปดเปอร์เซ็นต์ ส่วนแนสแด็ก ขึ้นเกือบเจ็ดเปอร์เซ็นต์"
     },
@@ -32,9 +71,24 @@
       "type": "list",
       "title": "งบที่ต้องจับตา",
       "items": [
-        {"ticker": "MRVL", "name": "Marvell", "value": "1 ธ.ค. หลังปิดตลาด", "trend": ""},
-        {"ticker": "OKTA", "name": "Okta", "value": "1 ธ.ค. หลังปิดตลาด", "trend": ""},
-        {"ticker": "CRM", "name": "Salesforce", "value": "2 ธ.ค. หลังปิดตลาด", "trend": ""}
+        {
+          "ticker": "MRVL",
+          "name": "Marvell",
+          "value": "1 ธ.ค. หลังปิดตลาด",
+          "trend": ""
+        },
+        {
+          "ticker": "OKTA",
+          "name": "Okta",
+          "value": "1 ธ.ค. หลังปิดตลาด",
+          "trend": ""
+        },
+        {
+          "ticker": "CRM",
+          "name": "Salesforce",
+          "value": "2 ธ.ค. หลังปิดตลาด",
+          "trend": ""
+        }
       ],
       "narration": "ฝั่งงบการเงิน วันอังคาร มาร์เวลล์ และ ออคตา ประกาศหลังตลาดปิด วันพุธ ตามด้วย เซลส์ฟอร์ซ ซึ่งนักวิเคราะห์คาดกำไรต่อหุ้น สามดอลลาร์สี่สิบเจ็ดเซนต์"
     },
@@ -42,7 +96,10 @@
       "type": "news",
       "source": "JBizNews",
       "headline": "ตัวเลขจ้างงานสหรัฐฯ ออกวันศุกร์",
-      "bullets": ["รายงานจ้างงานเดือน พ.ย. วันที่ 4 ธ.ค.", "เฟดประชุมต่อ วันที่ 8-9 ธ.ค."],
+      "bullets": [
+        "รายงานจ้างงานเดือน พ.ย. วันที่ 4 ธ.ค.",
+        "เฟดประชุมต่อ วันที่ 8-9 ธ.ค."
+      ],
       "narration": "ไฮไลต์ใหญ่คือรายงานตัวเลขจ้างงานเดือนพฤศจิกายน วันศุกร์ที่สี่ธันวาคม เพราะเป็นข้อมูลแรงงานสำคัญ ก่อนเฟดประชุมกำหนดดอกเบี้ย วันที่แปดถึงเก้าธันวาคม"
     },
     {

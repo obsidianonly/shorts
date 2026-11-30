@@ -48,6 +48,8 @@ def main():
         for it in sc.get("items", []) or []:
             if it.get("ticker") and not logo_file(it["ticker"]):
                 errs.append(f"scene {i}: no logo for {it['ticker']}")
+        if t == "hook" and not sc.get("ticker") and not (sc.get("kicker") and sc.get("badge")):
+            errs.append(f"scene {i}: market-wide hook (no ticker) needs 'kicker' and 'badge' so the opening frame is not empty")
         if t == "bars":
             v, lab = sc.get("values", []), sc.get("labels", [])
             if not v or len(v) != len(lab) or not all(isinstance(x, (int, float)) for x in v):
