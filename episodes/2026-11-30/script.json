@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-30",
+  "date_th": "30 พ.ย. 2569",
+  "day_type": "trading",
+  "title": "Bloom Energy พุ่ง 18% ในวันเดียว! ทำไมหุ้นไฟฟ้าเอไอถึงแรง 🔥 #shorts",
+  "description": "บลูม เอเนอร์จี (BE) ปิดบวก 18.03% ที่ 192.42 ดอลลาร์ ทั้งที่ไม่มีงบออกวันนี้\nตลาดกลับมาซื้อหุ้นกลุ่มเอไอหลังร่วงมาทั้งเดือน และมีรายงานดีลระบบพลังงานสำหรับศูนย์ข้อมูล\nแต่ราคายังต่ำกว่าจุดสูงสุดในรอบปีอยู่มาก",
+  "tags": [
+    "หุ้นอเมริกา",
+    "หุ้นสหรัฐ",
+    "BE",
+    "Bloom Energy",
+    "หุ้นเอไอ",
+    "พลังงาน",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "name": "24/7 Wall St.",
+      "title": "Bloom Energy Jumps 8% as UBS Calls Pullback an Attractive Opportunity, Keeps $350 Target",
+      "url": "https://247wallst.com/investing/2026/11/30/bloom-energy-jumps-8-as-ubs-calls-pullback-an-attractive-opportunity-keeps-350-target-plug-power-drops-4-fuelcell-energy-rises-4/"
+    },
+    {
+      "name": "The Motley Fool",
+      "title": "Meet the Industrial Stock That Soared 18% the Day Jensen Huang Returned",
+      "url": "https://www.fool.com/investing/2026/11/29/meet-the-industrial-stock-that-soared-18-the-day-jensen-huang-returned/"
+    },
+    {
+      "name": "JournalArta",
+      "title": "Bloom Energy stock surges 18% after $367 million Quanta deal",
+      "url": "https://journalarta.com/en/2026/12/01/bloom-energy-stock-surges-18-as-data-center-power-deal-comes-into-focus/"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "ticker": "BE",
+      "name": "Bloom Energy · บลูม เอเนอร์จี",
+      "change_pct": 18.03,
+      "headline": "ไม่มีงบ แต่หุ้นพุ่งทะลุ 18%",
+      "narration": "บลูม เอเนอร์จี หุ้นพุ่งสิบแปดเปอร์เซ็นต์ในวันเดียว ทั้งที่วันนี้ ไม่มีงบออกเลย เกิดอะไรขึ้น?"
+    },
+    {
+      "type": "stats",
+      "title": "หุ้น BE วันนี้",
+      "items": [
+        {
+          "label": "ราคาปิด",
+          "value": "$192.42",
+          "sub": "▲18.03%",
+          "trend": "up"
+        },
+        {
+          "label": "สูงสุดรอบปี",
+          "value": "$351.28",
+          "sub": "ยังต่ำกว่าอยู่มาก",
+          "trend": ""
+        },
+        {
+          "label": "มูลค่าบริษัท",
+          "value": "$56.9B",
+          "sub": "",
+          "trend": ""
+        }
+      ],
+      "narration": "ราคาปิดร้อยเก้าสิบสองดอลลาร์ แต่ยังต่ำกว่าจุดสูงสุดในรอบปี สามร้อยห้าสิบเอ็ดดอลลาร์ อยู่มาก แปลว่านี่คือการเด้งกลับ หลังหุ้นร่วงมานาน"
+    },
+    {
+      "type": "bars",
+      "title": "รายได้รายไตรมาส",
+      "unit": "พันล้านดอลลาร์",
+      "labels": [
+        "ก.ย.68",
+        "ธ.ค.68",
+        "มี.ค.69",
+        "มิ.ย.69",
+        "ก.ย.69"
+      ],
+      "values": [
+        0.52,
+        0.78,
+        0.75,
+        1.07,
+        1.24
+      ],
+      "narration": "ส่วนธุรกิจโตต่อเนื่อง รายได้ไตรมาสล่าสุด หนึ่งจุดสองพันล้านดอลลาร์ มากกว่าสองเท่าของปีก่อน"
+    },
+    {
+      "type": "news",
+      "ticker": "BE",
+      "source": "24/7 Wall St.",
+      "headline": "ตลาดกลับมาซื้อหุ้นเอไอ หลังร่วงทั้งเดือน",
+      "bullets": [
+        "UBS มองว่าราคาที่ลงมาเป็นโอกาสน่าสนใจ",
+        "มีรายงานดีลระบบพลังงานให้ Quanta"
+      ],
+      "narration": "สาเหตุคือ นักลงทุนกลับมาซื้อหุ้นกลุ่มเอไอ หลังร่วงมาทั้งเดือน ยูบีเอส มองว่าราคาที่ลงมาน่าสนใจ และมีรายงานว่า บลูม ได้ดีลส่งระบบพลังงานให้ ควอนต้า คอมพิวเตอร์"
+    },
+    {
+      "type": "outro",
+      "cta": "กดติดตาม",
+      "narration": "จับตาข่าวเอไอ ว่าแรงซื้อจะต่อเนื่องไหม กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดทุกเช้า"
+    }
+  ]
+}
