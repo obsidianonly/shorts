@@ -1,0 +1,406 @@
+{
+  "date": "2026-11-30",
+  "date_th": "30 พ.ย. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-11-30T22:08:44.617921+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 732.92,
+      "last_date": "2026-11-30",
+      "day_change_pct": 0.63,
+      "week_change_pct": 0.63
+    },
+    "QQQ": {
+      "last_close": 658.15,
+      "last_date": "2026-11-30",
+      "day_change_pct": 1.1,
+      "week_change_pct": 1.1
+    },
+    "DIA": {
+      "last_close": 507.43,
+      "last_date": "2026-11-30",
+      "day_change_pct": -0.03,
+      "week_change_pct": -0.03
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "change_pct": 18.03
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "change_pct": 10.58
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "change_pct": 10.14
+    },
+    {
+      "ticker": "WDC",
+      "name": "Western Digital",
+      "change_pct": 10.11
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "change_pct": 8.42
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "change_pct": 8.31
+    },
+    {
+      "ticker": "FLEX",
+      "name": "Flex Ltd.",
+      "change_pct": 7.88
+    },
+    {
+      "ticker": "CIEN",
+      "name": "Ciena",
+      "change_pct": 7.73
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc. (Class A)",
+      "change_pct": 7.35
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc. (Class C)",
+      "change_pct": 7.1
+    }
+  ],
+  "earnings_today": [],
+  "primary": {
+    "ticker": "BE",
+    "reason": "mover",
+    "change_pct": 18.03,
+    "name": "Bloom Energy",
+    "sector": "Industrials",
+    "price": 192.42,
+    "market_cap_usd": 56890259556.01643,
+    "trailingPE": 116.61818,
+    "forwardPE": 35.93908,
+    "dividendYield": 0.0,
+    "fiftyTwoWeekHigh": 351.28,
+    "fiftyTwoWeekLow": 75.7,
+    "longBusinessSummary": "Bloom Energy Corporation designs, manufactures, sells, and installs solid oxide fuel cell systems for on-site power generation in the United States and internationally. It offers Bloom Energy Server, an energy server platform to convert fuel, such as natural gas, biogas, hydrogen, or a blend of these fuels, into electricity through a non-combustion electrochemical process. The company also provides Bloom Electrolyzer for producing hydrogen. It sells its products through direct and indirect sales",
+    "quarters": {
+      "period_end": [
+        "2025-09-30",
+        "2025-12-31",
+        "2026-03-31",
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "revenue": [
+        519048000.0,
+        777683000.0,
+        751054000.0,
+        1065365000.0,
+        1235837000.0
+      ],
+      "net_income": [
+        -23093000.0,
+        1092000.0,
+        70653000.0,
+        196290000.0,
+        250271000.0
+      ],
+      "eps_diluted": [
+        -0.1,
+        0.0,
+        0.23,
+        0.62,
+        0.78
+      ],
+      "revenue_check": "ok",
+      "revenue_sec_latest": 1235837000
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "ok"
+    },
+    "news": [
+      {
+        "headline": "Buy Bloom Energy Stock After A Cash-Light Quarter?",
+        "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=c5b9300ddc7315fb6c7b22217a86391069587455419c3c75446d484bf6ff7180",
+        "time": "2026-11-30T19:31:27+00:00"
+      },
+      {
+        "headline": "Morgan Stanley Names 10 Stocks to Buy as Bull Market Enters Its Next Phase",
+        "summary": "Morgan Stanley Sees a Powerful Comeback Ahead for Chip Stocks",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=5951d3ce6c951a80836f77f70b6cc877fc8f9e1ffed7c1fd37ef3543decbb868",
+        "time": "2026-11-30T18:34:48+00:00"
+      },
+      {
+        "headline": "Why Bloom Energy Stock Popped Today",
+        "summary": "Bloom Energy looks like a buy on 2028 forecasts.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=898e22fc2201730bdc5b21c89c00d2cffb9ce5a800294c40db75a939dd6979ae",
+        "time": "2026-11-30T18:28:49+00:00"
+      },
+      {
+        "headline": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
+        "summary": "Tesla and SpaceX are rising after a report that both companies are closing in on a merger.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=60d2be372ce10f856411f1520b9931127188002cacc0a2522e86a63f003acd0a",
+        "time": "2026-11-30T17:42:00+00:00"
+      },
+      {
+        "headline": "IREN Soars 8% as Aschenbrenner Letter Says Market Prices Little Beyond “Contracts Already Signed”",
+        "summary": "Key TakeawaysIREN jumped 8%, with Seagate and Bloom Energy, after Leopold Aschenbrenner’s hedge fund letter said the market prices GPU renters on little beyond signed contracts. IREN’s pricing backs him up, with a short-term deal at about $40 million of annualized revenue per megawatt.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=4c9a8b1c73c4e14fcdf46babe26b33cc52cc87d20fee839fad7dc00d93f6d4eb",
+        "time": "2026-11-30T16:08:05+00:00"
+      },
+      {
+        "headline": "Does Friday's Gain Matter For Bloom Energy Stock?",
+        "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=982708684dd8d251e4ec3352cc383537a6e3164e2d284ff39f04c632fb29c38b",
+        "time": "2026-11-30T14:56:20+00:00"
+      },
+      {
+        "headline": "Sandisk, Coherent, Tesla, SpaceX, Bloom Energy, and More Stocks That Explain Today’s Market",
+        "summary": "Tesla and SpaceX stocks are moving in opposite directions following a report that both companies are closing in on a merger.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=0007acedc6961e0af3e6256595d6a1b7783a5e5e8c7287d8df1ec03fd97a138c",
+        "time": "2026-11-30T13:41:00+00:00"
+      },
+      {
+        "headline": "Bloom Energy Stock Is on Sale After Plunging 53% From Record High. Wall Street Is Ready to Pounce.",
+        "summary": "Bloom Energy stock is more than 50% below its record closing high. Wall Street says there’s an attractive opportunity for investors.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=f0f93371340e6ca158dd8d8836b9387fa87767aa9b048da09ebf733ac18c3346",
+        "time": "2026-11-30T12:45:00+00:00"
+      },
+      {
+        "headline": "Sandisk, Coherent, Anthropic, Tesla, SpaceX, and More Stocks That Explain Today’s Market",
+        "summary": "The AI rebound rolls on as investors buy the dip in tech stocks following a rough month for the market.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=3b14c960f7cf42b34fd98125034df476fc4986d3d43a320fc79e93c6fa8f1ae8",
+        "time": "2026-11-30T11:10:00+00:00"
+      },
+      {
+        "headline": "Cramer’s Stop Trading: Bloom Energy",
+        "summary": "CNBC's Jim Cramer discloses what he sees with this energy stock.",
+        "source": "CNBC",
+        "url": "https://finnhub.io/api/news?id=b61d7ad11d2f3e367420ded32d929e84b849d095f629fa0e8d0e57e3bb7ccb3a",
+        "time": "2026-11-30T10:00:00+00:00"
+      },
+      {
+        "headline": "3 Stocks Up More Than 20% This Year That I Think Are Still Buys",
+        "summary": "Two of these winners lost around half their value after June, while their businesses kept growing.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=3e06bdc4b2b39aa8f2a0fae842604ccd3956d1bce21e8c41b9be5ae0a2c07aae",
+        "time": "2026-11-30T08:47:02+00:00"
+      },
+      {
+        "headline": "Stock Market Today: Bargain Hunters Hand Wall Street Its Best Week Since April 2025, but Nvidia (NVDA) Can't Shake Its China Problem",
+        "summary": "A shortened post-Thanksgiving session capped a 5.5% weekly gain for the S&P 500. Amazon, Meta and memory names led the AI rebound, Nvidia lagged on a China data-center report, gold and silver bounced, and OPEC+ postponed its 2027 quota decision.",
+        "source": "ChartMill",
+        "url": "https://finnhub.io/api/news?id=4dbe78bda26e92e01ea44e4a63110d32ac6801d7483488faf6436b3354bda222",
+        "time": "2026-11-30T08:19:03+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "BE",
+        "period": "2026-11-01",
+        "strongBuy": 7,
+        "buy": 17,
+        "hold": 15,
+        "sell": 1,
+        "strongSell": 0
+      },
+      {
+        "symbol": "BE",
+        "period": "2026-10-01",
+        "strongBuy": 6,
+        "buy": 17,
+        "hold": 15,
+        "sell": 1,
+        "strongSell": 0
+      }
+    ],
+    "peers_today": [
+      {
+        "ticker": "GEV",
+        "name": "GE Vernova",
+        "change_pct": 5.57
+      }
+    ],
+    "sector_avg_change_pct": 0.32
+  },
+  "backups": [
+    {
+      "ticker": "STX",
+      "reason": "mover",
+      "change_pct": 10.58,
+      "name": "Seagate Technology",
+      "sector": "Information Technology",
+      "price": 563.59,
+      "market_cap_usd": 129378351586.28119,
+      "trailingPE": 29.553751,
+      "forwardPE": 8.761292,
+      "dividendYield": 0.6,
+      "fiftyTwoWeekHigh": 1145.0,
+      "fiftyTwoWeekLow": 250.53,
+      "longBusinessSummary": "Seagate Technology Holdings plc engages in providing data storage solutions in Singapore, the United States, the Netherlands, and internationally. The company offers External and internal hard drives; external and internal solid-state drives (SSDs); enterprise hard drives and SSDs; data storage systems; network attached storage (NAS) hard drives; video and analytics hard drives; and hyperscale and cloud solution. It offers its products for Healthcare, Media & Entertainment, Surveillance & Securi",
+      "quarters": {
+        "period_end": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "revenue": [
+          2629000000.0,
+          2825000000.0,
+          3112000000.0,
+          3629000000.0,
+          4233000000.0
+        ],
+        "net_income": [
+          549000000.0,
+          593000000.0,
+          748000000.0,
+          1294000000.0,
+          1761000000.0
+        ],
+        "eps_diluted": [
+          2.430109,
+          2.600117,
+          3.270147,
+          5.580251,
+          7.59
+        ],
+        "revenue_check": "sec_not_found"
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "sec_not_found"
+      },
+      "news": [
+        {
+          "headline": "Seagate Stock Plunged 49%, but Hard-Drive Demand Isn’t Ending Anytime Soon",
+          "summary": "Seagate stock was rising sharply following an upgrade to Outperform as Wall Street remembers hard drives are key for AI.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=152b33cbe7f52778a8bd3673c627295b49e9878e8637be90753073e6f8985473",
+          "time": "2026-11-30T18:56:00+00:00"
+        },
+        {
+          "headline": "Morgan Stanley Names 10 Stocks to Buy as Bull Market Enters Its Next Phase",
+          "summary": "Morgan Stanley Sees a Powerful Comeback Ahead for Chip Stocks",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=5951d3ce6c951a80836f77f70b6cc877fc8f9e1ffed7c1fd37ef3543decbb868",
+          "time": "2026-11-30T18:34:48+00:00"
+        },
+        {
+          "headline": "Seagate Technology Stocks Soar 10.36% as Storage Rally Accelerates",
+          "summary": "The HAMR drive maker leads storage gains after a 21% monthly slide, backed by record $1.48 billion free cash flow.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=cbfba74cabed21c537709fe740a6bf9b87f76f4d23dfad2a8e6d6c156c68c706",
+          "time": "2026-11-30T18:33:27+00:00"
+        },
+        {
+          "headline": "Western Digital Stocks Surge 8.96% as Storage Names Extend Rebound",
+          "summary": "The hard-drive maker joins a memory and storage rally sparked by KB Securities' view that AI demand is underestimated.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b800b71a233ffa6718e843d3b4a235da7237077e5900435c7ec726eb025cb8a8",
+          "time": "2026-11-30T18:19:44+00:00"
+        },
+        {
+          "headline": "Seagate Technology Holdings (STX) Could Be 56% Undervalued Following Its UBS Conference Appearance",
+          "summary": "Seagate Technology Holdings (STX) is back in the spotlight after management appeared at the 30th Annual UBS Global Technology and AI Conference in Scottsdale on November 30, which drew fresh attention to its data storage story. Recent trading paints a mixed picture for Seagate Technology Holdings. The share price is up 7.9% over the last day, even after a decline of about 21% across the past month and a drop of roughly 38% over 90 days. However, momentum over the past year still looks strong,...",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=cc726e1ded4668788cff109566762a6dbe477ca0fbd75bdd536a4073628b567c",
+          "time": "2026-11-30T18:07:04+00:00"
+        },
+        {
+          "headline": "IREN Soars 8% as Aschenbrenner Letter Says Market Prices Little Beyond “Contracts Already Signed”",
+          "summary": "Key TakeawaysIREN jumped 8%, with Seagate and Bloom Energy, after Leopold Aschenbrenner’s hedge fund letter said the market prices GPU renters on little beyond signed contracts. IREN’s pricing backs him up, with a short-term deal at about $40 million of annualized revenue per megawatt.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=4c9a8b1c73c4e14fcdf46babe26b33cc52cc87d20fee839fad7dc00d93f6d4eb",
+          "time": "2026-11-30T16:08:05+00:00"
+        },
+        {
+          "headline": "Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia",
+          "summary": "A week after the S&P 500's best week since April 2025, bargain hunters went back to the chip aisle on the last day of November, scooping up memory makers and Broadcom and walking right past Nvidia.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=35628e406e5818360cc6aa6c656155858d48eaea6b0842173928759d4e31d7fa",
+          "time": "2026-11-30T16:05:38+00:00"
+        },
+        {
+          "headline": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Huang hearings",
+          "summary": "Chip stocks rallied without the participation of Nvidia on Monday.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=51965bf2cbd5ef566685071fc67cb9b4379148e64b6a8cb8bb8f650bbccb78f9",
+          "time": "2026-11-30T14:49:19+00:00"
+        },
+        {
+          "headline": "Can Seagate Stock Repeat Its Five-Year Run?",
+          "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=cf52fe5cfc5aad19920408eaea8856cc7e0f17fed6e3ed06312fa6754826b877",
+          "time": "2026-11-30T14:37:26+00:00"
+        },
+        {
+          "headline": "Sandisk Soars 6% as Memory Rebound Extends: KB Says AI Memory Demand “Still Being Underestimated”",
+          "summary": "Key TakeawaysSandisk shares rose 6% today after Friday’s 16% rebound, with SK hynix, Seagate and Western Digital also up. KB Securities says AI’s future memory demand, including NAND flash, is still underestimated.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=134755ec82d66a7abcbaa94810bbabe3c2d2537c2a43f7b67d25436bbf4279c2",
+          "time": "2026-11-30T14:32:16+00:00"
+        },
+        {
+          "headline": "SanDisk Rallies 5% as KB Says AI Memory Demand Is Still Underestimated; Seagate Jumps 6%, Western Digital Gains 5%",
+          "summary": "After a brutal month that wiped nearly half off SanDisk, a Korean brokerage claims Wall Street is misreading what AI agents will demand from flash storage. Can that argument hold against fresh signs of falling memory prices?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f40316b75eaa7b3191a2de64706cf3546265d234bf5af69cffbdeb6dc236336f",
+          "time": "2026-11-30T14:18:36+00:00"
+        },
+        {
+          "headline": "S&P 500 Premarket Movers on Nov. 30, 2026: Chip Stocks Rise as Healthcare and Casino Names Fall",
+          "summary": "S&P 500 premarket movers for Nov. 30, 2026, included gains in STX, SNDK, WDC, COHR, MU and declines in RMD, NVDA, LVS, MRK and DGX.",
+          "source": "ChartMill",
+          "url": "https://finnhub.io/api/news?id=e0c478051e0e3fd2a7144f85a7bdb45b1d4bbf627d595b087b10b5615cabe975",
+          "time": "2026-11-30T13:36:40+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "STX",
+          "period": "2026-11-01",
+          "strongBuy": 7,
+          "buy": 20,
+          "hold": 4,
+          "sell": 0,
+          "strongSell": 0
+        },
+        {
+          "symbol": "STX",
+          "period": "2026-10-01",
+          "strongBuy": 7,
+          "buy": 19,
+          "hold": 4,
+          "sell": 0,
+          "strongSell": 0
+        }
+      ],
+      "peers_today": [],
+      "sector_avg_change_pct": 1.65
+    }
+  ],
+  "notes": []
+}
