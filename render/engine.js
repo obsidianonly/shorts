@@ -73,16 +73,37 @@
 
   // ---------- scene builders (content safe zone: x 60..900, y 330..1220) ----------
   const B = {};
+  // paper-cutout icons for market-wide hooks (no single ticker)
+  const ICONS = {
+    calendar: `<svg viewBox="0 0 100 100" width="100%" height="100%"><rect x="12" y="20" width="76" height="68" rx="6" fill="#fffdf7" stroke="#1d1a17" stroke-width="5"/><rect x="12" y="20" width="76" height="20" fill="#d62828"/><rect x="28" y="10" width="8" height="20" rx="3" fill="#1d1a17"/><rect x="64" y="10" width="8" height="20" rx="3" fill="#1d1a17"/><g fill="#1d1a17"><rect x="24" y="50" width="12" height="10"/><rect x="44" y="50" width="12" height="10"/><rect x="64" y="50" width="12" height="10"/><rect x="24" y="68" width="12" height="10"/><rect x="44" y="68" width="12" height="10" fill="#d62828"/></g></svg>`,
+    chart: `<svg viewBox="0 0 100 100" width="100%" height="100%"><rect x="14" y="58" width="16" height="30" fill="#e0a96d" stroke="#1d1a17" stroke-width="4"/><rect x="42" y="40" width="16" height="48" fill="#e0a96d" stroke="#1d1a17" stroke-width="4"/><rect x="70" y="22" width="16" height="66" fill="#2a9d55" stroke="#1d1a17" stroke-width="4"/><polyline points="10,52 36,34 56,40 88,10" fill="none" stroke="#d62828" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><polygon points="88,10 74,12 86,24" fill="#d62828"/></svg>`,
+    news: `<svg viewBox="0 0 100 100" width="100%" height="100%"><rect x="10" y="18" width="80" height="66" rx="4" fill="#fffdf7" stroke="#1d1a17" stroke-width="5"/><rect x="20" y="28" width="60" height="12" fill="#d62828"/><rect x="20" y="48" width="26" height="24" fill="#e0a96d"/><g fill="#1d1a17"><rect x="52" y="48" width="28" height="5"/><rect x="52" y="58" width="28" height="5"/><rect x="52" y="68" width="20" height="5"/></g></svg>`,
+  };
+  const KICKER = { sunday: 'สัปดาห์หน้า', saturday: 'สรุปสัปดาห์', holiday: 'ข่าวเด่น', trading: 'ตลาดวันนี้' };
+  const ICON_FOR = { sunday: 'calendar', saturday: 'chart', holiday: 'news', trading: 'chart' };
+
   B.hook = (L, s, i) => {
-    logoChip(L, s.ticker, 90, 370, 250, 0.25, i);
+    const dayType = window.SHOW.script.day_type || 'trading';
+    if (s.ticker) {
+      logoChip(L, s.ticker, 90, 370, 250, 0.25, i);
+    } else {
+      const icon = ICONS[s.icon] || ICONS[ICON_FOR[dayType]] || ICONS.chart;
+      piece(L, { x: 90, y: 370, w: 250, h: 250, enter: 'pop', delay: 0.25, rot: -4, scene: i, style: 'padding:22px', html: icon });
+    }
+    const big = s.ticker || s.kicker || KICKER[dayType] || 'ตลาดหุ้น';
+    const bigSize = s.ticker ? 118 : (big.length > 8 ? 76 : 92);
     piece(L, { x: 380, y: 360, w: 520, h: 270, enter: 'slideR', delay: 0.3, rot: -2.5, scene: i, style: 'padding:30px 36px',
-      html: `<div class="mitr" style="font-size:118px;font-weight:700;line-height:1;color:var(--ink)">${esc(s.ticker)}</div><div class="itim fit" style="font-size:46px;color:var(--muted);margin-top:14px;height:110px;overflow:hidden">${esc(s.name || '')}</div>`, tape: ['left:180px;top:-22px;transform:rotate(3deg)'] });
+      html: `<div class="mitr" style="font-size:${bigSize}px;font-weight:700;line-height:1.1;color:${s.ticker ? 'var(--ink)' : 'var(--red)'};white-space:nowrap">${esc(big)}</div><div class="itim fit" style="font-size:46px;color:var(--muted);margin-top:14px;height:110px;overflow:hidden">${esc(s.name || '')}</div>`, tape: ['left:180px;top:-22px;transform:rotate(3deg)'] });
     if (s.change_pct != null) {
       const up = s.change_pct >= 0;
       piece(L, { x: 430, y: 660, w: 470, h: 200, bg: up ? 'var(--green)' : 'var(--red)', enter: 'stamp', delay: 0.75, rot: up ? 4 : -4, scene: i,
         cls: 'mitr', style: 'color:var(--white);font-weight:700;font-size:118px;display:flex;align-items:center;justify-content:center', html: esc(fmtPct(s.change_pct)) });
+    } else if (!s.ticker && s.badge) {
+      piece(L, { x: 430, y: 660, w: 470, h: 180, bg: 'var(--ink)', enter: 'stamp', delay: 0.75, rot: 3, scene: i, fit: true,
+        cls: 'mitr', style: 'color:#fff;font-weight:700;font-size:72px;display:flex;align-items:center;justify-content:center;padding:0 20px;text-align:center', html: esc(s.badge) });
     }
-    piece(L, { x: 90, y: 900, w: 810, h: 290, bg: 'var(--kraft)', enter: 'rise', delay: 1.0, rot: 1.2, scene: i, fit: true,
+    const hy = s.change_pct != null || (!s.ticker && s.badge) ? 900 : 680;
+    piece(L, { x: 90, y: hy, w: 810, h: 290, bg: 'var(--kraft)', enter: 'rise', delay: 1.0, rot: 1.2, scene: i, fit: true,
       cls: 'mitr', style: 'font-weight:700;font-size:76px;line-height:1.25;color:var(--ink);padding:30px 40px;display:flex;align-items:center', html: esc(s.headline) });
   };
   B.stats = (L, s, i) => {

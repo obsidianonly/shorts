@@ -110,7 +110,8 @@ Scene types (every scene needs `"narration"`; the scene lasts as long as its nar
 
 | type | fields | use for |
 |---|---|---|
-| `hook` | `ticker`, `name` (e.g. "NVIDIA · เอ็นวิเดีย"), `change_pct` (number or null), `headline` (≤ 40 chars) | opening |
+| `hook` | `ticker`, `name` (e.g. "NVIDIA · เอ็นวิเดีย"), `change_pct` (number or null), `headline` (≤ 40 chars) | opening about one company |
+| `hook` (market-wide, no `ticker`) | `kicker` (big word, ≤ 10 chars, e.g. "สัปดาห์หน้า", "สรุปสัปดาห์"), `name` (sub-line), `badge` (short highlight, e.g. "S&P ▲5.6%" or "งบ 8 บริษัท"), `icon` ("calendar" / "chart" / "news"), `headline` | weekend / holiday / market openings: always fill `kicker` and `badge` so the first frame is never empty |
 | `stats` | `title` (optional), `items`: up to 3 × `{label, value, sub, trend: "up"/"down"/""}` | key numbers (revenue, EPS vs estimate, price, market cap, P/E) |
 | `bars` | `title`, `unit`, `labels` (≤5), `values` (numbers, same length), optional `value_labels` | quarterly revenue / net income trend from `quarters` |
 | `news` | `headline` (≤ 60 chars), `bullets` (≤ 3 short lines), `source`, optional `ticker` | the reason / the news |
