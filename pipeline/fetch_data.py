@@ -19,6 +19,7 @@ from common import EPISODES, LOGOS, MAG7, env, favorites, logo_file, recent_hook
 FINNHUB = env("FINNHUB_API_KEY")
 SEC_UA = env("SEC_USER_AGENT", "hun-america-shorts-bot contact@example.com")
 NOTES = []
+HISTORICAL = False
 
 
 def note(msg):
@@ -280,8 +281,10 @@ def verify_candidate(t, meta, pct_yf, earn=None):
         return None
     c = {"ticker": t, "reason": "earnings" if earn else "mover", "change_pct": round(pct_yf, 2) if pct_yf is not None else None}
     checks = {}
-    q = fh("quote", symbol=t)
-    if q and q.get("dp") is not None and pct_yf is not None:
+    q = fh("quote", symbol=t) if not HISTORICAL else None  # Finnhub quote only knows the latest session
+    if HISTORICAL:
+        checks["price_change"] = "single_source (past date: Yahoo only)"
+    elif q and q.get("dp") is not None and pct_yf is not None:
         if abs(q["dp"] - pct_yf) > 0.3:
             note(f"skip {t}: price change mismatch yf {pct_yf:.2f} vs finnhub {q['dp']:.2f}")
             return None
@@ -350,6 +353,12 @@ def main():
     nyse = mcal.get_calendar("NYSE")
     sched = nyse.schedule(start_date=d - dt.timedelta(days=20), end_date=d + dt.timedelta(days=10))
     tdays = [x.date() for x in sched.index]
+    global HISTORICAL
+    today_ny = ny.date()
+    latest_session = max(x for x in tdays if x <= today_ny)
+    HISTORICAL = d < latest_session  # backfill of an older date: no live cross-checks possible
+    if HISTORICAL:
+        note(f"{DATE} is older than the latest session {latest_session}: price change from Yahoo only")
     if d in tdays:
         day_type = "trading"
     elif d.weekday() == 5:
