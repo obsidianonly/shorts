@@ -1,0 +1,621 @@
+{
+  "date": "2026-11-25",
+  "date_th": "25 พ.ย. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-01T09:44:21.541986+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 732.92,
+      "last_date": "2026-11-30",
+      "day_change_pct": 0.63,
+      "week_change_pct": 6.25
+    },
+    "QQQ": {
+      "last_close": 658.15,
+      "last_date": "2026-11-30",
+      "day_change_pct": 1.1,
+      "week_change_pct": 8.17
+    },
+    "DIA": {
+      "last_close": 507.43,
+      "last_date": "2026-11-30",
+      "day_change_pct": -0.03,
+      "week_change_pct": 5.48
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "HPQ",
+      "name": "HP Inc.",
+      "change_pct": 11.49
+    },
+    {
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile",
+      "change_pct": 10.25
+    },
+    {
+      "ticker": "CHTR",
+      "name": "Charter Communications",
+      "change_pct": 8.39
+    },
+    {
+      "ticker": "AXON",
+      "name": "Axon Enterprise",
+      "change_pct": 7.43
+    },
+    {
+      "ticker": "CDW",
+      "name": "CDW Corporation",
+      "change_pct": 6.59
+    },
+    {
+      "ticker": "ADI",
+      "name": "Analog Devices",
+      "change_pct": 6.44
+    },
+    {
+      "ticker": "EXE",
+      "name": "Expand Energy",
+      "change_pct": 5.75
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research",
+      "change_pct": -5.68
+    },
+    {
+      "ticker": "ACHR",
+      "name": "Archer Aviation",
+      "change_pct": 5.56
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "change_pct": -5.13
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "HPQ",
+      "pct": 11.49,
+      "relvol": 2.72,
+      "dollar_vol": 1218130080.08,
+      "dv_pctile": 0.86,
+      "score": 34.67,
+      "why": [
+        "earnings"
+      ],
+      "name": "HP Inc."
+    },
+    {
+      "ticker": "ASTS",
+      "pct": 10.25,
+      "relvol": 1.39,
+      "dollar_vol": 693667192.2,
+      "dv_pctile": 0.71,
+      "score": 27.54,
+      "why": [
+        "favorite"
+      ],
+      "name": "AST SpaceMobile"
+    },
+    {
+      "ticker": "DE",
+      "pct": 4.44,
+      "relvol": 1.79,
+      "dollar_vol": 1508704717.97,
+      "dv_pctile": 0.88,
+      "score": 15.1,
+      "why": [
+        "earnings"
+      ],
+      "name": "Deere & Company"
+    },
+    {
+      "ticker": "CHTR",
+      "pct": 8.39,
+      "relvol": 1.22,
+      "dollar_vol": 542896143.75,
+      "dv_pctile": 0.64,
+      "score": 12.87,
+      "why": [],
+      "name": "Charter Communications"
+    },
+    {
+      "ticker": "ADI",
+      "pct": 6.44,
+      "relvol": 1.55,
+      "dollar_vol": 3065511262.19,
+      "dv_pctile": 0.95,
+      "score": 12.59,
+      "why": [],
+      "name": "Analog Devices"
+    },
+    {
+      "ticker": "ADSK",
+      "pct": -3.48,
+      "relvol": 1.61,
+      "dollar_vol": 819540209.7,
+      "dv_pctile": 0.77,
+      "score": 12.46,
+      "why": [
+        "earnings"
+      ],
+      "name": "Autodesk"
+    },
+    {
+      "ticker": "ORCL",
+      "pct": -5.13,
+      "relvol": 0.9,
+      "dollar_vol": 3998496914.28,
+      "dv_pctile": 0.97,
+      "score": 12.33,
+      "why": [
+        "favorite"
+      ],
+      "name": "Oracle Corporation"
+    },
+    {
+      "ticker": "AXON",
+      "pct": 7.43,
+      "relvol": 1.12,
+      "dollar_vol": 694024430.3,
+      "dv_pctile": 0.71,
+      "score": 11.23,
+      "why": [],
+      "name": "Axon Enterprise"
+    },
+    {
+      "ticker": "LRCX",
+      "pct": -5.68,
+      "relvol": 1.52,
+      "dollar_vol": 3978732436.87,
+      "dv_pctile": 0.97,
+      "score": 11.07,
+      "why": [],
+      "name": "Lam Research"
+    },
+    {
+      "ticker": "NVDA",
+      "pct": -3.91,
+      "relvol": 1.09,
+      "dollar_vol": 54729185788.69,
+      "dv_pctile": 1.0,
+      "score": 10.44,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nvidia"
+    },
+    {
+      "ticker": "ACHR",
+      "pct": 5.56,
+      "relvol": 1.22,
+      "dollar_vol": 102145822.72,
+      "dv_pctile": 0.04,
+      "score": 10.03,
+      "why": [
+        "favorite"
+      ],
+      "name": "Archer Aviation"
+    },
+    {
+      "ticker": "EXE",
+      "pct": 5.75,
+      "relvol": 1.49,
+      "dollar_vol": 387462743.01,
+      "dv_pctile": 0.5,
+      "score": 9.12,
+      "why": [],
+      "name": "Expand Energy"
+    }
+  ],
+  "earnings_today": [
+    {
+      "ticker": "DE",
+      "name": "Deere & Company",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "ADSK",
+      "name": "Autodesk",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "DELL",
+      "name": "Dell Technologies",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "HPQ",
+      "name": "HP Inc.",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "WDAY",
+      "name": "Workday, Inc.",
+      "timing": "price_reacted_today"
+    }
+  ],
+  "primary": {
+    "ticker": "HPQ",
+    "reason": "earnings",
+    "change_pct": 11.49,
+    "name": "HP Inc.",
+    "sector": "Information Technology",
+    "price": 30.66,
+    "market_cap_usd": 27648910971.93762,
+    "trailingPE": 11.883721,
+    "forwardPE": 9.09768,
+    "dividendYield": 4.04,
+    "fiftyTwoWeekHigh": 36.23,
+    "fiftyTwoWeekLow": 17.56,
+    "longBusinessSummary": "HP Inc. provides personal computing, printing, 3D printing, hybrid work, gaming, and other related technologies in the United States and internationally. The company operates through three segments: Personal Systems, Printing, and Corporate Investments. The Personal Systems segment offers commercial and consumer desktops and notebooks, workstations, thin clients, retail point-of-sale systems, displays, software, hybrid systems, and endpoint security and services, as well as lifecycle services, i",
+    "quarters": {
+      "period_end": [
+        "2025-07-31",
+        "2025-10-31",
+        "2026-01-31",
+        "2026-04-30",
+        "2026-07-31"
+      ],
+      "revenue": [
+        13932000000.0,
+        14639000000.0,
+        14438000000.0,
+        14408000000.0,
+        15677000000.0
+      ],
+      "net_income": [
+        763000000.0,
+        795000000.0,
+        545000000.0,
+        450000000.0,
+        661000000.0
+      ],
+      "eps_diluted": [
+        0.8,
+        0.84,
+        0.58,
+        0.49,
+        0.71
+      ],
+      "revenue_check": "ok",
+      "revenue_sec_latest": 15677000000
+    },
+    "earnings": {
+      "date": "2026-11-24",
+      "hour": "amc",
+      "quarter": 4,
+      "year": 2026,
+      "epsActual": 0.83,
+      "epsEstimate": 0.7559,
+      "revenueActual": 16004000000,
+      "revenueEstimate": 15615902395
+    },
+    "checks": {
+      "price_change": "single_source (past date: Yahoo only)",
+      "quarterly_revenue": "ok",
+      "eps": "ok (finnhub+yahoo)"
+    },
+    "news": [
+      {
+        "headline": "Stock Market Today, Nov. 25: Dow Erases 1,100-Point Loss as Wall Street Stages Dramatic Late-Day Comeback",
+        "summary": "Markets recovered from steep intraday losses as investors returned to select sectors, although persistent inflation and continued weakness in technology stocks left the broader market under pressure.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=60bc1e51fdd824f1795f7680276c985746ef262f5f9280f0451e7db5338cac0c",
+        "time": "2026-11-25T22:17:45+00:00"
+      },
+      {
+        "headline": "Stocks Rally Off Lows Despite Inflation and AI Gloom: Stock Market Today",
+        "summary": "All three main stock indexes climbed from huge holes on Thanksgiving Eve, and eight sectors finished in positive territory. But tech is still a mess.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=3517a3163299c39c1494a1fef73152d113ffe98b321de8bffead9418079fc451",
+        "time": "2026-11-25T21:08:14+00:00"
+      },
+      {
+        "headline": "HPQ earnings analysis: questions answered and next catalysts",
+        "summary": "Investing.com -- HP Inc (HPQ) reported FY2026 Q4 on Nov 24, 2026. The stock was trading at $30.90 (+10.58%) as of Nov 25, 3:08 PM EST. That reaction is the surprise. Coverage on the evening of the print was titled \"stock slips\" and \"cautious 2027 outlook hits stock\". The shares then reversed sharply higher during the next session. Possible reasons are a guide that was already priced in, and a stock that had fallen 8% over the prior month.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=a1f50958f7c1233fbf4405ae3067955c92ab53d468c0519502e0a441e8f0502e",
+        "time": "2026-11-25T20:50:27+00:00"
+      },
+      {
+        "headline": "Chips and iPhones Are Safe From New Tariffs. Here’s What Isn’t.",
+        "summary": "Tariff exemptions cover servers, smartphones, PCs and chips, but items like headphones, lithium-ion batteries and printers are left off the list.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=ddfc75ac7cf8075b01b4c58f6e7798991d74b5bf5d967fc0f5aaa52d8b3fa25c",
+        "time": "2026-11-25T20:47:00+00:00"
+      },
+      {
+        "headline": "What's Behind Dell Stock's Fall?",
+        "summary": "Today's big story: Anthropic Below Its IPO Price: Do Giants Come Back.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=d98e14b0cb38508ca29fc2390cf6fbd92b7d32f474fbdfe444857a3aa4f08e47",
+        "time": "2026-11-25T20:06:53+00:00"
+      },
+      {
+        "headline": "S&P 500 Top Movers: November 25, 2026 Gainers and Losers",
+        "summary": "S&P 500 top movers for November 25, 2026: HPQ led gainers at 10.79%, while LRCX led decliners at -7.31%. See the session's strongest and weakest constituents.",
+        "source": "ChartMill",
+        "url": "https://finnhub.io/api/news?id=fe6f2039495fc19de83cc5c1cec19294613db47628c53b7b3f8b50b2b64c502a",
+        "time": "2026-11-25T20:05:53+00:00"
+      },
+      {
+        "headline": "S&P 500 Most-Active Stocks: Nov. 25, 2026 Session",
+        "summary": "Nov. 25, 2026 scan of the most-active S&P 500 stocks, including Ford, Super Micro, HP, Netflix, Oracle, Bank of America, Dell, AT&T, Marvell and Alphabet.",
+        "source": "ChartMill",
+        "url": "https://finnhub.io/api/news?id=07400e3d6bf02bb01a72ef90d7a596a91c929200831d5c789977f55719726968",
+        "time": "2026-11-25T19:05:44+00:00"
+      },
+      {
+        "headline": "Anthropic, Nvidia, Micron, HP Inc., Dell, Deere, and More Stocks That Explain Today’s Market",
+        "summary": "Nvidia trades lower while Anthropic stock rebounds.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=e90ca90663abae20139ce2648b22ce7adbf2bd644711c46aac6dfa4457875169",
+        "time": "2026-11-25T18:37:00+00:00"
+      },
+      {
+        "headline": "Why HP Inc. Stock Jumped Nearly 15% Today",
+        "summary": "The PC and printer giant beat fourth-quarter expectations and sidestepped the margin panic that crushed corporate cousin Hewlett-Packard Enterprise yesterday.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=d50de9f15d9cd6bb746f444b7bbfdf674eeab17ecaa4c526acc314b71429bb78",
+        "time": "2026-11-25T18:26:03+00:00"
+      },
+      {
+        "headline": "Stock Market Midday, Nov. 25: Nasdaq Plunges 4% as AI Sell-Off Deepens and Inflation Remains Stubborn",
+        "summary": "Wall Street's brief recovery is unraveling as persistent inflation, renewed tariff concerns, and mounting skepticism over AI valuations drive another wave of selling across major indexes.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=efa1c29d108f65fbdd561ecc465d3aa42a84341b00042e6bf63d6c5c70d888ec",
+        "time": "2026-11-25T17:37:05+00:00"
+      },
+      {
+        "headline": "S&P 500 Top Movers: Gainers and Losers From Today's US Session",
+        "summary": "HPQ leads S&P 500 gainers at 11.02% and SNDK leads losers at 10.23% in today's US session top movers list.",
+        "source": "ChartMill",
+        "url": "https://finnhub.io/api/news?id=1c54c0a0fcdacb7ba8f3ff0ccc118e7dca58e389afb5f87829023840aad41fe9",
+        "time": "2026-11-25T17:36:04+00:00"
+      },
+      {
+        "headline": "HP shares jump as earnings beat offsets cautious fiscal 2027 outlook",
+        "summary": "HP Inc (NYSE:HPQ) shares rose nearly 11% on Wednesday after the computer and printer maker delivered better-than-expected fourth-quarter earnings and revenue, despite a cautious outlook for the year ahead. The company reported adjusted earnings of $0.83 per share, beating analyst expectations...",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=b44a1b2c29658ad9b6904c104bb5d44818d0a8c68baf1afc6a229faa6ef815e0",
+        "time": "2026-11-25T17:33:00+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "HPQ",
+        "period": "2026-11-01",
+        "strongBuy": 1,
+        "buy": 1,
+        "hold": 12,
+        "sell": 11,
+        "strongSell": 1
+      },
+      {
+        "symbol": "HPQ",
+        "period": "2026-10-01",
+        "strongBuy": 1,
+        "buy": 1,
+        "hold": 13,
+        "sell": 10,
+        "strongSell": 1
+      }
+    ],
+    "selection_score": 34.674,
+    "selection_reason": [
+      "earnings"
+    ],
+    "relative_volume": 2.72,
+    "earnings_timing": "price_reacted_today",
+    "peers_today": [
+      {
+        "ticker": "WDC",
+        "name": "Western Digital",
+        "change_pct": -0.55
+      },
+      {
+        "ticker": "HPE",
+        "name": "Hewlett Packard Enterprise",
+        "change_pct": 1.57
+      },
+      {
+        "ticker": "P",
+        "name": "Everpure",
+        "change_pct": 2.7
+      },
+      {
+        "ticker": "NTAP",
+        "name": "NetApp",
+        "change_pct": 1.23
+      },
+      {
+        "ticker": "SMCI",
+        "name": "Supermicro",
+        "change_pct": 3.05
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple Inc.",
+        "change_pct": 0.43
+      }
+    ],
+    "sector_avg_change_pct": 0.45
+  },
+  "backups": [
+    {
+      "ticker": "ASTS",
+      "reason": "mover",
+      "change_pct": 10.25,
+      "name": "AST SpaceMobile",
+      "sector": "Other",
+      "price": 28.59,
+      "market_cap_usd": 8901490772.328209,
+      "forwardPE": -20.9578,
+      "dividendYield": 0.0,
+      "fiftyTwoWeekHigh": 133.86,
+      "fiftyTwoWeekLow": 22.5,
+      "longBusinessSummary": "AST SpaceMobile, Inc., together with its subsidiaries, designs and develops the constellation of BlueBird satellites in the United States. The company provides a cellular broadband network in space to be accessible directly by smartphones for commercial use and other applications, as well as for government use. Its SpaceMobile service provides cellular broadband services to end-users who are out of terrestrial cellular coverage. The company was founded in 2017 and is headquartered in Midland, Te",
+      "quarters": {
+        "period_end": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "revenue": [
+          14739000.0,
+          54305000.0,
+          14735000.0,
+          31520000.0,
+          42321000.0
+        ],
+        "net_income": [
+          -122874000.0,
+          -73966000.0,
+          -191012000.0,
+          -230909000.0,
+          -132380000.0
+        ],
+        "eps_diluted": [
+          -0.45,
+          -0.26,
+          -0.66,
+          -0.77,
+          -0.44
+        ],
+        "revenue_check": "sec_not_found"
+      },
+      "checks": {
+        "price_change": "single_source (past date: Yahoo only)",
+        "quarterly_revenue": "sec_not_found"
+      },
+      "news": [
+        {
+          "headline": "AST SpaceMobile Surges 9%, Erasing Early Losses as Space Stocks Diverge; SpaceX Eases, Rocket Lab Holds Steady",
+          "summary": "While SpaceX slips and Rocket Lab barely moves, one space stock is staging a sharp comeback in a falling market. The bounce has a likely trigger, but one unresolved deadline could decide whether it lasts.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=4541db3e4c52fd046321f88f2955ff19b6b79ad19f8bc9f14156faed290740c5",
+          "time": "2026-11-25T19:02:30+00:00"
+        },
+        {
+          "headline": "AST SpaceMobile Issued 10 Million Shares to Firefly. What Does That Buy?",
+          "summary": "Our list of beaten-down stocks insiders are still selling put AST SpaceMobile, Inc. (NASDAQ:ASTS) ninth. The stock closed November 24 at $23.60, a week after the company issued 10 million shares to Firefly Aerospace. The deal gives AST a way to make its own rocket engines, and the rest of the terms show how much […]",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=d76a85f870fd56798d4aab4d7e2b13e68aee14fae2292641587bf1cb8614b117",
+          "time": "2026-11-25T18:56:18+00:00"
+        },
+        {
+          "headline": "Firefly Could Fill ‘Large Supply Gaps’ In Launch Market, Says Needham – Analyst Sees Over 100% Upside Potential In FLY Stock",
+          "summary": "Needham initiated coverage of Firefly Aerospace with a ‘Buy’ rating and a $35 price target, citing growing capabilities across multiple space industry segments.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=608c5afc7dea2b40748ec35f8d6c19b9e978b074f5114c3dba9c71a12a705f85",
+          "time": "2026-11-25T15:12:28+00:00"
+        },
+        {
+          "headline": "SpaceX Slides 5% as Gary Black Warns a Tesla Bid Could Push It Below $100; Rocket Lab and AST SpaceMobile Drop 4%",
+          "summary": "A Tesla merger sounds like a win for SpaceX, but one veteran fund manager sees dilution and arbitrage traders quietly working against shareholders. Why is he telling investors to hold off, and how are Rocket Lab and AST SpaceMobile caught in the fallout?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=39a410ddbfe6fb24414fd4f486d2a51ac7581bd0b7cf741c2988f2c86deb3ab2",
+          "time": "2026-11-25T14:17:18+00:00"
+        },
+        {
+          "headline": "Watching Space-Telecom Companies; FCC Authorizes 1 Million Satellites For Data Centers In Space'",
+          "summary": "https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-0",
+          "source": "Benzinga",
+          "url": "https://finnhub.io/api/news?id=f27e1f17195d903c5f5f64f250e3157c3cce6adb099d1d97c08f3e0fed35dcc0",
+          "time": "2026-11-25T12:52:50+00:00"
+        },
+        {
+          "headline": "Is AST SpaceMobile Stock A Buy Despite Cash Burn?",
+          "summary": "Today's big story: Anthropic Below Its IPO Price: Do Giants Come Back.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=3093a931d62b8e644f9dfb31358c15870e4c64c966d400df7b474d7be2c6b0bc",
+          "time": "2026-11-25T11:52:51+00:00"
+        },
+        {
+          "headline": "AST SpaceMobile Is 82% Below Its May High. A Director Just Bought $1 Million More",
+          "summary": "Key TakeawaysAST SpaceMobile director Adriana Cisneros bought $1. 03 million of stock on Nov.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=3f236fc13c1d990a6d51312f83e33f2f9b20e1d71be4f551c0e785d0f9d816b5",
+          "time": "2026-11-25T09:02:02+00:00"
+        },
+        {
+          "headline": "ASTS Stock Eyes Worst Month Since 2024: Bulls Cheer Director’s Dip Buy And Bet On A Launch-Fueled Comeback",
+          "summary": "Director Adriana Cisneros bought $500,000 of ASTS at $23.54 per share.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=91af98d3eac3dc61eb48572e82a4c185738366274c2c9ebbd8429d557e0f75a2",
+          "time": "2026-11-25T03:41:46+00:00"
+        },
+        {
+          "headline": "Anduril’s Palmer Luckey: Elon Shouldn’t “Sacrifice the Existence of the Entire Starlink Network.” Here’s What’s at Stake for SpaceX",
+          "summary": "Key TakeawaysAnduril founder Palmer Luckey argued Elon Musk shouldn’t risk SpaceX’s entire Starlink network over Ukraine’s offensive strikes. Starlink earned $2.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=d092314aa5286cde74df5ff155fb607afed8cd534737008fdf72a68b69e368ca",
+          "time": "2026-11-24T20:05:00+00:00"
+        },
+        {
+          "headline": "5 Best Affordable Growth Stocks to Buy for 2027",
+          "summary": "The Dow Jones Industrial Average lost 8% in the week ended November 20, its worst week since March 2020, while the S&P 500 fell 8.6% and the Nasdaq Composite dropped 10%, Yahoo Finance reported. Friday’s sell-off pushed both the Dow and the S&P 500 into correction territory, and the Nasdaq Composite fell 5.28%, which wiped […]",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=50ffa6a933a32b1e377946dfb1c0ffc395d0860329b8b3f9e68e1173c035177c",
+          "time": "2026-11-24T19:12:07+00:00"
+        },
+        {
+          "headline": "Why Is AST SpaceMobile Stock Falling on Tuesday?",
+          "summary": "Find out why AST SpaceMobile Inc (NASDAQ: ASTS) stock is falling on Tuesday amid profit-taking, broader market rotation into defensives, and recent analyst updates.",
+          "source": "Benzinga",
+          "url": "https://finnhub.io/api/news?id=f81b10da8dc1a2f223b9e80daaeb7fd2912507f1ac5cd5957392592ff47214ed",
+          "time": "2026-11-24T14:01:43+00:00"
+        },
+        {
+          "headline": "Three Reasons To Rethink AST SpaceMobile Stock Now",
+          "summary": "AST SpaceMobile is building a network of satellites that connect directly to everyday smartphones. Its customers are mobile phone companies and the U.S. government. Revenue reached $143 million in the twelve months to September. That is up 671% from a year earlier.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=ae365beeec5f80976676555c000ed26d75cd37980046fd24e8bcbd12b2f71f1c",
+          "time": "2026-11-24T11:03:10+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "ASTS",
+          "period": "2026-11-01",
+          "strongBuy": 2,
+          "buy": 9,
+          "hold": 9,
+          "sell": 2,
+          "strongSell": 0
+        },
+        {
+          "symbol": "ASTS",
+          "period": "2026-10-01",
+          "strongBuy": 2,
+          "buy": 10,
+          "hold": 8,
+          "sell": 2,
+          "strongSell": 0
+        }
+      ],
+      "selection_score": 27.538,
+      "selection_reason": [
+        "favorite"
+      ],
+      "relative_volume": 1.39,
+      "peers_today": [
+        {
+          "ticker": "SPCX",
+          "name": "Space Exploration Technologies ",
+          "change_pct": 1.3
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "2026-11-25 is older than the latest session 2026-12-01: price change from Yahoo only"
+  ]
+}
