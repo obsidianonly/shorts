@@ -4,7 +4,7 @@ import io
 import requests
 from PIL import Image
 
-from common import LOGOS, sp500
+from common import LOGOS, favorites, sp500
 
 SOURCES = [
     "https://raw.githubusercontent.com/nvstly/icons/main/ticker_icons/{plain}.png",
@@ -13,7 +13,7 @@ SOURCES = [
     "https://assets.parqet.com/logos/symbol/{dash}?format=png",
 ]
 
-missing = [t for t in sp500() if not (LOGOS / f"{t}.png").exists()]
+missing = [t for t in list(sp500()) + list(favorites()) if not (LOGOS / f"{t}.png").exists()]
 print("missing:", len(missing))
 still = []
 for t in missing:

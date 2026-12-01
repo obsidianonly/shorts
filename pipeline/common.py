@@ -43,3 +43,31 @@ def write_json(p, obj):
 def env(name, default=None):
     v = os.environ.get(name)
     return v if v else default
+
+
+MAG7 = {"AAPL", "MSFT", "GOOGL", "GOOG", "AMZN", "NVDA", "META", "TSLA"}
+
+
+def favorites():
+    """Owner's list of stocks Thai investors follow: {ticker: name}. Edit data/favorites.csv to change it."""
+    out = {}
+    with open(ROOT / "data" / "favorites.csv", newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            t = (r.get("Symbol") or "").strip().upper()
+            if t:
+                out[t] = (r.get("Name") or "").strip()
+    return out
+
+
+def recent_hook_tickers(before_date, n_episodes=7):
+    """Tickers featured in the hook of the last n episodes before before_date (YYYY-MM-DD), newest first."""
+    res = []
+    for d in sorted([p.name for p in EPISODES.glob("20*") if p.name < before_date], reverse=True)[:n_episodes]:
+        f = EPISODES / d / "script.json"
+        if f.exists():
+            try:
+                hook = read_json(f)["scenes"][0]
+                res.append((d, hook.get("ticker")))
+            except Exception:  # noqa: BLE001
+                pass
+    return res
