@@ -45,7 +45,9 @@ jobs:
               echo "push only removed request files - nothing to fetch"; exit 0
             fi
           fi
-          echo "date: ${FORCE_DATE:-today}"
+          # a request named YYYY-MM-DD-preview.txt makes a sample in episodes/_preview_YYYY-MM-DD (never overwrites a real episode)
+          if git diff --diff-filter=AM --name-only HEAD~1 HEAD -- automation/requests 2>/dev/null | grep -q -- '-preview'; then export PREVIEW=1; fi
+          echo "date: ${FORCE_DATE:-today} preview: ${PREVIEW:-no}"
           ok=0
           for i in 1 2 3; do python pipeline/fetch_data.py && { ok=1; break; }; echo "retry in 5 min"; sleep 300; done
           [ "$ok" = 1 ] || { echo "::error::data fetch failed 3 times"; exit 1; }

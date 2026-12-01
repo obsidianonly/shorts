@@ -345,7 +345,8 @@ def main():
     ny = dt.datetime.now(ZoneInfo("America/New_York"))
     d = dt.date.fromisoformat(env("FORCE_DATE")) if env("FORCE_DATE") else ny.date()
     DATE = d.isoformat()
-    if (EPISODES / DATE / "script.json").exists():
+    preview = bool(env("PREVIEW"))
+    if not preview and (EPISODES / DATE / "script.json").exists():
         print(f"episode {DATE} already has a script - not touching its data")
         return
     meta = sp500()
@@ -480,7 +481,7 @@ def main():
         out["note"] = "US market closed today (holiday)"
 
     out["notes"] = NOTES
-    path = EPISODES / DATE / "data.json"
+    path = EPISODES / (f"_preview_{DATE}" if preview else DATE) / "data.json"
     write_json(path, out)
     print("wrote", path)
 
