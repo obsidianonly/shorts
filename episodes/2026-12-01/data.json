@@ -1,0 +1,598 @@
+{
+  "date": "2026-12-01",
+  "date_th": "1 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-01T22:07:03.137884+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 739.05,
+      "last_date": "2026-12-01",
+      "day_change_pct": 0.84,
+      "week_change_pct": 1.47
+    },
+    "QQQ": {
+      "last_close": 670.01,
+      "last_date": "2026-12-01",
+      "day_change_pct": 1.8,
+      "week_change_pct": 2.92
+    },
+    "DIA": {
+      "last_close": 509.16,
+      "last_date": "2026-12-01",
+      "day_change_pct": 0.34,
+      "week_change_pct": 0.31
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "change_pct": 18.09
+    },
+    {
+      "ticker": "RBRK",
+      "name": "Rubrik",
+      "change_pct": -13.6
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "change_pct": 9.57
+    },
+    {
+      "ticker": "PWR",
+      "name": "Quanta Services",
+      "change_pct": 9.42
+    },
+    {
+      "ticker": "GLW",
+      "name": "Corning Inc.",
+      "change_pct": 8.81
+    },
+    {
+      "ticker": "NCLH",
+      "name": "Norwegian Cruise Line Holdings",
+      "change_pct": 8.73
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "change_pct": 8.72
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "change_pct": 8.4
+    },
+    {
+      "ticker": "MPWR",
+      "name": "Monolithic Power Systems",
+      "change_pct": 8.35
+    },
+    {
+      "ticker": "DDOG",
+      "name": "Datadog",
+      "change_pct": 8.2
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "RBRK",
+      "pct": -13.6,
+      "relvol": 4.84,
+      "dollar_vol": 1502039303.87,
+      "dv_pctile": 0.88,
+      "score": 82.73,
+      "why": [
+        "earnings",
+        "favorite"
+      ],
+      "name": "Rubrik"
+    },
+    {
+      "ticker": "NBIS",
+      "pct": 8.72,
+      "relvol": 0.86,
+      "dollar_vol": 3031387173.79,
+      "dv_pctile": 0.96,
+      "score": 20.38,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nebius Group"
+    },
+    {
+      "ticker": "VRT",
+      "pct": 7.94,
+      "relvol": 0.78,
+      "dollar_vol": 1227997965.36,
+      "dv_pctile": 0.85,
+      "score": 16.88,
+      "why": [
+        "favorite"
+      ],
+      "name": "Vertiv"
+    },
+    {
+      "ticker": "CPRT",
+      "pct": -5.38,
+      "relvol": 2.03,
+      "dollar_vol": 643585112.16,
+      "dv_pctile": 0.69,
+      "score": 16.84,
+      "why": [
+        "earnings"
+      ],
+      "name": "Copart"
+    },
+    {
+      "ticker": "ANET",
+      "pct": 7.46,
+      "relvol": 0.82,
+      "dollar_vol": 1554645727.82,
+      "dv_pctile": 0.88,
+      "score": 16.53,
+      "why": [
+        "favorite"
+      ],
+      "name": "Arista Networks"
+    },
+    {
+      "ticker": "NCLH",
+      "pct": 8.73,
+      "relvol": 1.68,
+      "dollar_vol": 557440963.37,
+      "dv_pctile": 0.64,
+      "score": 15.66,
+      "why": [],
+      "name": "Norwegian Cruise Line Holdings"
+    },
+    {
+      "ticker": "DDOG",
+      "pct": 8.2,
+      "relvol": 1.39,
+      "dollar_vol": 1323964587.29,
+      "dv_pctile": 0.86,
+      "score": 14.7,
+      "why": [],
+      "name": "Datadog"
+    },
+    {
+      "ticker": "RKLB",
+      "pct": 7.22,
+      "relvol": 0.75,
+      "dollar_vol": 835331221.32,
+      "dv_pctile": 0.77,
+      "score": 14.58,
+      "why": [
+        "favorite"
+      ],
+      "name": "Rocket Lab"
+    },
+    {
+      "ticker": "GLW",
+      "pct": 8.81,
+      "relvol": 1.08,
+      "dollar_vol": 1292134335.44,
+      "dv_pctile": 0.86,
+      "score": 13.85,
+      "why": [],
+      "name": "Corning Inc."
+    },
+    {
+      "ticker": "CRWV",
+      "pct": 6.4,
+      "relvol": 0.69,
+      "dollar_vol": 2579556385.38,
+      "dv_pctile": 0.94,
+      "score": 13.33,
+      "why": [
+        "favorite"
+      ],
+      "name": "CoreWeave"
+    },
+    {
+      "ticker": "PWR",
+      "pct": 9.42,
+      "relvol": 0.86,
+      "dollar_vol": 977461481.01,
+      "dv_pctile": 0.81,
+      "score": 12.99,
+      "why": [],
+      "name": "Quanta Services"
+    },
+    {
+      "ticker": "CAH",
+      "pct": -5.53,
+      "relvol": 2.26,
+      "dollar_vol": 1047125693.55,
+      "dv_pctile": 0.83,
+      "score": 12.45,
+      "why": [],
+      "name": "Cardinal Health"
+    }
+  ],
+  "earnings_today": [
+    {
+      "ticker": "CPRT",
+      "name": "Copart",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "RBRK",
+      "name": "Rubrik",
+      "timing": "price_reacted_today"
+    }
+  ],
+  "primary": {
+    "ticker": "RBRK",
+    "reason": "earnings",
+    "change_pct": -13.6,
+    "name": "Rubrik",
+    "sector": "Other",
+    "price": 100.85,
+    "market_cap_usd": 20906651751.72854,
+    "forwardPE": 115.54766,
+    "dividendYield": 0.0,
+    "fiftyTwoWeekHigh": 139.92,
+    "fiftyTwoWeekLow": 42.25,
+    "longBusinessSummary": "Rubrik, Inc. provides data security solutions to individuals and businesses worldwide. The company offers enterprise data protection, unstructured data protection, cloud data protection, SaaS data protection solutions, and identity provider services protection; data threat analytics; data security posture; identity recovery and resilience services; and cyber recovery solutions. It also provides RUBY, an AI agent for cyber resilience designed to scale data security operations through automation; ",
+    "quarters": {
+      "period_end": [
+        "2025-07-31",
+        "2025-10-31",
+        "2026-01-31",
+        "2026-04-30",
+        "2026-07-31"
+      ],
+      "revenue": [
+        309860000.0,
+        350166000.0,
+        377684000.0,
+        387068000.0,
+        427260000.0
+      ],
+      "net_income": [
+        -95929000.0,
+        -63829000.0,
+        -86966000.0,
+        -41853000.0,
+        -61777000.0
+      ],
+      "eps_diluted": [
+        -0.49,
+        -0.32,
+        -0.43,
+        -0.21,
+        -0.3
+      ],
+      "revenue_check": "ok",
+      "revenue_sec_latest": 427260000
+    },
+    "earnings": {
+      "date": "2026-11-30",
+      "hour": "amc",
+      "quarter": 3,
+      "year": 2027,
+      "epsActual": 0.27,
+      "epsEstimate": 0.0838,
+      "revenueActual": 461514000,
+      "revenueEstimate": 439029562
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "ok",
+      "eps": "ok (finnhub+yahoo)"
+    },
+    "news": [
+      {
+        "headline": "Why Is Rubrik Stock Sinking Tuesday?",
+        "summary": "Rubrik (RBRK) shares fell 16% premarket despite a Q3 earnings beat as investors weighed softer Q4 growth guidance.",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=0a7e7b92a0c5c3d28999c5ad94e0a20c34791c15a711c6b06789f6eb6b9e9127",
+        "time": "2026-12-01T09:55:17+00:00"
+      },
+      {
+        "headline": "These Analysts Revise Their Forecasts On Rubrik After Q3 Results",
+        "summary": "Rubrik beats Q3 estimates and raises FY27 guidance, but shares fall 16%; analysts adjust price targets, mostly maintaining bullish ratings.",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=d1034db5925e7bd5a03aa58b7dbf348c80682b07a5a2eef767c76260f74cd088",
+        "time": "2026-12-01T09:51:20+00:00"
+      },
+      {
+        "headline": "Snap To Rally Over 30%? Here Are 10 Top Analyst Forecasts For Tuesday",
+        "summary": "Analysts cut targets for Casey’s, Ashland, Artivion and Vicor; raised targets for Cogent, Cemex and MoonLake, with mixed ratings.",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=ae3002cf8564e7bef600fc3e9b31e6721a5dd178b1b8330523cd6ff179c78eca",
+        "time": "2026-12-01T09:46:00+00:00"
+      },
+      {
+        "headline": "Keybanc Maintains Overweight on Rubrik, Raises Price Target to $123",
+        "summary": "Keybanc  analyst Eric Heath   maintains Rubrik (NYSE:RBRK) with a Overweight and raises the price target from $120 to $123.",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=ff8069b2bc38eccc1370509797a31c42fbf003326b85863d4c6f46e36842b71b",
+        "time": "2026-12-01T09:36:28+00:00"
+      },
+      {
+        "headline": "Stock Market Today: Dow, S&P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings — NVDA, MRVL, RBRK in Spotlight (UPDATED)",
+        "summary": "U.S. stock futures rose on Tuesday, with the Dow Jones, S&amp;P 500 and Nasdaq 100 rising after closing Monday with gains to end in the green following Friday’s surge.",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=1178521b77facf791c4d64631ff200fa621b7d690daf2eed60a44721aa0b9e2f",
+        "time": "2026-12-01T09:29:15+00:00"
+      },
+      {
+        "headline": "Wedbush Maintains Outperform on Rubrik, Lowers Price Target to $130",
+        "summary": "Wedbush  analyst Steven Wahrhaftig   maintains Rubrik (NYSE:RBRK) with a Outperform and lowers the price target from $150 to $130.",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=94ec2e960f2eef26c5fbf009ae5c06942bf62d82fa714aee0fa0ac5892eb5538",
+        "time": "2026-12-01T09:29:07+00:00"
+      },
+      {
+        "headline": "Rubrik, Reformation And Other Big Stocks Moving Lower In Tuesday’s Pre-Market Session",
+        "summary": "U.S. futures rose, but Rubrik plunged 20% premarket despite Q3 earnings and revenue beats; Reformation and biotech stocks also declined.",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=496253d09e7f343442aa37bdf6f832fe4ade8b7e5b8899e8163e19c8f3698dcc",
+        "time": "2026-12-01T09:01:06+00:00"
+      },
+      {
+        "headline": "12 Information Technology Stocks Moving In Tuesday's Pre-Market Session",
+        "summary": "Gainers\n\nCerebras Systems (NASDAQ:CBRS) shares increased by 20.9% to $120.35 during Tuesday&#39;s pre-market session. The company&#39;s market cap stands at $24.1 billion. \nGauzy (NASDAQ:GAUZ) shares moved upwards by",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=3b48b82a958d122abe80d5a17499de0ca8d66c823f1dd7b5f83680864b519e8c",
+        "time": "2026-12-01T08:05:31+00:00"
+      },
+      {
+        "headline": "Cantor Fitzgerald Reiterates Overweight on Rubrik, Maintains $125 Price Target",
+        "summary": "Cantor Fitzgerald  analyst Jonathan Ruykhaver   reiterates Rubrik (NYSE:RBRK) with a Overweight and maintains $125 price target.",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=9d214f4f08972799731cfaca31971c28fed4545aa63e22c3078ec18e58bde649",
+        "time": "2026-12-01T07:56:32+00:00"
+      },
+      {
+        "headline": "BTIG Reiterates Buy on Rubrik, Maintains $125 Price Target",
+        "summary": "BTIG  analyst Gray Powell   reiterates Rubrik (NYSE:RBRK) with a Buy and maintains $125 price target.",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=e1be5115c5a656172c11feab7de26b894124b2f1fe47ce2f72ce1eec4f71edba",
+        "time": "2026-12-01T05:42:58+00:00"
+      },
+      {
+        "headline": "Why Pyxis Tankers Shares Are Trading Higher By 9%; Here Are 20 Stocks Moving Premarket",
+        "summary": "Pyxis Tankers shares jumped 8.9% after Q3 EPS beat estimates; Stratum led gainers, while Lead Real Estate plunged 58.7% on delisting plans.",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=9d30a5db04fde4b3d8075bb9ed50e76372ba8388fcf533ea26fcb7e50035a19e",
+        "time": "2026-12-01T05:21:36+00:00"
+      },
+      {
+        "headline": "RBRK Plunges 15% Overnight Despite Q3 Beat As Cloud ARR Growth, Outlook Disappoint, But Retail Sentiment Turns Bullish",
+        "summary": "Rubrik’s slower fourth-quarter annual recurring revenue growth outlook spooked investors.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=14f73936b9410ea7fadea4779eb3962575c94ef1d74ab906c797d79e7c990405",
+        "time": "2026-12-01T04:26:41+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "RBRK",
+        "period": "2026-11-01",
+        "strongBuy": 13,
+        "buy": 22,
+        "hold": 1,
+        "sell": 0,
+        "strongSell": 0
+      },
+      {
+        "symbol": "RBRK",
+        "period": "2026-10-01",
+        "strongBuy": 13,
+        "buy": 21,
+        "hold": 1,
+        "sell": 0,
+        "strongSell": 0
+      }
+    ],
+    "selection_score": 82.734,
+    "selection_reason": [
+      "earnings",
+      "favorite"
+    ],
+    "relative_volume": 4.84,
+    "earnings_timing": "price_reacted_today",
+    "peers_today": [
+      {
+        "ticker": "PANW",
+        "name": "Palo Alto Networks",
+        "change_pct": -1.58
+      },
+      {
+        "ticker": "CRWD",
+        "name": "CrowdStrike",
+        "change_pct": -0.96
+      },
+      {
+        "ticker": "FTNT",
+        "name": "Fortinet",
+        "change_pct": 0.75
+      },
+      {
+        "ticker": "NOW",
+        "name": "ServiceNow",
+        "change_pct": -0.11
+      },
+      {
+        "ticker": "FFIV",
+        "name": "F5, Inc.",
+        "change_pct": 1.41
+      },
+      {
+        "ticker": "GEN",
+        "name": "Gen Digital",
+        "change_pct": 1.5
+      }
+    ]
+  },
+  "backups": [
+    {
+      "ticker": "NBIS",
+      "reason": "mover",
+      "change_pct": 8.72,
+      "name": "Nebius Group",
+      "sector": "Other",
+      "price": 103.64,
+      "market_cap_usd": 30356405075.42656,
+      "forwardPE": -34.04574,
+      "dividendYield": 0.0,
+      "fiftyTwoWeekHigh": 299.86,
+      "fiftyTwoWeekLow": 73.52,
+      "longBusinessSummary": "Nebius Group N.V., a technology company, engages in building full-stack infrastructure to service the global AI industry in the United States, the United Kingdom, and internationally. It offers Nebius builds full-stack infrastructure for AI, including large-scale GPU clusters, cloud platforms, and tools and services for developers. The company also provides TripleTen, an edtech platform for re-skilling individuals for careers in technolgy; and Avride, which develops autonomous driving technology",
+      "quarters": {
+        "period_end": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "revenue": [
+          146100000.0,
+          227700000.0,
+          399000000.0,
+          582300000.0,
+          980800000.0
+        ],
+        "net_income": [
+          -119600000.0,
+          -268800000.0,
+          621200000.0,
+          -190400000.0,
+          -37500000.0
+        ],
+        "eps_diluted": [
+          -0.5,
+          -0.986495,
+          2.11,
+          -0.68,
+          -0.13
+        ],
+        "revenue_check": "sec_not_found"
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "sec_not_found"
+      },
+      "news": [
+        {
+          "headline": "Nebius Stocks Jump 12.54% on Multiyear GPU Deal and Partner Expansion",
+          "summary": "A global investment firm secured Nvidia HGX B300 capacity through Nebius's new reseller channel, with CDW, WWT and TD SYNNEX on board.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=23ccaf1a8db5e5f2b9646c7f072e05dc2c5369a88c58992b8f12eb5eeba283b8",
+          "time": "2026-12-01T19:41:57+00:00"
+        },
+        {
+          "headline": "Nvidia CFO’s Endorsement Sends CoreWeave and Nebius Stocks Soaring",
+          "summary": "Colette Kress, Nvidia’s chief financial officer, says the world needs neoclouds. The market appears to agree.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=af826b61d0722972cbe244302ca55e2a989e2d44ab3e47ba523e290e011462d7",
+          "time": "2026-12-01T19:24:00+00:00"
+        },
+        {
+          "headline": "Stock Market Today: Dow Up As Amazon Unveils Open AI Model; This Stock Soars On SpaceX Move (Live Coverage)",
+          "summary": "Stock Market Today: The Dow Jones index gains Tuesday. Nvidia rises as Jensen Huang speaks on Capitol Hill. Amazon makes an AI move.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=677e9058c2be1fc0e11abad4d331ce3c284f66d6083d3bd7e1712f80b0ccec2a",
+          "time": "2026-12-01T19:19:53+00:00"
+        },
+        {
+          "headline": "Sector Update: Tech Stocks Gain Tuesday Afternoon",
+          "summary": "Tech stocks were higher Tuesday afternoon, with the State Street Technology Select Sector SPDR ETF (",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=0b8d85cebd887e4b17f3b0cc05ed9be79a8731b410cdcb2cf6ac522932c4726e",
+          "time": "2026-12-01T18:24:07+00:00"
+        },
+        {
+          "headline": "Stock Market Today: Dow, Nasdaq Up As Jensen Huang Says This; Rubrik Plunges, Defends Key Level (Live Coverage)",
+          "summary": "Stock Market Today: The Dow Jones index rises Tuesday. Nvidia stock jumps as Jensen Huang testifies on Capitol Hill. Chip and energy plays pop.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=34f5c26335bfdfefa535c81017f1b854ba4f4f52573124254d6c112cad725734",
+          "time": "2026-12-01T17:45:06+00:00"
+        },
+        {
+          "headline": "Nebius Group (NBIS) Opens AI Cloud Sales to Partners Worldwide",
+          "summary": "Nebius Group (NasdaqGS:NBIS) is rolling out a global partner ecosystem to broaden enterprise access to its AI Cloud services. The new program allows corporate clients to buy Nebius AI Cloud capacity through their preferred third party technology and channel providers. Partners are being offered technical support and market development resources that align Nebius infrastructure closely with NVIDIA based AI offerings. Nebius expanding enterprise access to its AI Cloud through a global partner...",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=4fb6c62c2b597e457c804d7412e1968fe48bfe6ad6635c9db79d463f7b8b0539",
+          "time": "2026-12-01T16:14:26+00:00"
+        },
+        {
+          "headline": "Nebius Soars 12% After Making Nasdaq-100 Cut, Expanding Enterprise Reach: Nvidia Hails “A Strong Model”",
+          "summary": "Key TakeawaysNebius jumped 12% after keeping its Nasdaq-100 spot, while CoreWeave looks set to drop out. CDW, World Wide Technology and TD SYNNEX will now sell Nebius’s AI cloud, which an Nvidia executive called “a strong model.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=38567401a36c2a30f513b81254f513bdf79b076036cecd13c2c5338486a5c150",
+          "time": "2026-12-01T16:12:41+00:00"
+        },
+        {
+          "headline": "Nebius Jumps 8% on Multiyear GPU Deal and Expanded Partner Network, IREN Surges 10%; Applied Digital Rallies 9%",
+          "summary": "Neocloud stocks are snapping back from a brutal month, but Nebius faces a December 11 decision that could undercut its new reseller momentum. Which of these battered AI infrastructure names has the most to prove?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=00133dca7de4b754785e645d18b91239c4d571c6e74d874fad3ae4ffda0fd09d",
+          "time": "2026-12-01T15:57:14+00:00"
+        },
+        {
+          "headline": "Beaten-Down Nebius Packs More December Bounce Potential Than Oracle",
+          "summary": "Two AI cloud landlords just got hammered by investors over the cost of building capacity. One has a $664 billion backlog and a mountain of debt, the other a prepayment model and a much smaller base. Which one has more to gain before December ends?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=432dff582d998cb2fcd226b5868ab49a1d78ca0e2b6acf78bc0f13858eb1facb",
+          "time": "2026-12-01T15:45:55+00:00"
+        },
+        {
+          "headline": "Iren Stock Rallies as Funding Fears Fade. Wall Street Eyes a Neocloud Bargain.",
+          "summary": "Iren stock is offering an attractive entry point after tumbling 78%, according to a Wall Street firm.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=1f32fc25c71681c82abf615677b3e553b43b757cde52463473ebc1d646882a01",
+          "time": "2026-12-01T15:33:00+00:00"
+        },
+        {
+          "headline": "NVIDIA Rises 4% Despite Michael Burry’s Warning on Falling AI Chip Rental Prices; AMD Gains 3%, Broadcom Advances 2%",
+          "summary": "A report of collapsing GPU rental rates should have rattled the AI chip trade, yet buyers piled in anyway. With Jensen Huang facing lawmakers under oath this week, one price level may decide whether the rally holds.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=6539924b2d57e51231ed89d3f7e32adde481f34edb3f1a3886a587fadad9cbb2",
+          "time": "2026-12-01T14:09:10+00:00"
+        },
+        {
+          "headline": "Nebius' $7B-Plus ARR Ambition: Is Capacity Expansion on Track?",
+          "summary": "NBIS expects ARR to exceed $7 billion in February 2027 as progress at owned data centers and strong customer funding fuel its AI infrastructure expansion.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=66755790fa7f87eb5e19446c50c3f98a7e8d1ccc7f56618f50c5999fa7c18092",
+          "time": "2026-12-01T12:50:00+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "NBIS",
+          "period": "2026-11-01",
+          "strongBuy": 8,
+          "buy": 13,
+          "hold": 9,
+          "sell": 0,
+          "strongSell": 0
+        },
+        {
+          "symbol": "NBIS",
+          "period": "2026-10-01",
+          "strongBuy": 8,
+          "buy": 12,
+          "hold": 9,
+          "sell": 0,
+          "strongSell": 0
+        }
+      ],
+      "selection_score": 20.378,
+      "selection_reason": [
+        "favorite"
+      ],
+      "relative_volume": 0.86,
+      "peers_today": []
+    }
+  ],
+  "notes": []
+}
