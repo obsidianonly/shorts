@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-30",
+  "date_th": "30 พ.ย. 2569",
+  "day_type": "trading",
+  "is_sample": true,
+  "title": "หุ้น Anthropic พุ่ง 16% ทั้งที่ประกาศชะลอ AI!? 🤖 #shorts",
+  "description": "Anthropic (ANT) ผู้สร้าง Claude หุ้นขึ้น 15.9% วันที่ 30 พ.ย. 2569 กลับขึ้นเหนือราคา IPO ในวันเดียวกับที่ประกาศเลื่อนเปิดตัวโมเดลใหม่ และหุ้นเทคทั้งกลุ่มปรับขึ้น\n(คลิปตัวอย่างระบบเลือกหุ้นแบบใหม่)",
+  "tags": [
+    "หุ้นอเมริกา",
+    "หุ้นสหรัฐ",
+    "ANT",
+    "Anthropic",
+    "Claude",
+    "หุ้นAI",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "name": "Yahoo Finance",
+      "title": "Anthropic jumps above $100 a share for first time since IPO",
+      "url": "https://finnhub.io/api/news?id=9ce5296c73868c8bdd4cc6cff1239251b2bb16e64cefbac8d6fb0d5d82650114"
+    },
+    {
+      "name": "Yahoo Finance",
+      "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
+      "url": "https://finnhub.io/api/news?id=7bbfc127f57c33300e3afe3b2a83a51fdc1e6be39a2bea59a335ea8564c3b207"
+    },
+    {
+      "name": "Yahoo Finance",
+      "title": "Why Anthropic can afford to slow down — even as AI growth surges",
+      "url": "https://finnhub.io/api/news?id=687dfc4e11bd3d56f6f668fcda90cbc53ed5e22f16ba6245c4bb3280b4d6b348"
+    },
+    {
+      "name": "Nasdaq",
+      "title": "Why Anthropic Stock Is Up (and Down) Today (IPO day, 19 Nov)",
+      "url": "https://www.nasdaq.com/articles/why-anthropic-stock-and-down-today"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "ticker": "ANT",
+      "name": "Anthropic · แอนโทรปิก",
+      "change_pct": 15.86,
+      "headline": "หุ้นพุ่ง ทั้งที่ประกาศชะลอ AI!?",
+      "narration": "แอนโทรปิก ผู้สร้าง AI ชื่อ คล็อด หุ้นพุ่ง สิบห้าจุดเก้าเปอร์เซ็นต์ ในวันเดียว ทั้งที่วันเดียวกัน บริษัทเพิ่งประกาศเลื่อนโมเดลใหม่ เกิดอะไรขึ้น?"
+    },
+    {
+      "type": "stats",
+      "title": "ภาพรวมหุ้น ANT (ปิด 30 พ.ย.)",
+      "items": [
+        {
+          "label": "ราคาปิด",
+          "value": "$106.45",
+          "sub": "กลับเหนือราคา IPO",
+          "trend": "up"
+        },
+        {
+          "label": "มูลค่าบริษัท",
+          "value": "$1.42T",
+          "sub": "ล้านล้านดอลลาร์",
+          "trend": ""
+        },
+        {
+          "label": "เข้าตลาด Nasdaq",
+          "value": "19 พ.ย.",
+          "sub": "เพิ่งเทรดได้ 7 วัน",
+          "trend": ""
+        }
+      ],
+      "narration": "ราคาปิดที่ หนึ่งร้อยหกดอลลาร์ กลับขึ้นเหนือราคา ไอพีโอ มูลค่าบริษัทราว หนึ่งจุดสี่ล้านล้านดอลลาร์ ทั้งที่เพิ่งเข้าตลาด เมื่อสิบเก้าพฤศจิกายน"
+    },
+    {
+      "type": "news",
+      "ticker": "ANT",
+      "source": "Yahoo Finance",
+      "headline": "Anthropic เลื่อนโมเดลใหม่ เรียกร้องกฎชะลอ AI",
+      "bullets": [
+        "หุ้นไม่ร่วง กลับพุ่งขึ้น",
+        "บทวิเคราะห์: ธุรกิจโตแรงพอจะชะลอได้"
+      ],
+      "narration": "ข่าวใหญ่วันนั้น คือบริษัทเลื่อนเปิดตัวโมเดลใหม่ และเรียกร้องให้มีกฎชะลอการพัฒนา AI แต่นักลงทุนไม่ตกใจ มีบทวิเคราะห์ว่า ธุรกิจโตแรงพอ ที่จะชะลอได้"
+    },
+    {
+      "type": "list",
+      "title": "หุ้นเทค/AI วันเดียวกัน",
+      "items": [
+        {
+          "ticker": "PANW",
+          "name": "Palo Alto",
+          "value": "▲10.1%",
+          "trend": "up"
+        },
+        {
+          "ticker": "CRWD",
+          "name": "CrowdStrike",
+          "value": "▲8.3%",
+          "trend": "up"
+        },
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet",
+          "value": "▲7.3%",
+          "trend": "up"
+        },
+        {
+          "ticker": "ORCL",
+          "name": "Oracle",
+          "value": "▲3.1%",
+          "trend": "up"
+        },
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft",
+          "value": "▼1.1%",
+          "trend": "down"
+        }
+      ],
+      "narration": "และไม่ได้ขึ้นตัวเดียว หุ้นเทคหลายตัวพุ่งด้วย พาโลอัลโต บวกสิบเปอร์เซ็นต์ คราวด์สไตรก์ บวกแปด อัลฟาเบ็ต บวกเจ็ด"
+    },
+    {
+      "type": "outro",
+      "narration": "กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดทุกเช้า"
+    }
+  ]
+}
