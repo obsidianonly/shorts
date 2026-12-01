@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-01",
+  "date_th": "1 ธ.ค. 2569",
+  "day_type": "trading",
+  "title": "Rubrik ร่วง 13% ทั้งที่งบชนะตลาด! เกิดอะไรขึ้น 😱 #shorts",
+  "description": "รูบริก (RBRK) ปิดลบ 13.6% ที่ 100.85 ดอลลาร์ ทั้งที่งบไตรมาสล่าสุดดีกว่าที่นักวิเคราะห์คาด\nสาเหตุคือแนวโน้มไตรมาสหน้าที่ทำให้นักลงทุนผิดหวัง ไม่ใช่ตัวเลขงบรอบนี้\nหุ้นกลุ่มความปลอดภัยไซเบอร์อื่นๆ ไม่ได้ร่วงตาม จึงเป็นเรื่องเฉพาะของบริษัท",
+  "tags": [
+    "หุ้นอเมริกา",
+    "หุ้นสหรัฐ",
+    "RBRK",
+    "Rubrik",
+    "งบการเงิน",
+    "ไซเบอร์ซีเคียวริตี้",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "name": "Business Wire",
+      "title": "Rubrik Reports Third Quarter Fiscal Year 2027 Financial Results",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-11-30-rubrik-reports-third-quarter-fiscal-year-2027-financial-results"
+    },
+    {
+      "name": "MLQ.ai",
+      "title": "Rubrik raises its outlook but shares fall 8% after hours as ARR growth cools",
+      "url": "https://mlq.ai/news/rubrik-raises-its-outlook-but-shares-fall-8-after-hours-as-arr-growth-cools/"
+    },
+    {
+      "name": "Kalkine",
+      "title": "Rubrik (NYSE:RBRK) Stock Actively Traded Today: Third Quarter Results, Raised Guidance and Fourth Quarter Outlook",
+      "url": "https://kalkine.com/news/technology/rubrik-nyserbrk-stock-actively-traded-today-a-look-at-third-quarter-results-raised-guidance-and-fourth-quarter-outlook"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "ticker": "RBRK",
+      "name": "Rubrik · รูบริก",
+      "change_pct": -13.6,
+      "headline": "งบชนะตลาด แต่หุ้นร่วงหนัก",
+      "narration": "รูบริก ประกาศงบดีกว่าคาด แต่หุ้นกลับร่วงสิบสามจุดหกเปอร์เซ็นต์ ทำไมกัน?"
+    },
+    {
+      "type": "stats",
+      "title": "งบไตรมาสล่าสุด",
+      "items": [
+        {
+          "label": "รายได้",
+          "value": "$461.5M",
+          "sub": "คาด $439.0M",
+          "trend": "up"
+        },
+        {
+          "label": "กำไรต่อหุ้น",
+          "value": "$0.27",
+          "sub": "คาด $0.08",
+          "trend": "up"
+        },
+        {
+          "label": "ราคาปิด",
+          "value": "$100.85",
+          "sub": "▼13.6%",
+          "trend": "down"
+        }
+      ],
+      "narration": "รายได้สี่ร้อยหกสิบเอ็ดล้านดอลลาร์ สูงกว่าที่คาด และกำไรต่อหุ้น หรือ อีพีเอส สองสิบเจ็ดเซนต์ สูงกว่าที่คาดมาก แต่หุ้นปิดที่หนึ่งร้อยดอลลาร์กว่าๆ"
+    },
+    {
+      "type": "news",
+      "headline": "นักลงทุนกังวลแนวโน้มไตรมาสหน้า",
+      "bullets": [
+        "รายได้สมาชิกรายปี (ARR) โตช้าลง",
+        "แนวโน้มรายได้ไตรมาสหน้าไม่หวือหวา",
+        "บริษัทยังปรับเป้าทั้งปีขึ้น"
+      ],
+      "source": "MLQ.ai / Benzinga",
+      "ticker": "RBRK",
+      "narration": "ตลาดมองอนาคต ตามรายงาน การเติบโตของ เออาร์อาร์ รายได้สมาชิกรายปี ชะลอลง และแนวโน้มไตรมาสหน้าไม่ถูกใจ ทั้งที่บริษัทปรับเป้าทั้งปีขึ้น"
+    },
+    {
+      "type": "news",
+      "headline": "เรื่องเฉพาะบริษัท ไม่ใช่ทั้งกลุ่ม",
+      "bullets": [
+        "PANW ▼1.58%  CRWD ▼0.96%",
+        "FTNT ▲0.75%  GEN ▲1.50%",
+        "นักวิเคราะห์ส่วนใหญ่ยังแนะนำซื้อ"
+      ],
+      "source": "data.json / Benzinga",
+      "ticker": "RBRK",
+      "narration": "หุ้นไซเบอร์ตัวอื่นแทบไม่ขยับ แปลว่าเป็นเรื่องเฉพาะของรูบริก นักวิเคราะห์ส่วนใหญ่ยังมองดี แค่ปรับราคาเป้าหมายลง"
+    },
+    {
+      "type": "outro",
+      "cta": "กดติดตาม",
+      "narration": "งบดีอย่างเดียวไม่พอ ตลาดดูอนาคตด้วย กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดทุกเช้า"
+    }
+  ]
+}
