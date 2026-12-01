@@ -16,7 +16,7 @@ This runs unattended every day at 05:00 Thai time. Nobody is awake to answer que
      If it never appears, stop and report "data fetch failed for $D" (the owner gets an email from GitHub about the failed workflow).
    - Work on that branch from now on (the video workflow copies everything to `main` after upload).
 2. Read `data.json` fully. Its `day_type` decides the episode:
-   - `trading`: tell the story of `primary` (a company that just reported earnings, or a big mover). If `earnings_timing` is `after_close_today`, the price reaction is not known yet: say results just came out and do not claim how the stock reacted.
+   - `trading`: tell the story of `primary` (chosen automatically by an interest score: unusual move × trading volume × popularity with Thai investors (`data/favorites.csv`) + earnings, with no repeats; see `selection` for the ranking and `primary.selection_reason`). If `earnings_timing` is `after_close_today`, the price reaction is not known yet: say results just came out and do not claim how the stock reacted.
    - `saturday`: weekly recap from `week.gainers` / `week.losers` (use `list` scenes).
    - `sunday`: what to watch next week from `upcoming_earnings` (a `list` scene). You may use web search for major economic events next week (Fed, CPI, jobs report).
    - `holiday`: the biggest story in `market_news` (use web search to understand it).

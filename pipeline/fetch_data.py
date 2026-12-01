@@ -14,11 +14,12 @@ import pandas_market_calendars as mcal
 import requests
 import yfinance as yf
 
-from common import EPISODES, LOGOS, env, logo_file, sp500, thai_date, write_json
+from common import EPISODES, LOGOS, MAG7, env, favorites, logo_file, recent_hook_tickers, sp500, thai_date, write_json
 
 FINNHUB = env("FINNHUB_API_KEY")
 SEC_UA = env("SEC_USER_AGENT", "hun-america-shorts-bot contact@example.com")
 NOTES = []
+HISTORICAL = False
 
 
 def note(msg):
@@ -123,12 +124,106 @@ def ensure_logo(t):
 
 
 # ---------------- prices ----------------
-def bulk_closes(tickers, period):
+def bulk_prices(tickers, period):
     df = yf.download([yf_sym(t) for t in tickers], period=period, interval="1d", auto_adjust=False, progress=False, threads=True, group_by="column")
-    closes = df["Close"]
-    closes.columns = [c.replace("-", ".") if c.replace("-", ".") in tickers else c for c in closes.columns]
-    closes.index = pd.to_datetime(closes.index).date
-    return closes
+    out = []
+    for field in ("Close", "Volume"):
+        x = df[field].copy()
+        x.columns = [c.replace("-", ".") if c.replace("-", ".") in tickers else c for c in x.columns]
+        x.index = pd.to_datetime(x.index).date
+        out.append(x)
+    return out
+
+
+def bulk_closes(tickers, period):
+    return bulk_prices(tickers, period)[0]
+
+
+_sec_map = None
+
+
+def sec_cik(t):
+    """CIK for tickers outside the S&P 500 list (foreign filers have none)."""
+    global _sec_map
+    if _sec_map is None:
+        try:
+            r = requests.get("https://www.sec.gov/files/company_tickers.json", headers={"User-Agent": SEC_UA}, timeout=30)
+            _sec_map = {v["ticker"].upper(): str(v["cik_str"]) for v in r.json().values()}
+        except Exception:  # noqa: BLE001
+            _sec_map = {}
+    return _sec_map.get(t.replace(".", "-"), "")
+
+
+def add_favorites_to_meta(meta):
+    """Stocks Thai investors follow that are not in the S&P 500 join the universe."""
+    for t, name in favorites().items():
+        if t in meta:
+            continue
+        sector = ""
+        if not name:
+            try:
+                info = yf.Ticker(yf_sym(t)).info
+                name = info.get("shortName") or info.get("longName") or t
+                sector = info.get("sector") or ""
+            except Exception:  # noqa: BLE001
+                name = t
+        meta[t] = {"name": name, "sector": sector or "Other", "cik": sec_cik(t)}
+
+
+def interest_scores(tickers, closes, vols, d, meta, earn_syms, fav):
+    """Pick the story by 'something really happened' x 'people care', not by raw % move alone.
+
+    score = |% move| x sqrt(relative volume)            (did something unusual happen?)
+            x (1 + 0.6 x dollar-volume percentile)       (how much attention does it get?)
+            + 6 if it reported earnings                  (lots to tell)
+            x 1.6 if on the favorites list (data/favorites.csv)
+            x 0.15 if featured in the last 5 episodes    (no repeats)
+            x 0.15 if Mag 7 and 2 Mag 7 episodes already this week, unless earnings or |move| >= 5%
+    """
+    recent = recent_hook_tickers(DATE, 5)
+    recent_set = {t for _, t in recent if t}
+    week_start = (dt.date.fromisoformat(DATE) - dt.timedelta(days=dt.date.fromisoformat(DATE).weekday())).isoformat()
+    mag7_this_week = sum(1 for dd, t in recent_hook_tickers(DATE, 7) if t in MAG7 and dd >= week_start)
+    rows = []
+    for t in tickers:
+        if t not in closes.columns:
+            continue
+        c = closes[t].dropna()
+        if d not in c.index:
+            continue
+        i = list(c.index).index(d)
+        if i == 0:
+            continue
+        pct = float((c.iloc[i] / c.iloc[i - 1] - 1) * 100)
+        v = vols[t].dropna() if t in vols.columns else pd.Series(dtype=float)
+        vol = float(v.loc[d]) if d in v.index else 0.0
+        hist = v[v.index < d].tail(20)
+        relvol = vol / float(hist.mean()) if len(hist) >= 5 and hist.mean() > 0 else 1.0
+        rows.append({"ticker": t, "pct": pct, "relvol": relvol, "dollar_vol": vol * float(c.iloc[i])})
+    if not rows:
+        return []
+    ranked = sorted(rows, key=lambda r: r["dollar_vol"])
+    for k, r in enumerate(ranked):
+        r["dv_pctile"] = k / max(1, len(ranked) - 1)
+    for r in rows:
+        t = r["ticker"]
+        rv = min(max(r["relvol"], 0.5), 5.0)
+        sc = abs(r["pct"]) * rv ** 0.5 * (1 + 0.6 * r["dv_pctile"])
+        why = []
+        if t in earn_syms:
+            sc += 6
+            why.append("earnings")
+        if t in fav:
+            sc *= 1.6
+            why.append("favorite")
+        if t in recent_set:
+            sc *= 0.15
+            why.append("recently featured")
+        if t in MAG7 and mag7_this_week >= 2 and t not in earn_syms and abs(r["pct"]) < 5:
+            sc *= 0.15
+            why.append("mag7 weekly cap")
+        r.update({"score": round(sc, 3), "why": why, "name": meta.get(t, {}).get("name", t)})
+    return sorted(rows, key=lambda r: -r["score"])
 
 
 def market_cap(t):
@@ -186,8 +281,10 @@ def verify_candidate(t, meta, pct_yf, earn=None):
         return None
     c = {"ticker": t, "reason": "earnings" if earn else "mover", "change_pct": round(pct_yf, 2) if pct_yf is not None else None}
     checks = {}
-    q = fh("quote", symbol=t)
-    if q and q.get("dp") is not None and pct_yf is not None:
+    q = fh("quote", symbol=t) if not HISTORICAL else None  # Finnhub quote only knows the latest session
+    if HISTORICAL:
+        checks["price_change"] = "single_source (past date: Yahoo only)"
+    elif q and q.get("dp") is not None and pct_yf is not None:
         if abs(q["dp"] - pct_yf) > 0.3:
             note(f"skip {t}: price change mismatch yf {pct_yf:.2f} vs finnhub {q['dp']:.2f}")
             return None
@@ -256,6 +353,12 @@ def main():
     nyse = mcal.get_calendar("NYSE")
     sched = nyse.schedule(start_date=d - dt.timedelta(days=20), end_date=d + dt.timedelta(days=10))
     tdays = [x.date() for x in sched.index]
+    global HISTORICAL
+    today_ny = ny.date()
+    latest_session = max(x for x in tdays if x <= today_ny)
+    HISTORICAL = d < latest_session  # backfill of an older date: no live cross-checks possible
+    if HISTORICAL:
+        note(f"{DATE} is older than the latest session {latest_session}: price change from Yahoo only")
     if d in tdays:
         day_type = "trading"
     elif d.weekday() == 5:
@@ -283,17 +386,20 @@ def main():
             out["indexes"][t]["week_change_pct"] = round(float((s.iloc[-1] / s.loc[week_base] - 1) * 100), 2)
 
     if day_type == "trading":
-        closes = bulk_closes(tickers, "10d")
+        fav = favorites()
+        add_favorites_to_meta(meta)
+        universe = [t for t in meta if t not in ("GOOG", "FOX", "NWS")]  # skip duplicate share classes
+        closes, vols = bulk_prices(universe, "2mo")
         if d not in closes.index:
             print("ERROR: today's prices not available yet")
             sys.exit(1)
-        pcts = {t: daily_pct(closes, t, d) for t in tickers}
+        pcts = {t: daily_pct(closes, t, d) for t in universe}
         pcts = {t: v for t, v in pcts.items() if v is not None}
         movers = sorted(pcts, key=lambda t: -abs(pcts[t]))[:10]
         out["top_movers"] = [{"ticker": t, "name": meta[t]["name"], "change_pct": round(pcts[t], 2)} for t in movers]
         prev = past[-2]
         cal = fh("calendar/earnings", **{"from": prev.isoformat(), "to": d.isoformat()}) or {}
-        earn = []
+        earn = {}
         for e in cal.get("earningsCalendar", []):
             s = e.get("symbol")
             if s not in meta or e.get("epsActual") is None:
@@ -302,26 +408,22 @@ def main():
             after_close_today = e["date"] == DATE and e.get("hour") == "amc"
             if reacted_today or after_close_today:
                 e["_timing"] = "after_close_today" if after_close_today else "price_reacted_today"
-                earn.append(e)
-        for e in earn:
-            e["_mcap"] = market_cap(e["symbol"])
-        earn.sort(key=lambda e: -e["_mcap"])
-        out["earnings_today"] = [{"ticker": e["symbol"], "name": meta[e["symbol"]]["name"], "timing": e["_timing"], "market_cap_usd": e["_mcap"]} for e in earn[:10]]
+                earn[s] = e
+        scored = interest_scores(universe, closes, vols, d, meta, set(earn), fav)
+        out["selection"] = [{k: (round(v, 2) if isinstance(v, float) else v) for k, v in r.items()} for r in scored[:12]]
+        out["earnings_today"] = [{"ticker": t, "name": meta[t]["name"], "timing": e["_timing"]} for t, e in earn.items()][:15]
         chosen = []
-        for e in earn[:5]:
-            c = verify_candidate(e["symbol"], meta[e["symbol"]], pcts.get(e["symbol"]), earn=e)
-            if c:
-                c["earnings_timing"] = e["_timing"]
-                chosen.append(c)
+        for r in scored[:15]:
             if len(chosen) >= 2:
                 break
-        for t in movers:
-            if len(chosen) >= 2:
-                break
-            if any(c["ticker"] == t for c in chosen):
-                continue
-            c = verify_candidate(t, meta[t], pcts[t])
+            t = r["ticker"]
+            c = verify_candidate(t, meta[t], pcts.get(t), earn=earn.get(t))
             if c:
+                c["selection_score"] = r["score"]
+                c["selection_reason"] = r["why"]
+                c["relative_volume"] = round(r["relvol"], 2)
+                if t in earn:
+                    c["earnings_timing"] = earn[t]["_timing"]
                 chosen.append(c)
         if not chosen:
             print("ERROR: no candidate passed verification")
@@ -329,7 +431,7 @@ def main():
         for c in chosen:  # how did similar companies move today? (sector-wide vs company-specific)
             peers = [p for p in (fh("stock/peers", symbol=c["ticker"]) or []) if p != c["ticker"] and p in pcts][:6]
             c["peers_today"] = [{"ticker": p, "name": meta[p]["name"], "change_pct": round(pcts[p], 2)} for p in peers]
-            sector = [pcts[t] for t in pcts if meta[t]["sector"] == meta[c["ticker"]]["sector"]]
+            sector = [pcts[t] for t in pcts if meta[c["ticker"]]["sector"] != "Other" and meta[t]["sector"] == meta[c["ticker"]]["sector"]]
             if sector:
                 c["sector_avg_change_pct"] = round(sum(sector) / len(sector), 2)
         out["primary"], out["backups"] = chosen[0], chosen[1:]

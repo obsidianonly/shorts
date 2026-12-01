@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "data/sp500.csv"
+      - "data/favorites.csv"
       - ".github/workflows/logos.yml"
 permissions:
   contents: write
