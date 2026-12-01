@@ -40,7 +40,10 @@ jobs:
           # date from the manual input, or from a pushed request file name (automation/requests/YYYY-MM-DD.txt)
           export FORCE_DATE="$INPUT_DATE"
           if [ -z "$FORCE_DATE" ] && [ "${{ github.event_name }}" = "push" ]; then
-            FORCE_DATE=$(git diff --name-only HEAD~1 HEAD -- automation/requests 2>/dev/null | grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}' | tail -1)
+            FORCE_DATE=$(git diff --diff-filter=AM --name-only HEAD~1 HEAD -- automation/requests 2>/dev/null | grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}' | tail -1)
+            if [ -z "$FORCE_DATE" ] && git diff --quiet HEAD~1 HEAD -- pipeline/fetch_data.py 2>/dev/null; then
+              echo "push only removed request files - nothing to fetch"; exit 0
+            fi
           fi
           echo "date: ${FORCE_DATE:-today}"
           ok=0
