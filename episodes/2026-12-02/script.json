@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-02",
+  "date_th": "2 ธ.ค. 2569",
+  "day_type": "trading",
+  "title": "ARE ร่วง 8.9% หลังเปิดเป้าปีหน้าต่ำกว่าคาด 📉 #shorts",
+  "description": "อเล็กซานเดรีย เรียลเอสเตท (ARE) ปิดลบ 8.94% ที่ 40.03 ดอลลาร์ หลังงานนักลงทุน (Investor Day) บริษัทให้เป้า FFO ปีหน้าที่ 4.50-5.00 ดอลลาร์ ต่ำกว่าที่นักวิเคราะห์คาด 5.17 ดอลลาร์\nสาเหตุคือสัญญาเช่าใหญ่ใกล้หมดอายุและผู้เช่าบางรายอาจย้ายออก ขณะที่หุ้นอสังหาฯ ตัวอื่นขึ้น จึงเป็นเรื่องเฉพาะของบริษัท",
+  "tags": [
+    "หุ้นอเมริกา",
+    "หุ้นสหรัฐ",
+    "ARE",
+    "Alexandria",
+    "อสังหาริมทรัพย์",
+    "REIT",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "name": "Benzinga",
+      "title": "Alexandria Real Estate Sees FY2027 FFO $4.50-$5.00 vs $5.17 Est",
+      "url": "https://finnhub.io/api/news?id=5e139b501ba0339bd62985d3b1939a458c2afe45071f7e0adc8743f9576b8b09"
+    },
+    {
+      "name": "Kalkine",
+      "title": "Alexandria Real Estate Equities (NYSE:ARE) Falls 8% as Investor Day Guides 2027 Occupancy to 84% to 86%",
+      "url": "https://kalkine.com/news/real-estate/alexandria-real-estate-equities-nyseare-falls-8-as-investor-day-guides-2027-occupancy-to-84-to-86"
+    },
+    {
+      "name": "MLQ.ai",
+      "title": "Alexandria guides 2027 FFO 26% lower and pulls a $1.5 billion asset sale",
+      "url": "https://mlq.ai/news/alexandria-guides-2027-ffo-26-lower-and-pulls-a-15-billion-asset-sale/"
+    },
+    {
+      "name": "GuruFocus",
+      "title": "Why Is Alexandria Real Estate (ARE) Stock Down Today? Weak 2027 FFO Guidance",
+      "url": "https://www.gurufocus.com/news/9235333/why-is-alexandria-real-estate-are-stock-down-today-weak-2027-ffo-guidance"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "ticker": "ARE",
+      "name": "Alexandria Real Estate · อเล็กซานเดรีย",
+      "change_pct": -8.94,
+      "headline": "หุ้นปันผลสูง ร่วงหนักวันเดียว",
+      "narration": "หุ้นอสังหาริมทรัพย์ที่ปันผลสูงกว่าหกเปอร์เซ็นต์ ร่วงแปดจุดเก้าสี่เปอร์เซ็นต์ในวันเดียว! อเล็กซานเดรีย เกิดอะไรขึ้น?"
+    },
+    {
+      "type": "stats",
+      "title": "เป้า FFO ปีหน้า",
+      "items": [
+        {
+          "label": "เป้า FFO",
+          "value": "$4.50-$5.00",
+          "sub": "ต่อหุ้น",
+          "trend": "down"
+        },
+        {
+          "label": "นักวิเคราะห์คาด",
+          "value": "$5.17",
+          "sub": "สูงกว่าเป้าบริษัท",
+          "trend": ""
+        },
+        {
+          "label": "ราคาปิด",
+          "value": "$40.03",
+          "sub": "▼8.94%",
+          "trend": "down"
+        }
+      ],
+      "narration": "วันนี้บริษัทให้เป้า เอฟเอฟโอ ปีหน้า ซึ่งเป็นกำไรที่ใช้วัดบริษัทอสังหาฯ ที่สี่จุดห้าถึงห้าดอลลาร์ ต่ำกว่าที่นักวิเคราะห์คาดห้าจุดหนึ่งเจ็ดดอลลาร์"
+    },
+    {
+      "type": "news",
+      "ticker": "ARE",
+      "headline": "สัญญาเช่าใหญ่ใกล้หมด ห้องแล็บอาจว่างเพิ่ม",
+      "bullets": [
+        "สัญญาเช่าใหญ่หลายราย ใกล้หมดอายุ",
+        "ผู้เช่าบางรายอาจย้ายออก",
+        "ลดเป้าขายทรัพย์สินปีนี้"
+      ],
+      "source": "Kalkine / MLQ.ai",
+      "narration": "สาเหตุคือ สัญญาเช่าใหญ่ใกล้หมดอายุ และผู้เช่าบางรายอาจย้ายออก ห้องแล็บเลยว่างมากขึ้น บริษัทยังลดเป้าขายทรัพย์สินด้วย"
+    },
+    {
+      "type": "news",
+      "ticker": "ARE",
+      "headline": "หุ้นอสังหาฯ ตัวอื่นกลับขึ้น",
+      "bullets": [
+        "WELL +1.24%",
+        "DOC +1.11%",
+        "เป็นเรื่องเฉพาะของบริษัท"
+      ],
+      "source": "data.json",
+      "narration": "หุ้นอสังหาฯ ตัวอื่น อย่างเวลทาวเวอร์ กับเฮลธ์พีค ขึ้นกว่าหนึ่งเปอร์เซ็นต์ แปลว่าเป็นเรื่องเฉพาะของบริษัทนี้ ต้องจับตาว่าห้องที่ว่างจะมีคนเช่าเมื่อไหร่"
+    },
+    {
+      "type": "outro",
+      "cta": "กดติดตาม",
+      "narration": "กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดทุกเช้า"
+    }
+  ]
+}
