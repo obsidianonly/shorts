@@ -1,0 +1,553 @@
+{
+  "date": "2026-12-02",
+  "date_th": "2 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-02T16:56:36.831706+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 739.02,
+      "last_date": "2026-12-02",
+      "day_change_pct": -0.0,
+      "week_change_pct": 1.47
+    },
+    "QQQ": {
+      "last_close": 665.98,
+      "last_date": "2026-12-02",
+      "day_change_pct": -0.6,
+      "week_change_pct": 2.3
+    },
+    "DIA": {
+      "last_close": 513.0,
+      "last_date": "2026-12-02",
+      "day_change_pct": 0.75,
+      "week_change_pct": 1.06
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "ARE",
+      "name": "Alexandria Real Estate Equities",
+      "change_pct": -8.94
+    },
+    {
+      "ticker": "SWKS",
+      "name": "Skyworks Solutions",
+      "change_pct": -7.26
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "change_pct": -7.21
+    },
+    {
+      "ticker": "NTAP",
+      "name": "NetApp",
+      "change_pct": -6.85
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "change_pct": 6.78
+    },
+    {
+      "ticker": "CRL",
+      "name": "Charles River Laboratories",
+      "change_pct": 5.08
+    },
+    {
+      "ticker": "IQV",
+      "name": "IQVIA",
+      "change_pct": 4.95
+    },
+    {
+      "ticker": "CHTR",
+      "name": "Charter Communications",
+      "change_pct": 4.47
+    },
+    {
+      "ticker": "F",
+      "name": "Ford Motor Company",
+      "change_pct": -4.46
+    },
+    {
+      "ticker": "PWR",
+      "name": "Quanta Services",
+      "change_pct": 4.32
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "NTAP",
+      "pct": -6.85,
+      "relvol": 0.82,
+      "dollar_vol": 273709863.99,
+      "dv_pctile": 0.83,
+      "score": 15.28,
+      "why": [
+        "earnings"
+      ],
+      "name": "NetApp"
+    },
+    {
+      "ticker": "SNDK",
+      "pct": -7.21,
+      "relvol": 0.6,
+      "dollar_vol": 5473871128.64,
+      "dv_pctile": 0.99,
+      "score": 14.21,
+      "why": [
+        "favorite"
+      ],
+      "name": "Sandisk"
+    },
+    {
+      "ticker": "ARE",
+      "pct": -8.94,
+      "relvol": 0.85,
+      "dollar_vol": 66390979.66,
+      "dv_pctile": 0.37,
+      "score": 10.05,
+      "why": [],
+      "name": "Alexandria Real Estate Equities"
+    },
+    {
+      "ticker": "OKTA",
+      "pct": 2.82,
+      "relvol": 0.83,
+      "dollar_vol": 912491687.93,
+      "dv_pctile": 0.95,
+      "score": 10.03,
+      "why": [
+        "earnings"
+      ],
+      "name": "Okta, Inc."
+    },
+    {
+      "ticker": "MRVL",
+      "pct": -2.04,
+      "relvol": 0.76,
+      "dollar_vol": 3782694682.07,
+      "dv_pctile": 0.99,
+      "score": 8.83,
+      "why": [
+        "earnings"
+      ],
+      "name": "Marvell Technology"
+    },
+    {
+      "ticker": "MRNA",
+      "pct": 6.78,
+      "relvol": 0.44,
+      "dollar_vol": 1188833740.05,
+      "dv_pctile": 0.96,
+      "score": 7.56,
+      "why": [],
+      "name": "Moderna"
+    },
+    {
+      "ticker": "SWKS",
+      "pct": -7.26,
+      "relvol": 0.24,
+      "dollar_vol": 78607675.17,
+      "dv_pctile": 0.45,
+      "score": 6.51,
+      "why": [],
+      "name": "Skyworks Solutions"
+    },
+    {
+      "ticker": "NVDA",
+      "pct": -3.27,
+      "relvol": 0.28,
+      "dollar_vol": 15732351410.35,
+      "dv_pctile": 1.0,
+      "score": 5.92,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nvidia"
+    },
+    {
+      "ticker": "F",
+      "pct": -4.46,
+      "relvol": 0.6,
+      "dollar_vol": 329450185.37,
+      "dv_pctile": 0.85,
+      "score": 5.24,
+      "why": [],
+      "name": "Ford Motor Company"
+    },
+    {
+      "ticker": "LLY",
+      "pct": 2.7,
+      "relvol": 0.37,
+      "dollar_vol": 1669342289.25,
+      "dv_pctile": 0.97,
+      "score": 4.83,
+      "why": [
+        "favorite"
+      ],
+      "name": "Lilly (Eli)"
+    },
+    {
+      "ticker": "IQV",
+      "pct": 4.95,
+      "relvol": 0.29,
+      "dollar_vol": 115874936.7,
+      "dv_pctile": 0.58,
+      "score": 4.72,
+      "why": [],
+      "name": "IQVIA"
+    },
+    {
+      "ticker": "PWR",
+      "pct": 4.32,
+      "relvol": 0.36,
+      "dollar_vol": 433827139.64,
+      "dv_pctile": 0.89,
+      "score": 4.68,
+      "why": [],
+      "name": "Quanta Services"
+    }
+  ],
+  "earnings_today": [
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "NTAP",
+      "name": "NetApp",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "timing": "price_reacted_today"
+    }
+  ],
+  "primary": {
+    "ticker": "ARE",
+    "reason": "mover",
+    "change_pct": -8.94,
+    "name": "Alexandria Real Estate Equities",
+    "sector": "Real Estate",
+    "price": 40.03,
+    "market_cap_usd": 6971650406.751556,
+    "forwardPE": -42.585106,
+    "dividendYield": 6.55,
+    "fiftyTwoWeekHigh": 59.76,
+    "fiftyTwoWeekLow": 38.34,
+    "longBusinessSummary": "Alexandria Real Estate Equities, Inc., is a mission-driven life science REIT. The firm is pioneered the life science real estate niche. The firm is the preeminent and longest-tenured owner, operator and developer of collaborative Megacampus ecosystems in AAA life science and advanced technology innovation cluster locations, including Greater Boston, the San Francisco Bay Area, San Diego, Seattle, Maryland, Research Triangle and New York City. Alexandria Real Estate Equities, Inc. was established",
+    "quarters": {
+      "period_end": [
+        "2025-09-30",
+        "2025-12-31",
+        "2026-03-31",
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "revenue": [
+        735849000.0,
+        728872000.0,
+        653013000.0,
+        643210000.0,
+        653618000.0
+      ],
+      "net_income": [
+        -232754000.0,
+        -1080875000.0,
+        361653000.0,
+        -72783000.0,
+        -637686000.0
+      ],
+      "eps_diluted": [
+        -1.38,
+        -6.35,
+        2.1,
+        -0.43,
+        -3.74
+      ],
+      "revenue_check": "sec_not_found"
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "sec_not_found"
+    },
+    "news": [
+      {
+        "headline": "Alexandria Real Estate Equities, Inc. Held an Investor Day Conference on December 2, 2026",
+        "summary": "",
+        "source": "Fintel",
+        "url": "https://finnhub.io/api/news?id=fa0f2b6cd795776c9841ba871516d718cbae05bbec6aefeae10c8f8958465102",
+        "time": "2026-12-02T15:18:40+00:00"
+      },
+      {
+        "headline": "Alexandria Real Estate Sees FY2027 FFO $4.50-$5.00 vs $5.17 Est",
+        "summary": "Alexandria Real Estate (NYSE:ARE) is looking for FY2027 FFO of $4.50-$5.00 vs $5.17 analyst estimate..",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=5e139b501ba0339bd62985d3b1939a458c2afe45071f7e0adc8743f9576b8b09",
+        "time": "2026-12-02T09:34:50+00:00"
+      },
+      {
+        "headline": "Property Type Round-Up From REITWorld 2026",
+        "summary": "The bull case for REITs: falling supply and high construction costs support 2027 rent growth, with healthcare, shopping centers and data centers favored.",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=d56fb119ef2c9f381d0d44a4879466aaafbce99c66f505c9566e487ecce88340",
+        "time": "2026-12-01T20:23:41+00:00"
+      },
+      {
+        "headline": "Feast After Famine",
+        "summary": "US stocks rebounded 5.3% this week after NVIDIA reinstated Jensen Huang as CEO, easing AI-trade fears; the Nasdaq 100 gained 6%.",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=a08875c201db0c04eb315f5df1e98213082a6131f543bac64575a0aafe6a300c",
+        "time": "2026-11-29T09:00:00+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "ARE",
+        "period": "2026-12-01",
+        "strongBuy": 0,
+        "buy": 2,
+        "hold": 12,
+        "sell": 9,
+        "strongSell": 1
+      },
+      {
+        "symbol": "ARE",
+        "period": "2026-11-01",
+        "strongBuy": 0,
+        "buy": 2,
+        "hold": 12,
+        "sell": 9,
+        "strongSell": 1
+      }
+    ],
+    "selection_score": 10.051,
+    "selection_reason": [],
+    "relative_volume": 0.85,
+    "peers_today": [
+      {
+        "ticker": "DOC",
+        "name": "Healthpeak Properties",
+        "change_pct": 1.11
+      },
+      {
+        "ticker": "WELL",
+        "name": "Welltower",
+        "change_pct": 1.24
+      }
+    ],
+    "sector_avg_change_pct": 0.2
+  },
+  "backups": [
+    {
+      "ticker": "OKTA",
+      "reason": "earnings",
+      "change_pct": 2.82,
+      "name": "Okta, Inc.",
+      "sector": "Information Technology",
+      "price": 212.55,
+      "market_cap_usd": 37158188779.91113,
+      "trailingPE": 128.04218,
+      "forwardPE": 48.546795,
+      "dividendYield": 0.0,
+      "fiftyTwoWeekHigh": 235.0,
+      "fiftyTwoWeekLow": 62.66,
+      "longBusinessSummary": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a risk-based layer of security for an organization's cloud, mobile, and web applications; API Access Management, which enables organizations to secure APIs as systems; Access Gateway, which extends the Okta platform to hybrid IT environments; Okta Device Access, which extends Okta platform's secure a",
+      "quarters": {
+        "period_end": [
+          "2025-07-31",
+          "2025-10-31",
+          "2026-01-31",
+          "2026-04-30",
+          "2026-07-31"
+        ],
+        "revenue": [
+          728000000.0,
+          742000000.0,
+          761000000.0,
+          765000000.0,
+          805000000.0
+        ],
+        "net_income": [
+          67000000.0,
+          43000000.0,
+          63000000.0,
+          74000000.0,
+          116000000.0
+        ],
+        "eps_diluted": [
+          0.37,
+          0.24,
+          0.35,
+          0.42,
+          0.65
+        ],
+        "revenue_check": "ok",
+        "revenue_sec_latest": 805000000
+      },
+      "earnings": {
+        "date": "2026-12-01",
+        "hour": "amc",
+        "quarter": 3,
+        "year": 2027,
+        "epsActual": 1.04,
+        "epsEstimate": 0.9528,
+        "revenueActual": 834000000,
+        "revenueEstimate": 832257300
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "ok",
+        "eps": "ok (finnhub+yahoo)"
+      },
+      "news": [
+        {
+          "headline": "Stock Market Today: Nasdaq Falls As Nvidia's Huang Admits This; AI Stock Soars (Live Coverage)",
+          "summary": "The Dow Jones keeps rising on the stock market today, but the Nasdaq is down on tech earnings and lawmakers ripping Nvidia CEO Jensen Huang.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=5a29d69d91b4337152f0acaef1f9e9af94c9e25b7b9c5ad595e3e758ae8be9cb",
+          "time": "2026-12-02T15:29:09+00:00"
+        },
+        {
+          "headline": "Okta is prioritizing identity security as AI continues to change: CEO",
+          "summary": "Okta (OKTA) CEO Todd McKinnon sits down with Yahoo Finance Executive Editor Brian Sozzi for a conversation about where he envisions AI going and how his company is adapting identity security.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=5319da6f450081487c729c8a437f15f4f20d9de69202fd07caac6708c0b9af98",
+          "time": "2026-12-02T15:27:32+00:00"
+        },
+        {
+          "headline": "Okta Stock Slumps After ‘Solid’ Q3 Results: Stifel Says Wall Street’s Bar Was Too High, While Citi Watches For ‘More Visible And Durable Topline Inflection’",
+          "summary": "Citi raised its price target to $220 from $215 but maintained a ‘Neutral’ rating on Okta shares.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=da9a8c69142009ccd26cd0cdb259b09d5265d3dde3b1e2ec02d86d1919c693f4",
+          "time": "2026-12-02T15:22:08+00:00"
+        },
+        {
+          "headline": "Okta shares slide as higher spending and weaker margin outlook overshadow earnings beat",
+          "summary": "Okta Inc (NASDAQ:OKTA) shares fell 6% to $193.97 in early trading on Wednesday, following an 8.6% after-hours decline, as investors focused on weaker profitability guidance and higher planned spending. The identity-security software provider beat Wall Street expectations for its third-quarter...",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=ec3ca81498900d1b6dc6c9f0e50d0aa3ec9774b630cb70ca9aa004eaea183ba3",
+          "time": "2026-12-02T14:44:00+00:00"
+        },
+        {
+          "headline": "Stock Market Today: Dow Jones Rises, Nasdaq Falls As Lawmakers Criticize Nvidia CEO Huang (Live Coverage)",
+          "summary": "The Dow Jones keeps rising on the stock market today, but the Nasdaq is down on tech earnings and lawmakers ripping Nvidia CEO Jensen Huang.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a13dcdb46b2f204077879eed57bad7a058169dddcc7f2dcd22d0f068ebec02fb",
+          "time": "2026-12-02T13:56:20+00:00"
+        },
+        {
+          "headline": "S&P 500 Premarket Losers on Dec. 2, 2026",
+          "summary": "S&P 500 premarket losers on Dec. 2, 2026 include Marvell, NetApp, Lumentum, Okta, and Sandisk, with declines compared with their latest closing prices.",
+          "source": "ChartMill",
+          "url": "https://finnhub.io/api/news?id=6df4de8983afc2515bc21fd3dbd3903e45795ecf0205f4b774653aecdf983764",
+          "time": "2026-12-02T13:36:29+00:00"
+        },
+        {
+          "headline": "Okta's Backlog Tops $5 Billion, but the Outlook Cools",
+          "summary": "Fourth-quarter cRPO growth is guided to 12% to 13%, slowing from 15% in the third quarter",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=870b6adac7adc38f668f4b5220e57ec5879b390303a3fbca3b4420bb1cb575e4",
+          "time": "2026-12-02T13:08:33+00:00"
+        },
+        {
+          "headline": "Okta Shares Sink After Earnings Beat Fails to Impress Wall Street",
+          "summary": "Okta Shares Plunge After Fourth-Quarter Forecast Sparks Investor Concerns",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=75b5a4de5982b10f76dc500fde1f2ded8aefef3ccb5200aeb011e46e7dbe975a",
+          "time": "2026-12-02T12:15:01+00:00"
+        },
+        {
+          "headline": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+          "summary": "The market rally cleared a hurdle, with more to come. GitLab, Okta lead key overnight earnings. Warren Buffett has died at age 96.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=28fd7ca7437ca467bd3fed7a0a683d0c7cc930c59694ba7503318c9fae235e93",
+          "time": "2026-12-02T11:52:53+00:00"
+        },
+        {
+          "headline": "Mizuho Maintains Neutral on Okta, Raises Price Target to $210",
+          "summary": "Mizuho  analyst Gregg Moskowitz   maintains Okta (NASDAQ:OKTA) with a Neutral and raises the price target from $200 to $210.",
+          "source": "Benzinga",
+          "url": "https://finnhub.io/api/news?id=5053cff08c778c3b20a7d77a93425ca1b629395b64424d8ebe1945b6d2924287",
+          "time": "2026-12-02T10:40:51+00:00"
+        },
+        {
+          "headline": "Amerx Reiterates Hold on Oktato Hold",
+          "summary": "Amerx  analyst Casey Ryan   reiterates Okta (NASDAQ:OKTA) from Hold to Hold.",
+          "source": "Benzinga",
+          "url": "https://finnhub.io/api/news?id=ace331cbf05b265dba130039f6ddf0ff48d0a59aa7d1549f53a0f59f0f6dfa11",
+          "time": "2026-12-02T10:33:49+00:00"
+        },
+        {
+          "headline": "RBC Capital Maintains Outperform on Okta, Raises Price Target to $235",
+          "summary": "RBC Capital  analyst Matthew Hedberg   maintains Okta (NASDAQ:OKTA) with a Outperform and raises the price target from $230 to $235.",
+          "source": "Benzinga",
+          "url": "https://finnhub.io/api/news?id=963c9cb332cbcf88d9a4b9668d6e5c97bdc8fa126e617efb7c4e9933e2a46a01",
+          "time": "2026-12-02T10:29:54+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "OKTA",
+          "period": "2026-12-01",
+          "strongBuy": 11,
+          "buy": 30,
+          "hold": 10,
+          "sell": 0,
+          "strongSell": 0
+        },
+        {
+          "symbol": "OKTA",
+          "period": "2026-11-01",
+          "strongBuy": 12,
+          "buy": 29,
+          "hold": 10,
+          "sell": 0,
+          "strongSell": 0
+        }
+      ],
+      "selection_score": 10.031,
+      "selection_reason": [
+        "earnings"
+      ],
+      "relative_volume": 0.83,
+      "earnings_timing": "price_reacted_today",
+      "peers_today": [
+        {
+          "ticker": "TWLO",
+          "name": "Twilio",
+          "change_pct": 0.2
+        },
+        {
+          "ticker": "CRWV",
+          "name": "CoreWeave",
+          "change_pct": 1.61
+        },
+        {
+          "ticker": "VRSN",
+          "name": "Verisign",
+          "change_pct": 2.39
+        },
+        {
+          "ticker": "AKAM",
+          "name": "Akamai Technologies",
+          "change_pct": -2.26
+        },
+        {
+          "ticker": "GDDY",
+          "name": "GoDaddy",
+          "change_pct": 1.86
+        }
+      ],
+      "sector_avg_change_pct": -0.91
+    }
+  ],
+  "notes": [
+    "skip NTAP: revenue MISMATCH 11.3%",
+    "skip SNDK: price change mismatch yf -7.21 vs finnhub -6.67"
+  ]
+}
