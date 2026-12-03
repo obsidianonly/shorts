@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-03",
+  "date_th": "3 ธ.ค. 2569",
+  "day_type": "trading",
+  "title": "Biogen ยาไม่ผ่านบางส่วน แต่หุ้นพุ่ง 18.7%!? 💊 #shorts",
+  "description": "ไบโอเจน บริษัทยาสหรัฐฯ ประกาศผลทดลองยารักษาโรคลูปัสระยะสุดท้าย ผลออกมาครึ่งดีครึ่งไม่ดี\nยาไม่ผ่านในลูปัสทั้งระบบ แต่ผ่านครบทุกเป้าในลูปัสที่ผิวหนัง ซึ่งยังไม่มียารักษาตรงจุด\nหุ้นพุ่งขึ้นใกล้ระดับสูงสุดในรอบปี",
+  "tags": ["หุ้นอเมริกา", "หุ้นสหรัฐ", "BIIB", "Biogen", "ไบโอเจน", "หุ้นยา", "ลูปัส", "shorts"],
+  "sources": [
+    {"name": "Yahoo Finance", "title": "Biogen’s Lupus Trial Hits a Snag—Yet the Stock Is Having Its Best Day Since 2022", "url": "https://finnhub.io/api/news?id=36100fe9cd85f7ea3d32e976678ed3960a0ad3f4d9b403966d563cfd5be4f643"},
+    {"name": "Yahoo Finance", "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials", "url": "https://finnhub.io/api/news?id=08a808d79728cb6db851c284885b838852a770579c38cd913faa041a1789448b"},
+    {"name": "Yahoo Finance", "title": "Biogen Soars 15% on Skin Lupus Win Despite Systemic Misses", "url": "https://finnhub.io/api/news?id=7efd64b258eec70b81651e858c6d7c96fe4dda6a5aaacc478b4cb5094c6f6d46"}
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "ticker": "BIIB",
+      "name": "Biogen · ไบโอเจน",
+      "change_pct": 18.71,
+      "headline": "ยาสอบตกบางส่วน แต่หุ้นพุ่ง!",
+      "narration": "ยาของ ไบโอเจน สอบตกถึงสองการทดลอง แต่หุ้นกลับพุ่งเกือบสิบเก้าเปอร์เซ็นต์ ทำไมถึงเป็นอย่างนั้น?"
+    },
+    {
+      "type": "stats",
+      "title": "หุ้น BIIB วันนี้",
+      "items": [
+        {"label": "ราคาหุ้น", "value": "$308.25", "sub": "▲18.71%", "trend": "up"},
+        {"label": "สูงสุดรอบ 52 สัปดาห์", "value": "$309.13", "sub": "ใกล้ทำสถิติ", "trend": "up"},
+        {"label": "กลุ่มยา เฉลี่ย", "value": "-0.34%", "sub": "คู่แข่งไม่ขยับ", "trend": "down"}
+      ],
+      "narration": "ราคาหุ้นขึ้นมาอยู่ที่ สามร้อยแปดดอลลาร์ ใกล้จุดสูงสุดของปี ขณะที่หุ้นยากลุ่มเดียวกัน แทบไม่ขยับ แปลว่าข่าวนี้ เป็นเรื่องของไบโอเจนโดยเฉพาะ"
+    },
+    {
+      "type": "news",
+      "ticker": "BIIB",
+      "source": "Yahoo Finance",
+      "headline": "ผลทดลองยาลูปัส ครึ่งแพ้ ครึ่งชนะ",
+      "bullets": ["ลูปัสทั้งระบบ: ไม่ผ่านสองการทดลอง", "ลูปัสที่ผิวหนัง: ผ่านครบทุกเป้า"],
+      "narration": "ไบโอเจนทดสอบยาลูปัส ชื่อ ลิติฟิลิแมบ ในการทดลองระยะที่สาม ผลคือ โรคลูปัสที่กระทบทั้งร่างกาย ยาไม่ผ่านสองการทดลอง"
+    },
+    {
+      "type": "news",
+      "ticker": "BIIB",
+      "source": "Yahoo Finance",
+      "headline": "แต่ลูปัสที่ผิวหนัง ยาได้ผลครบ",
+      "bullets": ["ในสหรัฐฯ มีผู้ป่วยอย่างน้อย 3 แสนคน", "ยังไม่มียารักษาตรงจุด"],
+      "narration": "แต่ในลูปัสที่ผิวหนัง ยาได้ผลครบทุกเป้าหมาย ผู้ป่วยในสหรัฐฯ มีอย่างน้อยสามแสนคน และยังไม่มียาที่รักษาตรงจุด นักลงทุนจึงมองว่า นี่คือข่าวดีที่รอมานาน"
+    },
+    {
+      "type": "outro",
+      "cta": "กดติดตาม",
+      "narration": "ติดตามต่อว่า ไบโอเจน จะเดินหน้ายาตัวนี้อย่างไร กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดทุกเช้า"
+    }
+  ]
+}
