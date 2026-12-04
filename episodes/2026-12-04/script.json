@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-04",
+  "date_th": "4 ธ.ค. 2569",
+  "day_type": "trading",
+  "title": "Oracle ร่วงเกือบ 10% ในวันเดียว! เพราะข่าว OpenAI 📉 #shorts",
+  "description": "หุ้นออราเคิลร่วง 9.44% หลังมีรายงานว่า OpenAI ลูกค้ารายใหญ่ของ AI cloud อาจทำรายได้ไตรมาสสี่ไม่ถึงเป้า\nหุ้นกลุ่ม AI ทั้งตลาดร่วงตามกัน แต่ออราเคิลโดนหนักเพราะพึ่งลูกค้ารายนี้มาก",
+  "tags": [
+    "หุ้นอเมริกา",
+    "หุ้นสหรัฐ",
+    "ORCL",
+    "Oracle",
+    "OpenAI",
+    "หุ้น AI",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "name": "Yahoo Finance",
+      "title": "Why Oracle Stock Is Falling Today",
+      "url": "https://finnhub.io/api/news?id=84e4bae8c3b8ea586850c129b80389d319770a4068c8219274003adfdd48e90b"
+    },
+    {
+      "name": "Yahoo Finance",
+      "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today's Market (cites The Wall Street Journal)",
+      "url": "https://finnhub.io/api/news?id=9999b1b3f4694f28b537ae6fd5dd2ded60b5b7edeb893b1789552e7b1515cde3"
+    },
+    {
+      "name": "Yahoo Finance",
+      "title": "Stock Market Today: OpenAI Report Slams Nasdaq, AI Stocks",
+      "url": "https://finnhub.io/api/news?id=ad86efd0994b421b52861d3d8970d81160bcd20c6cd1a463787618766062a05a"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "ticker": "ORCL",
+      "name": "Oracle · ออราเคิล",
+      "change_pct": -9.44,
+      "headline": "ร่วงเกือบ 10% ทั้งที่ไม่มีงบออก",
+      "narration": "ออราเคิล ร่วงเกือบสิบเปอร์เซ็นต์ ในวันเดียว! ทั้งที่ไม่ได้ประกาศงบ เกิดอะไรขึ้น?"
+    },
+    {
+      "type": "stats",
+      "title": "ORCL วันนี้",
+      "items": [
+        {
+          "label": "ราคาปิด",
+          "value": "$97.52",
+          "sub": "▼9.44%",
+          "trend": "down"
+        },
+        {
+          "label": "สูงสุดรอบ 52 สัปดาห์",
+          "value": "$250.25",
+          "sub": "",
+          "trend": ""
+        },
+        {
+          "label": "P/E ล่วงหน้า",
+          "value": "8.8",
+          "sub": "",
+          "trend": ""
+        }
+      ],
+      "narration": "ราคาปิดที่ เก้าสิบเจ็ดดอลลาร์ ลดลงเก้าจุดสี่สี่เปอร์เซ็นต์ ห่างจากจุดสูงสุดรอบปี ไปไกลมาก"
+    },
+    {
+      "type": "news",
+      "ticker": "ORCL",
+      "source": "The Wall Street Journal ผ่าน Yahoo Finance",
+      "headline": "รายงาน: OpenAI อาจพลาดเป้ารายได้ Q4",
+      "bullets": [
+        "OpenAI คือลูกค้าหลักของ AI cloud",
+        "ออราเคิลกู้เงินมาสร้างศูนย์ข้อมูลรองรับ"
+      ],
+      "narration": "ต้นเหตุคือ รายงานวอลล์สตรีทเจอร์นัล ว่า โอเพนเอไอ อาจทำรายได้ไตรมาสสี่ ไม่ถึงเป้า และโอเพนเอไอ คือลูกค้ารายใหญ่ ของศูนย์ข้อมูลเอไอที่ออราเคิลกู้มาสร้าง"
+    },
+    {
+      "type": "list",
+      "title": "หุ้น AI ร่วงตามกันทั้งแถว",
+      "items": [
+        {
+          "ticker": "ORCL",
+          "name": "Oracle",
+          "value": "▼9.44%",
+          "trend": "down"
+        },
+        {
+          "ticker": "NVDA",
+          "name": "Nvidia",
+          "value": "▼7.81%",
+          "trend": "down"
+        },
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft",
+          "value": "▼3.66%",
+          "trend": "down"
+        }
+      ],
+      "narration": "หุ้นเอไอร่วงทั้งกลุ่ม เอ็นวิเดีย ลดเจ็ดจุดแปดเปอร์เซ็นต์ แต่ออราเคิลโดนหนักสุด เพราะพึ่งโอเพนเอไอมาก"
+    },
+    {
+      "type": "bars",
+      "title": "รายได้รายไตรมาส ORCL",
+      "unit": "พันล้านดอลลาร์",
+      "labels": [
+        "ส.ค.68",
+        "พ.ย.68",
+        "ก.พ.69",
+        "พ.ค.69",
+        "ส.ค.69"
+      ],
+      "values": [
+        14.9,
+        16.1,
+        17.2,
+        19.2,
+        19.3
+      ],
+      "narration": "รายได้ออราเคิลเองยังโตต่อเนื่อง แต่ตลาดห่วงว่าลูกค้ารายใหญ่ จะจ่ายไหวไหม ต้องจับตาคำชี้แจงจากโอเพนเอไอ"
+    },
+    {
+      "type": "outro",
+      "cta": "กดติดตาม",
+      "narration": "กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดทุกเช้า"
+    }
+  ]
+}
