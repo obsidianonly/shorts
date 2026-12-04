@@ -87,6 +87,41 @@ def silences(path):
     return [((s + e) / 2) for s, e in zip(starts, ends)]
 
 
+def mouth_levels(wav_path, total, fps=30, silent=False, subs=None):
+    """Mouth opening per video frame (0 closed .. 3 wide) from the loudness of the voice track."""
+    import array
+    n = int(total * fps) + 1
+    if silent:  # no real voice: flap the mouth while subtitles show (preview only)
+        lv = [0] * n
+        for sb in subs or []:
+            for f in range(int(sb["start"] * fps), min(n, int(sb["end"] * fps))):
+                lv[f] = (1, 2, 3, 2, 1, 0)[f % 6]
+        return lv
+    with wave.open(str(wav_path), "rb") as w:
+        sr = w.getframerate()
+        a = array.array("h", w.readframes(w.getnframes()))
+    hop = sr // fps
+    rms = []
+    for f in range(n):
+        start = int((f / fps - LEAD) * sr)
+        if start < 0 or start >= len(a):
+            rms.append(0.0)
+            continue
+        seg = a[start:start + hop]
+        rms.append((sum(x * x for x in seg) / max(1, len(seg))) ** 0.5)
+    loud = sorted(r for r in rms if r > 0)
+    ref = loud[int(len(loud) * 0.9)] if loud else 1.0
+    lv, prev = [], 0
+    for r in rms:
+        x = r / ref if ref else 0
+        cur = 0 if x < 0.12 else 1 if x < 0.35 else 2 if x < 0.7 else 3
+        if abs(cur - prev) > 1:  # avoid jumping closed <-> wide in one frame
+            cur = prev + (1 if cur > prev else -1)
+        lv.append(cur)
+        prev = cur
+    return lv
+
+
 def chunk_phrases(text, maxlen=26):
     words = text.split()
     chunks, cur = [], ""
@@ -163,7 +198,8 @@ def main():
     logos = {t: logo_file(t).as_uri() for t in tickers if logo_file(t)}
     logo_bg = {t: logo_background(logo_file(t)) for t in logos}
     channel = ROOT / "assets" / "channel.png"
-    show = {"script": script, "timing": tm, "logos": logos, "logo_bg": logo_bg, "channel": channel.as_uri() if channel.exists() else None}
+    mouth = mouth_levels(voice, tm["total"], silent=silent, subs=tm["subs"])
+    show = {"script": script, "timing": tm, "mouth": mouth, "logos": logos, "logo_bg": logo_bg, "channel": channel.as_uri() if channel.exists() else None}
     write_json(work / "show.json", show)
     silent_mp4 = work / "video_silent.mp4"
     run(["node", str(ROOT / "render" / "render.js"), str(work / "show.json"), str(silent_mp4)])
