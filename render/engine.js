@@ -166,7 +166,7 @@
     piece(L, { x: 210, y: 1130, w: 570, h: 95, bg: 'var(--ink)', enter: 'rise', delay: 0.9, rot: -1.5, scene: i, cls: 'mitr', style: 'color:#fff;font-size:56px;font-weight:500;display:flex;align-items:center;justify-content:center', html: 'หุ้นอเมริกา' });
   };
 
-  let SC = [], SUBS = [], TOTAL = 0, subEl, discEl, layers = [];
+  let SC = [], SUBS = [], TOTAL = 0, subEl, discEl, hostEl, hostKey = '', layers = [];
 
   window.build = function () {
     const S = window.SHOW, root = document.getElementById('layers'), G = document.getElementById('global');
@@ -184,20 +184,48 @@
     if (S.channel) piece(G, { x: 70, y: 170, w: 135, h: 135, enter: 'pop', delay: 0.05, rot: -4, scene: -1, style: 'padding:7px', html: `<img class="logo" src="${S.channel}">` });
     piece(G, { x: S.channel ? 215 : 90, y: 185, w: S.channel ? 440 : 560, h: 110, bg: 'var(--red)', enter: 'drop', delay: 0.1, rot: -1.5, scene: -1, cls: 'mitr', style: 'color:#fff;font-size:62px;font-weight:700;display:flex;align-items:center;justify-content:center', html: 'หุ้นอเมริกา', tape: ['right:-36px;top:-12px;transform:rotate(28deg)'] });
     if (S.script.date_th) piece(G, { x: 670, y: 200, w: 230, h: 88, enter: 'drop', delay: 0.15, rot: 3, scene: -1, cls: 'itim', style: 'font-size:38px;display:flex;align-items:center;justify-content:center;color:var(--ink)', html: esc(S.script.date_th) });
-    const sub = piece(G, { x: 60, y: 1250, w: 840, h: 150, bg: 'var(--ink)', enter: 'rise', delay: 0.2, rot: -0.8, scene: -1, cls: 'itim', style: 'color:#fff;font-size:60px;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 24px;line-height:1.2' });
+    const HOSTW = window.hostSVG ? 240 : 0;
+    const sub = piece(G, { x: HOSTW ? 280 : 60, y: 1250, w: HOSTW ? 620 : 840, h: 150, bg: 'var(--ink)', enter: 'rise', delay: 0.2, rot: -0.8, scene: -1, cls: 'itim', style: 'color:#fff;font-size:60px;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 24px;line-height:1.2' });
     subEl = sub.inner;
     discEl = document.createElement('div'); discEl.className = 'itim';
-    discEl.style.cssText = 'position:absolute;left:60px;width:840px;top:1418px;text-align:center;font-size:30px;color:#6d6359;opacity:0;z-index:60';
+    discEl.style.cssText = 'position:absolute;left:' + (HOSTW ? 280 : 60) + 'px;width:' + (HOSTW ? 620 : 840) + 'px;top:1418px;text-align:center;font-size:30px;color:#6d6359;opacity:0;z-index:60';
     discEl.textContent = 'ไม่ใช่คำแนะนำการลงทุน · ข้อมูลเพื่อการศึกษาเท่านั้น';
     G.style.position = 'absolute'; G.style.inset = '0'; G.style.zIndex = 100;
     G.appendChild(discEl);
+    if (HOSTW) {
+      hostEl = document.createElement('div');
+      hostEl.style.cssText = 'position:absolute;left:18px;top:1096px;width:' + HOSTW + 'px;height:' + Math.round(HOSTW * 600 / 440) + 'px;z-index:70;transform-origin:50% 100%';
+      G.appendChild(hostEl);
+    }
     layers.forEach(L => { L.style.display = 'block'; });
     document.querySelectorAll('.fit').forEach(el => fitText(el));
     pieces.forEach(p => { if (p.fit) fitText(p.inner); if (!p.tornOff && !p.wipe) torn(p.inner, p.seed * 97 + 11); else if (p.wipe) torn(p.inner, p.seed * 13, 14, 40); });
     layers.forEach(L => { L.style.display = 'none'; });
   };
 
+  function sceneMood(i) {
+    const sc = window.SHOW.script.scenes[i] || {};
+    if (sc.mood) return sc.mood;
+    if (sc.type === 'outro') return 'happy';
+    if (sc.type === 'hook' && sc.change_pct != null) return sc.change_pct >= 0 ? 'happy' : 'worried';
+    return 'talk';
+  }
+  function renderHost(t) {
+    if (!hostEl) return;
+    const i = Math.max(0, SC.findIndex((sc, k) => t >= sc.start && (k === SC.length - 1 || t < SC[k + 1].start)));
+    const mood = sceneMood(i);
+    const M = window.SHOW.mouth || [];
+    const lv = M[Math.floor(t * 30)] || 0;
+    const blink = ((t + 1.3) % 3.7) < 0.13;
+    const key = mood + lv + blink;
+    if (key !== hostKey) { hostEl.innerHTML = window.hostSVG(mood, lv, blink); hostKey = key; }
+    const enter = ease((t - 0.25) / 0.5);
+    const k = Math.floor(t * BOIL_FPS), r = rng(k * 17 + 5);
+    hostEl.style.transform = `translateY(${(1 - enter) * 420 - lv * 2}px) rotate(${(r() - .5) * 1.6}deg)`;
+  }
+
   window.render = function (t) {
+    renderHost(t);
     SC.forEach((sc, i) => {
       const next = SC[i + 1];
       const vis = t >= sc.start && (!next || t < next.start + WIPE + 0.05);
