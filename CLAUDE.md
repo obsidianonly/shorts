@@ -5,3 +5,4 @@
 - Do not implement anything after a grilling session until the user confirms the shared understanding.
 - Project: automated Thai YouTube Shorts about US stocks. Daily writer instructions are in `automation/ROUTINE.md`; setup guide for the owner is `SETUP.md` (Thai).
 - Render locally for a quick look: `cd pipeline && python3 make_video.py ../episodes/_sample --silent` (needs ffmpeg + Playwright).
+- Channel host character "น้องกราฟ" (chart-shaped green-tipped hair, round glasses, red ▲US hoodie): design source `assets/character/nong-graph.html` (SVG, 3 expressions: talk / happy / worried), preview `assets/character/nong-graph-sheet.png`. Approved by the owner; not yet animated or added to videos.
