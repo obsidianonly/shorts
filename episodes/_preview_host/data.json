@@ -1,0 +1,546 @@
+{
+  "date": "2026-11-30",
+  "date_th": "30 พ.ย. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-01T10:20:24.978745+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 732.92,
+      "last_date": "2026-11-30",
+      "day_change_pct": 0.63,
+      "week_change_pct": 0.63
+    },
+    "QQQ": {
+      "last_close": 658.15,
+      "last_date": "2026-11-30",
+      "day_change_pct": 1.1,
+      "week_change_pct": 1.1
+    },
+    "DIA": {
+      "last_close": 507.43,
+      "last_date": "2026-11-30",
+      "day_change_pct": -0.03,
+      "week_change_pct": -0.03
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "change_pct": 18.03
+    },
+    {
+      "ticker": "ANT",
+      "name": "Anthropic",
+      "change_pct": 15.86
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "change_pct": 10.58
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "change_pct": 10.14
+    },
+    {
+      "ticker": "WDC",
+      "name": "Western Digital",
+      "change_pct": 10.11
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave",
+      "change_pct": 8.63
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "change_pct": 8.42
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "change_pct": 8.31
+    },
+    {
+      "ticker": "FLEX",
+      "name": "Flex Ltd.",
+      "change_pct": 7.88
+    },
+    {
+      "ticker": "CIEN",
+      "name": "Ciena",
+      "change_pct": 7.73
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "ANT",
+      "pct": 15.86,
+      "relvol": 1.0,
+      "dollar_vol": 40186885752.9,
+      "dv_pctile": 1.0,
+      "score": 40.59,
+      "why": [
+        "favorite"
+      ],
+      "name": "Anthropic"
+    },
+    {
+      "ticker": "BE",
+      "pct": 18.03,
+      "relvol": 1.44,
+      "dollar_vol": 5010520542.32,
+      "dv_pctile": 0.96,
+      "score": 34.18,
+      "why": [],
+      "name": "Bloom Energy"
+    },
+    {
+      "ticker": "PANW",
+      "pct": 10.14,
+      "relvol": 1.51,
+      "dollar_vol": 4937683767.55,
+      "dv_pctile": 0.96,
+      "score": 31.44,
+      "why": [
+        "favorite"
+      ],
+      "name": "Palo Alto Networks"
+    },
+    {
+      "ticker": "CRWD",
+      "pct": 8.31,
+      "relvol": 1.49,
+      "dollar_vol": 4110795571.99,
+      "dv_pctile": 0.95,
+      "score": 25.43,
+      "why": [
+        "favorite"
+      ],
+      "name": "CrowdStrike"
+    },
+    {
+      "ticker": "GOOGL",
+      "pct": 7.35,
+      "relvol": 1.78,
+      "dollar_vol": 20762292557.6,
+      "dv_pctile": 0.99,
+      "score": 24.99,
+      "why": [
+        "favorite"
+      ],
+      "name": "Alphabet Inc. (Class A)"
+    },
+    {
+      "ticker": "RBRK",
+      "pct": 3.4,
+      "relvol": 3.11,
+      "dollar_vol": 1023815513.44,
+      "dv_pctile": 0.71,
+      "score": 23.3,
+      "why": [
+        "earnings",
+        "favorite"
+      ],
+      "name": "Rubrik"
+    },
+    {
+      "ticker": "WDC",
+      "pct": 10.11,
+      "relvol": 2.0,
+      "dollar_vol": 5019261367.2,
+      "dv_pctile": 0.96,
+      "score": 22.54,
+      "why": [],
+      "name": "Western Digital"
+    },
+    {
+      "ticker": "MRNA",
+      "pct": 6.63,
+      "relvol": 4.02,
+      "dollar_vol": 9072651413.57,
+      "dv_pctile": 0.97,
+      "score": 21.08,
+      "why": [],
+      "name": "Moderna"
+    },
+    {
+      "ticker": "CRWV",
+      "pct": 8.63,
+      "relvol": 0.91,
+      "dollar_vol": 3142248016.02,
+      "dv_pctile": 0.92,
+      "score": 20.38,
+      "why": [
+        "favorite"
+      ],
+      "name": "CoreWeave"
+    },
+    {
+      "ticker": "ASTS",
+      "pct": 6.48,
+      "relvol": 1.8,
+      "dollar_vol": 1026489647.48,
+      "dv_pctile": 0.72,
+      "score": 19.87,
+      "why": [
+        "favorite"
+      ],
+      "name": "AST SpaceMobile"
+    },
+    {
+      "ticker": "STX",
+      "pct": 10.58,
+      "relvol": 1.17,
+      "dollar_vol": 3497245193.65,
+      "dv_pctile": 0.93,
+      "score": 17.87,
+      "why": [],
+      "name": "Seagate Technology"
+    },
+    {
+      "ticker": "NBIS",
+      "pct": 6.56,
+      "relvol": 0.88,
+      "dollar_vol": 2820004449.17,
+      "dv_pctile": 0.91,
+      "score": 15.2,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nebius Group"
+    }
+  ],
+  "earnings_today": [
+    {
+      "ticker": "RBRK",
+      "name": "Rubrik",
+      "timing": "after_close_today"
+    }
+  ],
+  "primary": {
+    "ticker": "ANT",
+    "reason": "mover",
+    "change_pct": 15.86,
+    "name": "Anthropic",
+    "sector": "Other",
+    "price": 106.45,
+    "market_cap_usd": 1422879029275.545,
+    "quarters": {
+      "period_end": [
+        "2025-09-30",
+        "2025-12-31",
+        "2026-09-30"
+      ],
+      "revenue": [
+        1382000000.0,
+        2040000000.0,
+        16956000000.0
+      ],
+      "net_income": [
+        -12138000000.0,
+        -16858000000.0,
+        -23291000000.0
+      ],
+      "revenue_check": "sec_not_found"
+    },
+    "checks": {
+      "price_change": "single_source (past date: Yahoo only)",
+      "quarterly_revenue": "sec_not_found"
+    },
+    "news": [
+      {
+        "headline": "Rubrik Posts Strong Earnings. Why the Stock Fell Anyway.",
+        "summary": "Fiscal third-quarter recurring revenue rose by double digits from the same time a year ago, but the pace of the growth slowed from the second quarter.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=abb7798b7be9ac1908cf2eed98ca66fe9fd2478ebd13516a1b03d6b3c4e1dbf6",
+        "time": "2026-11-30T23:07:00+00:00"
+      },
+      {
+        "headline": "Nvidia-Backed CoreWeave May Exit Nasdaq 100; Nebius Makes The Cut",
+        "summary": "The neocloud just joined in June.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=159af90dcef2abd8b62351eb99b7d13b4e8cc2052986919bac3c68e830bb6cb1",
+        "time": "2026-11-30T22:49:05+00:00"
+      },
+      {
+        "headline": "Anthropic jumps above $100 a share for first time since IPO",
+        "summary": "In one of his notoriously lengthy essays on Monday, Amodei proposed five principles to be used as guidelines for legislation curbing the rollout of powerful new models.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=9ce5296c73868c8bdd4cc6cff1239251b2bb16e64cefbac8d6fb0d5d82650114",
+        "time": "2026-11-30T22:29:25+00:00"
+      },
+      {
+        "headline": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
+        "summary": "As OpenAI and Anthropic publish letters calling for limits on how fast AI can advance, with OpenAI revealing a September training pause and Anthropic delaying its next models by six weeks, Deirdre Bosa argues the people building the models are saying the opposite of what a nervous Wall Street fears: capabilities are accelerating faster than they can keep up. Notable Capital managing partner Jeff Richards joins to discuss how investors and founders play a race where moving too fast has become a risk.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=2735af4a04e384d77d915e995df1f7771838eac24f4e71665028a5642290325c",
+        "time": "2026-11-30T22:24:58+00:00"
+      },
+      {
+        "headline": "Is oversupply contributing to rising GPU prices, falling token costs?",
+        "summary": "Theory Ventures founder Tomasz Tunguz sits down with Deirdre Bosa for a conversation about why GPU rental prices are on the rise as AI token costs decrease, hinting that oversupply conditions are likely taking hold.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=b2bb51d3c2c10855e296a401b598ed1f67cbe83d8c871038dbf93b7edfd58ece",
+        "time": "2026-11-30T22:06:21+00:00"
+      },
+      {
+        "headline": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
+        "summary": "Anthropic PBC's Chief Executive Officer Dario Amodei said the company has delayed the release of a new AI model and called for the US government to be empowered to temporarily halt development of advanced artificial intelligence systems for safety reasons. In a wide-ranging essay released Monday, Amodei outlined what he saw as the top priorities for AI safety legislation that US lawmakers should take up. We discuss with Maggie Eastland, Bloomberg News Tech Reporter.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=7bbfc127f57c33300e3afe3b2a83a51fdc1e6be39a2bea59a335ea8564c3b207",
+        "time": "2026-11-30T22:00:52+00:00"
+      },
+      {
+        "headline": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
+        "summary": "Tesla and SpaceX are rising after a report that both companies are closing in on a merger.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=60d2be372ce10f856411f1520b9931127188002cacc0a2522e86a63f003acd0a",
+        "time": "2026-11-30T21:53:00+00:00"
+      },
+      {
+        "headline": "Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
+        "summary": "Stock Market Today: The Dow Jones index gains Monday while Anthropic and Alphabet surge. Investor Bill Ackman makes a bullish call.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=2f97e1d426f74bdc29e8f387ebc128d6703a78a757ed9f1303535bc74d1f5f79",
+        "time": "2026-11-30T21:52:38+00:00"
+      },
+      {
+        "headline": "Why Anthropic can afford to slow down — even as AI growth surges",
+        "summary": "Notable Capital managing partner Jeff Richards sits down with Deirdre Bosa to take a closer look at Anthropic's (ANT) six-week AI model delay.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=687dfc4e11bd3d56f6f668fcda90cbc53ed5e22f16ba6245c4bb3280b4d6b348",
+        "time": "2026-11-30T21:37:04+00:00"
+      },
+      {
+        "headline": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
+        "summary": "Anthropic (ANT) stock is back above its initial public offering (IPO) price, but that doesn’t necessarily make it a Buy. The stock has had a wild first six sessions of trading. The Claude maker priced the largest IPO in history at $83 a share and opened at $111.50 on November 19. Shares then slipped below the offer price for two sessions before rebounding 11% to $91.88 in Friday’s shortened Black Friday session. Of course, none of these swings came from the artificial intelligence (AI) company’s",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=faa1112d015b53980986036df328eeb0871ce6363f8fac7f704f6389bb45426a",
+        "time": "2026-11-30T21:19:00+00:00"
+      },
+      {
+        "headline": "Sector Update: Tech Stocks Gain Late Afternoon",
+        "summary": "Tech stocks advanced late Monday afternoon with the State Street Technology Select Sector SPDR ETF (",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=45f891361006d6e44489d9ca568c73fbfdccd2e01ea794838f91b8a6fe52db83",
+        "time": "2026-11-30T20:54:55+00:00"
+      },
+      {
+        "headline": "Update: US Equity Indexes Advance Following Standout Gains in Communication Services",
+        "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=15bd42b9d449ce814b71dad908ea69f7f5cfda125970272e3b0e21d91dc9d0c1",
+        "time": "2026-11-30T20:54:45+00:00"
+      }
+    ],
+    "selection_score": 40.59,
+    "selection_reason": [
+      "favorite"
+    ],
+    "relative_volume": 1.0,
+    "peers_today": [
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "change_pct": -1.15
+      },
+      {
+        "ticker": "ORCL",
+        "name": "Oracle Corporation",
+        "change_pct": 3.09
+      },
+      {
+        "ticker": "PANW",
+        "name": "Palo Alto Networks",
+        "change_pct": 10.14
+      },
+      {
+        "ticker": "CRWD",
+        "name": "CrowdStrike",
+        "change_pct": 8.31
+      },
+      {
+        "ticker": "FTNT",
+        "name": "Fortinet",
+        "change_pct": 3.54
+      },
+      {
+        "ticker": "NOW",
+        "name": "ServiceNow",
+        "change_pct": -2.28
+      }
+    ]
+  },
+  "backups": [
+    {
+      "ticker": "BE",
+      "reason": "mover",
+      "change_pct": 18.03,
+      "name": "Bloom Energy",
+      "sector": "Industrials",
+      "price": 192.42,
+      "market_cap_usd": 56890259556.01643,
+      "quarters": {
+        "period_end": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "revenue": [
+          519048000.0,
+          777683000.0,
+          751054000.0,
+          1065365000.0,
+          1235837000.0
+        ],
+        "net_income": [
+          -23093000.0,
+          1092000.0,
+          70653000.0,
+          196290000.0,
+          250271000.0
+        ],
+        "eps_diluted": [
+          -0.1,
+          0.0,
+          0.23,
+          0.62,
+          0.78
+        ],
+        "revenue_check": "ok",
+        "revenue_sec_latest": 1235837000
+      },
+      "checks": {
+        "price_change": "single_source (past date: Yahoo only)",
+        "quarterly_revenue": "ok"
+      },
+      "news": [
+        {
+          "headline": "Cheniere, Astera, Rocket, Atlassian Could Be Next to Join S&P 500",
+          "summary": "Cheniere Energy, Astera Labs, Rocket Cos. and Atlassian are top candidates to join the S&P 500 index during its quarterly rebalancing.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a9910aceb492c5866cd207f3d1483cee1ffb061af3c1bae54faabc6716f9fd30",
+          "time": "2026-11-30T22:19:00+00:00"
+        },
+        {
+          "headline": "BE Stock Leaps As SpaceX Reportedly Chooses Bloom Systems To Power Starbase AI Campus",
+          "summary": "Bloomberg reported on Monday that Bloom fuel cells would supply roughly 4.3 gigawatts of capacity at the Starbase site.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=ca1dd7d0a991d1560678d546e2596e5d75490b21d417acc44291f282c97c4a73",
+          "time": "2026-11-30T22:17:41+00:00"
+        },
+        {
+          "headline": "After-Hours Movers: Nov. 30 Gainers and Losers",
+          "summary": "After-hours movers for Nov. 30: Vaxcyte and Gelteq led gainers, while Focus Universal and PS International Group led losers in extended trading.",
+          "source": "ChartMill",
+          "url": "https://finnhub.io/api/news?id=de2167684771c7963888fc59e9258d3bc0de74efcac6419444888c09971fcbd7",
+          "time": "2026-11-30T22:00:45+00:00"
+        },
+        {
+          "headline": "Bloom Energy soars 18% as SpaceX emerges as potential major customer",
+          "summary": "Investing.com -- Bloom Energy shares surged over 18% on Monday, with much of the rally coming in the final hour of trading, after Bloomberg reported that SpaceX plans to use its fuel-cell systems to power a massive AI data center in Texas. The news offers a potentially significant commercial endorsement for Bloom as investors look for companies positioned to benefit from the enormous power requirements of AI infrastructure.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=3edd3524e278104c32617227c27828ba3511df51a7a7d007bb7735142fef7329",
+          "time": "2026-11-30T21:34:46+00:00"
+        },
+        {
+          "headline": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
+          "summary": "Bloom Energy was Monday's top S&P 500 stock on news that SpaceX plans to use lots of its fuel cells for an AI data center project. Shares kept running after hours.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=589bb0690ba551a0fff32828363c68fbf245db41f0bae1d155e093f1228ae103",
+          "time": "2026-11-30T21:23:42+00:00"
+        },
+        {
+          "headline": "Top 5 Electricity Infrastructure Stocks to Buy for 2027",
+          "summary": "The constraint on artificial intelligence has stopped being a question of chips and become a question of electricity. Companies building the next generation of computing capacity have the capital, the permits in many cases, and the customer contracts. What several of them do not have is a connection to the grid, or anyone able to […]",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=ecec7237cc4235d5791fae080cc974a33259bc7e50d2ea94f75f87efa87401bd",
+          "time": "2026-11-30T20:45:56+00:00"
+        },
+        {
+          "headline": "FuelCell Energy Tumbled 27% in November. Can FCEL Stock Get Back to $20 in 2027?",
+          "summary": "FuelCell Energy has a $3.6 billion backlog and a data center pitch that dazzled Wall Street, yet the quarter underneath told a different story. One December date may decide whether the rebound is real or the rally was a mirage.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=c1c8f258ba4089aef8afb6364d71c2498f5af2c87a8742660dabe225c15229e0",
+          "time": "2026-11-30T20:09:32+00:00"
+        },
+        {
+          "headline": "S&P 500 Top Movers: Gainers and Losers in Today's US Session",
+          "summary": "S&P 500 top movers in today's US session: Western Digital and Palo Alto Networks lead gainers, while Lululemon and Las Vegas Sands lead decliners.",
+          "source": "ChartMill",
+          "url": "https://finnhub.io/api/news?id=96e611dac858b5b4608fe8f0dc03b8d8cf265663ff4f38fd3809da11c26e05c9",
+          "time": "2026-11-30T20:06:36+00:00"
+        },
+        {
+          "headline": "Buy Bloom Energy Stock After A Cash-Light Quarter?",
+          "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=c5b9300ddc7315fb6c7b22217a86391069587455419c3c75446d484bf6ff7180",
+          "time": "2026-11-30T19:31:27+00:00"
+        },
+        {
+          "headline": "Morgan Stanley Names 10 Stocks to Buy as Bull Market Enters Its Next Phase",
+          "summary": "Morgan Stanley Sees a Powerful Comeback Ahead for Chip Stocks",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=5951d3ce6c951a80836f77f70b6cc877fc8f9e1ffed7c1fd37ef3543decbb868",
+          "time": "2026-11-30T18:34:48+00:00"
+        },
+        {
+          "headline": "Why Bloom Energy Stock Popped Today",
+          "summary": "Bloom Energy looks like a buy on 2028 forecasts.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=898e22fc2201730bdc5b21c89c00d2cffb9ce5a800294c40db75a939dd6979ae",
+          "time": "2026-11-30T18:28:49+00:00"
+        },
+        {
+          "headline": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
+          "summary": "Tesla and SpaceX are rising after a report that both companies are closing in on a merger.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=60d2be372ce10f856411f1520b9931127188002cacc0a2522e86a63f003acd0a",
+          "time": "2026-11-30T17:42:00+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "BE",
+          "period": "2026-11-01",
+          "strongBuy": 7,
+          "buy": 17,
+          "hold": 15,
+          "sell": 1,
+          "strongSell": 0
+        },
+        {
+          "symbol": "BE",
+          "period": "2026-10-01",
+          "strongBuy": 6,
+          "buy": 17,
+          "hold": 15,
+          "sell": 1,
+          "strongSell": 0
+        }
+      ],
+      "selection_score": 34.177,
+      "selection_reason": [],
+      "relative_volume": 1.44,
+      "peers_today": [
+        {
+          "ticker": "GEV",
+          "name": "GE Vernova",
+          "change_pct": 5.57
+        }
+      ],
+      "sector_avg_change_pct": 0.32
+    }
+  ],
+  "notes": [
+    "2026-11-30 is older than the latest session 2026-12-01: price change from Yahoo only"
+  ]
+}
