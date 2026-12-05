@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-05",
+  "date_th": "5 ธ.ค. 2569",
+  "day_type": "saturday",
+  "generated_at": "2026-12-05T22:11:32.478191+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 728.08,
+      "last_date": "2026-12-04",
+      "day_change_pct": -1.5,
+      "week_change_pct": -0.03
+    },
+    "QQQ": {
+      "last_close": 654.41,
+      "last_date": "2026-12-04",
+      "day_change_pct": -2.64,
+      "week_change_pct": 0.53
+    },
+    "DIA": {
+      "last_close": 507.56,
+      "last_date": "2026-12-04",
+      "day_change_pct": -0.81,
+      "week_change_pct": -0.01
+    }
+  },
+  "week": {
+    "from_close": "2026-11-27",
+    "to_close": "2026-12-04",
+    "gainers": [
+      {
+        "ticker": "BE",
+        "name": "Bloom Energy",
+        "week_change_pct": 32.2
+      },
+      {
+        "ticker": "FTNT",
+        "name": "Fortinet",
+        "week_change_pct": 27.8
+      },
+      {
+        "ticker": "PANW",
+        "name": "Palo Alto Networks",
+        "week_change_pct": 27.22
+      },
+      {
+        "ticker": "CRWD",
+        "name": "CrowdStrike",
+        "week_change_pct": 23.07
+      },
+      {
+        "ticker": "FFIV",
+        "name": "F5, Inc.",
+        "week_change_pct": 22.62
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "DXCM",
+        "name": "Dexcom",
+        "week_change_pct": -14.83
+      },
+      {
+        "ticker": "COIN",
+        "name": "Coinbase",
+        "week_change_pct": -14.69
+      },
+      {
+        "ticker": "CPRT",
+        "name": "Copart",
+        "week_change_pct": -14.52
+      },
+      {
+        "ticker": "FISV",
+        "name": "Fiserv",
+        "week_change_pct": -12.16
+      },
+      {
+        "ticker": "LVS",
+        "name": "Las Vegas Sands",
+        "week_change_pct": -11.64
+      }
+    ]
+  },
+  "market_news": [
+    {
+      "headline": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+      "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+      "time": "2026-12-05T19:53:50+00:00"
+    },
+    {
+      "headline": "Hezbollah chief vows more protests against Lebanese government - Reuters",
+      "summary": "Hezbollah chief vows more protests against Lebanese government  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTk9GS1IyVll2VHBTeUUwT282eHVnRHpWVzNjV2dEZUJSUzZxeDhMYVRQTUl0eWZUZlhwc2djTkFmSUNyZnJINDNnNkNxRFFhc29SNjdTV1Y1cE5JM1ZhV0lraDBONXJIWnl0a3g1N1VSMjVLdEc1dWI5X0d0d1ZCNVc5UlV3QXBEcVVxRGN2cTFndE9SdmNYWV9UYkdYOS1KQ1l0V3duVnRoUGdhb3RKaWI2T3hUck0?oc=5",
+      "time": "2026-12-05T19:36:54+00:00"
+    },
+    {
+      "headline": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+      "time": "2026-12-05T19:16:29+00:00"
+    },
+    {
+      "headline": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack - Reuters",
+      "summary": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+      "time": "2026-12-05T18:58:12+00:00"
+    },
+    {
+      "headline": "Saudi-led coalition launches response as Houthis threaten Riyadh sites - Reuters",
+      "summary": "Saudi-led coalition launches response as Houthis threaten Riyadh sites  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
+      "time": "2026-12-05T16:15:22+00:00"
+    },
+    {
+      "headline": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
+      "summary": "US F-16 pilot in good condition after fighter downed near Iran, US military says  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+      "time": "2026-12-05T15:23:42+00:00"
+    },
+    {
+      "headline": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
+      "summary": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
+      "time": "2026-12-05T15:00:01+00:00"
+    },
+    {
+      "headline": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
+      "summary": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5",
+      "time": "2026-12-05T14:20:47+00:00"
+    },
+    {
+      "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+      "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+      "time": "2026-12-05T14:03:48+00:00"
+    },
+    {
+      "headline": "AI notetakers are spreading at work. The legal risks are growing",
+      "summary": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+      "time": "2026-12-05T14:00:01+00:00"
+    }
+  ],
+  "notes": []
+}
