@@ -176,7 +176,7 @@ def main():
     work.mkdir(exist_ok=True)
     voice = work / "voice.wav"
     if silent:
-        est = sum(len(s["narration"]) for s in scenes) / 14.0
+        est = sum(len(s["narration"]) for s in scenes) / 12.0
         run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", f"{est:.2f}", str(voice)])
     else:
         # blank line between scenes encourages a pause we can detect

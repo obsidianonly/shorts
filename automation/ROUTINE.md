@@ -78,9 +78,9 @@ Goal: find the **specific, dated catalyst**, never settle for a generic line lik
 ## Writing style
 
 - Thai, casual and fun, like a short documentary host. Clear for beginners: explain jargon in a few words (e.g. "กำไรต่อหุ้น หรือ EPS").
-- Length: the video must be **60–90 seconds**. The Thai voice speaks about 14 characters per second, so total narration must be **840–1260 Thai characters** (the validator enforces this).
-  - Normal day: about **900–1050 characters** (≈65–75 s).
-  - Only when there is genuinely more important content (a big cause + a wide ripple effect + key numbers + what to watch next): up to **1260 characters** (≈90 s).
+- Length: the video must be **60–90 seconds**. The Thai voice speaks about 12 characters per second, so total narration must be **720–1080 Thai characters** (the validator enforces this).
+  - Normal day: about **800–950 characters** (≈65–80 s).
+  - Only when there is genuinely more important content (a big cause + a wide ripple effect + key numbers + what to watch next): up to **1080 characters** (≈90 s).
   - Use the extra time for depth (what the company does, who else is affected and why), never for padding or repeating.
 - First scene is a hook that makes people stop scrolling: a surprise, a contrast, or a question.
 - Put spaces between phrases (Thai style) so subtitles can be split, e.g. `"รายได้โต หกสิบสองเปอร์เซ็นต์ เกินคาด"`.
