@@ -1,0 +1,603 @@
+{
+  "date": "2026-12-04",
+  "date_th": "4 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-04T22:06:35.154387+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 728.08,
+      "last_date": "2026-12-04",
+      "day_change_pct": -1.5,
+      "week_change_pct": -0.03
+    },
+    "QQQ": {
+      "last_close": 654.41,
+      "last_date": "2026-12-04",
+      "day_change_pct": -2.64,
+      "week_change_pct": 0.53
+    },
+    "DIA": {
+      "last_close": 507.56,
+      "last_date": "2026-12-04",
+      "day_change_pct": -0.81,
+      "week_change_pct": -0.01
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave",
+      "change_pct": -12.23
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "change_pct": -11.49
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "change_pct": -9.53
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "change_pct": -9.44
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "change_pct": 8.31
+    },
+    {
+      "ticker": "MPWR",
+      "name": "Monolithic Power Systems",
+      "change_pct": -8.12
+    },
+    {
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile",
+      "change_pct": -8.06
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "change_pct": -8.01
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "change_pct": -7.82
+    },
+    {
+      "ticker": "NVDA",
+      "name": "Nvidia",
+      "change_pct": -7.81
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "ORCL",
+      "pct": -9.44,
+      "relvol": 1.85,
+      "dollar_vol": 5461329772.56,
+      "dv_pctile": 0.97,
+      "score": 32.53,
+      "why": [
+        "favorite"
+      ],
+      "name": "Oracle Corporation"
+    },
+    {
+      "ticker": "CRWV",
+      "pct": -12.23,
+      "relvol": 0.73,
+      "dollar_vol": 2545263341.87,
+      "dv_pctile": 0.95,
+      "score": 26.26,
+      "why": [
+        "favorite"
+      ],
+      "name": "CoreWeave"
+    },
+    {
+      "ticker": "NBIS",
+      "pct": -11.49,
+      "relvol": 0.8,
+      "dollar_vol": 2843515974.43,
+      "dv_pctile": 0.96,
+      "score": 25.89,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nebius Group"
+    },
+    {
+      "ticker": "ULTA",
+      "pct": 5.88,
+      "relvol": 2.34,
+      "dollar_vol": 756690880.75,
+      "dv_pctile": 0.78,
+      "score": 19.21,
+      "why": [
+        "earnings"
+      ],
+      "name": "Ulta Beauty"
+    },
+    {
+      "ticker": "NVDA",
+      "pct": -7.81,
+      "relvol": 0.88,
+      "dollar_vol": 46495265556.37,
+      "dv_pctile": 1.0,
+      "score": 18.79,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nvidia"
+    },
+    {
+      "ticker": "AVGO",
+      "pct": -7.82,
+      "relvol": 0.84,
+      "dollar_vol": 8610919797.76,
+      "dv_pctile": 0.98,
+      "score": 18.21,
+      "why": [
+        "favorite"
+      ],
+      "name": "Broadcom"
+    },
+    {
+      "ticker": "FTNT",
+      "pct": 8.31,
+      "relvol": 1.75,
+      "dollar_vol": 1695700627.75,
+      "dv_pctile": 0.9,
+      "score": 16.92,
+      "why": [],
+      "name": "Fortinet"
+    },
+    {
+      "ticker": "VRT",
+      "pct": -6.81,
+      "relvol": 0.81,
+      "dollar_vol": 1144814619.71,
+      "dv_pctile": 0.87,
+      "score": 14.97,
+      "why": [
+        "favorite"
+      ],
+      "name": "Vertiv"
+    },
+    {
+      "ticker": "ASTS",
+      "pct": -8.06,
+      "relvol": 0.65,
+      "dollar_vol": 382145976.56,
+      "dv_pctile": 0.56,
+      "score": 13.92,
+      "why": [
+        "favorite"
+      ],
+      "name": "AST SpaceMobile"
+    },
+    {
+      "ticker": "COHR",
+      "pct": -9.53,
+      "relvol": 0.87,
+      "dollar_vol": 2242497643.41,
+      "dv_pctile": 0.94,
+      "score": 13.9,
+      "why": [],
+      "name": "Coherent Corp."
+    },
+    {
+      "ticker": "RKLB",
+      "pct": -6.98,
+      "relvol": 0.62,
+      "dollar_vol": 647285444.08,
+      "dv_pctile": 0.74,
+      "score": 12.75,
+      "why": [
+        "favorite"
+      ],
+      "name": "Rocket Lab"
+    },
+    {
+      "ticker": "COIN",
+      "pct": -6.22,
+      "relvol": 1.62,
+      "dollar_vol": 1406771901.82,
+      "dv_pctile": 0.88,
+      "score": 12.11,
+      "why": [],
+      "name": "Coinbase"
+    }
+  ],
+  "earnings_today": [
+    {
+      "ticker": "ULTA",
+      "name": "Ulta Beauty",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "VEEV",
+      "name": "Veeva Systems",
+      "timing": "price_reacted_today"
+    }
+  ],
+  "primary": {
+    "ticker": "ORCL",
+    "reason": "mover",
+    "change_pct": -9.44,
+    "name": "Oracle Corporation",
+    "sector": "Information Technology",
+    "price": 97.52,
+    "market_cap_usd": 304038878179.98114,
+    "trailingPE": 15.285266,
+    "forwardPE": 8.818308,
+    "dividendYield": 1.86,
+    "fiftyTwoWeekHigh": 250.25,
+    "fiftyTwoWeekLow": 96.66,
+    "longBusinessSummary": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing management SCM, Oracle Fusion cloud human capital management HCM, and NetSuite applications suite, O",
+    "quarters": {
+      "period_end": [
+        "2025-08-31",
+        "2025-11-30",
+        "2026-02-28",
+        "2026-05-31",
+        "2026-08-31"
+      ],
+      "revenue": [
+        14926000000.0,
+        16058000000.0,
+        17190000000.0,
+        19184000000.0,
+        19345000000.0
+      ],
+      "net_income": [
+        2927000000.0,
+        6135000000.0,
+        3721000000.0,
+        4304000000.0,
+        4760000000.0
+      ],
+      "revenue_check": "ok",
+      "revenue_sec_latest": 19345000000
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "ok"
+    },
+    "news": [
+      {
+        "headline": "Oracle Stocks Slide 7.98% as OpenAI Revenue Stall Tests a $664 Billion Backlog",
+        "summary": "Oracle's contract backlog leans on AI cloud deals, and a report of stalled OpenAI sales revived funding and customer-quality fears.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=bde683016ae2e78f4ecd7a667e8a5e50d5f26c0f1a5604e76a07fad7fafecd09",
+        "time": "2026-12-04T19:23:02+00:00"
+      },
+      {
+        "headline": "Stock Market Today: OpenAI Report Slams Nasdaq, AI Stocks; Biotech Name Tumbles (Live Coverage)",
+        "summary": "The Dow slipped and the Nasdaq dived as AI stocks sold off on OpenAI and Nvidia reports. Employment unexpectedly fell in November.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=ad86efd0994b421b52861d3d8970d81160bcd20c6cd1a463787618766062a05a",
+        "time": "2026-12-04T19:15:32+00:00"
+      },
+      {
+        "headline": "Why Oracle Stock Is Falling Today",
+        "summary": "A report that OpenAI's revenue stalled in November is hitting Oracle harder than most AI stocks, because OpenAI is the anchor customer behind its debt-funded AI cloud build-out.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=84e4bae8c3b8ea586850c129b80389d319770a4068c8219274003adfdd48e90b",
+        "time": "2026-12-04T17:55:02+00:00"
+      },
+      {
+        "headline": "Billionaires Sold Alphabet and Piled Into Amazon and Oracle—Why Search Is Losing the Institutional Crowd",
+        "summary": "Two of the sharpest hedge fund managers walked away from Alphabet just as its cloud business exploded. Their next moves reveal what big money fears about search, and which AI spender still worries even the buyers.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=a034f6b9356257e0aa2f865049caaf19407c6722374d14d55feb6f045ab6b24a",
+        "time": "2026-12-04T17:45:26+00:00"
+      },
+      {
+        "headline": "Larry Ellison’s Oracle Stake Has Lost $163 Billion Since June. His Pledged Shares Rose to 413 Million From 346 Million",
+        "summary": "Key TakeawaysLarry Ellison’s Oracle stake was worth $162. 7 billion less at Thursday’s close than at the June 1 high, and his pledged shares rose to 413 million from 346 million.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=18ecbcc32b757384feea7cae3df7ce4067cf6470f2d9f73f1a6516f4ea3c0057",
+        "time": "2026-12-04T17:35:46+00:00"
+      },
+      {
+        "headline": "Goldman Says Buy SpaceX-Linked Bonds While Selling Data Center Debt. Here’s What Sets SpaceX Apart",
+        "summary": "Key TakeawaysGoldman Sachs is telling investors to buy bonds backed by Nvidia chips leased to SpaceX and sell data center debt, Bloomberg reported. SpaceX has Starlink’s profits behind it, plus more than twice as much cash as debt.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=8fcadc23c117375a1ca73bedcd689eb1731c1cece253a2dbc8a21ccc42f71b9a",
+        "time": "2026-12-04T17:05:41+00:00"
+      },
+      {
+        "headline": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today (And What It Means for Investors)",
+        "summary": "One report about one private company knocked billions off six public ones. Here's the thread that connects them, and why the damage isn't equal.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=b21c9baec2d94274b082c5644214e285cbad8da4649969a4ee1f46f0abef4644",
+        "time": "2026-12-04T17:04:25+00:00"
+      },
+      {
+        "headline": "Stock Market Today: Nasdaq Tumbles On OpenAI Revenue Fears; AI Stocks, Nvidia Get A Jolt (Live Coverage)",
+        "summary": "The Dow slipped and the Nasdaq dived as AI stocks sold off on OpenAI and Nvidia reports. Employment unexpectedly fell in November.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=27fb92e7e516397da59236d38e12365b673b4bc136698b1470b6a938fca648df",
+        "time": "2026-12-04T17:01:08+00:00"
+      },
+      {
+        "headline": "OpenAI Growth Fears Add To Pain For Oracle Stock, CoreWeave",
+        "summary": "Oracle stock tumbled about 8% after a report that OpenAI's growth is stalling.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=103821ae55005c62c06aa67967a3ab0428227921294848ecc4dc78d0221114ae",
+        "time": "2026-12-04T16:46:41+00:00"
+      },
+      {
+        "headline": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market",
+        "summary": "The AI trade takes a hit after The Wall Street Journal reports OpenAI is in danger of missing its internal fourth-quarter revenue targets.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=9999b1b3f4694f28b537ae6fd5dd2ded60b5b7edeb893b1789552e7b1515cde3",
+        "time": "2026-12-04T16:46:00+00:00"
+      },
+      {
+        "headline": "Salesforce Beat Earnings but Is Down 10% and Nearly 28% This Year. Where Does the Stock Go From Here?",
+        "summary": "Salesforce has now beaten earnings seven quarters running, yet investors keep selling as if the growth story is over. One soft guidance range, a pile of new debt, and a bold AI bet leave a stark question about what the market is missing.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=5840ab11727fa2d9a89cbf2f5da41c21745dc4fe0911a721adcf13c1c7f04168",
+        "time": "2026-12-04T16:33:14+00:00"
+      },
+      {
+        "headline": "OpenAI's Revenue Shortfall Exposes Major Risk for AI Stocks",
+        "summary": "Wall Street's biggest technology bet faces another uncomfortable reality.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=f3dc2782a7cc9a96e47a90cedecb48ee985661d32e4aed7f44a16e1836d82a09",
+        "time": "2026-12-04T16:25:04+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "ORCL",
+        "period": "2026-12-01",
+        "strongBuy": 15,
+        "buy": 25,
+        "hold": 6,
+        "sell": 1,
+        "strongSell": 0
+      },
+      {
+        "symbol": "ORCL",
+        "period": "2026-11-01",
+        "strongBuy": 15,
+        "buy": 23,
+        "hold": 8,
+        "sell": 1,
+        "strongSell": 0
+      }
+    ],
+    "selection_score": 32.533,
+    "selection_reason": [
+      "favorite"
+    ],
+    "relative_volume": 1.85,
+    "peers_today": [
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "change_pct": -3.66
+      },
+      {
+        "ticker": "ANT",
+        "name": "Anthropic",
+        "change_pct": 4.1
+      },
+      {
+        "ticker": "PANW",
+        "name": "Palo Alto Networks",
+        "change_pct": 1.02
+      },
+      {
+        "ticker": "CRWD",
+        "name": "CrowdStrike",
+        "change_pct": -1.59
+      },
+      {
+        "ticker": "FTNT",
+        "name": "Fortinet",
+        "change_pct": 8.31
+      },
+      {
+        "ticker": "NOW",
+        "name": "ServiceNow",
+        "change_pct": -3.75
+      }
+    ],
+    "sector_avg_change_pct": -2.52
+  },
+  "backups": [
+    {
+      "ticker": "CRWV",
+      "reason": "mover",
+      "change_pct": -12.23,
+      "name": "CoreWeave",
+      "sector": "Other",
+      "price": 47.94,
+      "market_cap_usd": 26660666444.83754,
+      "forwardPE": -26.613964,
+      "dividendYield": 0.0,
+      "fiftyTwoWeekHigh": 138.25,
+      "fiftyTwoWeekLow": 37.4,
+      "longBusinessSummary": "CoreWeave, Inc. operates as a cloud infrastructure technology company in the United States, Denmark, Middle East and Asia Pacific. The company offers CoreWeave Cloud platform that comprises proprietary software and cloud services that deliver the automation and efficiency needed to manage complex artificial intelligence (AI) infrastructure at scale. It also offers data and storage solutions, such as Local Object Transport Accelerator; infrastructure control solutions, including CoreWeave Kuberne",
+      "quarters": {
+        "period_end": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "revenue": [
+          1365000000.0,
+          1571904000.0,
+          2078000000.0,
+          2575000000.0,
+          3661000000.0
+        ],
+        "net_income": [
+          -110000000.0,
+          -451726000.0,
+          -740000000.0,
+          -626000000.0,
+          -709000000.0
+        ],
+        "revenue_check": "ok",
+        "revenue_sec_latest": 3661000000
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "ok"
+      },
+      "news": [
+        {
+          "headline": "Nebius Stocks Tumble 11.89% as Neocloud Selloff Deepens on OpenAI Report",
+          "summary": "Nebius grew revenue 571% last quarter, yet investors dumped AI cloud providers on fears that model developers will slow spending.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=e2e00aa6b067d325e82722e415c4a28b9b630afbca3ac2b47a21715229bb86bc",
+          "time": "2026-12-04T18:35:58+00:00"
+        },
+        {
+          "headline": "CoreWeave Stocks Tumble 10.78% as OpenAI Report Tests a $132.5 Billion Backlog",
+          "summary": "The AI cloud provider counts OpenAI among expanding customers, and its interest bill makes backlog conversion urgent.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=c66c420ca5f7001198590b02f7b8ba748764469cfc1b756e917f8556418230ec",
+          "time": "2026-12-04T18:31:31+00:00"
+        },
+        {
+          "headline": "Sector Update: Tech Stocks Fall Friday Afternoon",
+          "summary": "Tech stocks were lower Friday afternoon, with the State Street Technology Select Sector SPDR ETF (XL",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=7a6055e974f9413e1715d573c22d56dc70fdb44b51335f0298d073c034b66217",
+          "time": "2026-12-04T18:25:26+00:00"
+        },
+        {
+          "headline": "Goldman Says Buy SpaceX-Linked Bonds While Selling Data Center Debt. Here’s What Sets SpaceX Apart",
+          "summary": "Key TakeawaysGoldman Sachs is telling investors to buy bonds backed by Nvidia chips leased to SpaceX and sell data center debt, Bloomberg reported. SpaceX has Starlink’s profits behind it, plus more than twice as much cash as debt.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=8fcadc23c117375a1ca73bedcd689eb1731c1cece253a2dbc8a21ccc42f71b9a",
+          "time": "2026-12-04T17:05:41+00:00"
+        },
+        {
+          "headline": "Stock Market Today: Nasdaq Tumbles On OpenAI Revenue Fears; AI Stocks, Nvidia Get A Jolt (Live Coverage)",
+          "summary": "The Dow slipped and the Nasdaq dived as AI stocks sold off on OpenAI and Nvidia reports. Employment unexpectedly fell in November.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=27fb92e7e516397da59236d38e12365b673b4bc136698b1470b6a938fca648df",
+          "time": "2026-12-04T17:01:08+00:00"
+        },
+        {
+          "headline": "OpenAI Growth Fears Add To Pain For Oracle Stock, CoreWeave",
+          "summary": "Oracle stock tumbled about 8% after a report that OpenAI's growth is stalling.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=103821ae55005c62c06aa67967a3ab0428227921294848ecc4dc78d0221114ae",
+          "time": "2026-12-04T16:46:41+00:00"
+        },
+        {
+          "headline": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market",
+          "summary": "The AI trade takes a hit after The Wall Street Journal reports OpenAI is in danger of missing its internal fourth-quarter revenue targets.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=9999b1b3f4694f28b537ae6fd5dd2ded60b5b7edeb893b1789552e7b1515cde3",
+          "time": "2026-12-04T16:46:00+00:00"
+        },
+        {
+          "headline": "Mike Rowe: America's AI boom may not have enough people to actually build it",
+          "summary": "Mike Rowe with a blunt take on the state of the US labor market.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=45804315400c627d039207360cb4bb2995bf54e91ed01ace0eebd0c3f99b7457",
+          "time": "2026-12-04T16:44:45+00:00"
+        },
+        {
+          "headline": "CoreWeave Sinks 11% as OpenAI Trails Internal Revenue Target",
+          "summary": "Key TakeawaysCoreWeave fell 11% after a report that OpenAI’s annualized revenue has stalled near $50 billion, nearly 20% below its internal target. OpenAI’s contracts are about a sixth of CoreWeave’s backlog, so the bigger risk is CoreWeave’s cost of borrowing.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b0c38564dc3a1505b544b6b2be90bf609c926808b34610ca966120ac81d18106",
+          "time": "2026-12-04T16:40:19+00:00"
+        },
+        {
+          "headline": "CoreWeave Shows Markets Open for Chip Debt Deals, If Not Itself",
+          "summary": "Robust demand for CoreWeave Inc.’s $4.4 billion chip-backed loan provides further proof of concept for a financing structure that can entice investors even if they remain circumspect about the underlying borrower’s speculative credit rating.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=9c659e75622e5c5e20abbef9b3862668cf4ec83e17da1a65ed1a2ec5101ccebf",
+          "time": "2026-12-04T16:34:01+00:00"
+        },
+        {
+          "headline": "What You Have to Believe for CoreWeave to Be a Buy Now Even at 65% Off Today (And Why I Still Don't Believe It)",
+          "summary": "The stock is down about 65% from its high while the backlog has never been bigger. Here are the three things that have to be true for that to be a bargain.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=0a3335d78822b73a3f4e8fa6ff7682a3b5713af116b2bd2179e2a9e9d0157ea8",
+          "time": "2026-12-04T16:16:04+00:00"
+        },
+        {
+          "headline": "CoreWeave's $4.3 billion financing deal reveals a surprising shift in investor demand",
+          "summary": "Strong investor demand helps reduce AI infrastructure financing costs.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=13085ce09d06d0b3de95ac5b78401cfba019ae7c3e16a470048ac7f1f6cf5ed9",
+          "time": "2026-12-04T16:00:58+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "CRWV",
+          "period": "2026-12-01",
+          "strongBuy": 11,
+          "buy": 26,
+          "hold": 13,
+          "sell": 1,
+          "strongSell": 1
+        },
+        {
+          "symbol": "CRWV",
+          "period": "2026-11-01",
+          "strongBuy": 11,
+          "buy": 26,
+          "hold": 13,
+          "sell": 1,
+          "strongSell": 1
+        }
+      ],
+      "selection_score": 26.262,
+      "selection_reason": [
+        "favorite"
+      ],
+      "relative_volume": 0.73,
+      "peers_today": [
+        {
+          "ticker": "OKTA",
+          "name": "Okta, Inc.",
+          "change_pct": -1.62
+        },
+        {
+          "ticker": "TWLO",
+          "name": "Twilio",
+          "change_pct": -1.85
+        },
+        {
+          "ticker": "VRSN",
+          "name": "Verisign",
+          "change_pct": 3.32
+        },
+        {
+          "ticker": "AKAM",
+          "name": "Akamai Technologies",
+          "change_pct": 7.28
+        },
+        {
+          "ticker": "GDDY",
+          "name": "GoDaddy",
+          "change_pct": 2.52
+        }
+      ]
+    }
+  ],
+  "notes": []
+}
