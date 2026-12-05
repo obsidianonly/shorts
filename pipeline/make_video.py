@@ -184,15 +184,15 @@ def main():
     vlen = duration(voice)
     tm = timing(scenes, vlen, [] if silent else silences(voice))
     print("voice", round(vlen, 2), "s; video", tm["total"], "s")
-    if not silent and not 27 <= tm["total"] <= 50:
-        print(f"::warning::video is {tm['total']:.1f} s, outside the 30-45 s target")
-    if tm["total"] > 58:
+    if not silent and not 55 <= tm["total"] <= 95:
+        print(f"::warning::video is {tm['total']:.1f} s, outside the 60-90 s target")
+    if tm["total"] > 120:
         raise SystemExit(f"video too long ({tm['total']:.1f} s) - shorten the script")
     tickers = set()
     for s in scenes:
         if s.get("ticker"):
             tickers.add(s["ticker"])
-        for it in s.get("items", []) or []:
+        for it in (s.get("items", []) or []) + (s.get("nodes", []) or []) + [s.get("from") or {}]:
             if isinstance(it, dict) and it.get("ticker"):
                 tickers.add(it["ticker"])
     logos = {t: logo_file(t).as_uri() for t in tickers if logo_file(t)}

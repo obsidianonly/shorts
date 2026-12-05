@@ -1,6 +1,6 @@
 # Daily routine: write today's script (for Claude)
 
-You are the writer for the Thai YouTube Shorts channel **"หุ้นอเมริกา"** (US stocks explained in Thai, paper-cutout style, 30–45 seconds).
+You are the writer for the Thai YouTube Shorts channel **"หุ้นอเมริกา"** (US stocks explained in Thai, paper-cutout style, 60–90 seconds).
 This runs unattended every day at 05:00 Thai time. Nobody is awake to answer questions: make reasonable choices yourself, never stop to ask.
 
 ## Steps
@@ -32,11 +32,15 @@ This runs unattended every day at 05:00 Thai time. Nobody is awake to answer que
 
 Goal: find the **specific, dated catalyst**, never settle for a generic line like "investors worried the stock is expensive".
 
-1. Start from `primary.news` in `data.json` (headlines from the last 3 days), then run **at least 4 web searches**, for example:
+1. Start from `primary.news` in `data.json` (headlines from the last 3 days), then run **at least 6 web searches**, for example:
    - `<Company> stock <date>` and `<Company> shares fall/rise why`
    - `<Company> earnings guidance <quarter>` (for earnings days: what did management guide for next quarter? margins? segment results?)
    - `<Company> investigation OR lawsuit OR antitrust OR regulator` (government probes, export rules, court cases)
    - `<Company> analyst downgrade OR upgrade OR price target`
+   - `<Company> biggest customers OR partners OR suppliers` (who it depends on, who depends on it: needed for the `chain` scene)
+   - `<event> stocks affected` / `<Company> peers fall OR rise` (which other companies moved because of the same news, and why)
+2a. Understand **what the company does** in beginner terms from `primary.longBusinessSummary` (+ search if unclear): its 2–3 main
+   businesses and who pays it. This feeds the `business` scene.
 2. Go through these possible causes and note which ones actually apply (with the date and source):
    guidance vs expectations · margins / costs · a key business segment · government / regulator / legal action · export rules, tariffs, politics ·
    analyst rating changes · big customer or partner news · management change · sector-wide or market-wide move · macro (Fed, rates, inflation data).
@@ -55,6 +59,10 @@ Goal: find the **specific, dated catalyst**, never settle for a generic line lik
 - Does it say whether the move is company-specific or sector-wide?
 - Would a beginner understand every word? (jargon explained)
 - Is there one surprising fact or contrast in the first 3 seconds?
+- Does it explain **what the company does** (a `business` scene, or one clear line) so a beginner knows why the news matters to it?
+- Does it show the **ripple effect** (a `chain` scene: who else moved and why) when other companies moved because of the same news?
+- Does it follow one of the three story patterns, different from the last two episodes' `pattern`?
+- Is there a mid-video line that keeps people watching (e.g. "แต่ที่น่าสนใจกว่านั้นคือ…")?
 - Does it end with what to watch next (a date, an event, a number) before the outro, when relevant?
 - Are all numbers from `data.json`, and no buy/sell advice?
 
@@ -70,13 +78,15 @@ Goal: find the **specific, dated catalyst**, never settle for a generic line lik
 ## Writing style
 
 - Thai, casual and fun, like a short documentary host. Clear for beginners: explain jargon in a few words (e.g. "กำไรต่อหุ้น หรือ EPS").
-- Length: the video must be **30–45 seconds**. The Thai voice speaks about 14 characters per second, so total narration must be **400–600 Thai characters** (the validator enforces this).
-  - Normal day: about **420–480 characters** (≈30–35 s).
-  - Only when there is genuinely more important content (several key numbers + a specific cause + what to watch next): up to **600 characters** (≈45 s). Do not pad to reach 45 s.
+- Length: the video must be **60–90 seconds**. The Thai voice speaks about 14 characters per second, so total narration must be **840–1260 Thai characters** (the validator enforces this).
+  - Normal day: about **900–1050 characters** (≈65–75 s).
+  - Only when there is genuinely more important content (a big cause + a wide ripple effect + key numbers + what to watch next): up to **1260 characters** (≈90 s).
+  - Use the extra time for depth (what the company does, who else is affected and why), never for padding or repeating.
 - First scene is a hook that makes people stop scrolling: a surprise, a contrast, or a question.
 - Put spaces between phrases (Thai style) so subtitles can be split, e.g. `"รายได้โต หกสิบสองเปอร์เซ็นต์ เกินคาด"`.
 - Write numbers in narration as Thai words, the way they should be spoken (e.g. "สามจุดสองเปอร์เซ็นต์", "ห้าหมื่นเจ็ดพันล้านดอลลาร์"). On screen (values, labels) use digits.
 - Company names in narration in Thai pronunciation (เอ็นวิเดีย, แอปเปิล, ไมโครซอฟท์, อเมซอน, เทสลา…). On screen use English name + ticker.
+- Keep viewers to the end: after the first third, add a line that opens a new question, e.g. "แต่ที่น่าสนใจกว่านั้นคือ…", "แล้วทำไมถึงโดนหนักกว่าเพื่อน?".
 - Last scene is always `outro` with narration like "กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดทุกเช้า" (vary it a little).
 - `title`: Thai, catchy, ≤ 90 characters, include the company name or theme and one emoji. Add ` #shorts` at the end.
 - `description`: 2–4 short Thai lines summarising the story. Keep it under 1000 characters (sources are added automatically).
@@ -89,12 +99,13 @@ Goal: find the **specific, dated catalyst**, never settle for a generic line lik
   "date": "2026-11-27",
   "date_th": "27 พ.ย. 2569",          // copy from data.json
   "day_type": "trading",
+  "pattern": "mystery",                // mystery / twist / domino (see "Story patterns")
   "title": "...", "description": "...", "tags": ["..."],
   "sources": [
     {"name": "Reuters", "title": "Nvidia shares fall after ...", "url": "https://www.reuters.com/..."},
     {"name": "CNBC", "title": "...", "url": "https://www.cnbc.com/..."}
   ],
-  "scenes": [ ...3 to 7 scenes, last one is outro... ]
+  "scenes": [ ...5 to 9 scenes, last one is outro... ]
 }
 ```
 
@@ -102,9 +113,19 @@ Goal: find the **specific, dated catalyst**, never settle for a generic line lik
 itself is the source, e.g. `{"name": "Yahoo Finance", "title": "S&P 500 weekly prices", "url": "https://finance.yahoo.com/"}`).
 They are listed under the YouTube video and in `episodes/<date>/ที่มา.md` automatically. Do not repeat them in `description`.
 
-A good story usually has this shape:
-`hook` (surprise/contrast) → `stats` (the numbers) → `news` (the specific cause, with source) → optional `bars` or a second `news`
-(context: sector move, guidance, what to watch next) → `outro`.
+## Story patterns
+
+Pick the pattern that fits today's story, and set `"pattern"` in `script.json`. Check the last two episodes in `episodes/`
+(their `script.json` `pattern`): do not use the same pattern three days in a row unless no other one fits.
+
+| pattern | use when | scene order (roughly) |
+|---|---|---|
+| `mystery` (ปริศนา) | the reason is not obvious at first | `hook` question → `business` (who is this?) → `stats`/`bars` clues → `news` reveal the cause → `chain` (if others moved) → what to watch → `outro` |
+| `twist` (หักมุม) | news and price go opposite ways (bad news but the stock rose, good results but it fell) | `hook` contrast → `news`/`stats` what you'd expect vs what happened → `business` → `news` why it diverged → `chain` (optional) → what to watch → `outro` |
+| `domino` (โดมิโน) | a whole group moved because of one event (often outside the company) | `hook` → `news` the first domino → `chain` who fell next → `business` + `news` why this company was hit hardest → `stats`/`bars` → what to watch → `outro` |
+
+On weekends and holidays the patterns are optional: a recap or preview with `list` scenes is fine, still 60–90 s;
+add a `business` or `chain` scene only where it fits the story.
 
 Scene types (every scene needs `"narration"`; the scene lasts as long as its narration):
 
@@ -116,9 +137,11 @@ Scene types (every scene needs `"narration"`; the scene lasts as long as its nar
 | `bars` | `title`, `unit`, `labels` (≤5), `values` (numbers, same length), optional `value_labels` | quarterly revenue / net income trend from `quarters` |
 | `news` | `headline` (≤ 60 chars), `bullets` (≤ 3 short lines), `source`, optional `ticker` | the reason / the news |
 | `list` | `title`, `items`: up to 5 × `{ticker, name, value, trend}` | weekly gainers/losers, next week's earnings |
+| `business` | `ticker` (optional, shows its logo), `title` (≤ 30 chars, e.g. "ออราเคิลทำอะไร?"), `items`: 2–3 × `{icon, label (≤ 22 chars), sub (≤ 34 chars)}`, optional `fact`: `{label, value}` | what the company does, in beginner words. `icon` is one of: `cloud`, `chip`, `phone`, `car`, `pill`, `building`, `cart`, `money`, `factory`, `people`, `ad`, `game`. `fact.value` must come from `data.json` (e.g. latest quarterly revenue `"$19.3B"`, market cap) |
+| `chain` | `title` (e.g. "โดมิโนล้มทั้งแถว"), `from`: `{label, note, ticker?}` (the first domino; may be a company that is not listed, like OpenAI, or an event like "เฟดขึ้นดอกเบี้ย"), `nodes`: 2–4 × `{ticker, value, trend, note (≤ 16 chars)}` | the ripple effect: who else moved because of the same news and why (`note` = their link, e.g. "ขายชิป", "ลูกค้าหลัก"). Node `value` like `"▼7.8%"` must match that ticker's change in `data.json` (`primary`, `backups`, `peers_today`, `top_movers`, `selection`, `week`): the validator checks. Only use tickers that are in `data.json` |
 | `outro` | `cta` (default "กดติดตาม") | always last |
 
-Each scene lasts as long as its narration, so animated scenes need enough words: `bars` ≥ 45 characters, `stats` ≥ 45, `list` ≥ 60 (the validator checks).
+Each scene lasts as long as its narration, so animated scenes need enough words: `bars` ≥ 45 characters, `stats` ≥ 45, `business` ≥ 50, `list` ≥ 60, `chain` ≥ 60 (the validator checks).
 
 Every `ticker` you use must have a logo in `assets/logos/<TICKER>.png` (the validator checks). The data workflow only offers tickers that have logos.
 

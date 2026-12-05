@@ -79,6 +79,23 @@
     chart: `<svg viewBox="0 0 100 100" width="100%" height="100%"><rect x="14" y="58" width="16" height="30" fill="#e0a96d" stroke="#1d1a17" stroke-width="4"/><rect x="42" y="40" width="16" height="48" fill="#e0a96d" stroke="#1d1a17" stroke-width="4"/><rect x="70" y="22" width="16" height="66" fill="#2a9d55" stroke="#1d1a17" stroke-width="4"/><polyline points="10,52 36,34 56,40 88,10" fill="none" stroke="#d62828" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><polygon points="88,10 74,12 86,24" fill="#d62828"/></svg>`,
     news: `<svg viewBox="0 0 100 100" width="100%" height="100%"><rect x="10" y="18" width="80" height="66" rx="4" fill="#fffdf7" stroke="#1d1a17" stroke-width="5"/><rect x="20" y="28" width="60" height="12" fill="#d62828"/><rect x="20" y="48" width="26" height="24" fill="#e0a96d"/><g fill="#1d1a17"><rect x="52" y="48" width="28" height="5"/><rect x="52" y="58" width="28" height="5"/><rect x="52" y="68" width="20" height="5"/></g></svg>`,
   };
+
+  // paper-cutout icons for the "business" scene (writer picks by name; validator keeps the list in sync)
+  const S0 = '<svg viewBox="0 0 100 100" width="100%" height="100%">', S1 = '</svg>', K = 'stroke="#1d1a17" stroke-width="5"';
+  const BIZ = {
+    cloud: S0 + `<path d="M26 74 Q10 74 12 58 Q14 44 30 46 Q34 26 54 28 Q72 30 74 46 Q90 46 90 60 Q90 74 74 74 Z" fill="#fffdf7" ${K}/><rect x="36" y="56" width="28" height="6" fill="#d62828"/>` + S1,
+    chip: S0 + `<g ${K}>${[30, 44, 58, 72].map(v => `<line x1="${v - 2}" y1="12" x2="${v - 2}" y2="24"/><line x1="${v - 2}" y1="76" x2="${v - 2}" y2="88"/><line x1="12" y1="${v - 2}" x2="24" y2="${v - 2}"/><line x1="76" y1="${v - 2}" x2="88" y2="${v - 2}"/>`).join('')}</g><rect x="22" y="22" width="56" height="56" rx="6" fill="#1d1a17"/><rect x="36" y="36" width="28" height="28" fill="#2a9d55"/>` + S1,
+    phone: S0 + `<rect x="28" y="8" width="44" height="84" rx="9" fill="#1d1a17"/><rect x="33" y="18" width="34" height="58" fill="#e0a96d"/><circle cx="50" cy="84" r="4" fill="#fffdf7"/><rect x="40" y="30" width="20" height="5" fill="#d62828"/>` + S1,
+    car: S0 + `<path d="M10 66 L14 50 Q18 44 26 44 L34 30 Q36 26 42 26 L64 26 Q70 26 72 30 L80 44 Q90 46 90 56 L90 66 Z" fill="#d62828" ${K}/><rect x="40" y="32" width="26" height="12" fill="#fffdf7"/><circle cx="28" cy="68" r="10" fill="#1d1a17"/><circle cx="72" cy="68" r="10" fill="#1d1a17"/><circle cx="28" cy="68" r="4" fill="#e0a96d"/><circle cx="72" cy="68" r="4" fill="#e0a96d"/>` + S1,
+    pill: S0 + `<g transform="rotate(-40 50 50)"><rect x="14" y="34" width="72" height="32" rx="16" fill="#fffdf7" ${K}/><path d="M50 34 L70 34 Q86 34 86 50 Q86 66 70 66 L50 66 Z" fill="#d62828" ${K}/></g><g fill="#2a9d55"><rect x="70" y="10" width="8" height="24"/><rect x="62" y="18" width="24" height="8"/></g>` + S1,
+    building: S0 + `<rect x="20" y="16" width="44" height="76" fill="#e0a96d" ${K}/><rect x="64" y="44" width="22" height="48" fill="#fffdf7" ${K}/><g fill="#1d1a17">${[28, 44].map(x => [26, 40, 54, 68].map(y => `<rect x="${x}" y="${y}" width="10" height="8"/>`).join('')).join('')}</g><rect x="36" y="78" width="12" height="14" fill="#d62828"/>` + S1,
+    cart: S0 + `<polyline points="8,20 22,20 32,64 80,64" fill="none" ${K} stroke-linejoin="round"/><path d="M26 30 L88 30 L80 54 L31 54 Z" fill="#e0a96d" ${K}/><circle cx="38" cy="78" r="8" fill="#1d1a17"/><circle cx="74" cy="78" r="8" fill="#1d1a17"/><rect x="48" y="36" width="14" height="12" fill="#d62828"/>` + S1,
+    money: S0 + `<rect x="8" y="28" width="84" height="48" rx="4" fill="#2a9d55" ${K}/><circle cx="50" cy="52" r="15" fill="#fffdf7" ${K}/><text x="50" y="61" text-anchor="middle" font-size="26" font-weight="700" font-family="sans-serif" fill="#1d1a17">$</text><circle cx="20" cy="40" r="4" fill="#fffdf7"/><circle cx="80" cy="64" r="4" fill="#fffdf7"/>` + S1,
+    factory: S0 + `<path d="M10 90 L10 46 L32 58 L32 46 L54 58 L54 46 L76 58 L76 20 L90 20 L90 90 Z" fill="#e0a96d" ${K} stroke-linejoin="round"/><g fill="#1d1a17"><rect x="18" y="68" width="10" height="10"/><rect x="40" y="68" width="10" height="10"/><rect x="62" y="68" width="10" height="10"/></g><circle cx="83" cy="12" r="6" fill="#8c8c8c"/>` + S1,
+    people: S0 + `<circle cx="34" cy="32" r="13" fill="#e0a96d" ${K}/><path d="M12 86 Q12 54 34 54 Q56 54 56 86 Z" fill="#d62828" ${K}/><circle cx="68" cy="36" r="11" fill="#e0a96d" ${K}/><path d="M50 86 Q50 58 68 58 Q88 58 88 86 Z" fill="#2a9d55" ${K}/>` + S1,
+    ad: S0 + `<path d="M14 40 L50 22 L50 78 L14 62 Z" fill="#d62828" ${K} stroke-linejoin="round"/><rect x="18" y="60" width="14" height="24" fill="#1d1a17"/><g ${K} stroke-linecap="round"><line x1="62" y1="36" x2="80" y2="26"/><line x1="64" y1="50" x2="86" y2="50"/><line x1="62" y1="64" x2="80" y2="74"/></g>` + S1,
+    game: S0 + `<path d="M22 34 L78 34 Q92 34 92 58 Q92 80 78 76 L64 64 L36 64 L22 76 Q8 80 8 58 Q8 34 22 34 Z" fill="#1d1a17"/><g fill="#fffdf7"><rect x="20" y="47" width="20" height="7"/><rect x="26" y="41" width="7" height="19"/></g><circle cx="66" cy="46" r="5" fill="#d62828"/><circle cx="76" cy="56" r="5" fill="#2a9d55"/>` + S1,
+  };
   const KICKER = { sunday: 'สัปดาห์หน้า', saturday: 'สรุปสัปดาห์', holiday: 'ข่าวเด่น', trading: 'ตลาดวันนี้' };
   const ICON_FOR = { sunday: 'calendar', saturday: 'chart', holiday: 'news', trading: 'chart' };
 
@@ -156,6 +173,61 @@
         html: `<div style="overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-width:420px"><span class="mitr" style="font-size:52px;font-weight:700">${esc(it.ticker || '')}</span> <span class="itim" style="font-size:36px;color:var(--muted)">${esc(it.name || '')}</span></div>
           <div class="mitr ${trendCls(it.trend)}" style="font-size:50px;font-weight:700;white-space:nowrap">${esc(it.value || '')}</div>` });
       if (it.ticker) logoChip(L, it.ticker, 118 + (k % 2) * 16, y + 6, gap - 34, 0.55 + k * 0.28, i);
+    });
+  };
+
+  B.business = (L, s, i) => {
+    piece(L, { x: 90, y: 345, w: s.ticker ? 640 : 810, h: 110, bg: 'var(--ink)', enter: 'slideL', delay: 0.15, rot: -1.2, scene: i, fit: true, cls: 'mitr',
+      style: 'color:#fff;font-size:60px;font-weight:700;display:flex;align-items:center;padding:0 34px', html: esc(s.title || 'บริษัทนี้ทำอะไร?') });
+    if (s.ticker) logoChip(L, s.ticker, 750, 320, 150, 0.35, i);
+    const items = (s.items || []).slice(0, 3), n = items.length || 1;
+    const bottom = s.fact ? 1050 : 1090, top = 495, gap = Math.floor((bottom - top) / n), h = gap - 26;
+    const ic = Math.min(h - 40, 170);
+    items.forEach((it, k) => {
+      piece(L, { x: 90 + (k % 2) * 24, y: top + k * gap, w: 786, h, enter: 'drop', delay: 0.5 + k * 0.45, rot: k % 2 ? 1.6 : -1.6, scene: i,
+        style: 'padding:0 30px 0 24px;display:flex;align-items:center;gap:28px',
+        html: `<div style="flex:0 0 ${ic}px;height:${ic}px">${BIZ[it.icon] || BIZ.building}</div>
+          <div style="flex:1;min-width:0"><div class="mitr" style="font-size:${h > 200 ? 62 : 54}px;font-weight:700;line-height:1.15;color:var(--ink)">${esc(it.label)}</div>
+          <div class="itim" style="font-size:${h > 200 ? 44 : 38}px;line-height:1.25;color:var(--muted);margin-top:6px">${esc(it.sub || '')}</div></div>`,
+        tape: k === 0 ? ['right:60px;top:-18px;transform:rotate(-5deg)'] : [] });
+    });
+    if (s.fact) piece(L, { x: 290, y: 1072, w: 610, h: 125, bg: 'var(--red)', enter: 'stamp', delay: 0.6 + n * 0.45, rot: 2.5, scene: i, cls: 'mitr', fit: true,
+      style: 'color:#fff;display:flex;align-items:center;justify-content:center;gap:24px;padding:0 24px;white-space:nowrap',
+      html: `<span style="font-size:36px;font-weight:500">${esc(s.fact.label)}</span><span style="font-size:66px;font-weight:700">${esc(s.fact.value)}</span>` });
+  };
+  B.chain = (L, s, i) => {
+    piece(L, { x: 90, y: 345, w: 810, h: 100, bg: 'var(--red)', enter: 'drop', delay: 0.15, rot: -1.2, scene: i, fit: true, cls: 'mitr',
+      style: 'color:#fff;font-size:56px;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0 20px', html: esc(s.title || 'ใครโดนด้วย?') });
+    const src = s.from || {}, logo = src.ticker && logoSrc(src.ticker);
+    const lbg = src.ticker ? ((window.SHOW.logo_bg || {})[src.ticker] || 'var(--white)') : '';
+    piece(L, { x: 230, y: 470, w: 520, h: 170, bg: 'var(--kraft)', enter: 'stamp', delay: 0.45, rot: -2, scene: i,
+      style: 'display:flex;align-items:center;gap:22px;padding:0 28px',
+      html: (logo ? `<div style="flex:0 0 130px;height:130px;background:${lbg};padding:14px"><img class="logo" src="${logo}"></div>` : '') +
+        `<div style="flex:1;min-width:0;text-align:${logo ? 'left' : 'center'}"><div class="mitr" style="font-size:64px;font-weight:700;line-height:1.1;color:var(--ink);white-space:nowrap;overflow:hidden">${esc(src.label || src.ticker || '')}</div>
+        <div class="itim" style="font-size:38px;line-height:1.2;color:#3b342e">${esc(src.note || '')}</div></div>`,
+      tape: ['left:220px;top:-20px;transform:rotate(4deg)'] });
+    const nodes = (s.nodes || []).slice(0, 4), n = nodes.length || 1;
+    const gapX = 22, nw = Math.min(340, Math.floor((830 - gapX * (n - 1)) / n)), x0 = 65 + Math.floor((830 - (nw * n + gapX * (n - 1))) / 2), ny = 805, nh = 285;
+    // arrows from the source down to each node, drawn one after another
+    const AX = 60, AY = 640, cx = 490 - AX, paths = nodes.map((_, k) => {
+      const tx = x0 + k * (nw + gapX) + nw / 2 - AX, ty = ny - 18 - AY;
+      return { d: `M${cx} 8 Q${cx} ${ty * 0.55} ${tx} ${ty - 16}`, tx, ty };
+    });
+    const ar = piece(L, { x: AX, y: AY, w: 840, h: 200, bg: 'transparent', enter: 'none', delay: 0, scene: i, tornOff: true, style: 'overflow:visible',
+      html: `<svg width="840" height="200" style="overflow:visible">${paths.map(p => `<path d="${p.d}" fill="none" stroke="#1d1a17" stroke-width="9" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/><polygon points="${p.tx - 17},${p.ty - 22} ${p.tx + 17},${p.ty - 22} ${p.tx},${p.ty + 2}" fill="#1d1a17" opacity="0"/>`).join('')}</svg>` });
+    const ARROW0 = 0.95, ARROW_STEP = 0.4, ARROW_DUR = 0.4;
+    ar.tick = lt => {
+      const ps = ar.inner.querySelectorAll('path'), hs = ar.inner.querySelectorAll('polygon');
+      ps.forEach((el, k) => { const g = ease((lt - ARROW0 - k * ARROW_STEP) / ARROW_DUR); el.setAttribute('stroke-dashoffset', (1 - g).toFixed(3)); hs[k].setAttribute('opacity', g >= 0.98 ? 1 : 0); });
+    };
+    nodes.forEach((nd, k) => {
+      const lg = logoSrc(nd.ticker), bg = (window.SHOW.logo_bg || {})[nd.ticker] || 'var(--white)', ls = Math.min(nw - 70, 110);
+      const col = nd.trend === 'up' ? 'var(--green)' : nd.trend === 'down' ? 'var(--red)' : 'var(--ink)';
+      piece(L, { x: x0 + k * (nw + gapX), y: ny, w: nw, h: nh, enter: 'pop', delay: ARROW0 + k * ARROW_STEP + ARROW_DUR * 0.8, rot: [-3, 2.5, -1.5, 3][k], scene: i,
+        style: 'display:flex;flex-direction:column;align-items:center;padding:16px 10px 8px;text-align:center',
+        html: `<div style="width:${ls}px;height:${ls}px;background:${bg};padding:${Math.round(ls * 0.1)}px;flex:0 0 auto">${lg ? `<img class="logo" src="${lg}">` : `<div class="mitr" style="font-size:${ls * 0.3}px;font-weight:700">${esc(nd.ticker)}</div>`}</div>
+          <div class="mitr" style="font-size:${nw > 220 ? 66 : 54}px;font-weight:700;color:${col};line-height:1.1;margin-top:8px;white-space:nowrap">${esc(nd.value || nd.ticker)}</div>
+          <div class="itim" style="font-size:${nw > 220 ? 38 : 32}px;line-height:1.15;color:#3b342e;margin-top:6px">${esc(nd.note || '')}</div>` });
     });
   };
   B.outro = (L, s, i) => {
@@ -243,6 +315,7 @@
       const jr = (r() - .5) * 1.2 * amp, jx = (r() - .5) * 3 * amp, jy = (r() - .5) * 3 * amp;
       p.el.style.transform = `translate(${e.x + jx}px,${e.y + jy}px) rotate(${p.rot + e.r + jr}deg) scale(${e.s})`;
       p.el.style.opacity = e.o;
+      if (p.tick) p.tick(lt);
     });
     const cur = SUBS.find(s => t >= s.start && t < s.end);
     const txt = cur ? cur.text : '';

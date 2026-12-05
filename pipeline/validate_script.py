@@ -3,12 +3,52 @@
 Usage: python pipeline/validate_script.py episodes/2026-11-27
 Exit code 1 with a list of problems if anything is wrong.
 """
+import re
 import sys
 from pathlib import Path
 
 from common import logo_file, read_json
 
-TYPES = {"hook", "stats", "bars", "news", "list", "outro"}
+TYPES = {"hook", "stats", "bars", "news", "list", "outro", "business", "chain"}
+ICONS = {"cloud", "chip", "phone", "car", "pill", "building", "cart", "money", "factory", "people", "ad", "game"}
+PCT = re.compile(r"(-?\d+(?:\.\d+)?)\s*%")
+
+
+def known_changes(data):
+    """ticker -> list of verified % changes found anywhere in data.json (day or week)."""
+    out = {}
+    def add(t, v):
+        if t and isinstance(v, (int, float)):
+            out.setdefault(t, []).append(float(v))
+    if not data:
+        return out
+    p = data.get("primary") or {}
+    add(p.get("ticker"), p.get("change_pct"))
+    for x in p.get("peers_today", []) or []:
+        add(x.get("ticker"), x.get("change_pct"))
+    for x in data.get("backups", []) or []:
+        add(x.get("ticker"), x.get("change_pct"))
+    for x in data.get("top_movers", []) or []:
+        add(x.get("ticker"), x.get("change_pct"))
+    for x in data.get("selection", []) or []:
+        add(x.get("ticker"), x.get("pct"))
+    w = data.get("week") or {}
+    for x in (w.get("gainers", []) or []) + (w.get("losers", []) or []):
+        add(x.get("ticker"), x.get("week_change_pct"))
+    return out
+
+
+def check_chain_value(i, node, changes, errs):
+    m = PCT.search(str(node.get("value", "")))
+    if not m:
+        return
+    v = abs(float(m.group(1)))
+    t = node.get("ticker")
+    vals = changes.get(t)
+    if not vals:
+        errs.append(f"scene {i}: chain node {t} shows {node['value']} but data.json has no change for {t}; remove the value or pick a ticker from data.json")
+    elif not any(abs(abs(x) - v) <= 0.05 for x in vals):
+        errs.append(f"scene {i}: chain node {t} value {node['value']} does not match data.json ({', '.join(f'{x:+.2f}%' for x in vals)})")
 
 
 def main():
@@ -22,8 +62,8 @@ def main():
     if len(s.get("title", "")) > 100:
         errs.append("title longer than 100 characters")
     scenes = s.get("scenes", [])
-    if not 3 <= len(scenes) <= 7:
-        errs.append("need 3-7 scenes")
+    if not 5 <= len(scenes) <= 9:
+        errs.append("need 5-9 scenes")
     if scenes and scenes[-1].get("type") != "outro":
         errs.append("last scene must be outro")
     srcs = s.get("sources", [])
@@ -31,6 +71,7 @@ def main():
     good = [x for x in srcs if isinstance(x, dict) and x.get("name") and str(x.get("url", "")).startswith("http")]
     if len(good) < need:
         errs.append(f"sources: need at least {need} entries with name + url (got {len(good)})")
+    changes = known_changes(data)
     total_chars = 0
     for i, sc in enumerate(scenes):
         t = sc.get("type")
@@ -40,7 +81,7 @@ def main():
         if not n:
             errs.append(f"scene {i}: empty narration")
         total_chars += len(n)
-        minlen = {"bars": 45, "list": 60, "stats": 45}.get(t, 20)
+        minlen = {"bars": 45, "list": 60, "stats": 45, "business": 50, "chain": 60}.get(t, 20)
         if n and len(n) < minlen:
             errs.append(f"scene {i} ({t}): narration only {len(n)} characters; needs at least {minlen} so the animation has time to play")
         if sc.get("ticker") and not logo_file(sc["ticker"]):
@@ -54,6 +95,31 @@ def main():
             v, lab = sc.get("values", []), sc.get("labels", [])
             if not v or len(v) != len(lab) or not all(isinstance(x, (int, float)) for x in v):
                 errs.append(f"scene {i}: bars need numeric values with matching labels")
+        if t == "business":
+            items = sc.get("items") or []
+            if not 2 <= len(items) <= 3:
+                errs.append(f"scene {i}: business needs 2-3 items")
+            for it in items:
+                if it.get("icon") not in ICONS:
+                    errs.append(f"scene {i}: business icon {it.get('icon')!r} not one of {', '.join(sorted(ICONS))}")
+                if not it.get("label"):
+                    errs.append(f"scene {i}: business item needs a label")
+        if t == "chain":
+            src = sc.get("from") or {}
+            if not src.get("label"):
+                errs.append(f"scene {i}: chain needs 'from' with a 'label' (the first domino)")
+            if src.get("ticker") and not logo_file(src["ticker"]):
+                errs.append(f"scene {i}: no logo for {src['ticker']}")
+            nodes = sc.get("nodes") or []
+            if not 2 <= len(nodes) <= 4:
+                errs.append(f"scene {i}: chain needs 2-4 nodes")
+            for nd in nodes:
+                if not nd.get("ticker"):
+                    errs.append(f"scene {i}: every chain node needs a ticker")
+                elif not logo_file(nd["ticker"]):
+                    errs.append(f"scene {i}: no logo for {nd['ticker']}")
+                elif data:
+                    check_chain_value(i, nd, changes, errs)
         if t == "hook" and data and data.get("primary") and sc.get("change_pct") is not None:
             allowed = {data["primary"]["ticker"]: data["primary"].get("change_pct")}
             for b in data.get("backups", []):
@@ -63,9 +129,9 @@ def main():
                 errs.append(f"scene {i}: ticker {tk} is not a verified candidate in data.json")
             elif allowed[tk] is not None and abs(allowed[tk] - sc["change_pct"]) > 0.05:
                 errs.append(f"scene {i}: change_pct {sc['change_pct']} differs from data.json {allowed[tk]}")
-    # Gemini Thai voice speaks about 14 characters per second (measured): 30-45 s video = ~400-600 characters
-    if not s.get("is_sample") and not 400 <= total_chars <= 600:
-        errs.append(f"narration is {total_chars} characters; need 400-600 (30-45 seconds). Normal day ~420-480, big news day up to 600")
+    # Gemini Thai voice speaks about 14 characters per second (measured): 60-90 s video = ~840-1260 characters
+    if not s.get("is_sample") and not 840 <= total_chars <= 1260:
+        errs.append(f"narration is {total_chars} characters; need 840-1260 (60-90 seconds). Normal day ~900-1050, big news day up to 1260")
     if errs:
         print("PROBLEMS:\n- " + "\n- ".join(errs))
         sys.exit(1)
