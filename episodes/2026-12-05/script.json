@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-05",
+ "date_th": "5 ธ.ค. 2569",
+ "day_type": "saturday",
+ "pattern": "domino",
+ "title": "สรุปสัปดาห์: หุ้นไซเบอร์พุ่งทั้งแถว ส่วนคอยน์เบสร่วง 📊 #shorts",
+ "description": "ดัชนี S&P 500 ทั้งสัปดาห์แทบไม่ขยับ แต่ข้างในหุ้นรายตัวแกว่งแรงมาก\nหุ้นความปลอดภัยไซเบอร์พุ่งจากข่าวการเข้ารหัสยุคควอนตัม ส่วนคอยน์เบสและลาสเวกัสแซนด์สร่วง\nสัปดาห์หน้าจับตาวันพุธ: ประชุมเฟดและงบบรอดคอม",
+ "tags": [
+  "หุ้นอเมริกา",
+  "หุ้นสหรัฐ",
+  "สรุปสัปดาห์",
+  "CRWD",
+  "PANW",
+  "FTNT",
+  "COIN",
+  "BE",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "name": "Benzinga",
+   "title": "AI Advances Speed Up Quantum Encryption Shift for Tech Giants",
+   "url": "https://www.benzinga.com/markets/tech/26/12/63900863/ai-advances-speed-up-quantum-encryption-shift-for-tech-giants"
+  },
+  {
+   "name": "CNBC",
+   "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+   "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html"
+  },
+  {
+   "name": "The Motley Fool",
+   "title": "Why Bloom Energy Stock Surged This Week",
+   "url": "https://www.fool.com/coverage/market-movers/2026/12/05/why-bloom-energy-stock-surged-this-week/"
+  },
+  {
+   "name": "The Block",
+   "title": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
+   "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "สรุปสัปดาห์",
+   "name": "หุ้นสหรัฐ 28 พ.ย. – 4 ธ.ค.",
+   "badge": "S&P 500 ▼0.03%",
+   "icon": "chart",
+   "headline": "ดัชนีนิ่ง แต่ข้างในแรงมาก",
+   "narration": "ดัชนีเอสแอนด์พี ห้าร้อย ทั้งสัปดาห์แทบไม่ขยับ แต่ข้างในมีหุ้นพุ่งสามสิบเปอร์เซ็นต์ และหุ้นร่วงเกือบสิบห้าเปอร์เซ็นต์ เกิดอะไรขึ้น"
+  },
+  {
+   "type": "list",
+   "title": "ขึ้นแรงสุดของสัปดาห์",
+   "items": [
+    {
+     "ticker": "BE",
+     "name": "Bloom Energy",
+     "value": "▲32.2%",
+     "trend": "up"
+    },
+    {
+     "ticker": "FTNT",
+     "name": "Fortinet",
+     "value": "▲27.8%",
+     "trend": "up"
+    },
+    {
+     "ticker": "PANW",
+     "name": "Palo Alto Networks",
+     "value": "▲27.2%",
+     "trend": "up"
+    },
+    {
+     "ticker": "CRWD",
+     "name": "CrowdStrike",
+     "value": "▲23.1%",
+     "trend": "up"
+    },
+    {
+     "ticker": "FFIV",
+     "name": "F5, Inc.",
+     "value": "▲22.6%",
+     "trend": "up"
+    }
+   ],
+   "narration": "อันดับหนึ่งคือ บลูมเอนเนอร์จี ขึ้นสามสิบสองเปอร์เซ็นต์ ตามด้วยฟอร์ติเนต พาโลอัลโต และคราวด์สไตรก์ เห็นอะไรไหม สี่ในห้าตัว เป็นหุ้นความปลอดภัยไซเบอร์"
+  },
+  {
+   "type": "news",
+   "headline": "ทำไมหุ้นไซเบอร์พุ่งทั้งแถว?",
+   "bullets": [
+    "แอนโทรปิกเผยเอไอแก้โจทย์เข้ารหัสยุคใหม่",
+    "เอ็นเอสเอ เร่งรัฐเปลี่ยนไปใช้รหัสกันควอนตัม",
+    "ยักษ์เทคฯ แปดแห่งออกมาสนับสนุน"
+   ],
+   "source": "Benzinga / CNBC",
+   "narration": "ต้นเหตุคือข่าวการเข้ารหัสยุคใหม่ แอนโทรปิกบอกว่าเอไอของตัวเอง แก้โจทย์เข้ารหัสเก่าแก่ได้ แต่ยังไม่เสี่ยงกับระบบปัจจุบัน ต่อมาเอ็นเอสเอ เร่งให้รัฐเปลี่ยนไปใช้รหัสที่ทนควอนตัม นักลงทุนจึงมองว่าต้องจ่ายเงินอัปเกรดความปลอดภัยเพิ่ม"
+  },
+  {
+   "type": "news",
+   "ticker": "BE",
+   "headline": "บลูมเอนเนอร์จี ได้ข่าวสเปซเอ็กซ์",
+   "bullets": [
+    "เอกสารขออนุญาตในเท็กซัส ถูกรายงานว่าเกี่ยวกับสเปซเอ็กซ์",
+    "วางแผนใช้เซลล์เชื้อเพลิงในศูนย์ข้อมูลเอไอ",
+    "ยังไม่มีใครยืนยันใบสั่งซื้อ"
+   ],
+   "source": "The Motley Fool",
+   "narration": "ส่วนบลูมเอนเนอร์จี ผู้ผลิตเซลล์เชื้อเพลิง พุ่งเพราะมีรายงานว่าสเปซเอ็กซ์ วางแผนใช้ในศูนย์ข้อมูลเอไอ แต่ยังไม่มีใครยืนยันใบสั่งซื้อ"
+  },
+  {
+   "type": "list",
+   "title": "ร่วงหนักสุดของสัปดาห์",
+   "items": [
+    {
+     "ticker": "DXCM",
+     "name": "Dexcom",
+     "value": "▼14.8%",
+     "trend": "down"
+    },
+    {
+     "ticker": "COIN",
+     "name": "Coinbase",
+     "value": "▼14.7%",
+     "trend": "down"
+    },
+    {
+     "ticker": "CPRT",
+     "name": "Copart",
+     "value": "▼14.5%",
+     "trend": "down"
+    },
+    {
+     "ticker": "FISV",
+     "name": "Fiserv",
+     "value": "▼12.2%",
+     "trend": "down"
+    },
+    {
+     "ticker": "LVS",
+     "name": "Las Vegas Sands",
+     "value": "▼11.6%",
+     "trend": "down"
+    }
+   ],
+   "narration": "ฝั่งร่วงหนัก คอยน์เบสลงตามราคาบิตคอยน์ ลาสเวกัสแซนด์ส โดนข้อมูลรายได้คาสิโนมาเก๊า ต่ำกว่าคาด ส่วนที่เหลือ ยังไม่มีข่าวชัดเจน"
+  },
+  {
+   "type": "news",
+   "headline": "สัปดาห์หน้าจับตาวันพุธ",
+   "bullets": [
+    "ประชุมเฟด และงบบรอดคอม",
+    "ศุกร์ที่ผ่านมา กองทุนตามนาสแด็ก 100 ลง 2.64%"
+   ],
+   "source": "Yahoo Finance",
+   "narration": "สัปดาห์หน้า วันพุธ มีทั้งประชุมเฟด และงบบรอดคอม หลังวันศุกร์ กองทุนตามนาสแด็ก หนึ่งร้อย ร่วงสองจุดหกสี่เปอร์เซ็นต์ จากความกังวลเรื่องเอไอ"
+  },
+  {
+   "type": "outro",
+   "narration": "กดติดตามช่อง หุ้นอเมริกา ไว้ เจอกันสัปดาห์หน้า"
+  }
+ ]
+}
