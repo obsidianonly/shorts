@@ -8,7 +8,7 @@ every day (565–581). Every episode uses the same shape (hook → stats → new
 and is mostly text boxes and numbers.
 
 ## Decisions
-- Length: **60–90 s** → narration **840–1,260 characters** (voice ≈ 14 chars/s). Normal day 900–1,050. Scenes 5–9.
+- Length: **60–90 s** → narration **720–1,080 characters** (voice ≈ 12 chars/s, measured on the first real run: 1,129 chars = 94 s). Normal day 800–950. Scenes 5–9.
 - Extra content: **who the company is** (what it sells, to whom) and **the ripple effect** (who else is hit and why).
 - Presentation: **new visuals** + **varied storytelling**.
 
@@ -33,7 +33,7 @@ Fields: `title`, `from` `{ticker?, label, note?}` (the first domino; may be a no
 with red/green change. Node `value` percentages must match a change in data.json (validator checks).
 
 ## Validator (pipeline/validate_script.py)
-- 840–1,260 chars, 5–9 scenes, new types accepted.
+- 720–1,080 chars, 5–9 scenes, new types accepted.
 - business: 2–3 items, icon in the allowed set, narration ≥ 50.
 - chain: `from.label` present, 2–4 nodes each with ticker + logo; any `%` in a node value must equal a change for that
   ticker found in data.json (primary, backups, peers_today, top_movers, selection, week gainers/losers) within 0.05;
