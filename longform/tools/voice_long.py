@@ -6,7 +6,7 @@ Writes <dir>/voice/<segment>.m4a, <dir>/voice/timings.json and <dir>/voice/asr.t
 1. The whole narration (all segments, pronunciation respellings applied) goes to Gemini TTS in ONE call, so
    the voice stays the same from start to end. If the take's length is implausible it is recorded once more,
    then the episode is recorded in groups (opening + 2 chapters, 2 chapters, ..., last 2 chapters + closing).
-2. faster-whisper hears the take; every script character gets a time (align.py). If less than 60 % of the single
+2. faster-whisper hears the take; every script character gets a time (align.py). If less than 50 % of the single
    take matches it is treated as failed (group takes); inside a group, timing falls back to character counts
    snapped to pauses (::warning::).
 3. The take is cut at the pause nearest each segment boundary.
@@ -328,7 +328,7 @@ def cut_off(res):
 
 def record_episode(segs, table, vdir, tmp):
     """One take for the whole episode (recorded at most twice, and only when the first failure was a refusal or
-    an implausible length). If it is refused/implausible twice, is not aligned by speech recognition (>= 60 %
+    an implausible length). If it is refused/implausible twice, is not aligned by speech recognition (>= 50 %
     matched; proportional timing would drift over 10 minutes) or is cut off before the end of the script,
     record in groups of 2 chapters instead (each group at most twice; total calls <= 8).
     Returns (entries, aligned, number of takes, match shares)."""

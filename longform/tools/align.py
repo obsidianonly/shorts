@@ -8,7 +8,7 @@ import difflib
 import unicodedata
 
 SNAP = 1.2          # proportional fallback: a pause within this many seconds of a line end becomes the boundary
-MIN_MATCH = 0.6     # below this share of matched characters the alignment is not trusted
+MIN_MATCH = 0.5     # below this share of matched characters the alignment is not trusted (Thai whisper-small on Gemini voice: 59-70 % measured)
 
 _models = {}
 

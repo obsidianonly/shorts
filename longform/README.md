@@ -52,7 +52,7 @@ the upload; `upload_long.py` sets it with `thumbnails().set` (a failure is only 
 - `ct`: one time per character of `text` (2 decimals): when that character is spoken. From speech recognition
   when `aligned` is true; otherwise proportional to text length (snapped to pauses; always so with `--silent`).
 - `subs`: subtitle chunks (~48 chars); each starts at its first character's `ct`, ends where the next starts.
-- `aligned`: every take was timed by speech recognition (≥ 60 % of characters matched; `match` = share per take).
+- `aligned`: every take was timed by speech recognition (≥ 50 % of characters matched; `match` = share per take).
 - `takes`: Gemini recordings used: 1 normally (the whole episode in one take), 2–3 if L1 had to fall back to
   groups of 2 chapters, 0 for `--silent`.
 - `voice/asr.txt`: what the recogniser heard, per take — read it to spot words the voice said oddly.

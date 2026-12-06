@@ -8,6 +8,7 @@ Env: LEMO_LIB (default ~/lemo-opuscar), LEMO_ANGLE (passed through to the lemo r
 """
 import os
 import random
+import re
 import shutil
 import subprocess
 import sys
@@ -75,9 +76,29 @@ def voice_wav(ep, seg, work):
     """Decode the segment voice to WAV padded to the segment length (lead silence + voice + tail)."""
     out = work / f"{seg['id']}.wav"
     lead_ms = int(read_json(ep / "voice" / "timings.json")["lead"] * 1000)
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(ep / "voice" / seg["voice"]), "-af",
-         f"aresample=48000,adelay={lead_ms},apad,atrim=0:{seg['total']}", "-ac", "1", str(out)])
+    src = ep / "voice" / seg["voice"]
+    gain = level_gain(loudness(src))
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-af",
+         f"aresample=48000,volume={gain:.2f}dB,adelay={lead_ms},apad,atrim=0:{seg['total']}", "-ac", "1", str(out)])
     return out
+
+
+VOICE_LUFS = -20.0   # every segment is brought to the same loudness (takes can differ by ~7 dB); mux.sh masters to -14
+
+
+def loudness(path):
+    """Integrated loudness (LUFS) of an audio file, or None when ffmpeg cannot measure it."""
+    r = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", str(path), "-af", "ebur128", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    m = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)
+    return float(m[-1]) if m else None
+
+
+def level_gain(lufs, target=VOICE_LUFS, limit=12.0):
+    """dB to add so a segment measured at `lufs` reaches `target` (clamped; 0 when unmeasured or silent)."""
+    if lufs is None or lufs < -60:
+        return 0.0
+    return max(-limit, min(limit, target - lufs))
 
 
 def render_frame(ep, seg, tm, script, work, silent):

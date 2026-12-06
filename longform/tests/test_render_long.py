@@ -65,3 +65,11 @@ def test_prepare_body_writes_shifted_ct(tmp_path):
     ch1 = lf["segments"]["ch1"]
     assert ch1["ct"] == [0.25, 1.75] and ch1["text"] == "ab" and ch1["subs"][0]["start"] == 0.25
     assert ch1["total"] == 3.0
+
+
+def test_level_gain_brings_segments_to_target():
+    import render_long as rl
+    assert rl.level_gain(-26.0) == 6.0
+    assert rl.level_gain(-14.0) == -6.0
+    assert rl.level_gain(-40.0) == 12.0        # clamped
+    assert rl.level_gain(None) == 0.0 and rl.level_gain(-70.0) == 0.0
