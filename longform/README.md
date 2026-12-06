@@ -36,10 +36,39 @@ preview.jpg · approved.json · youtube.json (after upload). `build/` and `film/
 ```
 `voice/timings.json` (written by L1; times are seconds from the start of each segment's voice)
 ```json
-{"silent": false, "lead": 0.25, "tail": 0.7,
+{"silent": false, "lead": 0.25, "tail": 0.7, "aligned": true, "takes": 1, "match": [0.83],
  "segments": [{"id": "opening", "kind": "frame", "n": 0, "title": "", "voice": "opening.m4a", "hash": "…",
-               "dur": 21.4, "total": 22.35, "subs": [{"start": 0.0, "end": 2.1, "text": "..."}]}]}
+               "dur": 21.4, "total": 22.35,
+               "text": "line 1\nline 2", "ct": [0.31, 0.38, …],
+               "subs": [{"start": 0.31, "end": 2.1, "text": "..."}]}]}
 ```
+- `text`: the segment's narration lines joined with `\n`, original spelling (what the subtitles show).
+- `ct`: one time per character of `text` (2 decimals): when that character is spoken. From speech recognition
+  when `aligned` is true; otherwise proportional to text length (snapped to pauses; always so with `--silent`).
+- `subs`: subtitle chunks (~48 chars); each starts at its first character's `ct`, ends where the next starts.
+- `aligned`: every take was timed by speech recognition (≥ 60 % of characters matched; `match` = share per take).
+- `takes`: Gemini recordings used: 1 normally (the whole episode in one take), 2–3 if L1 had to fall back to
+  groups of 2 chapters, 0 for `--silent`.
+- `voice/asr.txt`: what the recogniser heard, per take — read it to spot words the voice said oddly.
+
+How L1 makes the voice (`tools/voice_long.py`, `tools/align.py`): all segments in order go to Gemini TTS in one
+call (lines joined by a newline, segments by a blank line, respellings applied), so the voice is the same from
+start to end. Exactly one model (`LONG_TTS_MODEL`, default `gemini-2.5-flash-preview-tts`; voice `GEMINI_VOICE`,
+default Charon); on HTTP 429/500/503 it waits 65 s and retries, up to 12 tries, never another model. A take
+shorter than 0.6× or longer than 1.6× the expected length (chars / 12 per s) is recorded once more; if still
+wrong, refused, or cut off before the end of the script (speech recognition did not hear the last words), the
+episode is recorded in groups (opening + ch1–2, ch3–4, ch5–6 + closing). faster-whisper (`small`, Thai, CPU;
+`requirements-long.txt`, model cached in L1) times every character; the take is cut per segment at the pause
+nearest each boundary.
+
+`pronounce.json` (repo-wide) — how the voice should say a word; only the TTS input changes, subtitles keep the
+script's spelling:
+```json
+{"Nvidia": "เอ็นวิเดีย", "TSMC": "ทีเอสเอ็มซี", "ดอลลาร์": "ดอลล่าร์"}
+```
+Keys are case-sensitive, the longest key wins ("SK Hynix" before "Hynix"), English keys match whole English
+words only ("AI" does not touch "OpenAI" or "RAID"); keys starting with `_` are notes. One episode can add or
+override entries with `"pronounce": {"Arm": "อาร์ม"}` in its `script.json`. Numbers stay as digits.
 Segment ids, in order: `opening`, then per chapter i (1-based) `interlude{i}` (kind `frame`) and `ch{i}` (kind `body`), then `closing`.
 
 **Body film contract** (`film/index.html`, written per episode): lemo page contract (`window.READY`, `window.render(t)`, `window.DUR`, optional `window.TEXTS`), reads chapter number from `new URLSearchParams(location.search).get('ch')`, loads `lf/timings.json` (render_long copies it in, subtitle times already shifted by `lead`), sets `DUR` to that chapter's `total`, reads numbers from `lf/data.json` (copy of the episode's data.json), draws subtitles with `LF.drawSubs` from `lf/subs.js`, Thai fonts from `lf/fonts/` (`Mitr-Medium.ttf`, `Mitr-Bold.ttf`, `Itim-Regular.ttf`).
@@ -55,7 +84,7 @@ Segment ids, in order: `opening`, then per chapter i (1-based) `interlude{i}` (k
 
 ## Local commands
 python3 longform/tools/validate_long.py <ep>
-python3 longform/tools/voice_long.py <ep> --silent          # no Gemini key: silent timing for drafts
+python3 longform/tools/voice_long.py <ep> --silent          # no Gemini key: silent timing for drafts (no ASR)
 python3 longform/tools/render_long.py <ep> --silent --stills ch1:5,ch2:20
 python3 -m pytest longform/tests -q
 Rendering the final film locally needs ffmpeg 7 (`mux.sh`); CI downloads it.

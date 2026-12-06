@@ -24,7 +24,15 @@ simple Thai, one question at a time. Never touch the Shorts pipeline (`pipeline/
    only at U+200B, otherwise its fallback can split words like อเมริกา; the uploader strips U+200B from YouTube metadata). Run
    `python3 longform/tools/validate_long.py <ep>` until it prints OK. Commit + push → L1 makes the voice.
    L1 pushes a `voice:` commit back to the branch: `git pull --no-rebase` before pushing again.
+   Before pushing, check the pronunciation: every English name/abbreviation in the narration needs an entry in
+   `longform/pronounce.json` (how a Thai finance presenter says it, e.g. `"Nvidia": "เอ็นวิเดีย"`); add missing
+   ones there (or, for this episode only, in script.json `"pronounce": {}`). Subtitles keep the original spelling.
 4. Wait for the `voice:` commit (`gh api repos/obsidianonly/shorts/commits?sha=<branch>&per_page=3`), then `git pull`.
+   L1 records the whole episode in ONE Gemini call (one consistent voice) and times every character with speech
+   recognition. Check `voice/timings.json`: `takes` should be 1 and `aligned` true (if not, the log has a
+   `::warning::`; timing then falls back to text length). Skim `voice/asr.txt` for names the voice said oddly;
+   if one is wrong, add/adjust its respelling, push, and re-run L1
+   (`gh workflow run long-voice.yml --ref <branch> -f episode=<dir>`; re-records the whole take: 1 call).
 
 ## 3. Film and preview
 1. Library: `sh ~/lemo-opuscar/plugin/skills/lemo-opuscar/scripts/setup.sh` (clone/update) and `… setup.sh deps`; then pin the library: `git -C ~/lemo-opuscar checkout 439b98af08b04400f8fd8a8dd19cd773c0c96532` (same commit L2 uses).
