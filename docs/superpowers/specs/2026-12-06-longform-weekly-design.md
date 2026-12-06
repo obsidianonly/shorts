@@ -98,6 +98,17 @@ Each `lines` entry is one subtitle line and one TTS chunk boundary.
   `--silent`, no upload.
 - Pilot: one real episode through all 8 steps; report wall time, number of sessions and quota feel to the owner.
 
+## Pilot episode (chosen by the owner on 2026-12-06)
+- Topic: **the US big-tech web** — how the major US tech companies are linked: who lends to / invests in whom,
+  who buys from whom, who is customer and who is supplier, which companies are upstream / midstream / downstream,
+  and how a sales drop at one company ripples down the chain. As detailed and complete as possible.
+- Skips step 1 (topic chosen). The ~1 min integration sample is an excerpt of this pilot (e.g. the upstream
+  "who makes the chips" section), so it is reused in the full episode.
+- Relationship facts (customers, suppliers, loans, stakes, revenue shares) do not come from `fetch_data.py`:
+  they are researched from company filings (10-K/20-F, earnings releases) and reputable news, stored in
+  `data.json` with a source URL and date per fact, and listed in `ที่มา.md` like the Shorts. The validator traces
+  every on-screen number and relationship to such an entry.
+
 ## Out of scope (for now)
 - Fully unattended weekly episodes (decided against until the pilot passes).
 - Thumbnails (YouTube's auto-pick is used; can be added later).
