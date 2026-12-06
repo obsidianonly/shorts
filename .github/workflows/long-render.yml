@@ -1,0 +1,113 @@
+name: L2 - Long render & upload
+# Starts when Claude pushes longform/episodes/<dir>/approved.json (owner approved the preview), or manually.
+on:
+  push:
+    paths:
+      - "longform/episodes/**/approved.json"
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Folder in longform/episodes/"
+        required: true
+        default: "_sample"
+      upload:
+        description: "Upload to YouTube?"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: long-render
+  cancel-in-progress: false
+env:
+  LEMO_SHA: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+  LEMO_LIB: /home/runner/lemo-opuscar
+  LEMO_OPUSCAR_HOME: /home/runner/lemo-opuscar
+  LEMO_ANGLE: swiftshader
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Which episode?
+        id: ep
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "dir=longform/episodes/${{ inputs.episode }}" >> "$GITHUB_OUTPUT"
+            echo "upload=${{ inputs.upload }}" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          f=$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" -- 'longform/episodes/*/approved.json' 2>/dev/null | tail -1)
+          [ -z "$f" ] && f=$(git show --name-only --pretty= HEAD -- 'longform/episodes/*/approved.json' | tail -1)
+          if [ -z "$f" ]; then echo "dir=" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "dir=$(dirname "$f")" >> "$GITHUB_OUTPUT"
+          case "$f" in *_sample*) echo "upload=false" >> "$GITHUB_OUTPUT";; *) echo "upload=true" >> "$GITHUB_OUTPUT";; esac
+      - if: steps.ep.outputs.dir != ''
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - if: steps.ep.outputs.dir != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - if: steps.ep.outputs.dir != ''
+        name: Install tools (ffmpeg 7, Thai fonts, lemo library)
+        run: |
+          pip install -r requirements.txt
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-thai-tlwg xz-utils
+          curl -sL https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz | sudo tar xJ -C /opt
+          echo /opt/ffmpeg-master-latest-linux64-gpl/bin >> "$GITHUB_PATH"
+          git clone -q https://github.com/lemomo-ai/lemo-opuscar.git "$LEMO_LIB"
+          git -C "$LEMO_LIB" checkout -q "$LEMO_SHA"
+          (cd "$LEMO_LIB" && sh plugin/skills/lemo-opuscar/scripts/setup.sh deps)
+          (cd "$LEMO_LIB" && npx playwright install-deps chromium)
+          ffmpeg -version | head -1
+      - if: steps.ep.outputs.dir != ''
+        name: Check script and voice
+        run: |
+          D="${{ steps.ep.outputs.dir }}"
+          python longform/tools/validate_long.py "$D"
+          test -f "$D/voice/timings.json" || { echo "::error::no voice yet - run L1 first"; exit 1; }
+          test -f "$D/film/index.html" || { echo "::error::no body film in $D/film"; exit 1; }
+      - if: steps.ep.outputs.dir != ''
+        name: Render
+        run: |
+          D="${{ steps.ep.outputs.dir }}"
+          if python -c "import json,sys; sys.exit(0 if json.load(open('$D/voice/timings.json'))['silent'] else 1)"; then
+            python longform/tools/render_long.py "$D" --silent
+          else python longform/tools/render_long.py "$D"; fi
+      - if: steps.ep.outputs.dir != ''
+        name: Keep a copy of the video (downloadable for 14 days)
+        uses: actions/upload-artifact@v4
+        with:
+          name: long-video
+          path: |
+            ${{ steps.ep.outputs.dir }}/build/final.mp4
+            ${{ steps.ep.outputs.dir }}/build/chapters.txt
+          retention-days: 14
+      - if: steps.ep.outputs.dir != '' && steps.ep.outputs.upload == 'true'
+        name: Upload to YouTube (private)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: private
+        run: python longform/tools/upload_long.py "${{ steps.ep.outputs.dir }}"
+      - if: steps.ep.outputs.dir != '' && steps.ep.outputs.upload == 'true'
+        name: Save episode + upload record on main
+        run: |
+          D="${{ steps.ep.outputs.dir }}"
+          [ -f "$D/youtube.json" ] || { echo "not uploaded, nothing to save"; exit 0; }
+          mkdir -p /tmp/ep && cp "$D/script.json" "$D/data.json" "$D/youtube.json" "$D/ที่มา.md" /tmp/ep/
+          git config user.name "shorts-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git stash -u -q || true
+          git fetch -q origin main && git checkout -q -B main origin/main
+          mkdir -p "$D" && cp /tmp/ep/* "$D/"
+          git add "$D"
+          git diff --cached --quiet && exit 0
+          git commit -m "uploaded: $D [skip ci]"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push origin main && break; sleep 5; done
