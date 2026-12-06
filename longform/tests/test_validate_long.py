@@ -89,3 +89,13 @@ def test_upper_bound_is_660():
     assert any("length" in e for e in check(script(lines_per_ch=17), data()))       # ~661 s
     s = script(lines_per_ch=18); s["is_sample"] = True                              # samples keep 720
     assert not any("length" in e for e in check(s, data()))
+
+
+def test_episode_pronounce_must_be_text_to_text():
+    s = script()
+    s["pronounce"] = {"Arm": "อาร์ม"}
+    assert check(s, data()) == []
+    s["pronounce"] = {"Arm": 1}
+    assert any("pronounce" in e for e in check(s, data()))
+    s["pronounce"] = ["Arm"]
+    assert any("pronounce" in e for e in check(s, data()))

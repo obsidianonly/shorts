@@ -34,6 +34,9 @@ def check(script, data):
     if errs:
         return errs
     sample = bool(script.get("is_sample"))
+    pr = script.get("pronounce", {})
+    if not isinstance(pr, dict) or not all(isinstance(k, str) and k and isinstance(v, str) and v for k, v in pr.items()):
+        errs.append('pronounce must be {"written": "spoken", ...} with non-empty text')
     if len(script["title"]) > 100:
         errs.append("title longer than 100 characters")
     n_ch = len(script["chapters"])
