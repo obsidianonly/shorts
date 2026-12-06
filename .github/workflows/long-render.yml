@@ -105,7 +105,12 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_PRIVACY: private
           D: ${{ steps.ep.outputs.dir }}
-        run: python longform/tools/upload_long.py "$D"
+        run: |
+          git fetch -q origin main || true
+          if git cat-file -e "origin/main:$D/youtube.json" 2>/dev/null; then
+            git show "origin/main:$D/youtube.json" > "$D/youtube.json"; echo "already uploaded (record on main) - skipping"; exit 0
+          fi
+          python longform/tools/upload_long.py "$D"
       - if: steps.ep.outputs.dir != '' && steps.ep.outputs.upload == 'true'
         name: Save episode + upload record on main
         env:
@@ -115,10 +120,18 @@ jobs:
           mkdir -p /tmp/ep && cp "$D/script.json" "$D/data.json" "$D/youtube.json" "$D/ที่มา.md" /tmp/ep/
           git config user.name "shorts-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # build/ and film/lf/ are big generated files (ignored only on the work branch): never commit them
+          rm -rf "$D/build" "$D/film/lf"
           git stash -u -q || true
           git fetch -q origin main && git checkout -q -B main origin/main
           mkdir -p "$D" && cp /tmp/ep/* "$D/"
-          git add "$D"
+          git add "$D/script.json" "$D/data.json" "$D/youtube.json" "$D/ที่มา.md"
           git diff --cached --quiet && exit 0
           git commit -m "uploaded: $D [skip ci]"
-          for i in 1 2 3; do git pull -q --rebase origin main && git push origin main && break; sleep 5; done
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push origin main && exit 0
+            sleep 5
+          done
+          echo "::error::could not save the upload record on main (video is uploaded; see youtube.json in the log above)"
+          cat "$D/youtube.json"
+          exit 1
