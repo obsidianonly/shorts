@@ -34,12 +34,19 @@ jobs:
           fetch-depth: 0
       - name: Which episode?
         id: ep
+        env:
+          EVENT: ${{ github.event_name }}
+          IN_EPISODE: ${{ inputs.episode }}
+          IN_UPLOAD: ${{ inputs.upload }}
+          BEFORE: ${{ github.event.before }}
+          SHA: ${{ github.sha }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "dir=longform/episodes/${{ inputs.episode }}" >> "$GITHUB_OUTPUT"
-            echo "upload=${{ inputs.upload }}" >> "$GITHUB_OUTPUT"; exit 0
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            echo "dir=longform/episodes/$IN_EPISODE" >> "$GITHUB_OUTPUT"
+            case "$IN_EPISODE" in *_sample*) echo "upload=false" >> "$GITHUB_OUTPUT";; *) echo "upload=$IN_UPLOAD" >> "$GITHUB_OUTPUT";; esac
+            exit 0
           fi
-          f=$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" -- 'longform/episodes/*/approved.json' 2>/dev/null | tail -1)
+          f=$(git diff --name-only "$BEFORE" "$SHA" -- 'longform/episodes/*/approved.json' 2>/dev/null | tail -1)
           [ -z "$f" ] && f=$(git show --name-only --pretty= HEAD -- 'longform/episodes/*/approved.json' | tail -1)
           if [ -z "$f" ]; then echo "dir=" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "dir=$(dirname "$f")" >> "$GITHUB_OUTPUT"
@@ -67,15 +74,17 @@ jobs:
           ffmpeg -version | head -1
       - if: steps.ep.outputs.dir != ''
         name: Check script and voice
+        env:
+          D: ${{ steps.ep.outputs.dir }}
         run: |
-          D="${{ steps.ep.outputs.dir }}"
           python longform/tools/validate_long.py "$D"
           test -f "$D/voice/timings.json" || { echo "::error::no voice yet - run L1 first"; exit 1; }
           test -f "$D/film/index.html" || { echo "::error::no body film in $D/film"; exit 1; }
       - if: steps.ep.outputs.dir != ''
         name: Render
+        env:
+          D: ${{ steps.ep.outputs.dir }}
         run: |
-          D="${{ steps.ep.outputs.dir }}"
           if python -c "import json,sys; sys.exit(0 if json.load(open('$D/voice/timings.json'))['silent'] else 1)"; then
             python longform/tools/render_long.py "$D" --silent
           else python longform/tools/render_long.py "$D"; fi
@@ -95,11 +104,13 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_PRIVACY: private
-        run: python longform/tools/upload_long.py "${{ steps.ep.outputs.dir }}"
+          D: ${{ steps.ep.outputs.dir }}
+        run: python longform/tools/upload_long.py "$D"
       - if: steps.ep.outputs.dir != '' && steps.ep.outputs.upload == 'true'
         name: Save episode + upload record on main
+        env:
+          D: ${{ steps.ep.outputs.dir }}
         run: |
-          D="${{ steps.ep.outputs.dir }}"
           [ -f "$D/youtube.json" ] || { echo "not uploaded, nothing to save"; exit 0; }
           mkdir -p /tmp/ep && cp "$D/script.json" "$D/data.json" "$D/youtube.json" "$D/ที่มา.md" /tmp/ep/
           git config user.name "shorts-bot"

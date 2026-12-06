@@ -10,20 +10,46 @@ from pathlib import Path
 from lf_common import env, read_json, write_json
 
 
+LIMIT = 4900  # YouTube allows 5000 BYTES; keep a margin
+DISCLAIMER = "⚠️ ไม่ใช่คำแนะนำการลงทุน ข้อมูลเพื่อการศึกษาเท่านั้น"
+
+
+def _nbytes(t):
+    return len(t.encode("utf-8"))
+
+
 def build_body(script, data, chapters, privacy):
-    title = script["title"].replace("\u200b", "")
-    desc = script["description"].replace("\u200b", "").strip() + "\n\n📖 สารบัญ\n" + chapters.strip()
+    z = "\u200b"
+    title = script["title"].replace(z, "")
+    tags = [t.replace(z, "") for t in script.get("tags", [])]
+    head = script["description"].replace(z, "").strip()
+    chap = "📖 สารบัญ\n" + chapters.strip()
+    tail = DISCLAIMER + "\n\n" + " ".join("#" + t.replace(" ", "") for t in tags[:5])
     seen, src = set(), []
     for f in data.get("facts", {}).values():
         s = f.get("source", {})
         if s.get("url") and s["url"] not in seen:
             seen.add(s["url"])
             src.append(f"• {s.get('name', '')}: {s['url']}")
-    if src:
-        desc += "\n\n📚 แหล่งข้อมูล\n" + "\n".join(src[:20])
-    desc += "\n\n⚠️ ไม่ใช่คำแนะนำการลงทุน ข้อมูลเพื่อการศึกษาเท่านั้น"
-    desc += "\n\n" + " ".join("#" + t.replace(" ", "") for t in script.get("tags", [])[:5])
-    return {"snippet": {"title": title[:100], "description": desc[:4900], "tags": script.get("tags", [])[:15],
+    src = src[:20]
+
+    def assemble(h, srcs):
+        parts = [h, chap]
+        if srcs:
+            parts.append("📚 แหล่งข้อมูล\n" + "\n".join(srcs))
+        parts.append(tail)
+        return "\n\n".join(parts)
+
+    while src and _nbytes(assemble(head, src)) > LIMIT:
+        src.pop()
+    desc = assemble(head, src)
+    if _nbytes(desc) > LIMIT:
+        over = _nbytes(desc) - LIMIT
+        h = head
+        while h and _nbytes(head) - _nbytes(h) < over:
+            h = h[:-1]
+        desc = assemble(h.rstrip(), src)
+    return {"snippet": {"title": title[:100], "description": desc, "tags": tags[:15],
                         "categoryId": "25", "defaultLanguage": "th", "defaultAudioLanguage": "th"},
             "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}}
 

@@ -27,3 +27,17 @@ def test_zero_width_space_stripped():
     s = {"title": "หัว​ข้อ​", "description": "เรื่อง​ย่อ", "tags": []}
     sn = build_body(s, D, CH, "private")["snippet"]
     assert sn["title"] == "หัวข้อ" and "​" not in sn["description"]
+
+
+def test_long_description_fits_bytes_and_keeps_chapters_disclaimer():
+    s = {"title": "หัว", "description": "ก" * 3000, "tags": ["หุ้น"]}
+    d = {"facts": {str(i): {"source": {"name": "n", "url": f"https://x{i}.example/" + "p" * 60}} for i in range(20)}}
+    desc = build_body(s, d, CH, "private")["snippet"]["description"]
+    assert len(desc.encode("utf-8")) <= 4900
+    assert "0:30 บทที่ 1: ต้นน้ำ" in desc and "ไม่ใช่คำแนะนำการลงทุน" in desc and "#หุ้น" in desc
+
+
+def test_tags_strip_zero_width_space():
+    s = {"title": "t", "description": "d", "tags": ["หุ้น\u200bอเมริกา", "Nv\u200bidia"]}
+    sn = build_body(s, D, CH, "private")["snippet"]
+    assert sn["tags"] == ["หุ้นอเมริกา", "Nvidia"] and "\u200b" not in sn["description"]
