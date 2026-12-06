@@ -1,0 +1,660 @@
+{
+ "asof": "2026-12-06",
+ "companies": {
+  "ASML": {
+   "name": "ASML",
+   "tier": "upstream",
+   "role": "ผู้ผลิตเครื่อง EUV รายเดียวในโลก"
+  },
+  "TSM": {
+   "name": "TSMC",
+   "tier": "upstream",
+   "role": "โรงงานรับจ้างผลิตชิป (foundry)"
+  },
+  "005930.KS": {
+   "name": "Samsung",
+   "tier": "upstream",
+   "role": "HBM และรับจ้างผลิตชิป (ลูกค้า Tesla)"
+  },
+  "000660.KS": {
+   "name": "SK Hynix",
+   "tier": "upstream",
+   "role": "ผู้นำตลาด HBM"
+  },
+  "MU": {
+   "name": "Micron",
+   "tier": "upstream",
+   "role": "HBM / หน่วยความจำ"
+  },
+  "INTC": {
+   "name": "Intel",
+   "tier": "upstream",
+   "role": "ลูกค้าเครื่อง EUV ของ ASML"
+  },
+  "NVDA": {
+   "name": "Nvidia",
+   "tier": "midstream",
+   "role": "ออกแบบชิป AI (GPU) ไม่มีโรงงาน"
+  },
+  "AMD": {
+   "name": "AMD",
+   "tier": "midstream",
+   "role": "ออกแบบ GPU/CPU ศูนย์ข้อมูล"
+  },
+  "AVGO": {
+   "name": "Broadcom",
+   "tier": "midstream",
+   "role": "ชิป AI สั่งตัด (TPU, MTIA, OpenAI) + เครือข่าย"
+  },
+  "MRVL": {
+   "name": "Marvell",
+   "tier": "midstream",
+   "role": "ชิปสั่งตัดและชิปเครือข่ายให้ AWS"
+  },
+  "ARM": {
+   "name": "Arm",
+   "tier": "midstream",
+   "role": "ขายแบบซีพียูและเก็บค่าลิขสิทธิ์"
+  },
+  "DELL": {
+   "name": "Dell",
+   "tier": "midstream",
+   "role": "ประกอบเซิร์ฟเวอร์ AI"
+  },
+  "SMCI": {
+   "name": "Super Micro",
+   "tier": "midstream",
+   "role": "ประกอบเซิร์ฟเวอร์ AI"
+  },
+  "MSFT": {
+   "name": "Microsoft",
+   "tier": "downstream",
+   "role": "คลาวด์ Azure, ผู้ถือหุ้น OpenAI"
+  },
+  "AMZN": {
+   "name": "Amazon (AWS)",
+   "tier": "downstream",
+   "role": "คลาวด์ AWS, ผู้ลงทุนในแอนโทรปิก"
+  },
+  "GOOGL": {
+   "name": "Alphabet (Google)",
+   "tier": "downstream",
+   "role": "Google Cloud, TPU, ผู้ลงทุนในแอนโทรปิก"
+  },
+  "META": {
+   "name": "Meta",
+   "tier": "downstream",
+   "role": "ใช้ AI ในแอปของตัวเอง"
+  },
+  "ORCL": {
+   "name": "Oracle",
+   "tier": "downstream",
+   "role": "คลาวด์ OCI, คู่สัญญา OpenAI"
+  },
+  "AAPL": {
+   "name": "Apple",
+   "tier": "downstream",
+   "role": "ลูกค้า TSMC อันดับ 2, ใช้ Gemini กับ Siri"
+  },
+  "TSLA": {
+   "name": "Tesla",
+   "tier": "downstream",
+   "role": "ออกแบบชิป AI เอง จ้าง TSMC/Samsung ผลิต"
+  },
+  "CRWV": {
+   "name": "CoreWeave",
+   "tier": "downstream",
+   "role": "คลาวด์ AI (neocloud), Nvidia ถือหุ้น"
+  },
+  "OpenAI": {
+   "name": "OpenAI (private)",
+   "tier": "downstream",
+   "role": "ผู้พัฒนาโมเดล AI, ลูกค้ารายใหญ่ของหลายบริษัท"
+  },
+  "Anthropic": {
+   "name": "Anthropic (private)",
+   "tier": "downstream",
+   "role": "ผู้พัฒนาโมเดล AI, ได้เงินลงทุนจาก Amazon/Google/Nvidia/Microsoft"
+  }
+ },
+ "facts": {
+  "amzn_q3": {
+   "text": "Amazon ไตรมาส 3/2026: AWS รายได้ 46.0 พันล้านดอลลาร์ โต 39%, backlog 578 พันล้าน, คาดงบลงทุน (cash capex) ปี 2026 ราว 220 พันล้าน",
+   "numbers": [
+    "46.0",
+    "39%",
+    "578",
+    "220"
+   ],
+   "source": {
+    "name": "Constellation Research: AWS Q3 revenue growth surges 39%, capex stings Amazon's cash flow",
+    "url": "https://www.constellationr.com/insights/news/aws-q3-revenue-growth-surges-39-capex-stings-amazons-cash-flow",
+    "date": "2026-10-29"
+   }
+  },
+  "googl_q3": {
+   "text": "Alphabet ไตรมาส 3/2026: คงคำแนะนำงบลงทุนปี 2026 ที่ 195-205 พันล้านดอลลาร์, งบลงทุนไตรมาส 3 = 51.4 พันล้าน, Google Cloud รายได้ 30.7 พันล้าน",
+   "numbers": [
+    "195",
+    "205",
+    "51.4",
+    "30.7"
+   ],
+   "source": {
+    "name": "9to5Google: Alphabet Q3 2026 earnings",
+    "url": "https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/",
+    "date": "2026-10-28"
+   }
+  },
+  "meta_q3": {
+   "text": "Meta คาดงบลงทุนปี 2026 (รวมเงินต้นสัญญาเช่าการเงิน) 135-145 พันล้านดอลลาร์ (แคบลงจาก 130-145)",
+   "numbers": [
+    "135",
+    "145"
+   ],
+   "source": {
+    "name": "Meta Reports Third Quarter 2026 Results (PR Newswire via Morningstar)",
+    "url": "https://www.morningstar.com/news/pr-newswire/20261021sf75627/meta-reports-third-quarter-2026-results",
+    "date": "2026-10-21"
+   }
+  },
+  "msft_capex": {
+   "text": "ไมโครซอฟท์: งบลงทุนปีปฏิทิน 2026 ราว 175 พันล้านดอลลาร์ (ปรับจาก 190 เพราะเปลี่ยนวิธีบันทึกสัญญาเช่า; แผนจริงแทบไม่เปลี่ยน)",
+   "numbers": [
+    "175"
+   ],
+   "source": {
+    "name": "CFO Dive: Microsoft holds line on AI spending plans",
+    "url": "https://www.cfodive.com/news/microsoft-holds-line-ai-spending-plans/826648/",
+    "date": "2026-07-30"
+   }
+  },
+  "capex_sum": {
+   "text": "ผลรวมงบลงทุนปี 2026 ของ 4 ยักษ์ (Amazon 220 + Alphabet 195 + Meta 135 + Microsoft 175 = 725 ใช้ตัวเลขต่ำสุดของแต่ละช่วง) ตรงกับที่ FT รวบรวมไว้ราว 725 พันล้านดอลลาร์",
+   "numbers": [
+    "725"
+   ],
+   "source": {
+    "name": "Yahoo Finance (FT compilation): Magnificent 7 earnings rush reveals AI spending surge, hyperscaler capex set to reach $725 billion in 2026",
+    "url": "https://finance.yahoo.com/markets/article/magnificent-7-earnings-rush-reveals-ai-spending-surge-with-hyperscaler-capex-set-to-reach-725-billion-in-2026-224901707.html",
+    "date": "2026-05"
+   }
+  },
+  "nvda_fy26": {
+   "text": "Nvidia ปีงบ 2026 (จบ ม.ค. 2026): รายได้ 215.9 พันล้านดอลลาร์, ศูนย์ข้อมูล 193.7 พันล้าน",
+   "numbers": [
+    "215.9",
+    "193.7"
+   ],
+   "source": {
+    "name": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026",
+    "date": "2026-02-25"
+   }
+  },
+  "nvda_cust_fy26": {
+   "text": "Nvidia 10-K ปีงบ 2026: ลูกค้าตรง (direct customer) รายหนึ่ง 22% ของรายได้ อีกราย 14% (ไม่เปิดชื่อ)",
+   "numbers": [
+    "22%",
+    "14%"
+   ],
+   "source": {
+    "name": "NVIDIA Form 10-K FY2026 (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "date": "2026-02-25"
+   }
+  },
+  "nvda_q3fy27": {
+   "text": "Nvidia ไตรมาส 3 ปีงบ 2027 (จบ 25 ต.ค. 2026): รายได้ 115.8 พันล้านดอลลาร์ โต 103%, ศูนย์ข้อมูล 107.6 พันล้าน, คาดไตรมาส 4 ราว 130 พันล้าน",
+   "numbers": [
+    "115.8",
+    "103%",
+    "107.6",
+    "130"
+   ],
+   "source": {
+    "name": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+    "date": "2026-11-17"
+   }
+  },
+  "nvda_hyperscale": {
+   "text": "Nvidia ไตรมาส 3 ปีงบ 2027: ศูนย์ข้อมูล 107.6 พันล้าน แบ่งเป็นกลุ่ม Hyperscale 60.1 พันล้าน (โต 71%) และ AI cloud/อุตสาหกรรม/องค์กร 47.5 พันล้าน (โต 195%) ตาม CFO commentary",
+   "numbers": [
+    "60.1",
+    "47.5",
+    "107.6"
+   ],
+   "source": {
+    "name": "Xenospectrum: Nvidia FY2027 Q3 data center growth (citing NVIDIA CFO commentary)",
+    "url": "https://xenospectrum.com/en/nvidia-fy2027-q3-data-center-growth/",
+    "date": "2026-11-18"
+   }
+  },
+  "tsmc_cust": {
+   "text": "TSMC ปี 2025: ลูกค้าใหญ่สุด (รายงานว่าคือ Nvidia) 19% ของรายได้ จาก 12% ในปี 2024; อันดับสอง (Apple) 17% จาก 22% — TSMC ไม่เปิดชื่อลูกค้า",
+   "numbers": [
+    "19%",
+    "12%",
+    "17%",
+    "22%"
+   ],
+   "source": {
+    "name": "TechPowerUp: NVIDIA Beats Apple to Become TSMC's Largest Customer",
+    "url": "https://www.techpowerup.com/346835/nvidia-beats-apple-to-become-tsmcs-largest-customer",
+    "date": "2026-02-27"
+   }
+  },
+  "tsmc_q3": {
+   "text": "TSMC ไตรมาส 3/2026: รายได้ 46.72 พันล้านดอลลาร์, HPC 68% ของรายได้, งบลงทุนปี 2026 คงที่ 60-64 พันล้านดอลลาร์",
+   "numbers": [
+    "46.72",
+    "68%",
+    "60",
+    "64"
+   ],
+   "source": {
+    "name": "TSMC Form 6-K 3Q26 earnings release (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm",
+    "date": "2026-10-15"
+   }
+  },
+  "tsmc_amd": {
+   "text": "AMD: ซีพียู EPYC 'Venice' เป็นชิป HPC ตัวแรกที่ใช้กระบวนการ 2 นาโนเมตร (N2) ของ TSMC",
+   "numbers": [],
+   "source": {
+    "name": "AMD newsroom: AMD Achieves First TSMC N2 Product Silicon Milestone",
+    "url": "https://newsroom.amd.com/news/amd-achieves-first-tsmc-n2-product-silicon-milesto/",
+    "date": "2025-04-14"
+   }
+  },
+  "tsmc_google": {
+   "text": "TSMC ผลิตชิปสั่งตัดของกูเกิล (TPU ที่ออกแบบร่วมกับบรอดคอม) และผลิตให้ยักษ์คลาวด์ทั้งห้าราย",
+   "numbers": [],
+   "source": {
+    "name": "Tom's Hardware: The custom AI ASIC state of play (May 2026)",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/custom-ai-asics-examined-from-broadcom-to-mtia",
+    "date": "2026-05"
+   }
+  },
+  "asml_euv": {
+   "text": "ASML ผูกขาดเครื่อง EUV ราคาเครื่องละราว 250 ล้านดอลลาร์ ใหญ่เท่ารถบัสโรงเรียน ส่งทางเครื่องบินไปโรงงานของ TSMC ซัมซุง SK Hynix อินเทล ไมครอน",
+   "numbers": [
+    "250"
+   ],
+   "source": {
+    "name": "Reuters Explainer: The $250 million ASML 'printer' behind Nvidia's chips (via Yahoo Finance)",
+    "url": "https://finance.yahoo.com/news/explainer-250-million-asml-printer-050227041.html",
+    "date": "2026-01-28"
+   }
+  },
+  "asml_2025": {
+   "text": "ASML ปี 2025: ยอดขายรวม 32.7 พันล้านยูโร; ลูกค้า 4 รายที่แต่ละรายเกิน 10% รวมกัน 61.2% ของยอดขาย",
+   "numbers": [
+    "32.7",
+    "61.2%"
+   ],
+   "source": {
+    "name": "ASML Form 20-F FY2025 (SEC) / ASML Q4 2025 results",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000937966/000162828026011378/asml-20251231.htm",
+    "date": "2026-02"
+   }
+  },
+  "asml_q3": {
+   "text": "ASML ไตรมาส 3/2026 ยอดขาย 11.7 พันล้านยูโร; คาดยอดขายทั้งปี 2026 ที่ 44-45 พันล้านยูโร",
+   "numbers": [
+    "44",
+    "45"
+   ],
+   "source": {
+    "name": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026 (press release via Seeking Alpha)",
+    "url": "https://seekingalpha.com/pr/20684919",
+    "date": "2026-10-14"
+   }
+  },
+  "hbm_share": {
+   "text": "ส่วนแบ่งตลาด HBM ไตรมาส 2/2026 (Counterpoint): SK Hynix 50% (จาก 58%), ซัมซุง 33%, ไมครอน 18%",
+   "numbers": [
+    "50%",
+    "33%",
+    "18%"
+   ],
+   "source": {
+    "name": "SamMobile citing Counterpoint Research HBM market share Q2 2026",
+    "url": "https://www.sammobile.com/?p=16676368",
+    "date": "2026-09-03"
+   }
+  },
+  "skhynix_q3": {
+   "text": "SK Hynix ไตรมาส 3/2026: DRAM และ HBM ถูกจองเต็มถึงปี 2029; อัตรากำไรจากการดำเนินงานราว 80%",
+   "numbers": [],
+   "source": {
+    "name": "Korea JoongAng Daily: SK hynix says DRAM, HBM booked through 2029 as profit soars",
+    "url": "https://koreajoongangdaily.com/business/sk-hynix-says-dram-hbm-booked-through-2029-as-profit-soars-to-62b/12942008",
+    "date": "2026-10-28"
+   }
+  },
+  "amd_q3": {
+   "text": "AMD ไตรมาส 3/2026: รายได้ศูนย์ข้อมูล 8.5 พันล้านดอลลาร์ โต 97%; Anthropic, Meta, Microsoft, OpenAI, Oracle Cloud เริ่มใช้ระบบ Helios (MI450)",
+   "numbers": [
+    "8.5",
+    "97%"
+   ],
+   "source": {
+    "name": "Constellation Research: AMD Q3 shines as data center revenue nearly doubles",
+    "url": "https://www.constellationr.com/insights/news/amd-q3-shines-data-center-revenue-nearly-doubles",
+    "date": "2026-11-03"
+   }
+  },
+  "avgo_q3": {
+   "text": "Broadcom ไตรมาส 3 ปีงบ 2026 (จบ 2 ส.ค. 2026): รายได้ชิป AI 16.7 พันล้านดอลลาร์ โต 221%; คาดไตรมาส 4 ที่ 21.7 พันล้าน; ลูกค้ารวม Google (TPU), Anthropic, OpenAI",
+   "numbers": [
+    "16.7",
+    "221%",
+    "21.7"
+   ],
+   "source": {
+    "name": "Broadcom Form 8-K Q3 FY2026 earnings release (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm",
+    "date": "2026-09-02"
+   }
+  },
+  "avgo_openai": {
+   "text": "OpenAI-Broadcom: ร่วมพัฒนาชิปเร่งความเร็ว AI สั่งตัด 10 กิกะวัตต์ เริ่มครึ่งหลังปี 2026 ถึงสิ้นปี 2029",
+   "numbers": [
+    "10"
+   ],
+   "source": {
+    "name": "OpenAI: OpenAI and Broadcom announce strategic collaboration",
+    "url": "https://openai.com/index/openai-and-broadcom-announce-strategic-collaboration/",
+    "date": "2025-10-13"
+   }
+  },
+  "avgo_meta": {
+   "text": "Meta-Broadcom: ขยายความร่วมมือพัฒนาชิป MTIA ของ Meta ถึงปี 2029 เริ่มที่มากกว่า 1 กิกะวัตต์",
+   "numbers": [],
+   "source": {
+    "name": "Meta Newsroom: Meta Partners With Broadcom to Co-Develop Custom AI Silicon",
+    "url": "https://about.fb.com/news/2026/04/meta-partners-with-broadcom-to-co-develop-custom-ai-silicon/",
+    "date": "2026-04-14"
+   }
+  },
+  "mrvl_q3": {
+   "text": "Marvell ไตรมาส 3 ปีงบ 2027: รายได้ศูนย์ข้อมูล 2.65 พันล้านดอลลาร์ = 84% ของรายได้",
+   "numbers": [
+    "84%"
+   ],
+   "source": {
+    "name": "Neoteo: Marvell reported record fiscal Q3 2027 revenue, up 52%",
+    "url": "https://www.neoteo.com/en/marvell-reported-record-fiscal-q3-2027-revenue-up-52",
+    "date": "2026-12-01"
+   }
+  },
+  "mrvl_aws": {
+   "text": "Marvell-AWS: ข้อตกลง 5 ปีหลายรุ่น ครอบคลุมชิป AI สั่งตัดและชิปเครือข่ายสำหรับศูนย์ข้อมูล",
+   "numbers": [],
+   "source": {
+    "name": "Marvell: Marvell Expands Strategic Collaboration with AWS",
+    "url": "https://investor.marvell.com/news-events/press-releases/detail/121/marvell-expands-strategic-collaboration-with-aws-to-enable-accelerated-infrastructure-for-ai-in-the-cloud",
+    "date": "2024-12-02"
+   }
+  },
+  "arm_q2": {
+   "text": "Arm ไตรมาส 2 ปีงบ 2027: รายได้ 1.44 พันล้านดอลลาร์; ค่าลิขสิทธิ์ (royalty) จากศูนย์ข้อมูลโตเป็นเท่าตัวจากปีก่อน",
+   "numbers": [],
+   "source": {
+    "name": "Arm Newsroom: Arm Q2 FYE27 results",
+    "url": "https://newsroom.arm.com/news/arm-q2-fye27-results",
+    "date": "2026-11"
+   }
+  },
+  "arm_hyperscale": {
+   "text": "ซีพียูบนสถาปัตยกรรม Arm: AWS Graviton, Google Axion, Microsoft Cobalt และ Nvidia Grace/Vera",
+   "numbers": [],
+   "source": {
+    "name": "Arm Newsroom blog: Half of compute shipped to top hyperscalers in 2025 will be Arm-based",
+    "url": "https://newsroom.arm.com/blog/half-of-compute-shipped-to-top-hyperscalers-in-2025-will-be-arm-based",
+    "date": "2025-04-02"
+   }
+  },
+  "dell_q3": {
+   "text": "Dell ไตรมาส 3 ปีงบ 2027 (จบ 30 ต.ค. 2026): ออร์เดอร์เซิร์ฟเวอร์ AI ใหม่ 60.2 พันล้าน, ยอดค้างส่ง (backlog) AI 132.3 พันล้านดอลลาร์; ออร์เดอร์ใหม่ส่วนใหญ่เป็น Nvidia Vera Rubin",
+   "numbers": [
+    "132.3"
+   ],
+   "source": {
+    "name": "The Next Platform: Dell Is Finally Making Money On GenAI As Traditional Servers Boom",
+    "url": "https://www.nextplatform.com/compute/2026/11/25/dell-is-finally-making-money-on-genai-as-traditional-servers-boom/5312184",
+    "date": "2026-11-25"
+   }
+  },
+  "smci_q1": {
+   "text": "Super Micro ไตรมาส 1 ปีงบ 2027: รายได้ 19.9 พันล้านดอลลาร์; ลูกค้ารายใหญ่สุดรายเดียว 44% ของรายได้ (ปีงบ 2026 = 28%)",
+   "numbers": [
+    "19.9",
+    "44%"
+   ],
+   "source": {
+    "name": "Crypto Briefing: Super Micro's AI boom leans heavily on one giant customer",
+    "url": "https://cryptobriefing.com/super-micro-ai-revenue-customer-concentration/",
+    "date": "2026-11-03"
+   }
+  },
+  "msft_q1fy27": {
+   "text": "ไมโครซอฟท์ไตรมาส 1 ปีงบ 2027 (จบ ก.ย. 2026): Azure โต 48%, commercial RPO 677 พันล้านดอลลาร์",
+   "numbers": [
+    "48%",
+    "677"
+   ],
+   "source": {
+    "name": "Redmond Magazine: Microsoft revenue jumps as Azure and AI demand fuel growth",
+    "url": "https://redmondmag.com/articles/2026/10/30/microsoft-revenue-jumps-as-azure-and-ai-demand--fuel-growth.aspx",
+    "date": "2026-10-30"
+   }
+  },
+  "orcl_q1": {
+   "text": "ออราเคิลไตรมาส 1 ปีงบ 2027 (จบ 31 ส.ค. 2026): RPO 664 พันล้านดอลลาร์ เพิ่ม 209 พันล้านจากปีก่อน; Cloud Infrastructure โต 121%; กระแสเงินสดอิสระติดลบ 5 พันล้าน",
+   "numbers": [
+    "664",
+    "209",
+    "121%"
+   ],
+   "source": {
+    "name": "Oracle Q1 FY27 earnings press release",
+    "url": "https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/",
+    "date": "2026-09-10"
+   }
+  },
+  "apple_gemini": {
+   "text": "Apple ใช้โมเดล Gemini ของกูเกิลกับ Siri รุ่นใหม่ (ประกาศ ม.ค. 2026); ไม่เปิดเผยมูลค่า — Bloomberg (Gurman) รายงานราว 1 พันล้านดอลลาร์ต่อปี",
+   "numbers": [],
+   "source": {
+    "name": "TechCrunch: Google's Gemini to power Apple's AI features like Siri",
+    "url": "https://techcrunch.com/2026/01/12/googles-gemini-to-power-apples-ai-features-like-siri/",
+    "date": "2026-01-12"
+   }
+  },
+  "google_apple_search": {
+   "text": "เอกสารศาลคดีผูกขาด: กูเกิลจ่ายให้ Apple 20 พันล้านดอลลาร์ในปี 2022 เพื่อเป็นเสิร์ชหลักใน Safari",
+   "numbers": [
+    "20"
+   ],
+   "source": {
+    "name": "Bloomberg: Google's Payments to Apple Reached $20 Billion in 2022, Antitrust Court Documents Show",
+    "url": "https://www.bloomberg.com/news/articles/2024-05-01/google-s-payments-to-apple-reached-20-billion-in-2022-cue-says",
+    "date": "2024-05-01"
+   }
+  },
+  "tesla_chips": {
+   "text": "เทสลาเซ็นสัญญาราว 16.5 พันล้านดอลลาร์ให้ซัมซุงผลิตชิป AI6 ที่เท็กซัส ถึงสิ้นปี 2033; ชิป AI5 ผลิตกับ TSMC",
+   "numbers": [
+    "16.5"
+   ],
+   "source": {
+    "name": "TechCrunch: Tesla signs $16.5B deal with Samsung to make AI chips",
+    "url": "https://techcrunch.com/2025/07/28/tesla-signs-16-5b-deal-with-samsung-to-make-ai-chips",
+    "date": "2025-07-28"
+   }
+  },
+  "msft_openai": {
+   "text": "ข้อตกลงใหม่ไมโครซอฟท์-OpenAI: ไมโครซอฟท์ถือหุ้น OpenAI Group PBC ราว 27% มูลค่าราว 135 พันล้านดอลลาร์; OpenAI สัญญาซื้อ Azure เพิ่ม 250 พันล้านดอลลาร์",
+   "numbers": [
+    "27%",
+    "135",
+    "250"
+   ],
+   "source": {
+    "name": "Microsoft Official Blog: The next chapter of the Microsoft–OpenAI partnership",
+    "url": "https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/",
+    "date": "2025-10-28"
+   }
+  },
+  "msft_rpo_openai": {
+   "text": "ไมโครซอฟท์ไตรมาส 2 ปีงบ 2026: commercial RPO 625 พันล้านดอลลาร์ ราว 45% มาจากสัญญากับ OpenAI",
+   "numbers": [
+    "625",
+    "45%"
+   ],
+   "source": {
+    "name": "The Motley Fool: Microsoft (MSFT) Q2 2026 earnings call transcript",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/01/28/microsoft-msft-q2-2026-earnings-call-transcript/",
+    "date": "2026-01-28"
+   }
+  },
+  "amzn_anthropic": {
+   "text": "อเมซอนลงทุนเพิ่มในแอนโทรปิกได้ถึง 25 พันล้านดอลลาร์ (5 ทันที + 20 ตามเป้าหมาย) บนเงิน 8 พันล้านเดิม; แอนโทรปิกสัญญาใช้ AWS มากกว่า 100 พันล้านดอลลาร์ใน 10 ปี",
+   "numbers": [
+    "25",
+    "100"
+   ],
+   "source": {
+    "name": "The Motley Fool: Amazon to invest $25 billion in this AI start-up",
+    "url": "https://www.fool.com/investing/2026/04/21/amazon-to-invest-25-billion-in-this-ai-start-up/",
+    "date": "2026-04-21"
+   }
+  },
+  "googl_anthropic": {
+   "text": "กูเกิลลงทุนในแอนโทรปิกได้ถึง 40 พันล้านดอลลาร์ (10 ทันที + 30 ตามเป้าหมาย) พร้อมขยายการเข้าถึงพลังประมวลผลกับกูเกิลและบรอดคอม",
+   "numbers": [
+    "40"
+   ],
+   "source": {
+    "name": "Axios: Google's $40B Anthropic move is Big Tech's latest huge AI bet",
+    "url": "https://axios.com/2026/04/24/google-amazon-anthropic-investment",
+    "date": "2026-04-24"
+   }
+  },
+  "anth_msft_nvda": {
+   "text": "Nvidia และไมโครซอฟท์จะลงทุนในแอนโทรปิกสูงสุด 10 และ 5 พันล้านดอลลาร์; แอนโทรปิกสัญญาซื้อ Azure 30 พันล้านดอลลาร์",
+   "numbers": [
+    "30"
+   ],
+   "source": {
+    "name": "Microsoft Official Blog: Microsoft, NVIDIA and Anthropic announce strategic partnerships",
+    "url": "https://blogs.microsoft.com/blog/2025/11/18/microsoft-nvidia-and-anthropic-announce-strategic-partnerships/",
+    "date": "2025-11-18"
+   }
+  },
+  "nvda_openai_loi": {
+   "text": "Nvidia-OpenAI หนังสือแสดงเจตจำนง: ระบบ Nvidia อย่างน้อย 10 กิกะวัตต์ และ Nvidia ตั้งใจทยอยลงทุนใน OpenAI สูงสุด 100 พันล้านดอลลาร์ตามการติดตั้ง",
+   "numbers": [
+    "100"
+   ],
+   "source": {
+    "name": "NVIDIA Newsroom: OpenAI and NVIDIA Announce Strategic Partnership to Deploy 10 Gigawatts of NVIDIA Systems",
+    "url": "https://nvidianews.nvidia.com/news/openai-and-nvidia-announce-strategic-partnership-to-deploy-10gw-of-nvidia-systems",
+    "date": "2025-09-22"
+   }
+  },
+  "nvda_openai_30": {
+   "text": "รายงานล่าสุด: เงินที่ Nvidia ลงทุนจริงใน OpenAI ปีนี้คือ 30 พันล้านดอลลาร์ (ต่ำกว่าแผน 100 พันล้านเดิม)",
+   "numbers": [
+    "30"
+   ],
+   "source": {
+    "name": "The Motley Fool: Sam Altman's OpenAI took a $30 billion investment",
+    "url": "https://fool.com/investing/2026/11/24/sam-altmans-openai-took-a-30-billion-investment",
+    "date": "2026-11-24"
+   }
+  },
+  "amd_openai": {
+   "text": "AMD-OpenAI: GPU AMD Instinct 6 กิกะวัตต์; AMD ออกใบสำคัญแสดงสิทธิ (warrant) ให้ OpenAI ซื้อหุ้นได้ถึง 160 ล้านหุ้น ราคาใช้สิทธิ 0.01 ดอลลาร์ (1 เซนต์) ต่อหุ้น",
+   "numbers": [
+    "160"
+   ],
+   "source": {
+    "name": "OpenAI: AMD and OpenAI announce strategic partnership",
+    "url": "https://openai.com/index/openai-amd-strategic-partnership",
+    "date": "2025-10-06"
+   }
+  },
+  "nvda_coreweave": {
+   "text": "Nvidia ซื้อหุ้น CoreWeave เพิ่ม 2 พันล้านดอลลาร์ (ม.ค. 2026); มีสัญญา (order form) 6.3 พันล้านดอลลาร์ที่ Nvidia ต้องซื้อความจุที่ขายไม่ออกถึง เม.ย. 2032",
+   "numbers": [
+    "6.3"
+   ],
+   "source": {
+    "name": "TechCrunch: Nvidia invests $2B to help debt-ridden CoreWeave add 5GW of AI compute",
+    "url": "https://techcrunch.com/2026/01/26/nvidia-invests-2b-to-help-debt-ridden-coreweave-add-5gw-of-ai-compute",
+    "date": "2026-01-26"
+   }
+  },
+  "orcl_openai": {
+   "text": "WSJ รายงาน: OpenAI เซ็นสัญญาซื้อพลังประมวลผลจากออราเคิลราว 300 พันล้านดอลลาร์ ราว 5 ปี เริ่มปี 2027 (4.5 กิกะวัตต์)",
+   "numbers": [
+    "300"
+   ],
+   "source": {
+    "name": "TechCrunch: Why the Oracle-OpenAI deal caught Wall Street by surprise (citing WSJ)",
+    "url": "https://techcrunch.com/2025/09/12/why-the-oracle-openai-deal-caught-wall-street-by-surprise",
+    "date": "2025-09-12"
+   }
+  },
+  "orcl_financing": {
+   "text": "ออราเคิลประกาศแผนระดมทุนปีปฏิทิน 2026 รวม 45-50 พันล้านดอลลาร์ ทั้งหนี้และทุน",
+   "numbers": [
+    "45",
+    "50"
+   ],
+   "source": {
+    "name": "Oracle: Oracle announces Equity and Debt Financing Plan for Calendar Year 2026",
+    "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Equity-and-Debt-Financing-Plan-for-Calendar-Year-2026/default.aspx",
+    "date": "2026-02-01"
+   }
+  },
+  "meta_blueowl": {
+   "text": "Meta ตั้งกิจการร่วมค้ากับกองทุนของ Blue Owl สร้างศูนย์ข้อมูล Hyperion ในลุยเซียนา ระดมหนี้ราว 27 พันล้านดอลลาร์; Blue Owl ถือ 80% Meta ถือ 20% และ Meta เช่าใช้",
+   "numbers": [
+    "27",
+    "20%"
+   ],
+   "source": {
+    "name": "Bloomberg: Blue Owl seals largest private capital deal for Meta's AI growth",
+    "url": "https://www.bloomberg.com/news/articles/2025-10-16/blue-owl-seals-largest-private-capital-deal-for-meta-s-ai-growth",
+    "date": "2025-10-16"
+   }
+  },
+  "openai_commit": {
+   "text": "Sam Altman: OpenAI มีภาระผูกพันด้านศูนย์ข้อมูล/พลังประมวลผลราว 1.4 ล้านล้านดอลลาร์ใน 8 ปีข้างหน้า",
+   "numbers": [
+    "1.4"
+   ],
+   "source": {
+    "name": "TechCrunch (Sam Altman on OpenAI commitments)",
+    "url": "https://techcrunch.com/?p=3065810",
+    "date": "2025-11"
+   }
+  },
+  "openai_arr": {
+   "text": "Axios: รายได้ต่อปีแบบ annualized run rate ของ OpenAI เกือบ 70 พันล้านดอลลาร์ (บางแหล่งที่นับแบบสุทธิระบุราว 50 พันล้าน)",
+   "numbers": [
+    "70"
+   ],
+   "source": {
+    "name": "Axios: Scoop: OpenAI's annual recurring revenue nears $70B",
+    "url": "https://axios.com/2026/09/29/scoop-openais-annual-recurring-revenue-nears-70b",
+    "date": "2026-09-29"
+   }
+  }
+ }
+}
