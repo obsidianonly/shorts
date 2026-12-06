@@ -99,3 +99,37 @@ def test_episode_pronounce_must_be_text_to_text():
     assert any("pronounce" in e for e in check(s, data()))
     s["pronounce"] = ["Arm"]
     assert any("pronounce" in e for e in check(s, data()))
+
+
+def th(**kw):
+    t = {"text": ["ถ้า Nvidia ล้ม", "ใครพังตาม?"], "mood": "worried", "logos": ["NVDA", "MSFT"], "accent": "red"}
+    t.update(kw)
+    s = script()
+    s["thumbnail"] = t
+    return check(s, data())
+
+
+def test_thumbnail_ok_and_optional():
+    assert th() == []
+    assert th(mood="talk", accent="green", logos=[]) == []
+
+
+def test_thumbnail_text_rules():
+    assert th(text=[]) and th(text=["a", "b", "c"]) and th(text="abc")
+    assert any("longer" in e for e in th(text=["ก" * 17]))
+    assert th(text=["ก" * 16]) == []
+
+
+def test_thumbnail_enums_and_logos():
+    assert th(mood="angry") and th(accent="blue")
+    assert any("logo" in e for e in th(logos=["NOPE_X"]))
+    assert th(logos=["NVDA"] * 7)
+
+
+def test_thumbnail_episode_logo(tmp_path):
+    (tmp_path / "film" / "logos").mkdir(parents=True)
+    (tmp_path / "film" / "logos" / "ZZZZ.png").write_bytes(b"x")
+    s = script()
+    s["thumbnail"] = {"text": ["a"], "logos": ["ZZZZ"]}
+    assert check(s, data()) != []
+    assert check(s, data(), tmp_path) == []

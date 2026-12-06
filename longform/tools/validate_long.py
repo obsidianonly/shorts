@@ -7,11 +7,43 @@ import re
 import sys
 from pathlib import Path
 
-from lf_common import est_seconds, read_json, segments
+from lf_common import ROOT, est_seconds, read_json, segments
 
 NUM = re.compile(r"\d[\d,]*(?:\.\d+)?%?")
 REQUIRED = ["date", "style", "show_title", "title", "description", "tags", "opening", "chapters", "closing"]
 MAX_LINE = 160
+THUMB_MAX_CHARS = 16
+MOODS = ("talk", "happy", "worried")
+ACCENTS = ("red", "green", "yellow")
+
+
+def check_thumbnail(th, ep=None):
+    """Optional script.json "thumbnail": {text: [1-2 lines <= 16 chars], mood, logos: [<= 6 tickers], accent}."""
+    errs = []
+    if not isinstance(th, dict):
+        return ["thumbnail must be an object"]
+    text = th.get("text")
+    if not isinstance(text, list) or not 1 <= len(text) <= 2 or not all(isinstance(t, str) and t.strip() for t in text):
+        errs.append("thumbnail.text must be a list of 1-2 non-empty strings")
+    else:
+        for t in text:
+            if len(t.replace("\u200b", "")) > THUMB_MAX_CHARS:
+                errs.append(f"thumbnail.text line longer than {THUMB_MAX_CHARS} characters: {t}")
+    if "mood" in th and th["mood"] not in MOODS:
+        errs.append(f"thumbnail.mood must be one of {'/'.join(MOODS)}")
+    if "accent" in th and th["accent"] not in ACCENTS:
+        errs.append(f"thumbnail.accent must be one of {'/'.join(ACCENTS)}")
+    logos = th.get("logos", [])
+    if not isinstance(logos, list) or len(logos) > 6:
+        errs.append("thumbnail.logos must be a list of at most 6 tickers")
+    else:
+        for t in logos:
+            found = isinstance(t, str) and re.fullmatch(r"[A-Za-z0-9.\-]+", t) and (
+                (ROOT / "assets" / "logos" / f"{t}.png").exists()
+                or (ep is not None and (Path(ep) / "film" / "logos" / f"{t}.png").exists()))
+            if not found:
+                errs.append(f"thumbnail logo not found: {t} (assets/logos/{t}.png)")
+    return errs
 
 
 def numbers_in(text):
@@ -26,7 +58,7 @@ def _free(n):
     return v <= 10 or 1900 <= v <= 2100
 
 
-def check(script, data):
+def check(script, data, ep=None):
     errs = []
     for k in REQUIRED:
         if k not in script:
@@ -39,6 +71,8 @@ def check(script, data):
         errs.append('pronounce must be {"written": "spoken", ...} with non-empty text')
     if len(script["title"]) > 100:
         errs.append("title longer than 100 characters")
+    if "thumbnail" in script:
+        errs += check_thumbnail(script["thumbnail"], ep)
     n_ch = len(script["chapters"])
     if not (1 <= n_ch <= 6 if sample else 5 <= n_ch <= 6):
         errs.append(f"chapters: {n_ch} (need 5-6)")
@@ -91,7 +125,7 @@ def sources_md(script, data):
 def main():
     ep = Path(sys.argv[1])
     script, data = read_json(ep / "script.json"), read_json(ep / "data.json")
-    errs = check(script, data)
+    errs = check(script, data, ep)
     if errs:
         print("PROBLEMS:\n- " + "\n- ".join(errs))
         sys.exit(1)

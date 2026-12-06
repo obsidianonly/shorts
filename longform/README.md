@@ -12,6 +12,11 @@ private video on the channel → owner makes it Public.
 topic.md · data.json · script.json · ที่มา.md (written by the validator) · voice/ (L1) · film/ (body film) ·
 preview.jpg · approved.json · youtube.json (after upload). `build/` and `film/lf/` are generated, not committed.
 
+Thumbnail: `thumb/` is the 1280×720 page (host + huge outlined text + logo tiles, spec from `script.json`
+`thumbnail`); `python3 longform/tools/thumbnail.py <ep> [--out PATH]` renders `build/thumbnail.jpg` (≤ 2 MB) with
+the lemo library's `still.mjs` (derives a default from the title if the field is missing). L2 renders it before
+the upload; `upload_long.py` sets it with `thumbnails().set` (a failure is only a warning).
+
 ## Formats
 `data.json`
 ```json
@@ -29,6 +34,7 @@ preview.jpg · approved.json · youtube.json (after upload). `build/` and `film/
 {
   "date": "2026-12-06", "is_sample": false, "style": "<lemo slug>",
   "show_title": "ใยแมงมุมหุ้นเทคอเมริกา", "title": "<= 100 chars", "description": "...", "tags": ["หุ้นอเมริกา"],
+  "thumbnail": {"text": ["line 1", "line 2"], "mood": "worried", "logos": ["NVDA"], "accent": "red"},   // optional
   "opening": {"lines": ["..."], "facts": []},
   "chapters": [{"title": "ต้นน้ำ: ใครผลิตชิป", "intro": ["..."], "lines": ["..."], "facts": ["nvda_dc_rev"]}],
   "closing": {"lines": ["..."], "facts": []}

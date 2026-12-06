@@ -1,6 +1,7 @@
 """Upload <ep>/build/final.mp4 as a long YouTube video (private by default).
 
-Usage: python longform/tools/upload_long.py longform/episodes/<dir>
+Usage: python longform/tools/upload_long.py longform/episodes/<dir> [--thumbnail PATH]
+(thumbnail defaults to <dir>/build/thumbnail.jpg; set after the upload, a failure is only a warning)
 Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN, YT_PRIVACY (default private)
 Writes <ep>/youtube.json; refuses to upload the same episode twice (except samples).
 """
@@ -66,8 +67,29 @@ def build_body(script, data, chapters, privacy):
             "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}}
 
 
+def set_thumbnail(yt, video_id, path, media_cls):
+    """thumbnails().set after the upload; never fatal (the video is already up)."""
+    path = Path(path)
+    if not path.exists():
+        print(f"no thumbnail at {path} - skipping")
+        return False
+    try:
+        yt.thumbnails().set(videoId=video_id, media_body=media_cls(str(path), mimetype="image/jpeg")).execute()
+        print("thumbnail set:", path)
+        return True
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning::thumbnail not set ({e}); set it by hand in YouTube Studio")
+        return False
+
+
 def main():
-    ep = Path(sys.argv[1])
+    args = sys.argv[1:]
+    thumb = None
+    if "--thumbnail" in args:
+        i = args.index("--thumbnail")
+        thumb = args[i + 1]
+        del args[i:i + 2]
+    ep = Path(args[0])
     script = read_json(ep / "script.json")
     done = ep / "youtube.json"
     tm = ep / "voice" / "timings.json"
@@ -101,6 +123,7 @@ def main():
             "privacy": body["status"]["privacyStatus"], "title": body["snippet"]["title"]}
     write_json(done, info)
     print("UPLOADED:", info["url"])
+    set_thumbnail(yt, resp["id"], thumb or ep / "build" / "thumbnail.jpg", MediaFileUpload)
 
 
 if __name__ == "__main__":

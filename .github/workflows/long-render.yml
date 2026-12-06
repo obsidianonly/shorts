@@ -90,6 +90,11 @@ jobs:
             python longform/tools/render_long.py "$D" --silent
           else python longform/tools/render_long.py "$D"; fi
       - if: steps.ep.outputs.dir != ''
+        name: Thumbnail
+        env:
+          D: ${{ steps.ep.outputs.dir }}
+        run: python longform/tools/thumbnail.py "$D" || echo "::warning::thumbnail not rendered"
+      - if: steps.ep.outputs.dir != ''
         name: Keep a copy of the video (downloadable for 14 days)
         uses: actions/upload-artifact@v4
         with:
@@ -97,6 +102,7 @@ jobs:
           path: |
             ${{ steps.ep.outputs.dir }}/build/final.mp4
             ${{ steps.ep.outputs.dir }}/build/chapters.txt
+            ${{ steps.ep.outputs.dir }}/build/thumbnail.jpg
           retention-days: 14
       - if: steps.ep.outputs.dir != '' && steps.ep.outputs.upload == 'true'
         name: Upload to YouTube (private)

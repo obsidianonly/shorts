@@ -58,3 +58,37 @@ def test_tags_trimmed_to_500():
     spaced = ["a b" * 10] * 15  # 30 chars + 2
     out = trim_tags(spaced)
     assert sum(len(t) + 2 for t in out) + len(out) - 1 <= 500
+
+
+def test_set_thumbnail_calls_api_and_survives_failure(tmp_path):
+    from upload_long import set_thumbnail
+    f = tmp_path / "t.jpg"
+    f.write_bytes(b"x")
+    calls = []
+
+    class Thumbs:
+        def __init__(self, fail):
+            self.fail = fail
+
+        def set(self, **kw):
+            calls.append(kw)
+            fail = self.fail
+
+            class R:
+                def execute(self):
+                    if fail:
+                        raise RuntimeError("quota")
+            return R()
+
+    class YT:
+        def __init__(self, fail=False):
+            self.t = Thumbs(fail)
+
+        def thumbnails(self):
+            return self.t
+
+    media = lambda p, mimetype: (p, mimetype)  # noqa: E731
+    assert set_thumbnail(YT(), "vid1", f, media) is True
+    assert calls[0]["videoId"] == "vid1" and calls[0]["media_body"] == (str(f), "image/jpeg")
+    assert set_thumbnail(YT(fail=True), "vid1", f, media) is False
+    assert set_thumbnail(YT(), "vid1", tmp_path / "none.jpg", media) is False

@@ -24,6 +24,16 @@ simple Thai, one question at a time. Never touch the Shorts pipeline (`pipeline/
    only at U+200B, otherwise its fallback can split words like อเมริกา; the uploader strips U+200B from YouTube metadata). Run
    `python3 longform/tools/validate_long.py <ep>` until it prints OK. Commit + push → L1 makes the voice.
    L1 pushes a `voice:` commit back to the branch: `git pull --no-rebase` before pushing again.
+   **Title, description, thumbnail** (the owner's feedback on the pilot):
+   - `title` (<= 100 chars, no U+200B needed): a question hook naming a famous company + an explainer promise, e.g.
+     `ถ้า Nvidia ล้ม ใครพังตาม? หุ้นเทคอเมริกาเชื่อมกันยังไง? อธิบายจบใน 10 นาที`.
+   - `description`: the first 2 lines carry the strongest hook and what the viewer will understand by the end
+     (YouTube shows only these before "more"); then the rest (what is covered, data date, disclaimer). The uploader
+     appends the chapter list, sources and disclaimer.
+   - `thumbnail`: `{"text": ["ถ้า Nvidia ล้ม", "ใครพังตาม?"], "mood": "worried", "logos": ["NVDA","MSFT","GOOGL","AMZN"], "accent": "red"}`
+     — at most 2 lines, at most 14 Thai characters per line (validator hard limit 16), a shocking question,
+     `mood` talk/happy/worried to fit the hook, 3–4 well-known logos from `assets/logos`, `accent` red (crash) /
+     green (good news) / yellow. It must be readable at 160 px wide.
    Before pushing, check the pronunciation: every English name/abbreviation in the narration needs an entry in
    `longform/pronounce.json` (how a Thai finance presenter says it, e.g. `"Nvidia": "เอ็นวิเดีย"`); add missing
    ones there (or, for this episode only, in script.json `"pronounce": {}`). Subtitles keep the original spelling.
@@ -43,7 +53,8 @@ simple Thai, one question at a time. Never touch the Shorts pipeline (`pipeline/
    to generate it). The film must call `render(0)` / set READY only after Thai fonts load (`document.fonts.load(...)`),
    because the subtitle layer measures text.
 3. Preview: `python3 longform/tools/render_long.py <ep> --stills ch1:5,ch1:40,ch2:20,ch3:30,ch4:30,ch5:60,interlude1:3`
-   → `build/preview.jpg`. Once the real voice (v2 timings with `ct`) exists, also run `node longform/tools/cuecheck.mjs <ep>`; it must exit 0 (no unmatched `say` phrases) before you show the preview. Copy it to `<ep>/preview.jpg`, commit, push, and show it to the owner with a one-line
+   → `build/preview.jpg`. Once the real voice (v2 timings with `ct`) exists, also run `node longform/tools/cuecheck.mjs <ep>`; it must exit 0 (no unmatched `say` phrases) before you show the preview. Copy it to `<ep>/preview.jpg`. Also render the thumbnail: `python3 longform/tools/thumbnail.py <ep>` →
+   `<ep>/build/thumbnail.jpg`; look at it (also downscaled to 160 px wide: text legible, host recognisable). Commit, push, and show the owner the contact sheet AND the thumbnail with a one-line
    logline. Ask: "ผ่าน" or what to change. One fix round.
 
 ## 4. Approve → render
