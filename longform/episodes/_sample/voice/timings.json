@@ -1,0 +1,114 @@
+{
+  "silent": true,
+  "lead": 0.25,
+  "tail": 0.7,
+  "segments": [
+    {
+      "id": "opening",
+      "kind": "frame",
+      "n": 0,
+      "title": "ตอนทดสอบระบบ",
+      "voice": "opening.m4a",
+      "hash": "b4dc8a51e649",
+      "dur": 3.17,
+      "total": 4.12,
+      "subs": [
+        {
+          "start": 0.0,
+          "end": 3.17,
+          "text": "สวัสดีครับ นี่คือตอนทดสอบระบบวิดีโอยาว"
+        }
+      ]
+    },
+    {
+      "id": "interlude1",
+      "kind": "frame",
+      "n": 1,
+      "title": "ภาพทดสอบ",
+      "voice": "interlude1.m4a",
+      "hash": "ac2af28f09af",
+      "dur": 1.5,
+      "total": 2.45,
+      "subs": [
+        {
+          "start": 0.0,
+          "end": 1.5,
+          "text": "มาเริ่มบทแรกกันเลย"
+        }
+      ]
+    },
+    {
+      "id": "ch1",
+      "kind": "body",
+      "n": 1,
+      "title": "ภาพทดสอบ",
+      "voice": "ch1.m4a",
+      "hash": "7aa2f0af9d7d",
+      "dur": 5.75,
+      "total": 6.7,
+      "subs": [
+        {
+          "start": 0.0,
+          "end": 3.583,
+          "text": "ตัวเลขทดสอบคือ 42% เพื่อเช็กว่าตัวตรวจทำงาน"
+        },
+        {
+          "start": 3.583,
+          "end": 5.75,
+          "text": "บรรทัดที่สองไว้ดูซับไตเติล"
+        }
+      ]
+    },
+    {
+      "id": "interlude2",
+      "kind": "frame",
+      "n": 2,
+      "title": "บทที่สอง",
+      "voice": "interlude2.m4a",
+      "hash": "e30b2ee51fe4",
+      "dur": 1.42,
+      "total": 2.37,
+      "subs": [
+        {
+          "start": 0.0,
+          "end": 1.42,
+          "text": "ต่อกันที่บทที่สอง"
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "kind": "body",
+      "n": 2,
+      "title": "บทที่สอง",
+      "voice": "ch2.m4a",
+      "hash": "6d5b7c872daf",
+      "dur": 2.42,
+      "total": 3.37,
+      "subs": [
+        {
+          "start": 0.0,
+          "end": 2.42,
+          "text": "บทนี้สั้น ๆ ไว้ดูการต่อวิดีโอ"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "kind": "frame",
+      "n": 0,
+      "title": "",
+      "voice": "closing.m4a",
+      "hash": "23cd1fb3449a",
+      "dur": 1.75,
+      "total": 2.7,
+      "subs": [
+        {
+          "start": 0.0,
+          "end": 1.75,
+          "text": "จบการทดสอบ ขอบคุณครับ"
+        }
+      ]
+    }
+  ]
+}
