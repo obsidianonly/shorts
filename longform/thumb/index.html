@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8">
+<style>
+  @font-face{font-family:'Mitr';font-weight:500;src:url('fonts/Mitr-Medium.ttf')}
+  @font-face{font-family:'Mitr';font-weight:700;src:url('fonts/Mitr-Bold.ttf')}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1280px;height:720px;overflow:hidden;background:#0b1530}
+  #stage{position:relative;width:1280px;height:720px;overflow:hidden;
+    background:radial-gradient(ellipse at 30% 60%,#1c2f63 0%,#0e1b3f 55%,#070d22 100%)}
+  #bg{position:absolute;inset:0}
+  #host{position:absolute;left:-30px;bottom:-60px;width:560px;height:764px;
+    filter:drop-shadow(0 0 22px rgba(255,255,255,.35))}
+  #text{position:absolute;left:470px;top:34px;width:790px}
+  .line{display:block;width:max-content;white-space:nowrap;font:700 150px/1.12 'Mitr';transform-origin:left center;margin-bottom:6px;
+    paint-order:stroke fill;-webkit-text-stroke:22px #05070f;
+    text-shadow:0 8px 0 #05070f,0 12px 26px rgba(0,0,0,.7)}
+  .line span{display:inline-block;white-space:pre}
+  #logos{position:absolute;left:560px;top:488px;width:700px;height:200px}
+  .tile{position:absolute;width:158px;height:158px;border-radius:30px;background:#fff;
+    box-shadow:0 8px 0 rgba(0,0,0,.45),0 14px 28px rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center}
+  .tile img{width:112px;height:112px;object-fit:contain}
+  #logos.web{left:470px;top:350px;width:780px;height:370px}
+  .tile.sm{width:108px;height:108px;border-radius:24px;box-shadow:0 6px 0 rgba(0,0,0,.45),0 10px 22px rgba(0,0,0,.6)}
+  .tile.sm img{width:76px;height:76px}
+</style></head>
+<body>
+<div id="stage">
+  <svg id="bg" width="1280" height="720" viewBox="0 0 1280 720"></svg>
+  <div id="host"></div>
+  <div id="text"></div>
+  <div id="logos"></div>
+</div>
+<script src="character.js"></script>
+<script src="thumb.js"></script>
+</body></html>

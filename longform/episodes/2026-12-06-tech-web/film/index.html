@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><title>แผนที่หุ้นเทคอเมริกา: body film</title>
+<style>
+@font-face{font-family:'Mitr';font-weight:500;src:url('lf/fonts/Mitr-Medium.ttf')}
+@font-face{font-family:'Mitr';font-weight:700;src:url('lf/fonts/Mitr-Bold.ttf')}
+@font-face{font-family:'Itim';src:url('lf/fonts/Itim-Regular.ttf')}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#F3EAD8}
+#s{position:relative;width:1920px;height:1080px}canvas{position:absolute;left:0;top:0;display:block}
+</style></head>
+<body><div id="s"><canvas id="c" width="1920" height="1080"></canvas></div>
+<script src="lf/subs.js"></script>
+<script type="module">
+import { init, frame } from './film.js';
+import { TX, COMP } from './world.js';
+const ch = parseInt(new URLSearchParams(location.search).get('ch') || '1', 10);
+const tm = await (await fetch('lf/timings.json')).json();
+const seg = tm.segments['ch' + ch];
+const data = await (await fetch('data.json')).json();
+const imgs = {};
+await Promise.all([...new Set(Object.values(COMP).map(c => c.logo).filter(Boolean))].map(k => new Promise((ok, bad) => {
+  const im = new Image(); im.onload = () => { imgs[k] = im; ok(); }; im.onerror = () => bad(new Error('logo ' + k)); im.src = 'logos/' + k + '.png';
+})));
+// subtitle: the pipeline's layer, restyled as the style's map label (pale card, ink border)
+const subs = LF.mountSubs(document.getElementById('s'));
+Object.assign(subs.style, { background: '#FBF6EC', color: '#2B2421', border: '3px solid #2B2421', boxShadow: '6px 8px 0 rgba(43,36,33,.14)' });
+const g = document.getElementById('c').getContext('2d');
+init(g, data, imgs, seg, ch);
+window.DUR = seg.total;
+window.render = t => { g.setTransform(1, 0, 0, 1, 0, 0); frame(g, t); LF.drawSubs(subs, seg.subs, t); };
+window.TEXTS = t => { window.render(t); return TX.slice(); };
+await document.fonts.load('500 40px Mitr'); await document.fonts.load('700 40px Mitr'); await document.fonts.load('400 40px Itim');
+window.render(0); window.READY = true;
+</script></body></html>
