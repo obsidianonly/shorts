@@ -1,5 +1,6 @@
 // Body film for "แผนที่หุ้นเทคอเมริกา": one isometric company map, six chapters (?ch=N).
-// Every number drawn comes from data.json (N(fact, i)); every reveal is keyed to a subtitle cue.
+// Every number drawn comes from data.json (N(fact, i)); every reveal is keyed to the moment its subject is
+// spoken (cue(kw, after, fb, say): LF.at on measured per-character times, else the old subtitle-cue estimate).
 import {
   Iso, COL, TIERCOL, TER, TIER, COMP, ORDER, TX, anchor, topOf, drawWorld, logoCards, arc, callout, card, txt, measure,
   coin, grid, cubes100, mcube, camPath, view, compView, background, tierLabels, leader, rr, F,
@@ -34,9 +35,19 @@ function cueObj(kw, after = 0) {
   WARN.push(`ch${CH}: cue not found: ${kw} (after ${after.toFixed(1)})`);
   return null;
 }
-// time the narration reaches keyword kw (proportional inside its subtitle cue)
-const cue = (kw, after = 0, fb) => { const o = cueObj(kw, after); return o ? o.t : (fb ?? after + 1); };
-const cueEnd = (kw, after = 0) => { const o = cueObj(kw, after); return o ? o.s.end : after + 3; };
+// cue(kw, after, fb, say): the time the narrator starts saying `say` (default kw), spoken at or after `after`.
+// With voice v2 timings (seg.ct, measured per character) this is LF.at(seg, say). With old timings (no ct) it
+// falls back to keyword kw located proportionally inside its subtitle cue (an estimate).
+// `say` is the spoken phrase that introduces a picture (e.g. 'อัลฟาเบต'); kw is the old subtitle keyword.
+function cue(kw, after = 0, fb, say) {
+  if (SEG.ct) {
+    const t = LF.at(SEG, say ?? kw, after);
+    if (t !== null) return t;
+    const w = `ch${CH}: spoken phrase not found: ${say ?? kw} (after ${after.toFixed(1)}); using the subtitle cue`;
+    if (!WARN.includes(w)) WARN.push(w);
+  }
+  const o = cueObj(kw, after); return o ? o.t : (fb ?? after + 1);
+}
 
 // ---------- shared drawing ----------
 const U = { tier: id => { const T = TIER[id]; return [(T.x0 + T.x1) / 2, 4, T.top]; } };
@@ -87,7 +98,7 @@ function ch1(t) {
   const dEnd = cue('แอนโทรปิก', l4) + .3; land.AAPL = clamp((t - dEnd) / .7); land.TSLA = clamp((t - dEnd - .2) / .7); land.CRWV = clamp((t - dEnd - .4) / .7);
   const rise = { up: seg(t, tUp - .3, tUp + .9), mid: seg(t, tMid - .3, tMid + .9), down: seg(t, tDown - .3, tDown + .9) };
   const tMoney = cue('เงินไหล', l4), tAmzn = cue('อเมซอนคาด', tMoney), tGoog = cue('อัลฟาเบต', tAmzn), tMeta = cue('เมตา', tGoog), tMsft = cue('ไมโครซอฟท์', tMeta);
-  const tSum = cue('รวมตัวเลข', tMsft), t725 = cue('725', tSum), tCap = cue('งบลงทุน หรือ', t725), tNv = cue('ดู Nvidia', tCap), t1937 = cue('193.7', tNv), tEnd = cue('ข่าวบริษัทหนึ่ง', tNv);
+  const tSum = cue('รวมตัวเลข', tMsft), t725 = cue('725', tSum, undefined, 'รวมตัวเลข'), tCap = cue('งบลงทุน หรือ', t725), tNv = cue('ดู Nvidia', tCap), t1937 = cue('193.7', tNv, undefined, 'มาจากศูนย์ข้อมูล'), tEnd = cue('ข่าวบริษัทหนึ่ง', tNv);
   const cam = camPath(t, [
     { ...WIDE, k: 30, z: 0.4 },
     { t: .2, d: tDown + 1, ...WIDE },
@@ -164,7 +175,8 @@ function ch1(t) {
 
 // ---------- main frame ----------
 const LEG = { 2: [[COL.goods, 'ส่งของ / ชิป'], [COL.money, 'จ่ายเงินซื้อ']], 3: [[COL.goods, 'ส่งของ / ชิป'], [COL.money, 'จ่ายเงินซื้อ']], 4: [[COL.goods, 'ส่งของ / ชิป'], [COL.money, 'จ่ายเงินซื้อ']], 5: [[COL.money, 'จ่ายเงินซื้อ'], [COL.invest, 'ลงทุน / ถือหุ้น / ให้กู้']], 6: [[COL.shock, 'แรงกระแทก']] };
-const X = { N: (f, i) => N(f, i), V: (f, i) => V(f, i), cue: (k, a, fb) => cue(k, a, fb), get DUR() { return SEG.total; } };
+const X = { N: (f, i) => N(f, i), V: (f, i) => V(f, i), cue: (k, a, fb, say) => cue(k, a, fb, say), get measured() { return Array.isArray(SEG.ct); }, get DUR() { return SEG.total; } };
+export const CUE = X;   // for checks outside the page (resolve beat times with node)
 const CHAPTERS = { 1: ch1, 2: t => chapterFrame(2, X, t), 3: t => chapterFrame(3, X, t), 4: t => chapterFrame(4, X, t), 5: t => chapterFrame(5, X, t), 6: t => chapterFrame(6, X, t) };
 export function init(g, data, imgs, seg_, ch) { DATA = data; IMGS = imgs; SEG = seg_; CH = ch; iso = new Iso(g); }
 export function frame(g, t) {

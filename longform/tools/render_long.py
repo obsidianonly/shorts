@@ -60,6 +60,16 @@ def shifted(subs, lead):
     return [{"start": round(c["start"] + lead, 3), "end": round(c["end"] + lead, 3), "text": c["text"]} for c in subs]
 
 
+def page_seg(seg, lead):
+    """What a page gets of one segment's timing, on the video clock (lead added): subs, plus text and
+    per-character ct when the voice has them (voice v2), for LF.at."""
+    out = {"subs": shifted(seg["subs"], lead)}
+    if "text" in seg and "ct" in seg:
+        out["text"] = seg["text"]
+        out["ct"] = [round(t + lead, 3) for t in seg["ct"]]
+    return out
+
+
 def voice_wav(ep, seg, work):
     """Decode the segment voice to WAV padded to the segment length (lead silence + voice + tail)."""
     out = work / f"{seg['id']}.wav"
@@ -78,13 +88,14 @@ def render_frame(ep, seg, tm, script, work, silent):
     shutil.copy(ROOT / "render" / "character.js", d)
     for f in FONTS:
         shutil.copy(f, d / "fonts")
-    subs = shifted(seg["subs"], tm["lead"])
+    timing = page_seg(seg, tm["lead"])
+    subs = timing["subs"]
     raw = ep / "voice" / seg["voice"]
     wav = work / f"mouth_{seg['id']}.wav"
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-ac", "1", "-ar", "24000", str(wav)])
     mouth = mouth_levels(wav, seg["total"], fps=FPS, silent=silent, subs=subs)
     write_json(d / "seg.json", {"id": seg["id"], "kind": "frame", "n": seg["n"], "title": seg["title"],
-                                "show_title": script["show_title"], "total": seg["total"], "subs": subs,
+                                "show_title": script["show_title"], "total": seg["total"], **timing,
                                 "mouth": mouth, "fps": FPS})
     return d, ""
 
@@ -99,7 +110,8 @@ def prepare_body(ep, tm):
     shutil.copy(ep / "data.json", lf / "data.json")
     for f in FONTS:
         shutil.copy(f, lf / "fonts")
-    body = {s["id"]: dict(s, subs=shifted(s["subs"], tm["lead"])) for s in tm["segments"] if s["kind"] == "body"}
+    body = {s["id"]: {**{k: v for k, v in s.items() if k not in ("text", "ct")}, **page_seg(s, tm["lead"])}
+            for s in tm["segments"] if s["kind"] == "body"}
     write_json(lf / "timings.json", {"lead": tm["lead"], "segments": body})
     return film
 

@@ -2,7 +2,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
-from render_long import offsets, shifted, yt_chapters  # noqa: E402
+from render_long import offsets, page_seg, shifted, yt_chapters  # noqa: E402
 
 TM = {"lead": 0.25, "segments": [
     {"id": "opening", "kind": "frame", "n": 0, "title": "", "total": 30.0},
@@ -36,3 +36,32 @@ def test_voice_is_stale():
     script["chapters"][0]["lines"] = ["changed"]
     assert voice_is_stale(script, tm)
     assert voice_is_stale(script, {"segments": tm["segments"][:-1]})
+
+
+def test_page_seg_shifts_ct_and_keeps_text():
+    seg = {"subs": [{"start": 0.3, "end": 1.0, "text": "ab"}], "text": "a\nb", "ct": [0.3, 0.6, 0.71]}
+    assert page_seg(seg, 0.25) == {"subs": [{"start": 0.55, "end": 1.25, "text": "ab"}], "text": "a\nb",
+                                   "ct": [0.55, 0.85, 0.96]}
+
+
+def test_page_seg_old_timings_have_no_ct():
+    assert page_seg({"subs": []}, 0.25) == {"subs": []}
+
+
+def test_prepare_body_writes_shifted_ct(tmp_path):
+    import json
+    from render_long import prepare_body
+    ep = tmp_path / "ep"
+    (ep / "film").mkdir(parents=True)
+    (ep / "film" / "index.html").write_text("<html></html>", encoding="utf-8")
+    (ep / "data.json").write_text("{}", encoding="utf-8")
+    tm = {"lead": 0.25, "segments": [
+        {"id": "opening", "kind": "frame", "subs": [], "text": "x", "ct": [0.0], "total": 1.0},
+        {"id": "ch1", "kind": "body", "n": 1, "total": 3.0, "subs": [{"start": 0.0, "end": 2.0, "text": "ab"}],
+         "text": "ab", "ct": [0.0, 1.5]}]}
+    film = prepare_body(ep, tm)
+    lf = json.loads((film / "lf" / "timings.json").read_text(encoding="utf-8"))
+    assert list(lf["segments"]) == ["ch1"]
+    ch1 = lf["segments"]["ch1"]
+    assert ch1["ct"] == [0.25, 1.75] and ch1["text"] == "ab" and ch1["subs"][0]["start"] == 0.25
+    assert ch1["total"] == 3.0

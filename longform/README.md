@@ -73,6 +73,16 @@ Segment ids, in order: `opening`, then per chapter i (1-based) `interlude{i}` (k
 
 **Body film contract** (`film/index.html`, written per episode): lemo page contract (`window.READY`, `window.render(t)`, `window.DUR`, optional `window.TEXTS`), reads chapter number from `new URLSearchParams(location.search).get('ch')`, loads `lf/timings.json` (render_long copies it in, subtitle times already shifted by `lead`), sets `DUR` to that chapter's `total`, reads numbers from `lf/data.json` (copy of the episode's data.json), draws subtitles with `LF.drawSubs` from `lf/subs.js`, Thai fonts from `lf/fonts/` (`Mitr-Medium.ttf`, `Mitr-Bold.ttf`, `Itim-Regular.ttf`).
 
+**Word-synced visuals.** In `lf/timings.json` (body) and the frame page's `seg.json`, each segment also carries
+`text` and `ct` when the voice has them (voice v2), with `ct` already shifted by `lead`: the same clock as
+`render(t)` and the subtitle cues. Key every visual to the moment its subject is *spoken* with
+`LF.at(seg, needle, fromT = 0)` from `lf/subs.js`: it returns the time of the first character of the first
+occurrence of `needle` in `seg.text` spoken at or after `fromT` (whitespace is ignored, so a needle may span a
+line break), or `null` if not found / no `ct` (old timings). Use the phrase that *introduces* the subject, not a
+later number: "ส่วนอัลฟาเบตใช้งบลงทุนไตรมาสเดียว 51.4 …" → key the Alphabet picture to `'อัลฟาเบต'`, not
+`'51.4'`. Keep a fallback for `null` (e.g. the old subtitle-cue keying) so a film still renders with old
+timings; a film should warn when a needle is missing from `text` (a typo would silently fall back).
+
 ## Writing rules (lessons learned)
 - `data.json` fact `numbers` must be written exactly as they appear in narration (e.g. "88%", "115.2", commas allowed; no "$"). The validator lets years 1900–2100 and integers <= 10 through without a fact; every other number needs one.
 - Put a zero-width space (U+200B) at good word-break points in `show_title` and chapter `title` (Thai has no spaces; the frame page breaks lines only at U+200B, otherwise its fallback can split words like อเมริกา). The uploader strips U+200B from YouTube metadata.

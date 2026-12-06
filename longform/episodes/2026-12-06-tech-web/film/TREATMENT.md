@@ -95,10 +95,13 @@ Logline: *ทุกบริษัทเทคอเมริกายืนอ�
 
 ## Timing method
 
-Each chapter's visuals key off the narration: `cue('keyword')` returns the start of the first subtitle cue
-in `lf/timings.json` that contains the keyword (after a given time). Reveals land on the cue that names
-them, so the film stays in sync if the voice is re-recorded. Seconds below are from the L1 voice (filled in
-after `lf/timings.json` existed).
+Each chapter's visuals key off the narration. A beat names the spoken phrase that *introduces* its picture
+(`say`, e.g. the ch4 Alphabet beat says `'อัลฟาเบต'`, not the later number `'51.4'`); `cue(kw, after, fb, say)`
+returns the moment that phrase is spoken after the previous beat, from the voice's measured per-character
+times (`LF.at` on `ct` in `lf/timings.json`, voice v2). With old timings (no `ct`) it falls back to the old
+subtitle keyword `kw`, located proportionally inside its cue (an estimate). A phrase missing from the text is
+reported in `window.CUEWARN` and falls back too. `beatTimes()` (chapters.js) lists the resolved beat times.
+Seconds below are from the first L1 voice (filled in after `lf/timings.json` existed).
 
 ## Shot list (per chapter)
 

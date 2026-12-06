@@ -1,4 +1,4 @@
-// A small beat engine: each chapter is a list of beats keyed to narration cues.
+// A small beat engine: each chapter is a list of beats keyed to the narration (say / kw, see resolve).
 // A beat shows its arcs / callouts / cards from its cue until the next beat (or `until` beats later).
 import {
   COL, TIERCOL, TER, TIER, COMP, ORDER, anchor, topOf, topAt, arc, callout, card, txt, measure, coin, grid, cubes100, mcube,
@@ -19,10 +19,11 @@ export function camOf(c) {
   return null;
 }
 
-// resolve beat times: kw cue after the previous beat
+// resolve beat times after the previous beat: when the narrator starts saying `say` (the spoken phrase that
+// introduces the beat's picture; measured, voice v2), else keyword kw in the subtitle cues (old timings)
 export function resolve(beats, cue, DUR) {
   let prev = 0;
-  for (const b of beats) { b.tb = b.at !== undefined ? b.at : cue(b.kw, prev); prev = b.tb; }
+  for (const b of beats) { b.tb = b.at !== undefined ? b.at : cue(b.kw, prev, undefined, b.say); prev = b.tb; }
   beats.forEach((b, i) => {
     const u = b.until === 'end' ? beats.length : i + (b.until ?? 1);
     b.te = u < beats.length ? beats[u].tb : DUR + 5;
