@@ -189,6 +189,27 @@ def stills(ep, tm, script, work, spec, silent):
     print("preview:", work / "preview.jpg")
 
 
+AUDIO = (".mp3", ".wav", ".m4a", ".ogg")
+
+
+def pick_music(script, long_dir=None, shared_dir=None):
+    """Background track: script.json "music" (a file name in longform/music/ or assets/music/), else a random
+    pick (seeded by the date) from longform/music/ (upbeat tracks chosen for the long videos), else assets/music/."""
+    long_dir = long_dir or ROOT / "longform" / "music"
+    shared_dir = shared_dir or ROOT / "assets" / "music"
+    want = script.get("music")
+    if want:
+        for d in (long_dir, shared_dir):
+            if (d / want).is_file():
+                return d / want
+        raise SystemExit(f"music track not found: {want} (put it in longform/music/)")
+    for d in (long_dir, shared_dir):
+        tracks = sorted(p for p in d.glob("*") if p.suffix.lower() in AUDIO) if d.is_dir() else []
+        if tracks:
+            return random.Random(script["date"]).choice(tracks)
+    return None
+
+
 def master(ep, tm, script, work, parts, silent):
     lst = work / "concat.txt"
     lst.write_text("".join(f"file '{p.name}'\n" for p in parts), encoding="utf-8")
@@ -202,10 +223,9 @@ def master(ep, tm, script, work, parts, silent):
         wavs = [voice_wav(ep, s, work) for s in tm["segments"]]
         (work / "voice.txt").write_text("".join(f"file '{w.name}'\n" for w in wavs), encoding="utf-8")
         run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(work / "voice.txt"), "-c", "copy", str(voice)])
-    music = sorted(p for p in (ROOT / "assets" / "music").glob("*") if p.suffix.lower() in (".mp3", ".wav", ".m4a", ".ogg"))
+    track = pick_music(script)
     mix = work / "mix.wav"
-    if music:
-        track = random.Random(script["date"]).choice(music)
+    if track:
         print("music:", track.name)
         fc = (f"[0:a]aresample=48000[v];[1:a]aresample=48000,volume=0.10,atrim=0:{T},afade=t=in:d=1,"
               f"afade=t=out:st={max(0, T - 3)}:d=3[m];[v][m]amix=inputs=2:duration=first:normalize=0[a]")

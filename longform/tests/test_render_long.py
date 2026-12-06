@@ -73,3 +73,18 @@ def test_level_gain_brings_segments_to_target():
     assert rl.level_gain(-14.0) == -6.0
     assert rl.level_gain(-40.0) == 12.0        # clamped
     assert rl.level_gain(None) == 0.0 and rl.level_gain(-70.0) == 0.0
+
+
+def test_pick_music_prefers_longform_folder_and_named_track(tmp_path):
+    import pytest
+    import render_long as rl
+    lng, shared = tmp_path / "long", tmp_path / "shared"
+    lng.mkdir(); shared.mkdir()
+    (shared / "slow.mp3").write_bytes(b"x")
+    s = {"date": "2026-12-13"}
+    assert rl.pick_music(s, lng, shared).name == "slow.mp3"          # empty long folder -> shared
+    (lng / "fast.mp3").write_bytes(b"x"); (lng / "README.md").write_text("x")
+    assert rl.pick_music(s, lng, shared).name == "fast.mp3"          # long folder wins, non-audio ignored
+    assert rl.pick_music({**s, "music": "slow.mp3"}, lng, shared).name == "slow.mp3"
+    with pytest.raises(SystemExit):
+        rl.pick_music({**s, "music": "missing.mp3"}, lng, shared)

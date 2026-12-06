@@ -89,6 +89,10 @@ later number: "ส่วนอัลฟาเบตใช้งบลงทุ�
 `'51.4'`. Keep a fallback for `null` (e.g. the old subtitle-cue keying) so a film still renders with old
 timings; a film that keys beats to spoken phrases should expose `window.CUEWARN = []` and push a message for every phrase it cannot find (also `console.warn('[CUEWARN] ...')`), because a typo would otherwise silently fall back to the late subtitle estimate. `node longform/tools/cuecheck.mjs <episode_dir>` opens every body chapter, renders a few times and exits 1 if anything was pushed (needs `film/lf/`, so render once first); `render_long.py` runs it before a full render and aborts on failure (`--stills` only prints a warning).
 
+## Music
+Background music comes from `longform/music/` (upbeat tracks; see its README), falling back to `assets/music/`.
+script.json `"music"` picks one file. Mixed at 10 % under the voice; the master is -14 LUFS.
+
 ## Writing rules (lessons learned)
 - `data.json` fact `numbers` must be written exactly as they appear in narration (e.g. "88%", "115.2", commas allowed; no "$"). The validator lets years 1900–2100 and integers <= 10 through without a fact; every other number needs one.
 - Put a zero-width space (U+200B) at good word-break points in `show_title` and chapter `title` (Thai has no spaces; the frame page breaks lines only at U+200B, otherwise its fallback can split words like อเมริกา). The uploader strips U+200B from YouTube metadata.

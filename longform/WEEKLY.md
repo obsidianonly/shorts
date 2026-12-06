@@ -33,7 +33,13 @@ simple Thai, one question at a time. Never touch the Shorts pipeline (`pipeline/
    - `thumbnail`: `{"text": ["ถ้า Nvidia ล้ม", "ใครพังตาม?"], "mood": "worried", "logos": ["NVDA","MSFT","GOOGL","AMZN"], "accent": "red"}`
      — at most 2 lines, at most 14 Thai characters per line (validator hard limit 16), a shocking question,
      `mood` talk/happy/worried to fit the hook, 3–4 well-known logos from `assets/logos`, `accent` red (crash) /
-     green (good news) / yellow. It must be readable at 160 px wide.
+     green (good news) / yellow. It must be readable at 160 px wide. For a "whole market / many companies" story
+     use `"layout": "web"` with up to 10 logos linked as a network (the pilot's final thumbnail:
+     `{"text": ["แผนที่หุ้นเทค", "ใครพึ่งใคร?"], "mood": "talk", "accent": "yellow", "layout": "web", "logos": [10 tickers]}`).
+     Avoid `mood: happy` on thumbnails (its raised-finger pose can read as rude when small).
+   - `music` (optional): background track file name from `longform/music/` (upbeat tracks for the long videos;
+     the owner found the slow ambient track in the pilot sleepy). Pick a lively one that fits the story; without
+     the field a random track from `longform/music/` is used.
    Before pushing, check the pronunciation: every English name/abbreviation in the narration needs an entry in
    `longform/pronounce.json` (how a Thai finance presenter says it, e.g. `"Nvidia": "เอ็นวิเดีย"`); add missing
    ones there (or, for this episode only, in script.json `"pronounce": {}`). Subtitles keep the original spelling.

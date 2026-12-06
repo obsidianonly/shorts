@@ -133,3 +133,14 @@ def test_thumbnail_episode_logo(tmp_path):
     s["thumbnail"] = {"text": ["a"], "logos": ["ZZZZ"]}
     assert check(s, data()) != []
     assert check(s, data(), tmp_path) == []
+
+
+def test_music_field_must_name_an_existing_track():
+    import json
+    from pathlib import Path
+    import validate_long as v
+    ep = Path(__file__).resolve().parents[1] / "episodes" / "_sample"
+    script = json.loads((ep / "script.json").read_text(encoding="utf-8"))
+    data = json.loads((ep / "data.json").read_text(encoding="utf-8"))
+    assert not any("music" in e for e in v.check({**script, "music": "Dan Henig - Eternal Garden.mp3"}, data, ep))
+    assert any("music track not found" in e for e in v.check({**script, "music": "nope.mp3"}, data, ep))

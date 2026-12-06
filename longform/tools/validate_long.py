@@ -63,6 +63,9 @@ def _free(n):
 
 def check(script, data, ep=None):
     errs = []
+    m = script.get("music")
+    if m is not None and not any((ROOT / d / str(m)).is_file() for d in ("longform/music", "assets/music")):
+        errs.append(f"music track not found: {m} (put it in longform/music/)")
     for k in REQUIRED:
         if k not in script:
             errs.append(f"missing key: {k}")
