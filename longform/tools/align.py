@@ -140,11 +140,21 @@ def proportional_times(text, dur, sil, snap=SNAP):
     return fill(len(text), positions, values)
 
 
+def load_audio(path, sr=16000):
+    """Mono float32 samples at `sr` Hz, decoded by the ffmpeg command line (faster-whisper's own PyAV decoding
+    breaks with newer PyAV releases: "open() got an unexpected keyword argument 'metadata_errors'")."""
+    import subprocess
+    import numpy as np
+    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", str(path), "-f", "f32le", "-ac", "1",
+                          "-ar", str(sr), "-"], capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.float32).copy()
+
+
 def transcribe(wav, model_name="small"):
     """[(word, start, end)] for a Thai recording, via faster-whisper on CPU (model cached per process)."""
     from faster_whisper import WhisperModel   # lazy: only L1 installs it
     if model_name not in _models:
         _models[model_name] = WhisperModel(model_name, device="cpu", compute_type="int8")
-    segs, _ = _models[model_name].transcribe(str(wav), language="th", word_timestamps=True,
+    segs, _ = _models[model_name].transcribe(load_audio(wav), language="th", word_timestamps=True,
                                              condition_on_previous_text=False)
     return [(w.word, w.start, w.end) for s in segs for w in (s.words or [])]

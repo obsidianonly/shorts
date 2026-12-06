@@ -358,6 +358,19 @@ def record_episode(segs, table, vdir, tmp):
             [round(r["match"], 3) for r in res])
 
 
+def asr_preflight(tmp):
+    """Run speech recognition on 1 s of silence before any TTS call, so a broken ASR install fails the run
+    without spending Gemini quota (alignment would fail and every fallback take would be wasted)."""
+    wav = Path(tmp) / "preflight.wav"
+    subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono",
+                    "-t", "1", str(wav)], check=True)
+    try:
+        transcribe(wav, ASR_MODEL)
+    except Exception as e:  # noqa: BLE001
+        raise SystemExit(f"speech recognition does not work ({type(e).__name__}: {e}); "
+                         "fix it before recording (no Gemini call was made)")
+
+
 def main():
     ep = Path(sys.argv[1]).resolve()
     silent = "--silent" in sys.argv
@@ -370,6 +383,7 @@ def main():
         if silent:
             out, aligned, takes, match = [silent_entry(s, vdir, tmp) for s in segs], False, 0, []
         else:
+            asr_preflight(tmp)
             out, aligned, takes, match = record_episode(segs, table, vdir, tmp)
     write_json(vdir / "timings.json", {"silent": silent, "lead": LEAD, "tail": TAIL, "aligned": aligned,
                                        "takes": takes, "match": match, "segments": out})

@@ -99,3 +99,16 @@ def test_tail_heard_detects_a_cut_off_take():
     assert tail_heard(script, script) == 1.0
     assert tail_heard(script, script[:-60], n=80) < 0.35          # last 60 of 80 chars never spoken
     assert tail_heard("abc", "") == 0.0 and tail_heard("", "x") == 1.0
+
+
+def test_load_audio_decodes_with_ffmpeg(tmp_path):
+    import shutil, subprocess
+    import pytest
+    pytest.importorskip("numpy")
+    if not shutil.which("ffmpeg"):
+        pytest.skip("no ffmpeg")
+    from align import load_audio
+    wav = tmp_path / "t.wav"
+    subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=f=440:d=2", str(wav)], check=True)
+    a = load_audio(wav)
+    assert str(a.dtype) == "float32" and a.shape == (32000,) and abs(a).max() > 0.05
