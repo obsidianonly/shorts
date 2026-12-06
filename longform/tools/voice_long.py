@@ -6,8 +6,9 @@ Writes <dir>/voice/<segment>.m4a, <dir>/voice/timings.json and <dir>/voice/asr.t
 1. The whole narration (all segments, pronunciation respellings applied) goes to Gemini TTS in ONE call, so
    the voice stays the same from start to end. If the take's length is implausible it is recorded once more,
    then the episode is recorded in groups (opening + 2 chapters, 2 chapters, ..., last 2 chapters + closing).
-2. faster-whisper hears the take; every script character gets a time (align.py). If less than 60 % matches,
-   timing falls back to character counts snapped to pauses (::warning::).
+2. faster-whisper hears the take; every script character gets a time (align.py). If less than 60 % of the single
+   take matches it is treated as failed (group takes); inside a group, timing falls back to character counts
+   snapped to pauses (::warning::).
 3. The take is cut at the pause nearest each segment boundary.
 --silent: no TTS, no ASR; silent voice with proportional timing (drafts only).
 Env: GEMINI_API_KEY, GEMINI_VOICE (default Charon), LONG_TTS_MODEL (default gemini-2.5-flash-preview-tts),
@@ -60,25 +61,48 @@ def load_pronounce(script, path=PRONOUNCE):
     return table
 
 
-def _ascii_word(c):
-    return c.isascii() and c.isalnum()
+def _ascii_letter(c):
+    return c.isascii() and c.isalpha()
+
+
+def _key_end(text, i, k):
+    """If key `k` matches at text[i] as a word, return (end of key, end of an English plural/possessive suffix
+    to skip or keep, whether that suffix is "'s" and must not be spoken); else None. Only adjacent ASCII
+    letters block a match (digits and Thai letters do not: "3nm", "10GW", "ชิปAIของ")."""
+    if not text.startswith(k, i):
+        return None
+    if _ascii_letter(k[0]) and i > 0 and _ascii_letter(text[i - 1]):
+        return None
+    j = i + len(k)
+    if not _ascii_letter(k[-1]):
+        return j, j, False
+    for suf, drop in (("'s", True), ("\u2019s", True), ("s", False)):
+        e = j + len(suf)
+        if text.startswith(suf, j) and not (e < len(text) and _ascii_letter(text[e])):
+            return j, e, drop
+    if j < len(text) and _ascii_letter(text[j]):
+        return None
+    return j, j, False
 
 
 def respell(text, table):
     """Text for TTS with respellings applied (longest key first, case-sensitive; an English key only matches
-    a whole English word) and, for each spoken character, the index of the original character it came from."""
+    a whole English word, optionally with a plural "s" (kept) or possessive "'s" (not spoken)) and, for each
+    spoken character, the index of the original character it came from."""
     keys = sorted((k for k in table if k), key=len, reverse=True)
     out, idx, i = [], [], 0
     while i < len(text):
         for k in keys:
-            j = i + len(k)
-            if (text.startswith(k, i)
-                    and not (_ascii_word(k[0]) and i > 0 and _ascii_word(text[i - 1]))
-                    and not (_ascii_word(k[-1]) and j < len(text) and _ascii_word(text[j]))):
+            m = _key_end(text, i, k)
+            if m:
+                j, e, drop = m
                 rep = table[k]
                 out.append(rep)
                 idx += [i + (n * len(k)) // len(rep) for n in range(len(rep))]
-                i = j
+                if not drop:
+                    out.append(text[j:e])
+                    idx += list(range(j, e))
+                i = e
                 break
         else:
             out.append(text[i])
@@ -200,7 +224,7 @@ def cut_points(text, offs, ct, sil, dur):
             last -= 1
         a, b = ct[last], ct[offs[k]]
         est = (a + b) / 2
-        near = [s for s in sil if abs(s - est) <= CUT_SNAP and s > a and s > cuts[-1]]
+        near = [s for s in sil if abs(s - est) <= CUT_SNAP and a < s <= b and s > cuts[-1]]
         cut = min(near, key=lambda s: abs(s - est)) if near else est
         cuts.append(round(max(cut, cuts[-1] + 0.01), 3))
     return cuts + [round(dur, 3)]
@@ -241,7 +265,7 @@ def encode(wav, m4a, start=None, end=None):
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), *af, "-c:a", "aac", "-b:a", "96k", str(m4a)])
 
 
-def process_take(segs, wav, table, vdir, log):
+def process_take(segs, wav, table, vdir, log, require_aligned=False):
     """Time a recorded take and cut it per segment.
     Returns {"entries": timings entries, "aligned": bool, "match": share, "tail": share of the last words heard
     (None without ASR)}."""
@@ -258,6 +282,9 @@ def process_take(segs, wav, table, vdir, log):
         print(f"::warning::speech recognition failed ({type(e).__name__}: {e})")
     aligned = sp_times is not None and ratio >= MIN_MATCH
     print(f"take {segs[0]['id']}..{segs[-1]['id']}: ASR matched {ratio:.0%} of characters")
+    if not aligned and require_aligned:
+        raise TakeFailed(f"alignment matched only {ratio:.0%} (< {MIN_MATCH:.0%}); proportional timing over a "
+                         "whole episode would drift")
     if not aligned:
         print(f"::warning::alignment matched only {ratio:.0%} (< {MIN_MATCH:.0%}) for {segs[0]['id']}..{segs[-1]['id']}: "
               "using proportional timing snapped to pauses")
@@ -300,13 +327,16 @@ def cut_off(res):
 
 
 def record_episode(segs, table, vdir, tmp):
-    """One take for the whole episode; if it is refused, implausible twice, or cut off before the end of the
-    script, record in groups of 2 chapters instead. Returns (entries, aligned, number of takes, match shares)."""
+    """One take for the whole episode (recorded at most twice, and only when the first failure was a refusal or
+    an implausible length). If it is refused/implausible twice, is not aligned by speech recognition (>= 60 %
+    matched; proportional timing would drift over 10 minutes) or is cut off before the end of the script,
+    record in groups of 2 chapters instead (each group at most twice; total calls <= 8).
+    Returns (entries, aligned, number of takes, match shares)."""
     log = []
     try:
         wav = Path(tmp) / "take1.wav"
         record_take(segs, table, wav)
-        res = [process_take(segs, wav, table, vdir, log)]
+        res = [process_take(segs, wav, table, vdir, log, require_aligned=True)]
         if cut_off(res[0]):
             raise TakeFailed(f"the recording stops before the end of the script "
                              f"(only {res[0]['tail']:.0%} of the last words heard)")

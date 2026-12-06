@@ -176,7 +176,7 @@ def test_tts_take_raises_ttserror_on_bad_request(tmp_path, monkeypatch):
                  sleep=lambda s: None)
 
 
-def fake_pipeline(monkeypatch, fail_full=False, tail=0.9, fail_group=False):
+def fake_pipeline(monkeypatch, fail_full=False, tail=0.9, fail_group=False, match_full=0.8):
     import voice_long
     recorded = []
 
@@ -185,9 +185,13 @@ def fake_pipeline(monkeypatch, fail_full=False, tail=0.9, fail_group=False):
         if (fail_full and len(segs) > 5) or (fail_group and len(segs) <= 5):
             raise voice_long.TakeFailed("bad")
 
-    def process_take(segs, wav, table, vdir, log):
+    def process_take(segs, wav, table, vdir, log, require_aligned=False):
         log.append("heard")
-        return {"entries": [{"id": s["id"]} for s in segs], "aligned": True, "match": 0.8,
+        full = len(segs) > 5
+        if require_aligned and not (match_full >= 0.6):
+            raise voice_long.TakeFailed("alignment")
+        return {"entries": [{"id": s["id"]} for s in segs], "aligned": (match_full if full else 0.8) >= 0.6,
+                "match": match_full if full else 0.8,
                 "tail": tail if len(segs) > 5 else 0.9}
     monkeypatch.setattr(voice_long, "record_take", record_take)
     monkeypatch.setattr(voice_long, "process_take", process_take)
@@ -222,3 +226,35 @@ def test_record_episode_stops_when_a_group_fails(monkeypatch, tmp_path):
     fake_pipeline(monkeypatch, fail_full=True, fail_group=True)
     with pytest.raises(SystemExit):
         record_episode(episode(6), {}, tmp_path, tmp_path)
+
+
+def test_record_episode_unaligned_full_take_goes_straight_to_groups(monkeypatch, tmp_path):
+    from voice_long import record_episode
+    rec = fake_pipeline(monkeypatch, match_full=0.3)
+    out, aligned, takes, _ = record_episode(episode(6), {}, tmp_path, tmp_path)
+    assert len(rec) == 4 and takes == 3 and aligned          # full take recorded once, then 3 groups
+    assert [e["id"] for e in out] == [s["id"] for s in episode(6)]
+
+
+def test_cut_points_never_clip_start_of_next_segment():
+    text = "ab\n\ncd"                       # segments start at 0, 4
+    ct = [0.0, 0.5, 1.0, 1.0, 2.0, 2.5]   # a = 0.5 (char 'b'), b = 2.0
+    assert cut_points(text, [0, 4], ct, [2.3], 4.0)[1] == 1.25    # silence after next segment's start: ignored
+    assert cut_points(text, [0, 4], ct, [2.0], 4.0)[1] == 2.0     # s == b allowed
+    assert cut_points(text, [0, 4], ct, [0.5], 4.0)[1] == 1.25    # s == a not allowed
+
+
+def test_respell_digits_plural_possessive():
+    t = {"nm": "นาโนเมตร", "GW": "กิกะวัตต์", "GPU": "จีพียู", "Nvidia": "เอ็นวิเดีย"}
+    assert spoken("3nm และ 10GW", t) == "3นาโนเมตร และ 10กิกะวัตต์"
+    assert spoken("GPUs ของ Nvidia's", t) == "จีพียูs ของ เอ็นวิเดีย"
+    assert spoken("GPUS Nvidiaz", t) == "GPUS Nvidiaz"
+    sp, idx = respell("Nvidia's x", t)
+    assert sp == "เอ็นวิเดีย x" and len(idx) == len(sp) and idx[-1] == 9
+
+
+def test_repo_table_has_hardware_names():
+    from lf_common import LONG
+    t = load_pronounce({}, LONG / "pronounce.json")
+    for k in ["DRAM", "NAND", "TPU", "LLM", "NVLink", "Foxconn", "Rubin", "Blackwell", "CoreWeave"]:
+        assert t.get(k), k
