@@ -43,7 +43,7 @@ simple Thai, one question at a time. Never touch the Shorts pipeline (`pipeline/
    to generate it). The film must call `render(0)` / set READY only after Thai fonts load (`document.fonts.load(...)`),
    because the subtitle layer measures text.
 3. Preview: `python3 longform/tools/render_long.py <ep> --stills ch1:5,ch1:40,ch2:20,ch3:30,ch4:30,ch5:60,interlude1:3`
-   → `build/preview.jpg`. Copy it to `<ep>/preview.jpg`, commit, push, and show it to the owner with a one-line
+   → `build/preview.jpg`. Once the real voice (v2 timings with `ct`) exists, also run `node longform/tools/cuecheck.mjs <ep>`; it must exit 0 (no unmatched `say` phrases) before you show the preview. Copy it to `<ep>/preview.jpg`, commit, push, and show it to the owner with a one-line
    logline. Ask: "ผ่าน" or what to change. One fix round.
 
 ## 4. Approve → render

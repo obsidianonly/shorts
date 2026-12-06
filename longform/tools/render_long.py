@@ -6,6 +6,7 @@ Usage: python longform/tools/render_long.py longform/episodes/<dir> [--silent] [
   --stills   only write review stills (build/stills/<id>_<t>.jpg) and a contact sheet build/preview.jpg
 Env: LEMO_LIB (default ~/lemo-opuscar), LEMO_ANGLE (passed through to the lemo renderer).
 """
+import os
 import random
 import shutil
 import subprocess
@@ -116,6 +117,18 @@ def prepare_body(ep, tm):
     return film
 
 
+def cuecheck(ep, fatal):
+    r = subprocess.run(["node", str(Path(__file__).with_name("cuecheck.mjs")), str(ep)],
+                       env={**os.environ, "LEMO_LIB": str(LIB)})
+    if r.returncode == 1:
+        msg = "cue check failed: a beat's spoken phrase was not found in the voice text (see above); the picture would fall back to the late subtitle estimate. Fix the `say` phrase in film/*.js"
+        if fatal:
+            raise SystemExit(msg)
+        print("WARNING: " + msg)
+    elif r.returncode:
+        print(f"WARNING: cuecheck could not run (exit {r.returncode})")
+
+
 def render_segment(ep, seg, tm, script, work, silent):
     if seg["kind"] == "frame":
         page, q = render_frame(ep, seg, tm, script, work, silent)
@@ -151,6 +164,7 @@ def stills(ep, tm, script, work, spec, silent):
         shots.append(sdir / f"{sid}_{t}.jpg")
     py = LIB / ".venv" / "bin" / "python"
     run([str(py), str(LIB / "core" / "render" / "sheet.py"), str(work / "preview.jpg"), *map(str, shots), "--cols", "3"], cwd=LIB)
+    cuecheck(ep, fatal=False)
     print("preview:", work / "preview.jpg")
 
 
@@ -208,6 +222,9 @@ def main():
         return stills(ep, tm, script, work, opt("--stills"), silent)
     only = set(opt("--only").split(",")) if opt("--only") else None
     parts = []
+    if not only and any(s["kind"] == "body" for s in tm["segments"]):
+        prepare_body(ep, tm)
+        cuecheck(ep, fatal=True)
     for seg in tm["segments"]:
         if only and seg["id"] not in only:
             continue

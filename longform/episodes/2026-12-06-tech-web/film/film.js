@@ -32,7 +32,7 @@ function cueObj(kw, after = 0) {
   let i = str.indexOf(kw);
   while (i >= 0 && tm[i] < after - .5) i = str.indexOf(kw, i + 1);
   if (i >= 0) { const s = SEG.subs.find(c => tm[i] >= c.start - 1e-6 && tm[i] <= c.end + 1e-6) || SEG.subs[0]; return { s, t: tm[i] }; }
-  WARN.push(`ch${CH}: cue not found: ${kw} (after ${after.toFixed(1)})`);
+  { const w = `ch${CH}: cue not found: ${kw} (after ${after.toFixed(1)})`; WARN.push(w); console.warn('[CUEWARN] ' + w); }
   return null;
 }
 // cue(kw, after, fb, say): the time the narrator starts saying `say` (default kw), spoken at or after `after`.
@@ -44,7 +44,7 @@ function cue(kw, after = 0, fb, say) {
     const t = LF.at(SEG, say ?? kw, after);
     if (t !== null) return t;
     const w = `ch${CH}: spoken phrase not found: ${say ?? kw} (after ${after.toFixed(1)}); using the subtitle cue`;
-    if (!WARN.includes(w)) WARN.push(w);
+    if (!WARN.includes(w)) { WARN.push(w); console.warn('[CUEWARN] ' + w); }
   }
   const o = cueObj(kw, after); return o ? o.t : (fb ?? after + 1);
 }

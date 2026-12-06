@@ -81,7 +81,7 @@ occurrence of `needle` in `seg.text` spoken at or after `fromT` (whitespace is i
 line break), or `null` if not found / no `ct` (old timings). Use the phrase that *introduces* the subject, not a
 later number: "ส่วนอัลฟาเบตใช้งบลงทุนไตรมาสเดียว 51.4 …" → key the Alphabet picture to `'อัลฟาเบต'`, not
 `'51.4'`. Keep a fallback for `null` (e.g. the old subtitle-cue keying) so a film still renders with old
-timings; a film should warn when a needle is missing from `text` (a typo would silently fall back).
+timings; a film that keys beats to spoken phrases should expose `window.CUEWARN = []` and push a message for every phrase it cannot find (also `console.warn('[CUEWARN] ...')`), because a typo would otherwise silently fall back to the late subtitle estimate. `node longform/tools/cuecheck.mjs <episode_dir>` opens every body chapter, renders a few times and exits 1 if anything was pushed (needs `film/lf/`, so render once first); `render_long.py` runs it before a full render and aborts on failure (`--stills` only prints a warning).
 
 ## Writing rules (lessons learned)
 - `data.json` fact `numbers` must be written exactly as they appear in narration (e.g. "88%", "115.2", commas allowed; no "$"). The validator lets years 1900–2100 and integers <= 10 through without a fact; every other number needs one.
