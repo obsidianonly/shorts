@@ -62,4 +62,4 @@ Rendering the final film locally needs ffmpeg 7 (`mux.sh`); CI downloads it.
 
 ## Scheduled task
 Sunday 03:00 Asia/Bangkok, fresh session, prompt = "Follow longform/WEEKLY.md section 1." Trigger id:
-(set by the controller)
+trig_01YS2WkxKbcN1RYHrXBt7RqL (first run Sunday 2026-12-13, about 03:08 Thai time)
