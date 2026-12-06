@@ -76,7 +76,7 @@ def _key_end(text, i, k):
     j = i + len(k)
     if not _ascii_letter(k[-1]):
         return j, j, False
-    for suf, drop in (("'s", True), ("\u2019s", True), ("s", False)):
+    for suf, drop in (("'s", True), ("\u2019s", True), ("s", True)):
         e = j + len(suf)
         if text.startswith(suf, j) and not (e < len(text) and _ascii_letter(text[e])):
             return j, e, drop
@@ -87,7 +87,7 @@ def _key_end(text, i, k):
 
 def respell(text, table):
     """Text for TTS with respellings applied (longest key first, case-sensitive; an English key only matches
-    a whole English word, optionally with a plural "s" (kept) or possessive "'s" (not spoken)) and, for each
+    a whole English word, optionally with a plural "s" or possessive "'s" (not spoken)) and, for each
     spoken character, the index of the original character it came from."""
     keys = sorted((k for k in table if k), key=len, reverse=True)
     out, idx, i = [], [], 0

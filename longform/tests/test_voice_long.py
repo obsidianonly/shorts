@@ -247,7 +247,7 @@ def test_cut_points_never_clip_start_of_next_segment():
 def test_respell_digits_plural_possessive():
     t = {"nm": "นาโนเมตร", "GW": "กิกะวัตต์", "GPU": "จีพียู", "Nvidia": "เอ็นวิเดีย"}
     assert spoken("3nm และ 10GW", t) == "3นาโนเมตร และ 10กิกะวัตต์"
-    assert spoken("GPUs ของ Nvidia's", t) == "จีพียูs ของ เอ็นวิเดีย"
+    assert spoken("GPUs ของ Nvidia's", t) == "จีพียู ของ เอ็นวิเดีย"
     assert spoken("GPUS Nvidiaz", t) == "GPUS Nvidiaz"
     sp, idx = respell("Nvidia's x", t)
     assert sp == "เอ็นวิเดีย x" and len(idx) == len(sp) and idx[-1] == 9
