@@ -1,0 +1,65 @@
+name: L1 - Long voice
+# Starts when Claude pushes longform/episodes/<dir>/script.json, or manually.
+on:
+  push:
+    paths:
+      - "longform/episodes/**/script.json"
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Folder in longform/episodes/ (e.g. 2026-12-06-tech-web, or _sample)"
+        required: true
+        default: "_sample"
+permissions:
+  contents: write
+concurrency:
+  group: long-voice-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Which episode?
+        id: ep
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "dir=longform/episodes/${{ inputs.episode }}" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          f=$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" -- 'longform/episodes/*/script.json' 2>/dev/null | tail -1)
+          [ -z "$f" ] && f=$(git show --name-only --pretty= HEAD -- 'longform/episodes/*/script.json' | tail -1)
+          if [ -z "$f" ]; then echo "no new script"; echo "dir=" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "dir=$(dirname "$f")" >> "$GITHUB_OUTPUT"
+      - if: steps.ep.outputs.dir != ''
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - if: steps.ep.outputs.dir != ''
+        name: Install tools
+        run: |
+          pip install -r requirements.txt
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - if: steps.ep.outputs.dir != ''
+        name: Check script
+        run: python longform/tools/validate_long.py "${{ steps.ep.outputs.dir }}"
+      - if: steps.ep.outputs.dir != ''
+        name: Make voice
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then python longform/tools/voice_long.py "${{ steps.ep.outputs.dir }}" --silent
+          else python longform/tools/voice_long.py "${{ steps.ep.outputs.dir }}"; fi
+      - if: steps.ep.outputs.dir != ''
+        name: Save voice on this branch
+        run: |
+          D="${{ steps.ep.outputs.dir }}"
+          git config user.name "shorts-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$D/voice" "$D/ที่มา.md"
+          git diff --cached --quiet && { echo "voice unchanged"; exit 0; }
+          git commit -m "voice: $D [skip ci]"
+          for i in 1 2 3; do git pull -q --rebase origin "${{ github.ref_name }}" && git push origin "HEAD:${{ github.ref_name }}" && break; sleep 5; done
