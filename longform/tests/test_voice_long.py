@@ -32,3 +32,25 @@ def test_hash_changes_with_text():
     a = {"id": "ch1", "lines": ["x"]}
     b = {"id": "ch1", "lines": ["y"]}
     assert seg_hash(a) != seg_hash(b) and seg_hash(a) == seg_hash(dict(a))
+
+
+def test_keep_segment_refreshes_title_kind_n():
+    from voice_long import keep_segment
+    old = {"id": "interlude1", "title": "เก่า", "kind": "frame", "n": 1, "hash": "h", "dur": 3.0}
+    new = keep_segment(old, {"title": "ใหม่", "kind": "frame", "n": 2})
+    assert new["title"] == "ใหม่" and new["n"] == 2 and new["hash"] == "h" and new["dur"] == 3.0
+    assert old["title"] == "เก่า"
+
+
+def test_too_long_detects_runaway():
+    from voice_long import too_long
+    assert not too_long(1200, 110.0)   # ~11 chars/s
+    assert too_long(1200, 655.0)
+    assert not too_long(1200, 2 * 100 + 5) and too_long(1200, 205.1)
+
+
+def test_check_total_window():
+    from voice_long import check_total
+    assert check_total(600, False, False) is None
+    assert check_total(750, False, False) and check_total(300, False, False)
+    assert check_total(750, True, False) is None and check_total(750, False, True) is None

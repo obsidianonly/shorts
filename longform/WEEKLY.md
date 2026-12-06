@@ -27,7 +27,7 @@ simple Thai, one question at a time. Never touch the Shorts pipeline (`pipeline/
 4. Wait for the `voice:` commit (`gh api repos/obsidianonly/shorts/commits?sha=<branch>&per_page=3`), then `git pull`.
 
 ## 3. Film and preview
-1. Library: `sh ~/lemo-opuscar/plugin/skills/lemo-opuscar/scripts/setup.sh` (clone/update) and `… setup.sh deps`.
+1. Library: `sh ~/lemo-opuscar/plugin/skills/lemo-opuscar/scripts/setup.sh` (clone/update) and `… setup.sh deps`; then pin the library: `git -C ~/lemo-opuscar checkout 439b98af08b04400f8fd8a8dd19cd773c0c96532` (same commit L2 uses).
    Follow `~/lemo-opuscar/AGENTS.md` and `DIRECTOR.md`: write `film/TREATMENT.md` (3 structures + choice) before
    opening the style's demo; then `setup.sh demo <slug>` to learn techniques only.
 2. Write `film/index.html` (+ any js) to the body film contract in `longform/README.md`, timed to
@@ -39,6 +39,7 @@ simple Thai, one question at a time. Never touch the Shorts pipeline (`pipeline/
    logline. Ask: "ผ่าน" or what to change. One fix round.
 
 ## 4. Approve → render
-When the owner says ผ่าน: write `<ep>/approved.json` = `{"approved_by": "owner", "date": "<today>"}`, commit, push →
+When the owner says ผ่าน: first make sure the `voice:` commit after your LAST script change has landed (`git pull`; L2 stops with "voice is stale" otherwise), then write `<ep>/approved.json` = `{"approved_by": "owner", "date": "<today>"}`, commit, push →
 L2 renders and uploads private (the final mux needs ffmpeg 7, which GitHub L2 downloads; the cloud session can't, so full
 renders happen on GitHub only; `--only` and `--stills` work locally). Tell the owner: when it finishes, open YouTube Studio → Content → make it Public.
+After pushing, watch the L2 run (`gh api "repos/obsidianonly/shorts/actions/runs?branch=<branch>&per_page=3"`, check every few minutes, or use a background wait) and report to the owner in Thai: the YouTube link from the log (`UPLOADED:` line) or the failure.

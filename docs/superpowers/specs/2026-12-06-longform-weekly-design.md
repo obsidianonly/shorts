@@ -29,7 +29,7 @@ Agreed with the owner on 2026-12-06 (brainstorming session). Pending owner revie
    `longform/episodes/<date>/topic.md` with 3 candidates (ticker, angle, why now, which style might fit), message the owner.
 2. **Pick** (owner): replies 1 / 2 / 3.
 3. **Script + style** (Claude): `script.json` with 5–6 chapters (~90–110 s each), title/description/tags,
-   chosen lemo style slug. Narration total ≈ 7,000–8,000 Thai chars (at ~12 chars/s ≈ 10 min). Run the validator.
+   chosen lemo style slug. Narration total ≈ 7,000–8,000 Thai chars (at ~12 chars/s ≈ 10 min). Validator window: 480–660 s estimated (real Gemini speed is ~10.5–11 chars/s, ~6% slower); voice_long also fails if the recorded total is outside 480–720 s. Run the validator.
 4. **Voice** (GitHub workflow L1): Gemini TTS per chapter + opening/interludes/closing lines; commits
    `voice/*.wav` (or compressed audio) and `voice/timings.json` (duration per segment, per subtitle line) back to the branch.
 5. **Preview** (Claude): writes the body film code in `film/` to those timings, following the lemo library's

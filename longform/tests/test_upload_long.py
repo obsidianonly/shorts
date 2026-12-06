@@ -41,3 +41,20 @@ def test_tags_strip_zero_width_space():
     s = {"title": "t", "description": "d", "tags": ["หุ้น\u200bอเมริกา", "Nv\u200bidia"]}
     sn = build_body(s, D, CH, "private")["snippet"]
     assert sn["tags"] == ["หุ้นอเมริกา", "Nvidia"] and "\u200b" not in sn["description"]
+
+
+def test_chapters_strip_zero_width_space():
+    d = build_body(S, D, "0:00 เปิด​ตอน", "private")["snippet"]["description"]
+    assert "​" not in d and "0:00 เปิดตอน" in d
+
+
+def test_tags_trimmed_to_500():
+    from upload_long import trim_tags
+    tags = ["a" * 40 + str(i) for i in range(15)]
+    out = trim_tags(tags)
+    assert out == tags[:len(out)] and len(out) < 15
+    assert sum(len(t) for t in out) + len(out) - 1 <= 500
+    assert trim_tags(["ab cd", "x"]) == ["ab cd", "x"]
+    spaced = ["a b" * 10] * 15  # 30 chars + 2
+    out = trim_tags(spaced)
+    assert sum(len(t) + 2 for t in out) + len(out) - 1 <= 500

@@ -18,12 +18,24 @@ def _nbytes(t):
     return len(t.encode("utf-8"))
 
 
+def trim_tags(tags, limit=500):
+    """Keep tags in order while YouTube's tag budget holds: each length, +2 if it has a space, plus commas."""
+    out, total = [], 0
+    for t in tags[:15]:
+        cost = len(t) + (2 if " " in t else 0) + (1 if out else 0)
+        if total + cost > limit:
+            break
+        out.append(t)
+        total += cost
+    return out
+
+
 def build_body(script, data, chapters, privacy):
     z = "\u200b"
     title = script["title"].replace(z, "")
     tags = [t.replace(z, "") for t in script.get("tags", [])]
     head = script["description"].replace(z, "").strip()
-    chap = "📖 สารบัญ\n" + chapters.strip()
+    chap = "📖 สารบัญ\n" + chapters.replace(z, "").strip()
     tail = DISCLAIMER + "\n\n" + " ".join("#" + t.replace(" ", "") for t in tags[:5])
     seen, src = set(), []
     for f in data.get("facts", {}).values():
@@ -49,7 +61,7 @@ def build_body(script, data, chapters, privacy):
         while h and _nbytes(head) - _nbytes(h) < over:
             h = h[:-1]
         desc = assemble(h.rstrip(), src)
-    return {"snippet": {"title": title[:100], "description": desc, "tags": tags[:15],
+    return {"snippet": {"title": title[:100], "description": desc, "tags": trim_tags(tags),
                         "categoryId": "25", "defaultLanguage": "th", "defaultAudioLanguage": "th"},
             "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}}
 
@@ -58,6 +70,10 @@ def main():
     ep = Path(sys.argv[1])
     script = read_json(ep / "script.json")
     done = ep / "youtube.json"
+    tm = ep / "voice" / "timings.json"
+    if not script.get("is_sample") and tm.exists() and read_json(tm).get("silent"):
+        print("::error::refusing to upload: voice/timings.json is silent (no Gemini voice). Set GEMINI_API_KEY and re-run L1.")
+        sys.exit(1)
     if done.exists() and not script.get("is_sample"):
         print("already uploaded:", read_json(done))
         return

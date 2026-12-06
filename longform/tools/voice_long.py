@@ -22,6 +22,23 @@ def seg_hash(seg):
     return hashlib.sha1(json.dumps([seg["id"], seg["lines"]], ensure_ascii=False).encode()).hexdigest()[:12]
 
 
+def too_long(chars, dur):
+    """True when a recording is absurdly long for its text (runaway TTS)."""
+    return dur > 2 * chars / CPS + 5
+
+
+def check_total(total, sample, silent):
+    """Error text if the recorded total is outside 480-720 s (real episodes with real voice), else None."""
+    if sample or silent or 480 <= total <= 720:
+        return None
+    return f"recorded voice is {total:.0f} s ({total / 60:.1f} min), outside 480-720 s: fix the script length"
+
+
+def keep_segment(old_seg, seg):
+    """Reuse an old timings entry but refresh metadata the hash does not cover."""
+    return dict(old_seg, title=seg["title"], kind=seg["kind"], n=seg["n"])
+
+
 def line_subs(lines, dur, sil):
     lens = [max(1, len(x)) for x in lines]
     tot, acc, bounds = sum(lens), 0, []
@@ -68,7 +85,7 @@ def main():
         m4a = vdir / f"{seg['id']}.m4a"
         if seg["id"] in old and old[seg["id"]]["hash"] == h and m4a.exists():
             print("keep", seg["id"])
-            out.append(old[seg["id"]])
+            out.append(keep_segment(old[seg["id"]], seg))
             continue
         text = "\n\n".join(seg["lines"])
         with tempfile.TemporaryDirectory() as tmp:
@@ -79,7 +96,14 @@ def main():
                      "-t", f"{est:.2f}", str(wav)])
                 sil = []
             else:
-                tts(text, wav)
+                nch = len("".join(seg["lines"]))
+                for attempt in (1, 2):
+                    tts(text, wav)
+                    if not too_long(nch, duration(wav)):
+                        break
+                    print(f"{seg['id']}: voice is {duration(wav):.0f} s for {nch} chars (attempt {attempt})")
+                else:
+                    raise SystemExit(f"{seg['id']}: TTS ran away twice ({duration(wav):.0f} s for {nch} chars); stopping")
                 sil = silences(wav)
             dur = duration(wav)
             run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-c:a", "aac", "-b:a", "96k", str(m4a)])
@@ -90,6 +114,9 @@ def main():
     write_json(vdir / "timings.json", {"silent": silent, "lead": LEAD, "tail": TAIL, "segments": out})
     total = sum(s["total"] for s in out)
     print(f"voice done: {len(out)} segments, {total / 60:.1f} min")
+    err = check_total(total, bool(script.get("is_sample")), silent)
+    if err:
+        raise SystemExit(err)
 
 
 if __name__ == "__main__":

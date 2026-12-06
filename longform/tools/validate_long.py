@@ -46,9 +46,9 @@ def check(script, data):
     if errs:
         return errs
     secs = est_seconds(script)
-    lo, hi = (5, 720) if sample else (480, 720)
+    lo, hi = (5, 720) if sample else (480, 660)
     if not lo <= secs <= hi:
-        errs.append(f"length: about {secs:.0f} s (need {lo}-{hi} s; ~12 chars/s)")
+        errs.append(f"length: about {secs:.0f} s (need {lo}-{hi} s; ~12 chars/s; real Gemini is ~6% slower, so the cap is 660)")
     facts = data.get("facts", {})
     for fid, f in facts.items():
         src = f.get("source", {})

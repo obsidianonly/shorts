@@ -82,3 +82,10 @@ def test_sample_relaxed():
 def test_sources_md_lists_used_facts():
     md = sources_md(script(), data())
     assert "https://example.com" in md and "2026-02-26" in md
+
+
+def test_upper_bound_is_660():
+    assert not any("length" in e for e in check(script(lines_per_ch=16), data()))   # ~626 s
+    assert any("length" in e for e in check(script(lines_per_ch=17), data()))       # ~661 s
+    s = script(lines_per_ch=18); s["is_sample"] = True                              # samples keep 720
+    assert not any("length" in e for e in check(s, data()))

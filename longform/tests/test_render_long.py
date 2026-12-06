@@ -23,3 +23,16 @@ def test_yt_chapters():
 
 def test_shifted():
     assert shifted([{"start": 0.0, "end": 1.0, "text": "a"}], 0.25) == [{"start": 0.25, "end": 1.25, "text": "a"}]
+
+
+def test_voice_is_stale():
+    from lf_common import segments
+    from render_long import voice_is_stale
+    from voice_long import seg_hash
+    script = {"show_title": "x", "opening": {"lines": ["a"]}, "closing": {"lines": ["z"]},
+              "chapters": [{"title": "t", "intro": ["i"], "lines": ["l"]}]}
+    tm = {"segments": [{"hash": seg_hash(s)} for s in segments(script)]}
+    assert not voice_is_stale(script, tm)
+    script["chapters"][0]["lines"] = ["changed"]
+    assert voice_is_stale(script, tm)
+    assert voice_is_stale(script, {"segments": tm["segments"][:-1]})

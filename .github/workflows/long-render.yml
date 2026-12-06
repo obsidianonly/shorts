@@ -2,6 +2,7 @@ name: L2 - Long render & upload
 # Starts when Claude pushes longform/episodes/<dir>/approved.json (owner approved the preview), or manually.
 on:
   push:
+    branches-ignore: [main]
     paths:
       - "longform/episodes/**/approved.json"
   workflow_dispatch:

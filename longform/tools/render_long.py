@@ -12,8 +12,9 @@ import subprocess
 import sys
 from pathlib import Path
 
-from lf_common import LONG, ROOT, env, read_json, write_json
+from lf_common import LONG, ROOT, env, read_json, segments, write_json
 from make_video import duration, mouth_levels
+from voice_long import seg_hash
 
 FPS = 24
 LIB = Path(env("LEMO_LIB", str(Path.home() / "lemo-opuscar")))
@@ -48,6 +49,11 @@ def yt_chapters(tm):
         elif s["id"] == "closing":
             lines.append(f"{_ts(off)} ปิดท้าย")
     return "\n".join(lines)
+
+
+def voice_is_stale(script, tm):
+    """True when the recorded voice does not match the current script text/segments."""
+    return [seg_hash(s) for s in segments(script)] != [s["hash"] for s in tm["segments"]]
 
 
 def shifted(subs, lead):
@@ -90,6 +96,7 @@ def prepare_body(ep, tm):
     lf = film / "lf"
     (lf / "fonts").mkdir(parents=True, exist_ok=True)
     shutil.copy(LONG / "frame" / "subs.js", lf)
+    shutil.copy(ep / "data.json", lf / "data.json")
     for f in FONTS:
         shutil.copy(f, lf / "fonts")
     body = {s["id"]: dict(s, subs=shifted(s["subs"], tm["lead"])) for s in tm["segments"] if s["kind"] == "body"}
@@ -177,6 +184,8 @@ def main():
     opt = lambda k: args[args.index(k) + 1] if k in args else None  # noqa: E731
     silent = "--silent" in args
     script, tm = read_json(ep / "script.json"), read_json(ep / "voice" / "timings.json")
+    if voice_is_stale(script, tm):
+        raise SystemExit("voice is stale – wait for L1 (voice: commit) before approving")
     if tm["silent"] != silent:
         raise SystemExit(f"voice/timings.json silent={tm['silent']} but --silent={silent}")
     if not (LIB / "core" / "render" / "video.mjs").exists():
