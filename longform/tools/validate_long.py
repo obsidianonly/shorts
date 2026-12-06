@@ -18,7 +18,7 @@ ACCENTS = ("red", "green", "yellow")
 
 
 def check_thumbnail(th, ep=None):
-    """Optional script.json "thumbnail": {text: [1-2 lines <= 16 chars], mood, logos: [<= 6 tickers], accent}."""
+    """Optional script.json "thumbnail": {text: [1-2 lines <= 16 chars], mood, logos: [<= 6 tickers, <= 10 with layout web], accent, layout}."""
     errs = []
     if not isinstance(th, dict):
         return ["thumbnail must be an object"]
@@ -33,9 +33,12 @@ def check_thumbnail(th, ep=None):
         errs.append(f"thumbnail.mood must be one of {'/'.join(MOODS)}")
     if "accent" in th and th["accent"] not in ACCENTS:
         errs.append(f"thumbnail.accent must be one of {'/'.join(ACCENTS)}")
+    if "layout" in th and th["layout"] not in ("fan", "web"):
+        errs.append("thumbnail.layout must be fan or web")
+    cap = 10 if th.get("layout") == "web" else 6
     logos = th.get("logos", [])
-    if not isinstance(logos, list) or len(logos) > 6:
-        errs.append("thumbnail.logos must be a list of at most 6 tickers")
+    if not isinstance(logos, list) or len(logos) > cap:
+        errs.append(f"thumbnail.logos must be a list of at most {cap} tickers ({th.get('layout', 'fan')} layout)")
     else:
         for t in logos:
             found = isinstance(t, str) and re.fullmatch(r"[A-Za-z0-9.\-]+", t) and (

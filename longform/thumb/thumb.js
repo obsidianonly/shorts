@@ -1,5 +1,6 @@
 // 1280x720 YouTube thumbnail (lemo page contract: READY, DUR, render(t)). Spec: spec.json next to this page:
-// {"text": ["line 1", "line 2"], "mood": "talk|happy|worried", "logos": ["NVDA", ...], "accent": "red|green|yellow"}
+// {"text": ["line 1", "line 2"], "mood": "talk|happy|worried", "logos": ["NVDA", ...], "accent": "red|green|yellow",
+//  "layout": "fan" (default, <= 6 logos) | "web" (<= 10 logos linked as a network)}
 (async function () {
   const spec = await (await fetch('spec.json')).json();
   const ACC = { red: '#ff3b3b', green: '#2bff88', yellow: '#ffd21f' };
@@ -40,24 +41,44 @@
     box.appendChild(el);
   });
 
-  // logos: white rounded tiles in a slight fan along the bottom right
-  const logos = (spec.logos || []).slice(0, 6);
-  const n = logos.length, step = n > 1 ? Math.min(176, (700 - 158) / (n - 1)) : 0;
-  const x0 = (700 - (158 + step * (n - 1))) / 2;
-  logos.forEach((t, i) => {
-    const el = document.createElement('div'); el.className = 'tile';
-    const mid = (n - 1) / 2;
-    el.style.left = (x0 + i * step) + 'px';
-    el.style.top = (20 + Math.abs(i - mid) * 6) + 'px';
-    el.style.transform = `rotate(${(i - mid) * 5}deg)`;
-    const img = document.createElement('img'); img.src = `logos/${t}.png`; el.appendChild(img);
-    $('logos').appendChild(el);
-  });
+  const web = spec.layout === 'web';
+  if (!web) {
+    // logos: white rounded tiles in a slight fan along the bottom right
+    const logos = (spec.logos || []).slice(0, 6);
+    const n = logos.length, step = n > 1 ? Math.min(176, (700 - 158) / (n - 1)) : 0;
+    const x0 = (700 - (158 + step * (n - 1))) / 2;
+    logos.forEach((t, i) => {
+      const el = document.createElement('div'); el.className = 'tile';
+      const mid = (n - 1) / 2;
+      el.style.left = (x0 + i * step) + 'px';
+      el.style.top = (20 + Math.abs(i - mid) * 6) + 'px';
+      el.style.transform = `rotate(${(i - mid) * 5}deg)`;
+      const img = document.createElement('img'); img.src = `logos/${t}.png`; el.appendChild(img);
+      $('logos').appendChild(el);
+    });
+  } else {
+    // "web": up to 10 logos as a linked network (the whole map, not one company), glowing links between them
+    const L = $('logos'); L.classList.add('web');
+    const P = [[95, 55], [300, 40], [505, 55], [700, 45], [195, 180], [405, 170], [610, 180], [95, 300], [305, 300], [520, 300]];
+    const E = [[0, 1], [1, 2], [2, 3], [0, 4], [1, 4], [1, 5], [2, 5], [2, 6], [3, 6], [4, 7], [4, 8], [5, 8], [5, 9], [6, 9], [0, 5], [3, 5]];
+    const logos = (spec.logos || []).slice(0, 10), n = logos.length;
+    let svg = `<svg width="780" height="370" viewBox="0 0 780 370" style="position:absolute;left:0;top:0;overflow:visible">`;
+    for (const [a, b] of E) if (a < n && b < n)
+      svg += `<line x1="${P[a][0]}" y1="${P[a][1]}" x2="${P[b][0]}" y2="${P[b][1]}" stroke="${accent}" stroke-width="7" stroke-linecap="round" opacity=".85"/>`;
+    L.innerHTML = svg + '</svg>';
+    logos.forEach((t, i) => {
+      const el = document.createElement('div'); el.className = 'tile sm';
+      el.style.left = (P[i][0] - 54) + 'px'; el.style.top = (P[i][1] - 54) + 'px';
+      el.style.transform = `rotate(${((i * 37) % 11) - 5}deg)`;
+      const img = document.createElement('img'); img.src = `logos/${t}.png`; el.appendChild(img);
+      L.appendChild(el);
+    });
+  }
 
   await document.fonts.load('700 100px Mitr');
   await document.fonts.ready;
   await Promise.all([...document.images].map(i => i.decode().catch(() => {})));
-  const colW = 760, maxPx = 170, minPx = 60;
+  const colW = web ? 800 : 760, maxPx = web ? 132 : 170, minPx = 60;
   box.querySelectorAll('.line').forEach(el => {
     el.style.fontSize = maxPx + 'px';
     const w = el.getBoundingClientRect().width;

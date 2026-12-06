@@ -18,6 +18,20 @@ MAX_BYTES = 2 * 1024 * 1024
 Z = "​"
 
 
+def copy_logo(src, dst):
+    """Copy a logo; an all-white logo (e.g. Apple, ASML) is recoloured near-black so it shows on the white tile."""
+    from PIL import Image
+    im = Image.open(src).convert("RGBA")
+    px = [c for c in im.getdata() if c[3] > 128]
+    lum = sum(0.3 * r + 0.59 * g + 0.11 * b for r, g, b, _ in px) / max(len(px), 1)
+    if px and lum > 230:
+        dark = Image.new("RGBA", im.size, (17, 17, 17, 255))
+        dark.putalpha(im.getchannel("A"))
+        dark.save(dst)
+    else:
+        shutil.copy(src, dst)
+
+
 def logo_path(ep, t):
     for p in (ep / "film" / "logos" / f"{t}.png", ROOT / "assets" / "logos" / f"{t}.png"):
         if p.exists():
@@ -55,7 +69,7 @@ def build(ep, out):
     for t in spec.get("logos", []):
         p = logo_path(ep, t)
         if p:
-            shutil.copy(p, work / "logos" / f"{t}.png")
+            copy_logo(p, work / "logos" / f"{t}.png")
         else:
             print(f"::warning::thumbnail logo {t} not found")
     write_json(work / "spec.json", spec)
