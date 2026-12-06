@@ -1039,8 +1039,8 @@ html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#13213a
 The session machine has ffmpeg 6; `mux.sh` needs 7. Install a static ffmpeg 7 in the scratchpad for local runs:
 ```bash
 S=/tmp/claude-0/s/869803983426/scratchpad
-curl -sL https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n7.1-latest-linux64-gpl-7.1.tar.xz | tar xJ -C $S
-export PATH=$S/ffmpeg-n7.1-latest-linux64-gpl-7.1/bin:$PATH && ffmpeg -version | head -1
+curl -sL https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz | tar xJ -C $S
+export PATH=$S/ffmpeg-master-latest-linux64-gpl/bin:$PATH && ffmpeg -version | head -1
 python3 longform/tools/validate_long.py longform/episodes/_sample
 python3 longform/tools/voice_long.py longform/episodes/_sample --silent
 python3 longform/tools/render_long.py longform/episodes/_sample --silent
@@ -1239,8 +1239,8 @@ jobs:
         run: |
           pip install -r requirements.txt
           sudo apt-get update -qq && sudo apt-get install -y -qq fonts-thai-tlwg xz-utils
-          curl -sL https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n7.1-latest-linux64-gpl-7.1.tar.xz | sudo tar xJ -C /opt
-          echo /opt/ffmpeg-n7.1-latest-linux64-gpl-7.1/bin >> "$GITHUB_PATH"
+          curl -sL https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz | sudo tar xJ -C /opt
+          echo /opt/ffmpeg-master-latest-linux64-gpl/bin >> "$GITHUB_PATH"
           git clone -q https://github.com/lemomo-ai/lemo-opuscar.git "$LEMO_LIB"
           git -C "$LEMO_LIB" checkout -q "$LEMO_SHA"
           (cd "$LEMO_LIB" && sh plugin/skills/lemo-opuscar/scripts/setup.sh deps)
