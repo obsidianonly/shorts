@@ -40,10 +40,12 @@
     LF.drawSubs(subsEl, SEG.subs, t);
   };
   window.TEXTS = function (t) {
-    if (t < 0.6) return [];
+    if (!(t > 0)) return [];   // card opacity is 0 only at t<=0
+    // Report boxes at the final resting position: undo the card's current slide offset.
+    const dx = new DOMMatrix(getComputedStyle($('card')).transform).m41;
     return ['kicker', 'head', 'sub'].filter(id => $(id).textContent).map(id => {
       const r = $(id).getBoundingClientRect();
-      return { id, text: $(id).textContent, x0: r.left, y0: r.top, x1: r.right, y1: r.bottom };
+      return { id, text: $(id).textContent, x0: r.left - dx, y0: r.top, x1: r.right - dx, y1: r.bottom };
     });
   };
   await document.fonts.load('700 40px Mitr'); await document.fonts.load('500 40px Mitr'); await document.fonts.load('40px Itim');

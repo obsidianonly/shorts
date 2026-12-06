@@ -14,7 +14,13 @@
   LF.drawSubs = function (el, subs, t) {
     const s = subs.find(c => t >= c.start && t < c.end);
     if (!s) { el.style.display = 'none'; return; }
-    if (el.textContent !== s.text) el.textContent = s.text;
     el.style.display = 'block';
+    if (el.textContent !== s.text) {
+      el.textContent = s.text;
+      // Reset, then shrink in 2px steps (floor 34px) until the nowrap text fits the box's max-width.
+      let px = 46;
+      el.style.fontSize = px + 'px';
+      while (px > 34 && el.scrollWidth > el.clientWidth) { px -= 2; el.style.fontSize = px + 'px'; }
+    }
   };
 })();
