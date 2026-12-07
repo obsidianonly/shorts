@@ -72,12 +72,10 @@ def episode(chapters):
     return out + [seg("closing", "frame", 0, ["z"])]
 
 
-def test_groups_two_chapters_per_call_opening_first_closing_last():
-    ids = [[s["id"] for s in g] for g in groups(episode(6))]
-    assert ids == [["opening", "interlude1", "ch1", "interlude2", "ch2"],
-                   ["interlude3", "ch3", "interlude4", "ch4"],
-                   ["interlude5", "ch5", "interlude6", "ch6", "closing"]]
-    assert len(groups(episode(5))) == 3 and len(groups(episode(2))) == 1
+def test_groups_one_chapter_per_call_opening_first_closing_last():
+    ids = [[s["id"] for s in g] for g in groups(episode(3))]
+    assert ids == [["opening", "interlude1", "ch1"], ["interlude2", "ch2"], ["interlude3", "ch3", "closing"]]
+    assert len(groups(episode(6))) == 6 and len(groups(episode(1))) == 1
     assert [s["id"] for g in groups(episode(5)) for s in g] == [s["id"] for s in episode(5)]
 
 
@@ -176,85 +174,65 @@ def test_tts_take_raises_ttserror_on_bad_request(tmp_path, monkeypatch):
                  sleep=lambda s: None)
 
 
-def fake_pipeline(monkeypatch, fail_full=False, tail=0.9, fail_group=False, match_full=0.8, group_skips=0):
+def fake_pipeline(monkeypatch, tail=0.9, fail=False, skips=None, match=0.8):
+    """skips: {wav name like "take2_1": characters that attempt skipped} (missing = 0)."""
     import voice_long
     recorded = []
-    skips = [group_skips]
 
     def record_take(segs, table, wav):
         recorded.append([s["id"] for s in segs])
-        if (fail_full and len(segs) > 5) or (fail_group and len(segs) <= 5):
+        if fail:
             raise voice_long.TakeFailed("bad")
 
-    def process_take(segs, wav, table, vdir, log, require_aligned=False):
-        log.append("heard")
-        full = len(segs) > 5
-        if require_aligned and not (match_full >= 0.6):
-            raise voice_long.TakeFailed("alignment")
-        skipped = []
-        if not full and skips[0] > 0:
-            skips[0] -= 1
-            skipped = ["missing words"]
-        return {"entries": [{"id": s["id"]} for s in segs], "aligned": (match_full if full else 0.8) >= 0.6,
-                "skipped": skipped,
-                "match": match_full if full else 0.8,
-                "tail": tail if len(segs) > 5 else 0.9}
+    def process_take(segs, wav, table, vdir, log):
+        log.append("heard " + wav.name)
+        k = (skips or {}).get(wav.stem, 0)
+        return {"entries": [{"id": s["id"]} for s in segs], "aligned": match >= 0.5, "match": match,
+                "skipped": ["x" * k] if k else [], "tail": tail}
     monkeypatch.setattr(voice_long, "record_take", record_take)
     monkeypatch.setattr(voice_long, "process_take", process_take)
     return recorded
 
 
-def test_record_episode_one_take(monkeypatch, tmp_path):
+def test_record_episode_one_take_per_chapter(monkeypatch, tmp_path):
     from voice_long import record_episode
     rec = fake_pipeline(monkeypatch)
-    out, aligned, takes, match = record_episode(episode(6), {}, tmp_path, tmp_path)
-    assert len(rec) == 1 and takes == 1 and aligned and match == [0.8]
+    out, aligned, takes, match, skipped = record_episode(episode(6), {}, tmp_path, tmp_path)
+    assert len(rec) == 6 and takes == 6 and aligned and match == [0.8] * 6 and skipped == []
     assert [e["id"] for e in out] == [s["id"] for s in episode(6)]
     assert (tmp_path / "asr.txt").exists()
 
 
-def test_record_episode_falls_back_to_groups_when_take_fails(monkeypatch, tmp_path):
+def test_record_episode_stops_when_a_take_fails(monkeypatch, tmp_path):
     from voice_long import record_episode
-    rec = fake_pipeline(monkeypatch, fail_full=True)
-    out, aligned, takes, match = record_episode(episode(6), {}, tmp_path, tmp_path)
-    assert takes == 3 and len(rec) == 4 and [e["id"] for e in out] == [s["id"] for s in episode(6)]
-
-
-def test_record_episode_falls_back_when_take_is_cut_off(monkeypatch, tmp_path):
-    from voice_long import record_episode
-    rec = fake_pipeline(monkeypatch, tail=0.1)
-    _, _, takes, _ = record_episode(episode(6), {}, tmp_path, tmp_path)
-    assert takes == 3 and len(rec) == 4
-
-
-def test_record_episode_stops_when_a_group_fails(monkeypatch, tmp_path):
-    from voice_long import record_episode
-    fake_pipeline(monkeypatch, fail_full=True, fail_group=True)
+    fake_pipeline(monkeypatch, fail=True)
     with pytest.raises(SystemExit):
         record_episode(episode(6), {}, tmp_path, tmp_path)
 
 
-def test_record_episode_unaligned_full_take_goes_straight_to_groups(monkeypatch, tmp_path):
+def test_record_episode_records_a_skipping_chapter_again(monkeypatch, tmp_path):
     from voice_long import record_episode
-    rec = fake_pipeline(monkeypatch, match_full=0.3)
-    out, aligned, takes, _ = record_episode(episode(6), {}, tmp_path, tmp_path)
-    assert len(rec) == 4 and takes == 3 and aligned          # full take recorded once, then 3 groups
+    rec = fake_pipeline(monkeypatch, skips={"take2_1": 30})
+    out, _, takes, _, skipped = record_episode(episode(6), {}, tmp_path, tmp_path)
+    assert len(rec) == 7 and rec[1] == rec[2] and takes == 6 and skipped == []
     assert [e["id"] for e in out] == [s["id"] for s in episode(6)]
+    assert "take2_1" not in (tmp_path / "asr.txt").read_text()      # only the kept attempt is logged
 
 
-def test_record_episode_records_a_group_again_when_it_skips_text(monkeypatch, tmp_path):
+def test_record_episode_keeps_the_attempt_that_skipped_less(monkeypatch, tmp_path):
     from voice_long import record_episode
-    rec = fake_pipeline(monkeypatch, fail_full=True, group_skips=1)
-    out, _, takes, _ = record_episode(episode(6), {}, tmp_path, tmp_path)
-    assert len(rec) == 5 and rec[1] == rec[2] and takes == 3       # full take, group 1 twice, groups 2-3
-    assert [e["id"] for e in out] == [s["id"] for s in episode(6)]
+    rec = fake_pipeline(monkeypatch, skips={"take1_1": 10, "take1_2": 40})
+    _, _, takes, _, skipped = record_episode(episode(6), {}, tmp_path, tmp_path)
+    assert len(rec) == 7 and takes == 6
+    assert skipped == [{"take": "opening..ch1", "text": "x" * 10}]
+    assert "take1_1" in (tmp_path / "asr.txt").read_text()
 
 
-def test_record_episode_stops_when_a_group_skips_text_twice(monkeypatch, tmp_path):
+def test_record_episode_records_a_cut_off_chapter_again(monkeypatch, tmp_path):
     from voice_long import record_episode
-    fake_pipeline(monkeypatch, fail_full=True, group_skips=2)
-    with pytest.raises(SystemExit, match="skipped script text twice"):
-        record_episode(episode(6), {}, tmp_path, tmp_path)
+    rec = fake_pipeline(monkeypatch, tail=0.1)
+    record_episode(episode(6), {}, tmp_path, tmp_path)
+    assert len(rec) == 12                                               # every take cut off: each recorded twice
 
 
 def test_cut_points_never_clip_start_of_next_segment():

@@ -239,6 +239,9 @@ def main():
     work.mkdir(exist_ok=True)
     if opt("--stills"):
         return stills(ep, tm, script, work, opt("--stills"), silent)
+    if tm.get("skipped"):
+        raise SystemExit("the voice left out script text (voice/timings.json \"skipped\"): re-run L1 first – "
+                         + " | ".join(x["text"][:60] for x in tm["skipped"]))
     only = set(opt("--only").split(",")) if opt("--only") else None
     parts = []
     if not only and any(s["kind"] == "body" for s in tm["segments"]):

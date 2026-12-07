@@ -44,12 +44,12 @@ simple Thai, one question at a time. Never touch the Shorts pipeline (`pipeline/
    `longform/pronounce.json` (how a Thai finance presenter says it, e.g. `"Nvidia": "เอ็นวิเดีย"`); add missing
    ones there (or, for this episode only, in script.json `"pronounce": {}`). Subtitles keep the original spelling.
 4. Wait for the `voice:` commit (`gh api repos/obsidianonly/shorts/commits?sha=<branch>&per_page=3`), then `git pull`.
-   L1 records the whole episode in ONE Gemini call (one consistent voice) and times every character with speech
-   recognition. Check `voice/timings.json`: `takes` should be 1 and `aligned` true (if not, the log has a
-   `::warning::`; timing then falls back to text length). A warning "the voice skipped: …" means Gemini left out
-   that text (L1 re-records it in groups; if it still skips, L1 fails: re-run it later). Skim `voice/asr.txt` for names the voice said oddly;
+   L1 records one Gemini take per chapter (same model and voice) and times every character with speech
+   recognition. Check `voice/timings.json`: `aligned` true (if not, the log has a `::warning::`; timing then falls
+   back to text length) and `skipped` EMPTY. A non-empty `skipped` lists script text Gemini left out even after a
+   second try: re-run L1 later (or shorten/reword that line). Skim `voice/asr.txt` for names the voice said oddly;
    if one is wrong, add/adjust its respelling, push, and re-run L1
-   (`gh workflow run long-voice.yml --ref <branch> -f episode=<dir>`; re-records the whole take: 1 call).
+   (`gh workflow run long-voice.yml --ref <branch> -f episode=<dir>`; re-records every chapter: 6–12 calls).
 
 ## 3. Film and preview
 1. Library: `sh ~/lemo-opuscar/plugin/skills/lemo-opuscar/scripts/setup.sh` (clone/update) and `… setup.sh deps`; then pin the library: `git -C ~/lemo-opuscar checkout 439b98af08b04400f8fd8a8dd19cd773c0c96532` (same commit L2 uses).
