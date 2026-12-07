@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-06",
+  "date_th": "6 ธ.ค. 2569",
+  "day_type": "sunday",
+  "generated_at": "2026-12-06T22:07:04.065967+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 728.08,
+      "last_date": "2026-12-04",
+      "day_change_pct": -1.5,
+      "week_change_pct": -0.03
+    },
+    "QQQ": {
+      "last_close": 654.41,
+      "last_date": "2026-12-04",
+      "day_change_pct": -2.64,
+      "week_change_pct": 0.53
+    },
+    "DIA": {
+      "last_close": 507.56,
+      "last_date": "2026-12-04",
+      "day_change_pct": -0.81,
+      "week_change_pct": -0.01
+    }
+  },
+  "upcoming_earnings": [
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "date": "2026-12-09",
+      "hour": "amc",
+      "eps_estimate": 3.8908,
+      "market_cap_usd": 1514099885617.5906
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco",
+      "date": "2026-12-10",
+      "hour": "amc",
+      "eps_estimate": 5.0201,
+      "market_cap_usd": 489675673128.7002
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe Inc.",
+      "date": "2026-12-09",
+      "hour": "amc",
+      "eps_estimate": 6.4551,
+      "market_cap_usd": 85079122375.48828
+    },
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys",
+      "date": "2026-12-08",
+      "hour": "amc",
+      "eps_estimate": 4.2059,
+      "market_cap_usd": 77890717106.01453
+    },
+    {
+      "ticker": "AZO",
+      "name": "AutoZone",
+      "date": "2026-12-08",
+      "hour": "bmo",
+      "eps_estimate": 35.58,
+      "market_cap_usd": 50632635685.4187
+    },
+    {
+      "ticker": "CIEN",
+      "name": "Ciena",
+      "date": "2026-12-10",
+      "hour": "bmo",
+      "eps_estimate": 2.1299,
+      "market_cap_usd": 39424189420.09888
+    },
+    {
+      "ticker": "CASY",
+      "name": "Casey's",
+      "date": "2026-12-08",
+      "hour": "amc",
+      "eps_estimate": 5.9642,
+      "market_cap_usd": 26704460582.71826
+    },
+    {
+      "ticker": "LULU",
+      "name": "Lululemon Athletica",
+      "date": "2026-12-09",
+      "hour": "amc",
+      "eps_estimate": 1.1296,
+      "market_cap_usd": 11879112841.381714
+    }
+  ],
+  "next_week_trading_days": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+  ],
+  "market_news": [
+    {
+      "headline": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+      "summary": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
+      "time": "2026-12-06T20:36:32+00:00"
+    },
+    {
+      "headline": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack - Reuters",
+      "summary": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+      "time": "2026-12-06T20:31:43+00:00"
+    },
+    {
+      "headline": "Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters",
+      "summary": "Israel's Eisenkot announces new government, set to unseat Netanyahu  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
+      "time": "2026-12-06T19:45:58+00:00"
+    },
+    {
+      "headline": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+      "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+      "time": "2026-12-06T17:21:36+00:00"
+    },
+    {
+      "headline": "Iran launches long-delayed motorcycle licensing scheme for women - Reuters",
+      "summary": "Iran launches long-delayed motorcycle licensing scheme for women  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdsNkwzOC16WkpSM3RJWXpIajBsNDltWXVleEJvY0ZhY0xFLUZBdGVZQ05oNDdxS2ZudG4xRXBKSm5Lc3dBc0l5dUFoR1lyanYxT2JCbWpiTUxrOGpRRlUzV1J3cTRjMmV5ZWtQd3VxNlY1SktTbDlSNHRsYWFTX2V0M0lOWlBKUXZZYWJBbVY2NFRmQy02OEFfamFpZ2gtVjFTbS1jX3FJU202amViTng3WmY?oc=5",
+      "time": "2026-12-06T16:51:43+00:00"
+    },
+    {
+      "headline": "5 big things we're watching in the stock market in the week ahead",
+      "summary": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "time": "2026-12-06T16:09:14+00:00"
+    },
+    {
+      "headline": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
+      "summary": "Israeli military kills chief of Hamas' armed wing in Gaza strike  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+      "time": "2026-12-06T15:07:29+00:00"
+    },
+    {
+      "headline": "I've studied over 200 kids: 6 ways parents accidentally make school way more stressful—what to do instead",
+      "summary": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
+      "time": "2026-12-06T13:53:01+00:00"
+    },
+    {
+      "headline": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
+      "summary": "Opportunity Zone rules change Jan. 1, 2027, adding a five-year deferral, a new map and a larger basis increase for qualifying rural funds.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
+      "time": "2026-12-06T13:50:35+00:00"
+    },
+    {
+      "headline": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
+      "summary": "The execution of Nidal Hasan: a Reuters eyewitness account  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA?oc=5",
+      "time": "2026-12-06T13:36:53+00:00"
+    }
+  ],
+  "notes": []
+}
