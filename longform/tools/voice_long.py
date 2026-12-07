@@ -27,7 +27,8 @@ from pathlib import Path
 
 import requests
 
-from align import (MIN_MATCH, asr_stream, fill, keep, proportional_times, spoken_times, strip_index, tail_heard,
+from align import (MIN_MATCH, asr_stream, fill, keep, proportional_times, skipped_spans, spoken_times, strip_index,
+                   tail_heard,
                    transcribe)
 from lf_common import CPS, LEAD, LONG, TAIL, env, read_json, segments, write_json
 from make_video import STYLE, VOICE, chunk_phrases, duration, silences
@@ -290,6 +291,11 @@ def process_take(segs, wav, table, vdir, log, require_aligned=False):
               "using proportional timing snapped to pauses")
         sp_times = proportional_times(sp, dur, sil)
     ct = fill(len(orig), idx, sp_times)
+    skipped = [orig[a:b].replace("\n", " / ") for a, b in skipped_spans(orig, ct)] if aligned else []
+    for t in skipped:
+        print(f"::warning::{segs[0]['id']}..{segs[-1]['id']}: the voice skipped: {t[:80]}")
+    if skipped and require_aligned:
+        raise TakeFailed(f"the voice skipped {len(skipped)} stretch(es) of the script")
     cuts = cut_points(orig, offs, ct, sil, dur)
     out = []
     for k, seg in enumerate(segs):
@@ -301,7 +307,7 @@ def process_take(segs, wav, table, vdir, log, require_aligned=False):
         rel = [min(d, max(0.0, t - a)) for t in ct[offs[k]:offs[k] + len(text)]]
         out.append(entry(seg, m4a, d, text, rel))
         print(f"{seg['id']}: {d:.1f} s")
-    return {"entries": out, "aligned": aligned, "match": ratio, "tail": tail}
+    return {"entries": out, "aligned": aligned, "match": ratio, "tail": tail, "skipped": skipped}
 
 
 def silent_entry(seg, vdir, tmp):
@@ -330,7 +336,9 @@ def record_episode(segs, table, vdir, tmp):
     """One take for the whole episode (recorded at most twice, and only when the first failure was a refusal or
     an implausible length). If it is refused/implausible twice, is not aligned by speech recognition (>= 50 %
     matched; proportional timing would drift over 10 minutes) or is cut off before the end of the script,
-    record in groups of 2 chapters instead (each group at most twice; total calls <= 8).
+    record in groups of 2 chapters instead. A take in which speech recognition finds skipped script text (many
+    characters squeezed into no time) counts as failed: the whole take falls back to groups, a group is recorded once
+    more and fails the run if it skips again.
     Returns (entries, aligned, number of takes, match shares)."""
     log = []
     try:
@@ -346,11 +354,19 @@ def record_episode(segs, table, vdir, tmp):
         res = []
         for k, g in enumerate(groups(segs), 1):
             wav = Path(tmp) / f"group{k}.wav"
-            try:
-                record_take(g, table, wav)
-            except TakeFailed as e2:
-                raise SystemExit(f"voice failed for {g[0]['id']}..{g[-1]['id']}: {e2}")
-            res.append(process_take(g, wav, table, vdir, log))
+            for attempt in (1, 2):   # a group that skips text is recorded once more
+                try:
+                    record_take(g, table, wav)
+                except TakeFailed as e2:
+                    raise SystemExit(f"voice failed for {g[0]['id']}..{g[-1]['id']}: {e2}")
+                r = process_take(g, wav, table, vdir, log)
+                if not r.get("skipped"):
+                    break
+                if attempt == 2:
+                    raise SystemExit(f"voice for {g[0]['id']}..{g[-1]['id']} skipped script text twice: "
+                                     + " | ".join(t[:60] for t in r["skipped"]))
+                print(f"::warning::{g[0]['id']}..{g[-1]['id']} skipped text; recording it again")
+            res.append(r)
             if cut_off(res[-1]):
                 print(f"::warning::{g[0]['id']}..{g[-1]['id']}: the end may be missing; listen to {g[-1]['id']}.m4a")
     (vdir / "asr.txt").write_text("\n".join(log), encoding="utf-8")

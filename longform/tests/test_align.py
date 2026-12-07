@@ -112,3 +112,13 @@ def test_load_audio_decodes_with_ffmpeg(tmp_path):
     subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=f=440:d=2", str(wav)], check=True)
     a = load_audio(wav)
     assert str(a.dtype) == "float32" and a.shape == (32000,) and abs(a).max() > 0.05
+
+
+def test_skipped_spans_finds_text_squeezed_into_no_time():
+    from align import skipped_spans
+    text = "ก" * 300
+    times = [i / 12 for i in range(300)]                 # normal speech, 12 chars/s
+    assert skipped_spans(text, times) == []
+    t2 = times[:100] + [times[99] + 0.01 * k for k in range(1, 101)] + [times[99] + 1 + (k / 12) for k in range(100)]
+    spans = skipped_spans(text, t2)                        # chars 100-199 squeezed into 1 s
+    assert len(spans) == 1 and spans[0][0] <= 100 and spans[0][1] >= 199

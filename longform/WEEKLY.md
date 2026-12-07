@@ -46,7 +46,8 @@ simple Thai, one question at a time. Never touch the Shorts pipeline (`pipeline/
 4. Wait for the `voice:` commit (`gh api repos/obsidianonly/shorts/commits?sha=<branch>&per_page=3`), then `git pull`.
    L1 records the whole episode in ONE Gemini call (one consistent voice) and times every character with speech
    recognition. Check `voice/timings.json`: `takes` should be 1 and `aligned` true (if not, the log has a
-   `::warning::`; timing then falls back to text length). Skim `voice/asr.txt` for names the voice said oddly;
+   `::warning::`; timing then falls back to text length). A warning "the voice skipped: …" means Gemini left out
+   that text (L1 re-records it in groups; if it still skips, L1 fails: re-run it later). Skim `voice/asr.txt` for names the voice said oddly;
    if one is wrong, add/adjust its respelling, push, and re-run L1
    (`gh workflow run long-voice.yml --ref <branch> -f episode=<dir>`; re-records the whole take: 1 call).
 

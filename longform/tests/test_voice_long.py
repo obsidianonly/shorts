@@ -176,9 +176,10 @@ def test_tts_take_raises_ttserror_on_bad_request(tmp_path, monkeypatch):
                  sleep=lambda s: None)
 
 
-def fake_pipeline(monkeypatch, fail_full=False, tail=0.9, fail_group=False, match_full=0.8):
+def fake_pipeline(monkeypatch, fail_full=False, tail=0.9, fail_group=False, match_full=0.8, group_skips=0):
     import voice_long
     recorded = []
+    skips = [group_skips]
 
     def record_take(segs, table, wav):
         recorded.append([s["id"] for s in segs])
@@ -190,7 +191,12 @@ def fake_pipeline(monkeypatch, fail_full=False, tail=0.9, fail_group=False, matc
         full = len(segs) > 5
         if require_aligned and not (match_full >= 0.6):
             raise voice_long.TakeFailed("alignment")
+        skipped = []
+        if not full and skips[0] > 0:
+            skips[0] -= 1
+            skipped = ["missing words"]
         return {"entries": [{"id": s["id"]} for s in segs], "aligned": (match_full if full else 0.8) >= 0.6,
+                "skipped": skipped,
                 "match": match_full if full else 0.8,
                 "tail": tail if len(segs) > 5 else 0.9}
     monkeypatch.setattr(voice_long, "record_take", record_take)
@@ -234,6 +240,21 @@ def test_record_episode_unaligned_full_take_goes_straight_to_groups(monkeypatch,
     out, aligned, takes, _ = record_episode(episode(6), {}, tmp_path, tmp_path)
     assert len(rec) == 4 and takes == 3 and aligned          # full take recorded once, then 3 groups
     assert [e["id"] for e in out] == [s["id"] for s in episode(6)]
+
+
+def test_record_episode_records_a_group_again_when_it_skips_text(monkeypatch, tmp_path):
+    from voice_long import record_episode
+    rec = fake_pipeline(monkeypatch, fail_full=True, group_skips=1)
+    out, _, takes, _ = record_episode(episode(6), {}, tmp_path, tmp_path)
+    assert len(rec) == 5 and rec[1] == rec[2] and takes == 3       # full take, group 1 twice, groups 2-3
+    assert [e["id"] for e in out] == [s["id"] for s in episode(6)]
+
+
+def test_record_episode_stops_when_a_group_skips_text_twice(monkeypatch, tmp_path):
+    from voice_long import record_episode
+    fake_pipeline(monkeypatch, fail_full=True, group_skips=2)
+    with pytest.raises(SystemExit, match="skipped script text twice"):
+        record_episode(episode(6), {}, tmp_path, tmp_path)
 
 
 def test_cut_points_never_clip_start_of_next_segment():

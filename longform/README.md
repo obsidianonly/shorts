@@ -66,6 +66,10 @@ wrong, refused, or cut off before the end of the script (speech recognition did 
 episode is recorded in groups (opening + ch1–2, ch3–4, ch5–6 + closing). faster-whisper (`small`, Thai, CPU;
 `requirements-long.txt`, model cached in L1) times every character; the take is cut per segment at the pause
 nearest each boundary.
+Gemini sometimes skips script lines in a long take. A skip shows in the timing as 60 characters "spoken" in under
+2.5 s (faster than anyone can talk; `align.skipped_spans`). Each skip is printed as a `::warning::` with the missing
+text; a skipping one-take falls back to groups, and a skipping group is recorded once more, then the run fails.
+At most 9 Gemini calls per run.
 
 `pronounce.json` (repo-wide) — how the voice should say a word; only the TTS input changes, subtitles keep the
 script's spelling:
