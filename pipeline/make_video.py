@@ -15,7 +15,7 @@ from pathlib import Path
 
 import requests
 
-from common import ROOT, env, logo_file, read_json, write_json
+from common import ROOT, env, logo_file, pick_music, read_json, write_json
 
 VOICE = env("GEMINI_VOICE", "Charon")
 MODELS = env("GEMINI_TTS_MODELS", "gemini-2.5-flash-preview-tts,gemini-2.5-flash-tts,gemini-3.1-flash-tts-preview").split(",")
@@ -205,11 +205,10 @@ def main():
     run(["node", str(ROOT / "render" / "render.js"), str(work / "show.json"), str(silent_mp4)])
 
     final = ep / "final.mp4"
-    music = sorted([p for p in (ROOT / "assets" / "music").glob("*") if p.suffix.lower() in (".mp3", ".wav", ".m4a", ".ogg")])
+    track = pick_music(script)
     T = tm["total"]
     vf = f"adelay={int(LEAD * 1000)}|{int(LEAD * 1000)},apad,atrim=0:{T}"
-    if music:
-        track = random.Random(script.get("date", "")).choice(music)
+    if track:
         print("music:", track.name)
         fc = (f"[1:a]aresample=44100,{vf}[v];"
               f"[2:a]aresample=44100,volume=0.13,atrim=0:{T},afade=t=in:d=0.5,afade=t=out:st={max(0, T - 1.5)}:d=1.5[m];"

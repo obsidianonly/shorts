@@ -8,7 +8,7 @@ Writes <ep>/youtube.json; refuses to upload the same episode twice (except sampl
 import sys
 from pathlib import Path
 
-from lf_common import env, read_json, write_json
+from lf_common import env, music_credit, pick_music, read_json, write_json
 
 
 LIMIT = 4900  # YouTube allows 5000 BYTES; keep a margin
@@ -31,13 +31,13 @@ def trim_tags(tags, limit=500):
     return out
 
 
-def build_body(script, data, chapters, privacy):
+def build_body(script, data, chapters, privacy, credit=""):
     z = "\u200b"
     title = script["title"].replace(z, "")
     tags = [t.replace(z, "") for t in script.get("tags", [])]
     head = script["description"].replace(z, "").strip()
     chap = "📖 สารบัญ\n" + chapters.replace(z, "").strip()
-    tail = DISCLAIMER + "\n\n" + " ".join("#" + t.replace(" ", "") for t in tags[:5])
+    tail = (credit + "\n\n" if credit else "") + DISCLAIMER + "\n\n" + " ".join("#" + t.replace(" ", "") for t in tags[:5])
     seen, src = set(), []
     for f in data.get("facts", {}).values():
         s = f.get("source", {})
@@ -110,7 +110,8 @@ def main():
                         scopes=["https://www.googleapis.com/auth/youtube.upload"])
     yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
     chapters = (ep / "build" / "chapters.txt").read_text(encoding="utf-8")
-    body = build_body(script, read_json(ep / "data.json"), chapters, env("YT_PRIVACY", "private"))
+    body = build_body(script, read_json(ep / "data.json"), chapters, env("YT_PRIVACY", "private"),
+                      music_credit(pick_music(script)))   # same pick as render_long
     req = yt.videos().insert(part="snippet,status", body=body,
                              media_body=MediaFileUpload(str(ep / "build" / "final.mp4"), mimetype="video/mp4",
                                                         chunksize=16 * 1024 * 1024, resumable=True))

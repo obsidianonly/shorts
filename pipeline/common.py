@@ -2,6 +2,7 @@ import csv
 import datetime as dt
 import json
 import os
+import random
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -27,6 +28,24 @@ def sp500():
         for r in csv.DictReader(f):
             out[r["Symbol"]] = {"name": r["Security"], "sector": r["GICS Sector"], "cik": r.get("CIK", "")}
     return out
+
+
+AUDIO = (".mp3", ".wav", ".m4a", ".ogg")
+
+
+def pick_music(script, folder=None):
+    """The background track for an episode: a seeded (by date) random pick from assets/music, or None."""
+    folder = folder or ROOT / "assets" / "music"
+    music = sorted(p for p in folder.glob("*") if p.suffix.lower() in AUDIO)
+    return random.Random(script.get("date", "")).choice(music) if music else None
+
+
+def music_credit(track):
+    """Credit line the track's licence requires (credits.json next to it), or ''."""
+    if not track:
+        return ""
+    f = Path(track).parent / "credits.json"
+    return json.loads(f.read_text(encoding="utf-8")).get(Path(track).name, "") if f.exists() else ""
 
 
 def read_json(p):

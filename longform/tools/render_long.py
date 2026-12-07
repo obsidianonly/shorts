@@ -7,14 +7,13 @@ Usage: python longform/tools/render_long.py longform/episodes/<dir> [--silent] [
 Env: LEMO_LIB (default ~/lemo-opuscar), LEMO_ANGLE (passed through to the lemo renderer).
 """
 import os
-import random
 import re
 import shutil
 import subprocess
 import sys
 from pathlib import Path
 
-from lf_common import LONG, ROOT, env, read_json, segments, write_json
+from lf_common import LONG, ROOT, env, pick_music, read_json, segments, write_json
 from make_video import duration, mouth_levels
 from voice_long import seg_hash
 
@@ -187,27 +186,6 @@ def stills(ep, tm, script, work, spec, silent):
     run([str(py), str(LIB / "core" / "render" / "sheet.py"), str(work / "preview.jpg"), *map(str, shots), "--cols", "3"], cwd=LIB)
     cuecheck(ep, fatal=False)
     print("preview:", work / "preview.jpg")
-
-
-AUDIO = (".mp3", ".wav", ".m4a", ".ogg")
-
-
-def pick_music(script, long_dir=None, shared_dir=None):
-    """Background track: script.json "music" (a file name in longform/music/ or assets/music/), else a random
-    pick (seeded by the date) from longform/music/ (upbeat tracks chosen for the long videos), else assets/music/."""
-    long_dir = long_dir or ROOT / "longform" / "music"
-    shared_dir = shared_dir or ROOT / "assets" / "music"
-    want = script.get("music")
-    if want:
-        for d in (long_dir, shared_dir):
-            if (d / want).is_file():
-                return d / want
-        raise SystemExit(f"music track not found: {want} (put it in longform/music/)")
-    for d in (long_dir, shared_dir):
-        tracks = sorted(p for p in d.glob("*") if p.suffix.lower() in AUDIO) if d.is_dir() else []
-        if tracks:
-            return random.Random(script["date"]).choice(tracks)
-    return None
 
 
 def master(ep, tm, script, work, parts, silent):
