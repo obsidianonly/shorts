@@ -158,3 +158,23 @@ def transcribe(wav, model_name="small"):
     segs, _ = _models[model_name].transcribe(load_audio(wav), language="th", word_timestamps=True,
                                              condition_on_previous_text=False)
     return [(w.word, w.start, w.end) for s in segs for w in (s.words or [])]
+
+
+SKIP_WINDOW = 60      # characters (not counting spaces/newlines)
+SKIP_MAX_CPS = 24.0   # Gemini speaks Thai at ~11-14 chars/s; 60 chars inside 2.5 s means they were not spoken
+
+
+def skipped_spans(text, times, window=SKIP_WINDOW, max_cps=SKIP_MAX_CPS):
+    """[(start, end)] character ranges of `text` that the voice skipped: with times from speech recognition, a
+    skipped stretch shows up as many characters squeezed into almost no time. Pure function."""
+    idx = [i for i, c in enumerate(text) if not c.isspace()]
+    spans = []
+    for k in range(len(idx) - window):
+        a, b = idx[k], idx[k + window]
+        if times[b] - times[a] < window / max_cps:
+            if spans and a <= spans[-1][1]:
+                spans[-1][1] = b
+            else:
+                spans.append([a, b])
+    return [tuple(x) for x in spans]
+

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><title>3 หุ้นละตินอเมริกาในตลาดสหรัฐ: body film</title>
+<style>
+@font-face{font-family:'Mitr';font-weight:500;src:url('lf/fonts/Mitr-Medium.ttf')}
+@font-face{font-family:'Mitr';font-weight:700;src:url('lf/fonts/Mitr-Bold.ttf')}
+@font-face{font-family:'Itim';src:url('lf/fonts/Itim-Regular.ttf')}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#F4EBD9}
+#s{position:relative;width:1920px;height:1080px}canvas{position:absolute;left:0;top:0;display:block}
+</style></head>
+<body><div id="s"><canvas id="c" width="1920" height="1080"></canvas></div>
+<script src="lf/subs.js"></script>
+<script type="module">
+import { init, frame, texts, prints, BEATS } from './film.js';
+const ch = parseInt(new URLSearchParams(location.search).get('ch') || '1', 10);
+const tm = await (await fetch('lf/timings.json')).json();
+const seg = tm.segments['ch' + ch];
+const data = await (await fetch('lf/data.json')).json();
+const imgs = {};
+await Promise.all(['MELI', 'NU', 'DLO'].map(k => new Promise((ok, bad) => {
+  const im = new Image(); im.onload = () => { imgs[k] = im; ok(); }; im.onerror = () => bad(new Error('logo ' + k)); im.src = 'logos/' + k + '.png';
+})));
+// subtitles: the pipeline's layer (lf/subs.js), restyled as the style asks: a printed strip of flat near ink, square corners
+const SUBBG = { 1: '#1B2B3A', 2: '#142155', 3: '#1A1F36', 4: '#2B0B47', 5: '#0F2A3A', 6: '#22252E' };
+const subs = LF.mountSubs(document.getElementById('s'));
+Object.assign(subs.style, { background: SUBBG[ch] || '#1B2B3A', color: '#F4EBD9', borderRadius: '0', padding: '10px 34px', boxShadow: '5px 6px 0 rgba(0,0,0,.18)' });
+await document.fonts.load('500 40px Mitr', 'ก'); await document.fonts.load('700 40px Mitr', 'ก'); await document.fonts.load('400 40px Itim', 'ก');
+const g = document.getElementById('c').getContext('2d');
+init(g, data, seg, ch, imgs);
+window.DUR = seg.total;
+window.BEATS = BEATS; window.PRINTS = prints();
+window.render = t => { frame(g, t); LF.drawSubs(subs, seg.subs, t); };
+window.TEXTS = t => { window.render(t); return texts(); };
+window.render(0); window.READY = true;
+</script></body></html>

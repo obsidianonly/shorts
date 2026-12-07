@@ -11,7 +11,7 @@ from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
-from common import env, read_json, write_json
+from common import env, music_credit, pick_music, read_json, write_json
 
 
 def main():
@@ -37,6 +37,9 @@ def main():
     desc += "\n• ตัวเลขราคาและงบการเงิน: Yahoo Finance, Finnhub, SEC EDGAR (ตรวจซ้ำ 2 แหล่ง)"
     if "ไม่ใช่คำแนะนำการลงทุน" not in desc:
         desc += "\n\n⚠️ ไม่ใช่คำแนะนำการลงทุน ข้อมูลเพื่อการศึกษาเท่านั้น"
+    credit = music_credit(pick_music(s))   # same pick as make_video; some licences require a credit line
+    if credit and credit not in desc:
+        desc += "\n\n" + credit
     tags = " ".join("#" + t.replace(" ", "") for t in s.get("tags", [])[:6])
     if "#shorts" not in desc.lower():
         desc += "\n\n" + tags + (" #shorts" if "shorts" not in tags.lower() else "")

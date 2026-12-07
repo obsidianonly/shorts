@@ -1,4 +1,6 @@
 """Shared paths and helpers for the long-form pipeline. Imports the Shorts helpers read-only."""
+import json
+import random
 import sys
 from pathlib import Path
 
@@ -29,3 +31,32 @@ def segments(script):
 def est_seconds(script):
     """Estimated final length: voice at CPS plus LEAD + TAIL per segment."""
     return sum(len("".join(s["lines"])) / CPS + LEAD + TAIL for s in segments(script))
+
+
+AUDIO = (".mp3", ".wav", ".m4a", ".ogg")
+
+
+def pick_music(script, long_dir=None, shared_dir=None):
+    """Background track: script.json "music" (a file name in longform/music/ or assets/music/), else a random
+    pick (seeded by the date) from longform/music/ (upbeat tracks chosen for the long videos), else assets/music/."""
+    long_dir = long_dir or LONG / "music"
+    shared_dir = shared_dir or ROOT / "assets" / "music"
+    want = script.get("music")
+    if want:
+        for d in (long_dir, shared_dir):
+            if (d / want).is_file():
+                return d / want
+        raise SystemExit(f"music track not found: {want} (put it in longform/music/)")
+    for d in (long_dir, shared_dir):
+        tracks = sorted(p for p in d.glob("*") if p.suffix.lower() in AUDIO) if d.is_dir() else []
+        if tracks:
+            return random.Random(script["date"]).choice(tracks)
+    return None
+
+
+def music_credit(track):
+    """Credit line the track's licence requires (credits.json next to the track), or ''."""
+    if not track:
+        return ""
+    f = Path(track).parent / "credits.json"
+    return json.loads(f.read_text(encoding="utf-8")).get(Path(track).name, "") if f.exists() else ""

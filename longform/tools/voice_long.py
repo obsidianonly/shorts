@@ -1,14 +1,14 @@
-"""Make the Thai voice for a long-form episode: one take, timed by speech recognition, cut per segment.
+"""Make the Thai voice for a long-form episode: one take per chapter, timed by speech recognition, cut per segment.
 
 Usage: python longform/tools/voice_long.py longform/episodes/<dir> [--silent]
 Writes <dir>/voice/<segment>.m4a, <dir>/voice/timings.json and <dir>/voice/asr.txt (what the recogniser heard).
 
-1. The whole narration (all segments, pronunciation respellings applied) goes to Gemini TTS in ONE call, so
-   the voice stays the same from start to end. If the take's length is implausible it is recorded once more,
-   then the episode is recorded in groups (opening + 2 chapters, 2 chapters, ..., last 2 chapters + closing).
-2. faster-whisper hears the take; every script character gets a time (align.py). If less than 50 % of the single
-   take matches it is treated as failed (group takes); inside a group, timing falls back to character counts
-   snapped to pauses (::warning::).
+1. Each chapter (with its interlude; the opening goes with chapter 1, the closing with the last chapter) goes to
+   Gemini TTS in one call, always the same model and voice. Longer takes skip script lines. A take whose length
+   is implausible is recorded once more.
+2. faster-whisper hears the take; every script character gets a time (align.py). Below 50 % matched, timing
+   falls back to character counts snapped to pauses (::warning::). Text "spoken" impossibly fast was skipped by
+   the voice: that take is recorded once more (the attempt that skipped less is kept; timings.json "skipped").
 3. The take is cut at the pause nearest each segment boundary.
 --silent: no TTS, no ASR; silent voice with proportional timing (drafts only).
 Env: GEMINI_API_KEY, GEMINI_VOICE (default Charon), LONG_TTS_MODEL (default gemini-2.5-flash-preview-tts),
@@ -26,9 +26,18 @@ import wave
 from pathlib import Path
 
 import requests
-
-from align import (MIN_MATCH, asr_stream, fill, keep, proportional_times, spoken_times, strip_index, tail_heard,
-                   transcribe)
+from align import (
+    MIN_MATCH,
+    asr_stream,
+    fill,
+    keep,
+    proportional_times,
+    skipped_spans,
+    spoken_times,
+    strip_index,
+    tail_heard,
+    transcribe,
+)
 from lf_common import CPS, LEAD, LONG, TAIL, env, read_json, segments, write_json
 from make_video import STYLE, VOICE, chunk_phrases, duration, silences
 
@@ -132,10 +141,10 @@ def sane(chars, dur):
 
 
 def groups(segs):
-    """Fallback takes: opening + first 2 chapters, then 2 chapters per take, closing with the last take."""
+    """Takes: one chapter each (with the interlude before it); the opening goes with the first, the closing with
+    the last. Gemini TTS skips script lines in long takes (even ~3 min ones), so takes stay ~1.5 min."""
     head, tail = segs[0], segs[-1]
-    units = [segs[k:k + 2] for k in range(1, len(segs) - 1, 2)]       # (interlude_i, ch_i)
-    out = [sum(units[k:k + 2], []) for k in range(0, len(units), 2)] or [[]]
+    out = [segs[k:k + 2] for k in range(1, len(segs) - 1, 2)] or [[]]       # (interlude_i, ch_i)
     out[0].insert(0, head)
     out[-1].append(tail)
     return out
@@ -265,10 +274,10 @@ def encode(wav, m4a, start=None, end=None):
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), *af, "-c:a", "aac", "-b:a", "96k", str(m4a)])
 
 
-def process_take(segs, wav, table, vdir, log, require_aligned=False):
+def process_take(segs, wav, table, vdir, log):
     """Time a recorded take and cut it per segment.
     Returns {"entries": timings entries, "aligned": bool, "match": share, "tail": share of the last words heard
-    (None without ASR)}."""
+    (None without ASR), "skipped": script text the voice left out}."""
     orig, offs = take_text(segs)
     sp, idx = respell(orig, table)
     dur, sil = duration(wav), silences(wav)
@@ -282,14 +291,14 @@ def process_take(segs, wav, table, vdir, log, require_aligned=False):
         print(f"::warning::speech recognition failed ({type(e).__name__}: {e})")
     aligned = sp_times is not None and ratio >= MIN_MATCH
     print(f"take {segs[0]['id']}..{segs[-1]['id']}: ASR matched {ratio:.0%} of characters")
-    if not aligned and require_aligned:
-        raise TakeFailed(f"alignment matched only {ratio:.0%} (< {MIN_MATCH:.0%}); proportional timing over a "
-                         "whole episode would drift")
     if not aligned:
         print(f"::warning::alignment matched only {ratio:.0%} (< {MIN_MATCH:.0%}) for {segs[0]['id']}..{segs[-1]['id']}: "
               "using proportional timing snapped to pauses")
         sp_times = proportional_times(sp, dur, sil)
     ct = fill(len(orig), idx, sp_times)
+    skipped = [orig[a:b].replace("\n", " / ") for a, b in skipped_spans(orig, ct)] if aligned else []
+    for t in skipped:
+        print(f"::warning::{segs[0]['id']}..{segs[-1]['id']}: the voice skipped: {t[:80]}")
     cuts = cut_points(orig, offs, ct, sil, dur)
     out = []
     for k, seg in enumerate(segs):
@@ -301,7 +310,7 @@ def process_take(segs, wav, table, vdir, log, require_aligned=False):
         rel = [min(d, max(0.0, t - a)) for t in ct[offs[k]:offs[k] + len(text)]]
         out.append(entry(seg, m4a, d, text, rel))
         print(f"{seg['id']}: {d:.1f} s")
-    return {"entries": out, "aligned": aligned, "match": ratio, "tail": tail}
+    return {"entries": out, "aligned": aligned, "match": ratio, "tail": tail, "skipped": skipped}
 
 
 def silent_entry(seg, vdir, tmp):
@@ -326,36 +335,48 @@ def cut_off(res):
     return res["tail"] is not None and res["tail"] < TAIL_MIN
 
 
+def skipped_chars(r):
+    return sum(len(t) for t in r.get("skipped") or [])
+
+
 def record_episode(segs, table, vdir, tmp):
-    """One take for the whole episode (recorded at most twice, and only when the first failure was a refusal or
-    an implausible length). If it is refused/implausible twice, is not aligned by speech recognition (>= 50 %
-    matched; proportional timing would drift over 10 minutes) or is cut off before the end of the script,
-    record in groups of 2 chapters instead (each group at most twice; total calls <= 8).
-    Returns (entries, aligned, number of takes, match shares)."""
-    log = []
-    try:
-        wav = Path(tmp) / "take1.wav"
-        record_take(segs, table, wav)
-        res = [process_take(segs, wav, table, vdir, log, require_aligned=True)]
-        if cut_off(res[0]):
-            raise TakeFailed(f"the recording stops before the end of the script "
-                             f"(only {res[0]['tail']:.0%} of the last words heard)")
-    except TakeFailed as e:
-        print(f"::warning::one-take voice failed ({e}); recording in groups of 2 chapters")
-        log.clear()
-        res = []
-        for k, g in enumerate(groups(segs), 1):
-            wav = Path(tmp) / f"group{k}.wav"
+    """Record one take per chapter (see groups). A take in which speech recognition finds skipped script text (many
+    characters squeezed into no time) or misses the last words is recorded once more; if the second one is not
+    clean either, the attempt that skipped less is kept and its skips are reported (timings.json "skipped").
+    At most 2 Gemini calls per chapter. Returns (entries, aligned, number of takes, match shares, skipped)."""
+    log, res, skipped = [], [], []
+    for k, g in enumerate(groups(segs), 1):
+        name = f"{g[0]['id']}..{g[-1]['id']}"
+        best = None
+        for attempt in (1, 2):
+            wav = Path(tmp) / f"take{k}_{attempt}.wav"
             try:
                 record_take(g, table, wav)
-            except TakeFailed as e2:
-                raise SystemExit(f"voice failed for {g[0]['id']}..{g[-1]['id']}: {e2}")
-            res.append(process_take(g, wav, table, vdir, log))
-            if cut_off(res[-1]):
-                print(f"::warning::{g[0]['id']}..{g[-1]['id']}: the end may be missing; listen to {g[-1]['id']}.m4a")
+            except TakeFailed as e:
+                raise SystemExit(f"voice failed for {name}: {e}")
+            glog = []
+            r = process_take(g, wav, table, vdir, glog)
+            r["wav"], r["log"] = wav, glog
+            if best is None or skipped_chars(r) < skipped_chars(best):
+                best = r
+            if not r.get("skipped") and not cut_off(r):
+                break
+            if attempt == 1:
+                print(f"::warning::{name} skipped text or was cut off; recording it again")
+        if best is not r:     # the first attempt was better: cut it again (overwrites the second one's files)
+            glog = []
+            best = process_take(g, best["wav"], table, vdir, glog)
+            best["log"] = glog
+        log += best["log"]
+        res.append(best)
+        skipped += [{"take": name, "text": t} for t in best.get("skipped") or []]
+        if cut_off(best):
+            print(f"::warning::{name}: the end may be missing; listen to {g[-1]['id']}.m4a")
+    for x in skipped:
+        print(f"::warning::still skipped after 2 tries in {x['take']}: {x['text'][:80]}")
     (vdir / "asr.txt").write_text("\n".join(log), encoding="utf-8")
     return ([e for r in res for e in r["entries"]], all(r["aligned"] for r in res), len(res),
-            [round(r["match"], 3) for r in res])
+            [round(r["match"], 3) for r in res], skipped)
 
 
 def asr_preflight(tmp):
@@ -381,12 +402,12 @@ def main():
     segs = segments(script)
     with tempfile.TemporaryDirectory() as tmp:
         if silent:
-            out, aligned, takes, match = [silent_entry(s, vdir, tmp) for s in segs], False, 0, []
+            out, aligned, takes, match, skipped = [silent_entry(s, vdir, tmp) for s in segs], False, 0, [], []
         else:
             asr_preflight(tmp)
-            out, aligned, takes, match = record_episode(segs, table, vdir, tmp)
+            out, aligned, takes, match, skipped = record_episode(segs, table, vdir, tmp)
     write_json(vdir / "timings.json", {"silent": silent, "lead": LEAD, "tail": TAIL, "aligned": aligned,
-                                       "takes": takes, "match": match, "segments": out})
+                                       "takes": takes, "match": match, "skipped": skipped, "segments": out})
     total = sum(s["total"] for s in out)
     print(f"voice done: {len(out)} segments, {takes} take(s), aligned={aligned}, {total / 60:.1f} min")
     err = check_total(total, bool(script.get("is_sample")), silent)

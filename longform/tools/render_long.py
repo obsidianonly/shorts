@@ -7,14 +7,13 @@ Usage: python longform/tools/render_long.py longform/episodes/<dir> [--silent] [
 Env: LEMO_LIB (default ~/lemo-opuscar), LEMO_ANGLE (passed through to the lemo renderer).
 """
 import os
-import random
 import re
 import shutil
 import subprocess
 import sys
 from pathlib import Path
 
-from lf_common import LONG, ROOT, env, read_json, segments, write_json
+from lf_common import LONG, ROOT, env, pick_music, read_json, segments, write_json
 from make_video import duration, mouth_levels
 from voice_long import seg_hash
 
@@ -89,7 +88,7 @@ VOICE_LUFS = -20.0   # every segment is brought to the same loudness (takes can 
 def loudness(path):
     """Integrated loudness (LUFS) of an audio file, or None when ffmpeg cannot measure it."""
     r = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", str(path), "-af", "ebur128", "-f", "null", "-"],
-                       capture_output=True, text=True)
+                       capture_output=True, text=True, check=False)
     m = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)
     return float(m[-1]) if m else None
 
@@ -189,27 +188,6 @@ def stills(ep, tm, script, work, spec, silent):
     print("preview:", work / "preview.jpg")
 
 
-AUDIO = (".mp3", ".wav", ".m4a", ".ogg")
-
-
-def pick_music(script, long_dir=None, shared_dir=None):
-    """Background track: script.json "music" (a file name in longform/music/ or assets/music/), else a random
-    pick (seeded by the date) from longform/music/ (upbeat tracks chosen for the long videos), else assets/music/."""
-    long_dir = long_dir or ROOT / "longform" / "music"
-    shared_dir = shared_dir or ROOT / "assets" / "music"
-    want = script.get("music")
-    if want:
-        for d in (long_dir, shared_dir):
-            if (d / want).is_file():
-                return d / want
-        raise SystemExit(f"music track not found: {want} (put it in longform/music/)")
-    for d in (long_dir, shared_dir):
-        tracks = sorted(p for p in d.glob("*") if p.suffix.lower() in AUDIO) if d.is_dir() else []
-        if tracks:
-            return random.Random(script["date"]).choice(tracks)
-    return None
-
-
 def master(ep, tm, script, work, parts, silent):
     lst = work / "concat.txt"
     lst.write_text("".join(f"file '{p.name}'\n" for p in parts), encoding="utf-8")
@@ -261,6 +239,9 @@ def main():
     work.mkdir(exist_ok=True)
     if opt("--stills"):
         return stills(ep, tm, script, work, opt("--stills"), silent)
+    if tm.get("skipped"):
+        raise SystemExit("the voice left out script text (voice/timings.json \"skipped\"): re-run L1 first – "
+                         + " | ".join(x["text"][:60] for x in tm["skipped"]))
     only = set(opt("--only").split(",")) if opt("--only") else None
     parts = []
     if not only and any(s["kind"] == "body" for s in tm["segments"]):

@@ -42,7 +42,7 @@ the upload; `upload_long.py` sets it with `thumbnails().set` (a failure is only 
 ```
 `voice/timings.json` (written by L1; times are seconds from the start of each segment's voice)
 ```json
-{"silent": false, "lead": 0.25, "tail": 0.7, "aligned": true, "takes": 1, "match": [0.83],
+{"silent": false, "lead": 0.25, "tail": 0.7, "aligned": true, "takes": 6, "match": [0.83, …], "skipped": [],
  "segments": [{"id": "opening", "kind": "frame", "n": 0, "title": "", "voice": "opening.m4a", "hash": "…",
                "dur": 21.4, "total": 22.35,
                "text": "line 1\nline 2", "ct": [0.31, 0.38, …],
@@ -53,19 +53,23 @@ the upload; `upload_long.py` sets it with `thumbnails().set` (a failure is only 
   when `aligned` is true; otherwise proportional to text length (snapped to pauses; always so with `--silent`).
 - `subs`: subtitle chunks (~48 chars); each starts at its first character's `ct`, ends where the next starts.
 - `aligned`: every take was timed by speech recognition (≥ 50 % of characters matched; `match` = share per take).
-- `takes`: Gemini recordings used: 1 normally (the whole episode in one take), 2–3 if L1 had to fall back to
-  groups of 2 chapters, 0 for `--silent`.
+- `takes`: recordings kept: one per chapter (0 for `--silent`).
+- `skipped`: script text the voice still left out after 2 tries (`{"take", "text"}`); must be empty to publish.
 - `voice/asr.txt`: what the recogniser heard, per take — read it to spot words the voice said oddly.
 
-How L1 makes the voice (`tools/voice_long.py`, `tools/align.py`): all segments in order go to Gemini TTS in one
-call (lines joined by a newline, segments by a blank line, respellings applied), so the voice is the same from
-start to end. Exactly one model (`LONG_TTS_MODEL`, default `gemini-2.5-flash-preview-tts`; voice `GEMINI_VOICE`,
-default Charon); on HTTP 429/500/503 it waits 65 s and retries, up to 12 tries, never another model. A take
-shorter than 0.6× or longer than 1.6× the expected length (chars / 12 per s) is recorded once more; if still
-wrong, refused, or cut off before the end of the script (speech recognition did not hear the last words), the
-episode is recorded in groups (opening + ch1–2, ch3–4, ch5–6 + closing). faster-whisper (`small`, Thai, CPU;
-`requirements-long.txt`, model cached in L1) times every character; the take is cut per segment at the pause
-nearest each boundary.
+How L1 makes the voice (`tools/voice_long.py`, `tools/align.py`): one Gemini TTS call per chapter (with the
+interlude before it; the opening goes with chapter 1, the closing with the last chapter; lines joined by a newline,
+segments by a blank line, respellings applied). Gemini skips script lines in longer takes (a 10-minute one-take
+skipped 9 stretches, ~3-minute takes still skipped), so takes stay ~1.5 min. Exactly one model (`LONG_TTS_MODEL`,
+default `gemini-2.5-flash-preview-tts`; voice `GEMINI_VOICE`, default Charon), so every take is the same voice;
+render_long.py evens out loudness between takes. On HTTP 429/500/503 it waits 65 s and retries, up to 12 tries,
+never another model. A take shorter than 0.6× or longer than 1.6× the expected length (chars / 12 per s) is
+recorded once more. faster-whisper (`small`, Thai, CPU; `requirements-long.txt`, model cached in L1) times every
+character; the take is cut per segment at the pause nearest each boundary.
+A skip shows in the timing as 60 characters "spoken" in under 2.5 s (faster than anyone can talk;
+`align.skipped_spans`); it is printed as a `::warning::` with the missing text. A take that skips (or misses its
+last words) is recorded once more; if both attempts skip, the one that skipped less is kept and listed in
+`timings.json` `skipped`. At most 2 calls per chapter (12 for 6 chapters).
 
 `pronounce.json` (repo-wide) — how the voice should say a word; only the TTS input changes, subtitles keep the
 script's spelling:

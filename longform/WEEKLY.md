@@ -44,11 +44,12 @@ simple Thai, one question at a time. Never touch the Shorts pipeline (`pipeline/
    `longform/pronounce.json` (how a Thai finance presenter says it, e.g. `"Nvidia": "เอ็นวิเดีย"`); add missing
    ones there (or, for this episode only, in script.json `"pronounce": {}`). Subtitles keep the original spelling.
 4. Wait for the `voice:` commit (`gh api repos/obsidianonly/shorts/commits?sha=<branch>&per_page=3`), then `git pull`.
-   L1 records the whole episode in ONE Gemini call (one consistent voice) and times every character with speech
-   recognition. Check `voice/timings.json`: `takes` should be 1 and `aligned` true (if not, the log has a
-   `::warning::`; timing then falls back to text length). Skim `voice/asr.txt` for names the voice said oddly;
+   L1 records one Gemini take per chapter (same model and voice) and times every character with speech
+   recognition. Check `voice/timings.json`: `aligned` true (if not, the log has a `::warning::`; timing then falls
+   back to text length) and `skipped` EMPTY. A non-empty `skipped` lists script text Gemini left out even after a
+   second try: re-run L1 later (or shorten/reword that line). Skim `voice/asr.txt` for names the voice said oddly;
    if one is wrong, add/adjust its respelling, push, and re-run L1
-   (`gh workflow run long-voice.yml --ref <branch> -f episode=<dir>`; re-records the whole take: 1 call).
+   (`gh workflow run long-voice.yml --ref <branch> -f episode=<dir>`; re-records every chapter: 6–12 calls).
 
 ## 3. Film and preview
 1. Library: `sh ~/lemo-opuscar/plugin/skills/lemo-opuscar/scripts/setup.sh` (clone/update) and `… setup.sh deps`; then pin the library: `git -C ~/lemo-opuscar checkout 439b98af08b04400f8fd8a8dd19cd773c0c96532` (same commit L2 uses).
@@ -64,6 +65,11 @@ simple Thai, one question at a time. Never touch the Shorts pipeline (`pipeline/
    logline. Ask: "ผ่าน" or what to change. One fix round.
 
 ## 4. Approve → render
+Pushes and L1: a push whose commits change any `script.json` starts L1 (re-records the voice) unless the LAST
+commit of the push has `[skip ci]` in its message. To change only the thumbnail/title after the voice is done,
+commit that change with `[skip ci]` and PUSH IT ALONE, then commit and push `approved.json` (otherwise L1 starts
+again and the approved voice is re-recorded).
+
 When the owner says ผ่าน: first make sure the `voice:` commit after your LAST script change has landed (`git pull`; L2 stops with "voice is stale" otherwise), then write `<ep>/approved.json` = `{"approved_by": "owner", "date": "<today>"}`, commit, push →
 L2 renders and uploads private (the final mux needs ffmpeg 7, which GitHub L2 downloads; the cloud session can't, so full
 renders happen on GitHub only; `--only` and `--stills` work locally). Tell the owner: when it finishes, open YouTube Studio → Content → make it Public.

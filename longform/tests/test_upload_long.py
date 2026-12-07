@@ -92,3 +92,16 @@ def test_set_thumbnail_calls_api_and_survives_failure(tmp_path):
     assert calls[0]["videoId"] == "vid1" and calls[0]["media_body"] == (str(f), "image/jpeg")
     assert set_thumbnail(YT(fail=True), "vid1", f, media) is False
     assert set_thumbnail(YT(), "vid1", tmp_path / "none.jpg", media) is False
+
+
+def test_music_credit_lands_in_the_description_tail(tmp_path):
+    import json
+    import lf_common
+    import upload_long as up
+    (tmp_path / "a.mp3").write_bytes(b"x"); (tmp_path / "b.mp3").write_bytes(b"x")
+    (tmp_path / "credits.json").write_text(json.dumps({"a.mp3": "🎵 a by X (CC BY 4.0)"}), encoding="utf-8")
+    assert lf_common.music_credit(tmp_path / "a.mp3") == "🎵 a by X (CC BY 4.0)"
+    assert lf_common.music_credit(tmp_path / "b.mp3") == "" and lf_common.music_credit(None) == ""
+    script = {"title": "t", "description": "d", "tags": ["x"]}
+    desc = up.build_body(script, {"facts": {}}, "0:00 a", "private", "🎵 a by X (CC BY 4.0)")["snippet"]["description"]
+    assert "🎵 a by X (CC BY 4.0)" in desc and desc.index("🎵") < desc.index("ไม่ใช่คำแนะนำการลงทุน")
