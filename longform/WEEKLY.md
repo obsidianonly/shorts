@@ -65,6 +65,11 @@ simple Thai, one question at a time. Never touch the Shorts pipeline (`pipeline/
    logline. Ask: "ผ่าน" or what to change. One fix round.
 
 ## 4. Approve → render
+Pushes and L1: a push whose commits change any `script.json` starts L1 (re-records the voice) unless the LAST
+commit of the push has `[skip ci]` in its message. To change only the thumbnail/title after the voice is done,
+commit that change with `[skip ci]` and PUSH IT ALONE, then commit and push `approved.json` (otherwise L1 starts
+again and the approved voice is re-recorded).
+
 When the owner says ผ่าน: first make sure the `voice:` commit after your LAST script change has landed (`git pull`; L2 stops with "voice is stale" otherwise), then write `<ep>/approved.json` = `{"approved_by": "owner", "date": "<today>"}`, commit, push →
 L2 renders and uploads private (the final mux needs ffmpeg 7, which GitHub L2 downloads; the cloud session can't, so full
 renders happen on GitHub only; `--only` and `--stills` work locally). Tell the owner: when it finishes, open YouTube Studio → Content → make it Public.
