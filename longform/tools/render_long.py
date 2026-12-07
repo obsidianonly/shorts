@@ -88,7 +88,7 @@ VOICE_LUFS = -20.0   # every segment is brought to the same loudness (takes can 
 def loudness(path):
     """Integrated loudness (LUFS) of an audio file, or None when ffmpeg cannot measure it."""
     r = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", str(path), "-af", "ebur128", "-f", "null", "-"],
-                       capture_output=True, text=True)
+                       capture_output=True, text=True, check=False)
     m = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)
     return float(m[-1]) if m else None
 
