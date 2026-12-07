@@ -1,0 +1,561 @@
+{
+  "date": "2026-12-07",
+  "date_th": "7 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-07T22:06:36.125129+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 721.14,
+      "last_date": "2026-12-07",
+      "day_change_pct": -0.95,
+      "week_change_pct": -0.95
+    },
+    "QQQ": {
+      "last_close": 644.16,
+      "last_date": "2026-12-07",
+      "day_change_pct": -1.57,
+      "week_change_pct": -1.57
+    },
+    "DIA": {
+      "last_close": 504.42,
+      "last_date": "2026-12-07",
+      "day_change_pct": -0.62,
+      "week_change_pct": -0.62
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "change_pct": -11.35
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "change_pct": -10.36
+    },
+    {
+      "ticker": "RBRK",
+      "name": "Rubrik",
+      "change_pct": -9.93
+    },
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "change_pct": -9.39
+    },
+    {
+      "ticker": "VRT",
+      "name": "Vertiv",
+      "change_pct": -8.76
+    },
+    {
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "change_pct": -8.61
+    },
+    {
+      "ticker": "ANT",
+      "name": "Anthropic",
+      "change_pct": -8.19
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "change_pct": -8.17
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "change_pct": 7.92
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "change_pct": -7.81
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "TSLA",
+      "pct": -10.36,
+      "relvol": 2.29,
+      "dollar_vol": 26924663458.51,
+      "dv_pctile": 1.0,
+      "score": 40.05,
+      "why": [
+        "favorite"
+      ],
+      "name": "Tesla, Inc."
+    },
+    {
+      "ticker": "SNDK",
+      "pct": -11.35,
+      "relvol": 0.96,
+      "dollar_vol": 10597277463.45,
+      "dv_pctile": 0.99,
+      "score": 28.41,
+      "why": [
+        "favorite"
+      ],
+      "name": "Sandisk"
+    },
+    {
+      "ticker": "RBRK",
+      "pct": -9.93,
+      "relvol": 1.23,
+      "dollar_vol": 554063948.17,
+      "dv_pctile": 0.67,
+      "score": 24.7,
+      "why": [
+        "favorite"
+      ],
+      "name": "Rubrik"
+    },
+    {
+      "ticker": "VRT",
+      "pct": -8.76,
+      "relvol": 1.18,
+      "dollar_vol": 1373331508.29,
+      "dv_pctile": 0.89,
+      "score": 23.31,
+      "why": [
+        "favorite"
+      ],
+      "name": "Vertiv"
+    },
+    {
+      "ticker": "CRWD",
+      "pct": -8.17,
+      "relvol": 1.08,
+      "dollar_vol": 3366960797.22,
+      "dv_pctile": 0.96,
+      "score": 21.44,
+      "why": [
+        "favorite"
+      ],
+      "name": "CrowdStrike"
+    },
+    {
+      "ticker": "COIN",
+      "pct": 7.92,
+      "relvol": 1.58,
+      "dollar_vol": 1503991799.32,
+      "dv_pctile": 0.9,
+      "score": 15.32,
+      "why": [],
+      "name": "Coinbase"
+    },
+    {
+      "ticker": "NBIS",
+      "pct": -7.81,
+      "relvol": 0.61,
+      "dollar_vol": 1939674970.63,
+      "dv_pctile": 0.94,
+      "score": 15.22,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nebius Group"
+    },
+    {
+      "ticker": "ANT",
+      "pct": -8.19,
+      "relvol": 0.36,
+      "dollar_vol": 12673007899.51,
+      "dv_pctile": 0.99,
+      "score": 14.79,
+      "why": [
+        "favorite"
+      ],
+      "name": "Anthropic"
+    },
+    {
+      "ticker": "OKTA",
+      "pct": -8.61,
+      "relvol": 1.21,
+      "dollar_vol": 980663050.69,
+      "dv_pctile": 0.83,
+      "score": 14.16,
+      "why": [],
+      "name": "Okta, Inc."
+    },
+    {
+      "ticker": "NVDA",
+      "pct": -5.72,
+      "relvol": 0.86,
+      "dollar_vol": 42843658223.54,
+      "dv_pctile": 1.0,
+      "score": 13.57,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nvidia"
+    },
+    {
+      "ticker": "BE",
+      "pct": -9.39,
+      "relvol": 0.81,
+      "dollar_vol": 2886812966.89,
+      "dv_pctile": 0.96,
+      "score": 13.31,
+      "why": [],
+      "name": "Bloom Energy"
+    },
+    {
+      "ticker": "CRWV",
+      "pct": -5.65,
+      "relvol": 0.82,
+      "dollar_vol": 2648128772.23,
+      "dv_pctile": 0.95,
+      "score": 12.87,
+      "why": [
+        "favorite"
+      ],
+      "name": "CoreWeave"
+    }
+  ],
+  "earnings_today": [],
+  "primary": {
+    "ticker": "TSLA",
+    "reason": "mover",
+    "change_pct": -10.36,
+    "name": "Tesla, Inc.",
+    "sector": "Consumer Discretionary",
+    "price": 368.12,
+    "market_cap_usd": 1455089235780.944,
+    "trailingPE": 404.52747,
+    "forwardPE": 170.48749,
+    "dividendYield": 0.0,
+    "fiftyTwoWeekHigh": 498.83,
+    "fiftyTwoWeekLow": 297.38,
+    "longBusinessSummary": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage. The company offers electric vehicles, as well as sells automotive regulatory credits; and non-warranty maintenance services and collision, automotive insurance services, as well as part sales and retail merchandise sale. It also provides sed",
+    "quarters": {
+      "period_end": [
+        "2025-09-30",
+        "2025-12-31",
+        "2026-03-31",
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "net_income": [
+        1373000000.0,
+        840000000.0,
+        477000000.0,
+        1114000000.0,
+        787000000.0
+      ]
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "n/a"
+    },
+    "news": [
+      {
+        "headline": "RoboStrategy investment principal says Solana opens his robotics fund to global investors",
+        "summary": "Jack Pearson, investment principal at RoboStrategy, says the best robotics companies are private and that his Nasdaq-listed fund, now tokenized on Solana, gives public investors a way in.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=6181a03c7de94b42eb09f950d535052b5aeacd46e2ccdeb5354c9de2011ac824",
+        "time": "2026-12-07T19:46:36+00:00"
+      },
+      {
+        "headline": "Musk Promises a “Cybertruck V2” Made With Optimus. Pickups Are 15% of the U.S. Market",
+        "summary": "Key TakeawaysElon Musk said on X on Dec. 4 that a Cybertruck V2 built with AI and Tesla’s Optimus robots will come “one day,” but he gave no date.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=35392ee2e81fe42ab7c658eb0a79fad14aba956a171655311129639f58197537",
+        "time": "2026-12-07T19:24:04+00:00"
+      },
+      {
+        "headline": "This Tesla Spread Trade Pays Off If EV Stock Keeps Sliding After Collapsed SpaceX Merger Talks",
+        "summary": "Investors who want to bet on more Tesla downside while limiting risk can consider a bear put spread.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=74a3c5964926e0332d1440a50666c02c5a0dc10ad5897264b439cb99ddd448f6",
+        "time": "2026-12-07T19:23:45+00:00"
+      },
+      {
+        "headline": "Update: US Equity Indexes Drop as Nvidia Mires Technology in Negative Sentiment, Tesla Plunges",
+        "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=b49d4d13a0b8a8be280e574eb2fc81238411469d90b0bd501976f35881651cf0",
+        "time": "2026-12-07T19:20:21+00:00"
+      },
+      {
+        "headline": "Tesla and SpaceX Call Off Merger Talks but an Expert Believes Musk's Mega Deal Could Still Happen",
+        "summary": "\"They didn't merge today. The real question is whether they merge tomorrow, and at what price,\" Matthew Schaller said.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=c5c9a3f0ad245a17d6d239b6ebdde835d376a4987ae5d6ff4c7e5b813a956ca8",
+        "time": "2026-12-07T19:18:23+00:00"
+      },
+      {
+        "headline": "No Deal: Tesla Stock Downgraded Now That It’s Losing the SpaceX Safety Net",
+        "summary": "Tesla stock is now on a high wire without a net.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=c841ce1509ed309a69a90c2964939d09a5a105c37d585d000883213da1844da5",
+        "time": "2026-12-07T19:15:00+00:00"
+      },
+      {
+        "headline": "Tesla Stocks Fall 11.48% as SpaceX Merger Talks Collapse Over Valuation",
+        "summary": "Tesla dissolved its special committee after the companies failed to agree on terms for a combination valued near $3.4 trillion.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=087fbbb9939a51d1ffb8327b9fd5ea23f76ef88084bf6acac1fa5baf377469d0",
+        "time": "2026-12-07T19:14:34+00:00"
+      },
+      {
+        "headline": "Stock Market Today: Dow Falls, Nasdaq Dives As Value Runs Ahead Of Growth; Best Buy Tests Entry (Live Coverage)",
+        "summary": "Stock Market Today: The Dow slid Monday after Elon Musk's Tesla and SpaceX ended merger talks. Value stocks ran farther ahead of growth plays.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=9a662a42c425cb3cfdc556cdc58bbece35337490a7636a362c00cc70320fe28c",
+        "time": "2026-12-07T19:12:55+00:00"
+      },
+      {
+        "headline": "Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality",
+        "summary": "SpaceX and Tesla confirmed the details of a merger that has been long expected, one CEO Elon Musk had been pushing for since SpaceX went public in mid June.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=164a753fc7d5b9e75511423fbfda6fb9592ee27fc7f2cfbb1cc7965bf768fee5",
+        "time": "2026-12-07T19:10:42+00:00"
+      },
+      {
+        "headline": "Musk Says Tesla’s Hardest FSD Training Job Is Finding “Anything That It Does That’s Wrong”",
+        "summary": "Key TakeawaysElon Musk told Tesla shareholders the biggest challenge in training a new driving model is finding anything it does wrong. Rare errors are the evidence Tesla needs for wider FSD approval in Europe and China, but for now that evidence is Tesla’s own account.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=33b78df25c76f21af953b47ca12165ceb37ce326793d80eee9012530126daaa5",
+        "time": "2026-12-07T19:07:53+00:00"
+      },
+      {
+        "headline": "Nasdaq Drops as Tesla and Nvidia Rout Deepens Tech Selloff",
+        "summary": "Tech Stocks Take a Hit as Tesla Crashes and Nvidia Faces Fresh Woes",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=b0a98ae6bcfa79efe84fd222647f144046fc51ba080e9cf09261be4bb3f22a69",
+        "time": "2026-12-07T19:06:50+00:00"
+      },
+      {
+        "headline": "How Prediction Markets Could Transform the Way Investors Trade Stocks",
+        "summary": "Prediction markets are moving beyond sports and into corporate earnings, says Cboe's JJ Kinahan",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=0cfa387a0e526828f4c336a55874b8955bb4be20bbcfeee67f8b92b1ef5cacb4",
+        "time": "2026-12-07T19:04:00+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "TSLA",
+        "period": "2026-12-01",
+        "strongBuy": 9,
+        "buy": 21,
+        "hold": 23,
+        "sell": 1,
+        "strongSell": 0
+      },
+      {
+        "symbol": "TSLA",
+        "period": "2026-11-01",
+        "strongBuy": 10,
+        "buy": 19,
+        "hold": 23,
+        "sell": 2,
+        "strongSell": 0
+      }
+    ],
+    "selection_score": 40.052,
+    "selection_reason": [
+      "favorite"
+    ],
+    "relative_volume": 2.29,
+    "peers_today": [
+      {
+        "ticker": "GM",
+        "name": "General Motors",
+        "change_pct": -0.05
+      },
+      {
+        "ticker": "F",
+        "name": "Ford Motor Company",
+        "change_pct": 1.09
+      }
+    ],
+    "sector_avg_change_pct": -1.09
+  },
+  "backups": [
+    {
+      "ticker": "SNDK",
+      "reason": "mover",
+      "change_pct": -11.35,
+      "name": "Sandisk",
+      "sector": "Information Technology",
+      "price": 90.83,
+      "market_cap_usd": 103393146267.91687,
+      "trailingPE": 5.7927294,
+      "forwardPE": 2.560069,
+      "dividendYield": 0.0,
+      "fiftyTwoWeekHigh": 294.29874,
+      "fiftyTwoWeekLow": 24.9375,
+      "longBusinessSummary": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The company provides solid state drives for desktop and notebook PCs, gaming consoles, and set top boxes; and flash-based embedded storage products for mobile phones, tablets, notebook PCs and other portable and wearable devices, automotive applications, Internet of Things, industrial, and connected home ",
+      "quarters": {
+        "period_end": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "net_income": [
+          112000000.0,
+          803000000.0,
+          3615000000.0,
+          6903000000.0,
+          8101000000.0
+        ]
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "n/a"
+      },
+      "news": [
+        {
+          "headline": "Why Sandisk Stock Just Dropped",
+          "summary": "Wall Street just sounded the alarm on computer memory stocks.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=21e2260a4c15191280c6c831053b1c5bc15f3f6d7fdcaceea48ecc62550cabc7",
+          "time": "2026-12-07T19:14:16+00:00"
+        },
+        {
+          "headline": "Micron Stock Is Waiting on Buybacks. What Happens When They Come.",
+          "summary": "Micron stock is poised for a huge buyback announcement but it wasn't lifting the shares on Monday.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=974b01582636232697d7ee3abd6afba354a3230b6e147a7d6132494193ee418f",
+          "time": "2026-12-07T19:10:00+00:00"
+        },
+        {
+          "headline": "Sandisk Stocks Fall 11.87% as Goldman Cuts Target on NAND Pricing Worries",
+          "summary": "Goldman Sachs trims its Sandisk target to $180 from $250 as Bernstein warns NAND and DRAM spot prices are softening.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=d5a1e6eb4ab63b9e5246ce84a9009bb0782c633d98fd942171158f00964a53cc",
+          "time": "2026-12-07T19:01:47+00:00"
+        },
+        {
+          "headline": "A 65-Year-Old Who Bought 1,000 SanDisk Shares at $228 a Year Ago Just Watched a Memory-Price Warning From Bernstein’s Mark Li Send It Down 12%. Here’s What’s Left of His $591,000 Gain",
+          "summary": "One Bernstein downgrade just knocked a double-digit chunk off the year's hottest storage stock, and the analyst camps are split on what comes next. Can SanDisk's committed customer volumes outrun a possible memory-price peak?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=dc61ce60dc0799ffa384538441104d36ce7e1c47886d23cd0e361f56622107db",
+          "time": "2026-12-07T18:11:41+00:00"
+        },
+        {
+          "headline": "SanDisk Shares Tumble as Wall Street Warns NAND Prices Could Peak by 2027",
+          "summary": "Bernstein's Memory Warning Sends SanDisk Stock Into a Tailspin",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a155ff0281a94c1e364c5a6c3e09e0e8caed9bee3e443faabaf325493093709e",
+          "time": "2026-12-07T17:42:42+00:00"
+        },
+        {
+          "headline": "Stock Market Today: Dow Dips Amid Tesla Merger Drama; Chips Slide As Nvidia Dives On This Issue (Live Coverage)",
+          "summary": "Stock Market Today: The Dow slipped and the Nasdaq fell Monday after Elon Musk's Tesla and SpaceX ended merger talks. Chip plays skid.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=bfe065f639c721136684618bab177ed17065efa3cc73214217b160c436ddbcfe",
+          "time": "2026-12-07T16:48:39+00:00"
+        },
+        {
+          "headline": "Everyone Screams ‘Memory Peak’ While Jim Simons’ Fund Makes Micron Its #1 Holding—Why I Can’t Stop Buying at $727",
+          "summary": "The memory peak crowd is loud, yet one of the most successful quant funds ever just made Micron its biggest bet. One investor explains why the dip looks like an invitation, and which risks still keep him watching.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=5117f4011853762db1f0b7c2bf2891de201c82c5195db23861f83a23064cf287",
+          "time": "2026-12-07T15:45:36+00:00"
+        },
+        {
+          "headline": "Reason for Microsoft Slump Is Now Clear, Analyst Says. It’s Still a Buy.",
+          "summary": "Microsoft stock is on bad run, falling 18% over the past month.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=78bc0560ee37f7d42703f4e1c7e983a48031e3782504b7b7d66422cf733fc416",
+          "time": "2026-12-07T15:32:00+00:00"
+        },
+        {
+          "headline": "BC-Most Active Stocks",
+          "summary": "NEW YORK (AP) — prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  Z 286,233,159 0.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=3f4367dc8b080b18be8187cecccdd1eff0f73c352600e6543896c825da1f932f",
+          "time": "2026-12-07T15:30:30+00:00"
+        },
+        {
+          "headline": "Sandisk Sinks 12% as Bernstein Warns Memory Prices Will “Peak in 6/12 Months”",
+          "summary": "Key TakeawaysSandisk fell 12% today after Bernstein said memory prices should peak within six to 12 months. A peak would hurt flash-only Sandisk most, ease Apple’s memory costs and make flash cheaper next to Western Digital’s hard drives.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=21270b358b4028776e49d4e888b2bd71c6966d0ddc0c85d163c40b6ca883bb03",
+          "time": "2026-12-07T14:50:30+00:00"
+        },
+        {
+          "headline": "Overnight stock trading is here and Nvidia is still getting traded the most",
+          "summary": "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss overnight trading of US stocks beginning, with Nvidia (NVDA) the most active name, and whether the change is less disruptive than expected.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b81831e882d655cd8a05bb71321e53d19a11c12c6657c839edce315eca5bb1fb",
+          "time": "2026-12-07T14:47:48+00:00"
+        },
+        {
+          "headline": "Retail investors just cut their Nvidia buying in half, Anthropic by 70%",
+          "summary": "Retail traders are finally buying more than Nvidia and Anthropic, with SanDisk and SpaceX leading the way.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=e5475f6987e4e599c84311f039cb055b91aa841a2cf55be204d32c1c75105bf0",
+          "time": "2026-12-07T14:27:04+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "SNDK",
+          "period": "2026-12-01",
+          "strongBuy": 12,
+          "buy": 17,
+          "hold": 6,
+          "sell": 0,
+          "strongSell": 0
+        },
+        {
+          "symbol": "SNDK",
+          "period": "2026-11-01",
+          "strongBuy": 12,
+          "buy": 18,
+          "hold": 5,
+          "sell": 0,
+          "strongSell": 0
+        }
+      ],
+      "selection_score": 28.415,
+      "selection_reason": [
+        "favorite"
+      ],
+      "relative_volume": 0.96,
+      "peers_today": [
+        {
+          "ticker": "AAPL",
+          "name": "Apple Inc.",
+          "change_pct": 1.04
+        },
+        {
+          "ticker": "DELL",
+          "name": "Dell Technologies",
+          "change_pct": -5.92
+        },
+        {
+          "ticker": "WDC",
+          "name": "Western Digital",
+          "change_pct": -5.33
+        },
+        {
+          "ticker": "HPE",
+          "name": "Hewlett Packard Enterprise",
+          "change_pct": -4.87
+        },
+        {
+          "ticker": "P",
+          "name": "Everpure",
+          "change_pct": -3.75
+        },
+        {
+          "ticker": "NTAP",
+          "name": "NetApp",
+          "change_pct": 0.05
+        }
+      ],
+      "sector_avg_change_pct": -2.91
+    }
+  ],
+  "notes": []
+}
