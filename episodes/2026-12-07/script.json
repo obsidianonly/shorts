@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-07",
+  "date_th": "7 ธ.ค. 2569",
+  "day_type": "trading",
+  "pattern": "twist",
+  "title": "เทสลาร่วง 10% ทั้งที่ไม่มีอะไรพัง? ดีลสเปซเอ็กซ์ล่ม 🚗📉 #shorts",
+  "description": "เทสลา (TSLA) ร่วงกว่า 10% หลังเลิกเจรจาควบรวมกับสเปซเอ็กซ์ เพราะตกลงเรื่องมูลค่าไม่ได้\nราคากลับไปอยู่จุดเดียวกับก่อนมีข่าวเจรจา และเบิร์ดลดอันดับเป็นกลาง\nคู่แข่งรถยนต์แทบไม่ขยับ แปลว่าเป็นเรื่องของเทสลาเอง",
+  "tags": ["หุ้นอเมริกา", "หุ้นสหรัฐ", "TSLA", "Tesla", "เทสลา", "SpaceX", "อีลอน มัสก์", "shorts"],
+  "sources": [
+    {"name": "CNBC", "title": "SpaceX and Tesla terminate merger talks after valuation clash", "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"},
+    {"name": "CNBC", "title": "Tesla stock sinks after SpaceX merger talks end. What investors can expect next", "url": "https://www.cnbc.com/2026/12/07/tesla-stock-spacex-merger-talks-end.html"},
+    {"name": "Fortune", "title": "Elon Musk's dream to consolidate his business empire hit a wall as Tesla and SpaceX abandon merger talks", "url": "https://fortune.com/2026/12/07/elon-musk-tesla-spacex-3-6-trillion-merger-talks-collapse-valuation-disagreement-shareholder-approval-dan-ives-ai-business-empire/"},
+    {"name": "Investing.com", "title": "Tesla stock rating downgraded by Baird after SpaceX merger talks end", "url": "https://www.investing.com/news/analyst-ratings/tesla-stock-rating-downgraded-by-baird-after-spacex-merger-talks-end-93CH-5071254"}
+  ],
+  "scenes": [
+    {
+      "type": "hook", "ticker": "TSLA", "name": "Tesla · เทสลา", "change_pct": -10.36,
+      "headline": "ไม่มีอะไรพัง แต่ร่วงสิบเปอร์เซ็นต์",
+      "narration": "เทสลาร่วงสิบเปอร์เซ็นต์ในวันเดียว ทั้งที่ไม่มีอะไรพังเลย แค่ดีลควบรวมกับสเปซเอ็กซ์ ไม่เกิดขึ้น แล้วทำไมถึงเจ็บขนาดนี้?"
+    },
+    {
+      "type": "business", "ticker": "TSLA", "title": "เทสลาทำอะไร?",
+      "items": [
+        {"icon": "car", "label": "รถยนต์ไฟฟ้า", "sub": "รายได้หลัก ขายทั่วโลก"},
+        {"icon": "factory", "label": "แบตเตอรี่เก็บไฟ", "sub": "เมกะแพ็ก ขายให้โรงไฟฟ้า"}
+      ],
+      "fact": {"label": "มูลค่าตลาด", "value": "$1.46T"},
+      "narration": "เทสลาขายรถยนต์ไฟฟ้าเป็นรายได้หลัก และมีธุรกิจแบตเตอรี่เก็บไฟ ชื่อเมกะแพ็ก ซึ่งสเปซเอ็กซ์ บริษัทจรวดของอีลอน มัสก์ ก็เป็นลูกค้าด้วย"
+    },
+    {
+      "type": "news", "ticker": "TSLA", "source": "CNBC",
+      "headline": "เทสลา-สเปซเอ็กซ์ เลิกเจรจาควบรวม",
+      "bullets": ["ตกลงเรื่องมูลค่าไม่ได้", "ยุบคณะกรรมการพิเศษทั้งสองฝั่ง", "แจ้งผ่านเอกสารยื่น ก.ล.ต."],
+      "narration": "สาเหตุคือ เมื่อคืนนี้ สองบริษัทแจ้งตลาดว่า คณะกรรมการพิเศษของทั้งคู่ ตกลงเรื่องมูลค่าไม่ได้ จึงยุบคณะกรรมการ และเลิกเจรจากันไปเลย"
+    },
+    {
+      "type": "stats", "title": "เทสลาวันนี้",
+      "items": [
+        {"label": "ราคาหุ้น", "value": "$368", "sub": "▼10.4%", "trend": "down"},
+        {"label": "สูงสุดรอบปี", "value": "$499", "sub": "ห่างออกมา", "trend": "down"},
+        {"label": "P/E คาดการณ์", "value": "170 เท่า", "sub": "แพงมาก", "trend": ""}
+      ],
+      "narration": "ราคาหุ้นเหลือประมาณสามร้อยหกสิบแปดดอลลาร์ ห่างจากจุดสูงสุดในรอบปี ที่สี่ร้อยเก้าสิบเก้าดอลลาร์ และหุ้นก็แพงมาก ราคาเป็นร้อยเจ็ดสิบเท่า ของกำไรที่คาดไว้"
+    },
+    {
+      "type": "news", "ticker": "TSLA", "source": "CNBC",
+      "headline": "ราคากลับไปก่อนมีข่าวเจรจา",
+      "bullets": ["ข่าวเจรจาเคยดันหุ้นขึ้นแรง", "ดีลล่ม แรงบวกนั้นหายไปหมด", "เบิร์ดลดอันดับเป็นเป็นกลาง"],
+      "narration": "แต่ที่น่าสนใจกว่านั้นคือ ราคานี้ เท่ากับก่อนมีข่าวเจรจาพอดี ข่าวดีที่เคยดันหุ้นขึ้น หายไปทั้งหมดในวันเดียว และบริษัทวิจัยเบิร์ด ยังลดอันดับเทสลา เป็นเป็นกลางด้วย"
+    },
+    {
+      "type": "news", "ticker": "TSLA", "source": "Yahoo Finance",
+      "headline": "ครั้งนี้ เทสลาตกตัวเดียว",
+      "bullets": ["จีเอ็ม ▼0.1% ฟอร์ด ▲1.1%", "คู่แข่งรถยนต์แทบไม่ขยับ", "เอ็นวิเดียร่วง เพราะข่าวของตัวเอง"],
+      "narration": "และไม่ใช่ปัญหาของวงการรถยนต์ จีเอ็ม แทบไม่ขยับ ฟอร์ดยังบวกด้วยซ้ำ แปลว่าเป็นเรื่องของเทสลาเอง แม้ตลาดเทคจะแดงทั้งแถว จากข่าวเอ็นวิเดียด้วยก็ตาม"
+    },
+    {
+      "type": "news", "ticker": "TSLA", "source": "Fortune",
+      "headline": "ดีลจะกลับมาอีกไหม?",
+      "bullets": ["ตอนนี้ไม่มีกระบวนการทางการ", "ยังสร้างโรงงานชิปร่วมกันอยู่", "เฟดประชุมวันพุธนี้"],
+      "narration": "ต่อไปต้องดูว่า ดีลจะกลับมาไหม นักวิเคราะห์บอกว่า ตอนนี้ไม่มีกระบวนการทางการแล้ว แต่สองบริษัทยังสร้างโรงงานชิปร่วมกัน และวันพุธ เฟดจะประกาศเรื่องดอกเบี้ย"
+    },
+    {
+      "type": "outro", "cta": "กดติดตาม",
+      "narration": "กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดทุกเช้า"
+    }
+  ]
+}
