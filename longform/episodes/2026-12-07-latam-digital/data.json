@@ -1,0 +1,407 @@
+{
+ "asof": "2026-12-07",
+ "companies": {
+  "MELI": {
+   "name": "MercadoLibre",
+   "country": "อาร์เจนตินา (ดำเนินงานทั่วละตินอเมริกา)",
+   "role": "ร้านค้าออนไลน์ + ขนส่ง + การเงิน (Mercado Pago)"
+  },
+  "NU": {
+   "name": "Nu Holdings (Nubank)",
+   "country": "บราซิล",
+   "role": "ธนาคารดิจิทัลบนแอป"
+  },
+  "DLO": {
+   "name": "dLocal",
+   "country": "อุรุกวัย",
+   "role": "ระบบรับ-จ่ายเงินให้บริษัทระดับโลกในตลาดเกิดใหม่"
+  }
+ },
+ "facts": {
+  "meli_rev_2025": {
+   "text": "ปี 2025 MercadoLibre มีรายได้สุทธิ 28.9 พันล้านดอลลาร์ โต 39% (โต 52.4% ถ้าตัดผลค่าเงินออก) กำไรจากการดำเนินงาน 3.2 พันล้าน (อัตรากำไร 11.1%) โต 22% กำไรสุทธิราว 2 พันล้าน",
+   "numbers": [
+    "28.9",
+    "39%",
+    "3.2",
+    "11.1%",
+    "22%",
+    "52.4%"
+   ],
+   "source": {
+    "name": "MercadoLibre: Financial results fourth quarter and full year 2025",
+    "url": "https://news.mercadolibre.com/en/financial-results-fourth-quarter-2025",
+    "date": "2026-02-24"
+   }
+  },
+  "meli_free_shipping_2025": {
+   "text": "ปี 2025 MercadoLibre ลดเกณฑ์ส่งฟรีในบราซิลจาก 79 เรียลเหลือ 19 เรียล เพื่อสู้กับ Shopee และ Temu ซึ่งช่วยเพิ่มยอดขายแต่กดอัตรากำไร โดยต้นทุนค่าส่งเป็นตัวหลัก",
+   "numbers": [
+    "79",
+    "19"
+   ],
+   "source": {
+    "name": "The Motley Fool (via Nasdaq): Is MercadoLibre Becoming a Riskier Growth Story?",
+    "url": "https://www.nasdaq.com/articles/mercadolibre-becoming-riskier-growth-story",
+    "date": "2025-10-06"
+   }
+  },
+  "meli_shopee": {
+   "text": "บทวิเคราะห์ของ Motley Fool (ปี 2025) มองว่าคู่แข่งที่น่ากลัวที่สุดของ MercadoLibre ไม่ใช่ Amazon แต่เป็น Shopee เพราะบุกทั้งฝั่งค้าขายออนไลน์และฝั่งการเงินพร้อมกัน",
+   "numbers": [],
+   "source": {
+    "name": "The Motley Fool: MercadoLibre's Most Formidable Competitor Is Not Amazon",
+    "url": "https://www.fool.com/investing/2025/09/26/mercadolibres-most-formidable-competitor-is-not-am",
+    "date": "2025-09-26"
+   }
+  },
+  "meli_comp_structural": {
+   "text": "บทวิเคราะห์ของ Motley Fool (ต้นปี 2026) มองว่าการแข่งขันในอีคอมเมิร์ซละตินอเมริกากลายเป็นเรื่องถาวร คำถามสำคัญคืออำนาจตั้งราคา และความเสี่ยงคืออัตรากำไรอาจต่ำไปอีกนาน",
+   "numbers": [],
+   "source": {
+    "name": "The Motley Fool: Has Competition Permanently Changed MercadoLibre's Economics?",
+    "url": "https://www.fool.com/investing/2026/02/25/has-competition-permanently-changed-mercadolibres",
+    "date": "2026-02-25"
+   }
+  },
+  "meli_ceo_2026": {
+   "text": "ผู้ก่อตั้ง Marcos Galperin ลงจากตำแหน่ง CEO ไปเป็นประธานบริหาร (Executive Chairman) ตั้งแต่ 1 มกราคม 2026 และ Ariel Szarfsztejn หัวหน้าฝั่งค้าขาย ขึ้นเป็น CEO คนใหม่",
+   "numbers": [],
+   "source": {
+    "name": "MercadoLibre Investor Relations: CEO Transition | A Letter from Marcos Galperin to Mercado Libre Employees",
+    "url": "https://investor.mercadolibre.com/news-and-events/ceo-transition-letter-marcos-galperin-mercado-libre-employees",
+    "date": "2025-05-21"
+   }
+  },
+  "nu_competition_20f": {
+   "text": "รายงานประจำปี 2025 (20-F) ของ Nu ระบุว่าการแข่งขันด้านบริการการเงินในบราซิล เม็กซิโก และโคลอมเบียรุนแรงขึ้น ทั้งจากธนาคารเดิมที่ควบรวมกันและจากกติกา Open Finance ที่ทำให้ลูกค้าย้ายสถาบันการเงินง่ายขึ้น",
+   "numbers": [],
+   "source": {
+    "name": "Nu Holdings Ltd.: Form 20-F for fiscal year 2025 (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1691493/000129281426002166/nuform20f_2025.htm",
+    "date": "2026-04-08"
+   }
+  },
+  "nu_mexico_bank_2025": {
+   "text": "เดือนเมษายน 2025 หน่วยงานกำกับธนาคารเม็กซิโก (CNBV) อนุมัติให้ Nu Mexico เป็นธนาคารพาณิชย์ เพื่อขยายผลิตภัณฑ์ได้มากขึ้น",
+   "numbers": [],
+   "source": {
+    "name": "Bloomberg: Nubank Wins Mexican Bank License in Bid to Expand Products",
+    "url": "https://www.bloomberg.com/news/articles/2025-04-24/nubank-wins-mexican-bank-license-in-bid-to-expand-product-lineup",
+    "date": "2025-04-24"
+   }
+  },
+  "nu_us_charter_2026": {
+   "text": "29 มกราคม 2026 Nu ได้รับอนุมัติแบบมีเงื่อนไขจาก OCC ให้ตั้งธนาคารแห่งชาติในสหรัฐฯ (Nubank, N.A.) โดยต้องเปิดธนาคารภายใน 18 เดือน",
+   "numbers": [
+    "29",
+    "18"
+   ],
+   "source": {
+    "name": "Nu: Nu receives conditional approval for a US national bank charter",
+    "url": "https://nu.com/us/en/blog/news/nu-national-bank-charter-approval",
+    "date": "2026-01-29"
+   }
+  },
+  "nu_2026_investment": {
+   "text": "ในการประชุมผลประกอบการปี 2025 ผู้บริหาร Nu บอกว่าปี 2026 เป็นปีแห่งการลงทุน มีแผนขยายโมเดล AI ปล่อยกู้ในบราซิลและบุกบัตรเครดิตในเม็กซิโก",
+   "numbers": [],
+   "source": {
+    "name": "Investing.com: Earnings call transcript: Nu Holdings Q4 2025",
+    "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-nu-holdings-q4-2025-revenue-beats-expectations-93CH-4526241",
+    "date": "2026-02-25"
+   }
+  },
+  "nu_driver_mexico": {
+   "text": "บทวิเคราะห์ของ Motley Fool (ปี 2026) ชี้ว่าสิ่งที่นักลงทุนต้องจับตาคือคุณภาพหนี้ในเม็กซิโก เพราะลูกค้าเม็กซิโกของ Nu มีอัตราหนี้เสียสูงกว่าลูกค้าในบราซิลมาก",
+   "numbers": [],
+   "source": {
+    "name": "The Motley Fool: Nu Holdings' Mexico Expansion Is About to Be Tested. Here's What Investors Should Watch.",
+    "url": "https://www.fool.com/investing/2026/05/26/nu-holdings-mexico-expansion-is-about-to-be-tested/",
+    "date": "2026-05-26"
+   }
+  },
+  "dlo_ipo_2021": {
+   "text": "dLocal บริษัทจากอุรุกวัย เข้าตลาด Nasdaq ในเดือนมิถุนายน 2021 ตอนนั้นมีร้านค้าบนแพลตฟอร์มกว่า 330 ราย รวมถึง Amazon และ Microsoft และให้บริการในกว่า 29 ประเทศ",
+   "numbers": [
+    "330",
+    "29"
+   ],
+   "source": {
+    "name": "Reuters (via Yahoo Finance): Uruguay's DLocal valued at nearly $9 bln in Nasdaq debut",
+    "url": "https://finance.yahoo.com/news/1-uruguays-dlocal-valued-nearly-163753650.html",
+    "date": "2021-06-03"
+   }
+  },
+  "dlo_concentration_2025": {
+   "text": "ปี 2025 ลูกค้า 10 อันดับแรกคิดเป็น 61% ของรายได้ dLocal และบราซิลคิดเป็น 19% ของรายได้ (24% ในปี 2023)",
+   "numbers": [
+    "61%",
+    "19%",
+    "24%"
+   ],
+   "source": {
+    "name": "dLocal annual report 2025 (Form 20-F)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1846832/000207097926000113/dlo-20251231.htm",
+    "date": "2026-03-18"
+   }
+  },
+  "dlo_guidance_2026": {
+   "text": "สำหรับปี 2026 dLocal คาดกำไรขั้นต้นโต 22.5-27.5% และคาดว่าจะมีส่วนลดตามปริมาณให้ลูกค้ารายใหญ่ต่อไป",
+   "numbers": [
+    "22.5",
+    "27.5%"
+   ],
+   "source": {
+    "name": "dLocal 4Q25 earnings release (SEC 6-K exhibit 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1846832/000207097926000110/a992dlocal_4q25xearnings.htm",
+    "date": "2026-03-18"
+   }
+  },
+  "dlo_muddy_waters_2022": {
+   "text": "16 พฤศจิกายน 2022 กองทุนชอร์ต Muddy Waters ออกรายงานกล่าวหาเรื่องความไม่สอดคล้องในการเปิดเผยข้อมูลของ dLocal ทำให้หุ้นร่วงราว 50% ในวันนั้น บริษัทปฏิเสธว่ารายงานไม่ถูกต้อง",
+   "numbers": [
+    "16",
+    "50%"
+   ],
+   "source": {
+    "name": "PYMNTS: LatAm's dLocal Shares Drop 50% After Muddy Waters Questions Disclosures",
+    "url": "https://pymnts.com/markets/2022/latams-dlocal-shares-drop-50-after-muddy-waters-questions-disclosures",
+    "date": "2022-11-16"
+   }
+  },
+  "dlo_arnt_2023": {
+   "text": "สิงหาคม 2023 dLocal แต่งตั้ง Pedro Arnt อดีต CFO ของ MercadoLibre (นาน 11 ปี) เป็น co-CEO คู่กับผู้ก่อตั้ง Sebastián Kanovich",
+   "numbers": [
+    "11"
+   ],
+   "source": {
+    "name": "dLocal press release: dLocal Appoints Pedro Arnt as Co-Chief Executive Officer alongside Sebastián Kanovich",
+    "url": "https://dlocal.com/press-release/dlocal-appoints-pedro-arnt-as-co-chief-executive-officer-alongside-sebastian-kanovich/",
+    "date": "2023-08-15"
+   }
+  },
+  "dlo_ceo_2024": {
+   "text": "มีนาคม 2024 Sebastián Kanovich ลงจากตำแหน่ง co-CEO ไปนั่งในคณะกรรมการ ทำให้ Pedro Arnt เป็น CEO คนเดียวของ dLocal",
+   "numbers": [],
+   "source": {
+    "name": "Montevideo Portal: El \"montón de lecciones\" para dLocal ante momento \"terrible\" y la transición por nuevo CEO",
+    "url": "https://www.montevideo.com.uy/Negocios-y-Tendencias/El-monton-de-lecciones-para-dLocal-ante-momento-terrible-y-la-transicion-por-nuevo-CEO-uc883187",
+    "date": "2024-03-21"
+   }
+  },
+  "ctx_selic_2025": {
+   "text": "18 มิถุนายน 2025 ธนาคารกลางบราซิลขึ้นดอกเบี้ยนโยบาย Selic เป็น 15% สูงสุดตั้งแต่ปี 2006",
+   "numbers": [
+    "18",
+    "15%"
+   ],
+   "source": {
+    "name": "Agência Brasil: Copom eleva juros básicos da economia para 15% ao ano",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-06/copom-eleva-juros-basicos-da-economia-para-15-ao-ano",
+    "date": "2025-06-18"
+   }
+  },
+  "ctx_import_tax": {
+   "text": "บราซิลเก็บภาษีนำเข้า 20% กับของสั่งจากต่างประเทศมูลค่าไม่เกิน 50 ดอลลาร์ (ภาษีเสื้อตัวเล็ก) ตั้งแต่สิงหาคม 2024 ภาษีนี้ใช้กับของที่สั่งผ่านแพลตฟอร์มต่างชาติอย่าง Shein, AliExpress และ Temu ก่อนที่ประธานาธิบดีลูลาจะลงนามยกเลิกในเดือนพฤษภาคม 2026",
+   "numbers": [
+    "20%",
+    "50"
+   ],
+   "source": {
+    "name": "Band (Jornal da Band): Lula assina MP que encerra taxa das blusinhas",
+    "url": "https://www.band.com.br/noticias/jornal-da-band/ultimas/lula-assina-mp-que-encerra-taxa-das-blusinhas-202605121939",
+    "date": "2026-05-12"
+   }
+  },
+  "link_meli_nu_rivalry": {
+   "text": "EMARKETER (ปลายปี 2024) ระบุว่า Mercado Pago กับ Nubank กำลังแย่งตลาดกัน ในบราซิลแข่งเรื่องบัตรเครดิตและรับชำระเงินให้ร้านค้า ส่วนในเม็กซิโกแย่งลูกค้าที่ยังไม่มีบัญชีธนาคาร โดย Nubank ยังนำในสินเชื่อผู้บริโภค",
+   "numbers": [],
+   "source": {
+    "name": "EMARKETER: Where MercadoLibre and Nubank's turf war leaves rival banks",
+    "url": "https://www.emarketer.com/content/where-mercadolibre-nubank-turf-war-leaves-rival-banks",
+    "date": "2024-12-13"
+   }
+  },
+  "link_berkshire_nu_2021": {
+   "text": "มิถุนายน 2021 Berkshire Hathaway ของวอร์เรน บัฟเฟตต์ ลงทุน 500 ล้านดอลลาร์ใน Nubank ก่อนบริษัทเข้าตลาดหุ้น",
+   "numbers": [
+    "500"
+   ],
+   "source": {
+    "name": "CNBC: Warren Buffett's Berkshire Hathaway makes $500 million investment in Brazilian digital bank",
+    "url": "https://www.cnbc.com/2021/06/08/warren-buffetts-berkshire-hathaway-makes-500-million-investment-in-brazilian-digital-bank.html",
+    "date": "2021-06-08"
+   }
+  },
+  "link_berkshire_nu_exit_2025": {
+   "text": "Berkshire Hathaway ทยอยขายหุ้น Nu ตั้งแต่ปี 2024 และขายหมดในไตรมาสแรกของปี 2025 (ตามรายงาน 13F) จึงไม่ได้ถือหุ้น Nu แล้ว",
+   "numbers": [],
+   "source": {
+    "name": "The Motley Fool: Billionaire Warren Buffett Sold Citigroup and Nu Holdings",
+    "url": "https://www.fool.com/investing/2025/05/19/billionaire-warren-buffett-sold-citi-nu-stock/",
+    "date": "2025-05-19"
+   }
+  },
+  "meli_segments_2025": {
+   "text": "ปี 2025 รายได้ฝั่งค้าขาย (commerce) 16.3 พันล้านดอลลาร์ โต 34% และรายได้ Mercado Pago 12.6 พันล้าน โต 46%",
+   "numbers": [
+    "16.3",
+    "34%",
+    "12.6",
+    "46%"
+   ],
+   "source": {
+    "name": "MercadoLibre: Financial results fourth quarter and full year 2025",
+    "url": "https://news.mercadolibre.com/en/financial-results-fourth-quarter-2025",
+    "date": "2026-02-24"
+   }
+  },
+  "meli_scale_2025": {
+   "text": "ปี 2025 ผู้ซื้อไม่ซ้ำกันเกิน 120 ล้านคน มูลค่าสินค้าที่ขาย (GMV) 65 พันล้านดอลลาร์ โต 26% ขายสินค้า 2.4 พันล้านชิ้น และเงินที่จ่ายผ่าน Mercado Pago (TPV) 278 พันล้านดอลลาร์",
+   "numbers": [
+    "120",
+    "65",
+    "26%",
+    "2.4",
+    "278"
+   ],
+   "source": {
+    "name": "MercadoLibre: Financial results fourth quarter and full year 2025",
+    "url": "https://news.mercadolibre.com/en/financial-results-fourth-quarter-2025",
+    "date": "2026-02-24"
+   }
+  },
+  "meli_fintech_2025": {
+   "text": "ไตรมาส 4/2025 Mercado Pago มีผู้ใช้รายเดือนเกือบ 78 ล้านคน เงินที่ลูกค้าฝาก/ลงทุน (AUM) เกือบ 19 พันล้านดอลลาร์ โต 78% พอร์ตสินเชื่อ 12.5 พันล้าน โต 90% หนี้บัตรเครดิตค้าง 15-90 วัน ต่ำสุดเป็นประวัติการณ์ที่ 4.4%",
+   "numbers": [
+    "78",
+    "19",
+    "78%",
+    "12.5",
+    "90%",
+    "15",
+    "90",
+    "4.4%"
+   ],
+   "source": {
+    "name": "MercadoLibre: Financial results fourth quarter and full year 2025",
+    "url": "https://news.mercadolibre.com/en/financial-results-fourth-quarter-2025",
+    "date": "2026-02-24"
+   }
+  },
+  "nu_fin_2025": {
+   "text": "ปี 2025 รายได้ของ Nu 16.3 พันล้านดอลลาร์ โต 45% กำไรสุทธิ 2.9 พันล้าน จาก 2.0 พันล้านในปี 2024",
+   "numbers": [
+    "16.3",
+    "45%",
+    "2.9",
+    "2.0"
+   ],
+   "source": {
+    "name": "Nu Holdings: Fourth quarter and full year 2025 financial results",
+    "url": "https://nu.com/en/newsroom/company/nu-holdings-ltd-reports-fourth-quarter-and-full-year-2025-financial-results",
+    "date": "2026-02-25"
+   }
+  },
+  "nu_quality_q4_2025": {
+   "text": "ไตรมาส 4/2025 ROE ของ Nu 33% อัตราส่วนค่าใช้จ่ายต่อรายได้ 19.9% หนี้ค้าง 15-90 วัน 4.1% หนี้ค้างเกิน 90 วัน 6.6%",
+   "numbers": [
+    "33%",
+    "19.9%",
+    "15",
+    "90",
+    "4.1%",
+    "6.6%"
+   ],
+   "source": {
+    "name": "Nu Holdings: Fourth quarter and full year 2025 financial results",
+    "url": "https://nu.com/en/newsroom/company/nu-holdings-ltd-reports-fourth-quarter-and-full-year-2025-financial-results",
+    "date": "2026-02-25"
+   }
+  },
+  "nu_balance_2025": {
+   "text": "สิ้นปี 2025 พอร์ตสินเชื่อของ Nu 32.7 พันล้านดอลลาร์ โต 40% เงินฝาก 41.9 พันล้าน โต 29%",
+   "numbers": [
+    "32.7",
+    "40%",
+    "41.9",
+    "29%"
+   ],
+   "source": {
+    "name": "Nu Holdings: Fourth quarter and full year 2025 financial results",
+    "url": "https://nu.com/en/newsroom/company/nu-holdings-ltd-reports-fourth-quarter-and-full-year-2025-financial-results",
+    "date": "2026-02-25"
+   }
+  },
+  "dlo_fin_2025": {
+   "text": "ปี 2025 เงินไหลผ่าน dLocal (TPV) 40.8 พันล้านดอลลาร์ โต 60% รายได้เกิน 1 พันล้านดอลลาร์ครั้งแรก กำไรขั้นต้น 403 ล้าน โต 37% กำไรสุทธิ 197 ล้าน โต 63%",
+   "numbers": [
+    "40.8",
+    "60%",
+    "403",
+    "37%",
+    "197",
+    "63%"
+   ],
+   "source": {
+    "name": "dLocal 4Q25 earnings release (SEC 6-K exhibit 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1846832/000207097926000110/a992dlocal_4q25xearnings.htm",
+    "date": "2026-03-18"
+   }
+  },
+  "dlo_payout_2025": {
+   "text": "dLocal ประกาศปันผลรวม 57.2 ล้านดอลลาร์ และอนุมัติซื้อหุ้นคืนสูงสุด 300 ล้านดอลลาร์",
+   "numbers": [
+    "57.2",
+    "300"
+   ],
+   "source": {
+    "name": "dLocal 4Q25 earnings release (SEC 6-K exhibit 99.2)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1846832/000207097926000110/a992dlocal_4q25xearnings.htm",
+    "date": "2026-03-18"
+   }
+  },
+  "dlo_markets": {
+   "text": "dLocal ขยายบริการไปกว่า 40 ตลาด (ณ สิ้นปี 2024) และลูกค้าเดิมจ่ายเพิ่มขึ้น NRR 144% ในปี 2025",
+   "numbers": [
+    "40",
+    "144%"
+   ],
+   "source": {
+    "name": "dLocal annual report 2025 (Form 20-F)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1846832/000207097926000113/dlo-20251231.htm",
+    "date": "2026-03-18"
+   }
+  },
+  "meli_logistics_2025": {
+   "text": "ปี 2025 Mercado Libre เปิดศูนย์กระจายสินค้าใหม่ 16 แห่ง ส่งด่วน 75% ถึงมือลูกค้าภายใน 48 ชั่วโมง",
+   "numbers": [
+    "16",
+    "75%",
+    "48"
+   ],
+   "source": {
+    "name": "MercadoLibre: Financial results fourth quarter and full year 2025",
+    "url": "https://news.mercadolibre.com/en/financial-results-fourth-quarter-2025",
+    "date": "2026-02-24"
+   }
+  },
+  "nu_customers_2025": {
+   "text": "สิ้นปี 2025 Nu มีลูกค้า 131 ล้านคน เพิ่ม 17 ล้านคนในปีเดียว ในบราซิล 113 ล้านคน = 62% ของผู้ใหญ่ ใช้งานจริง 86% และในเม็กซิโกมีลูกค้าราว 15% ของผู้ใหญ่",
+   "numbers": [
+    "131",
+    "17",
+    "113",
+    "62%",
+    "86%",
+    "15%"
+   ],
+   "source": {
+    "name": "Nu Holdings: Fourth quarter and full year 2025 financial results",
+    "url": "https://nu.com/en/newsroom/company/nu-holdings-ltd-reports-fourth-quarter-and-full-year-2025-financial-results",
+    "date": "2026-02-25"
+   }
+  }
+ }
+}
