@@ -18,7 +18,8 @@ ACCENTS = ("red", "green", "yellow")
 
 
 def check_thumbnail(th, ep=None):
-    """Optional script.json "thumbnail": {text: [1-2 lines <= 16 chars], mood, logos: [<= 6 tickers, <= 10 with layout web], accent, layout}."""
+    """Optional script.json "thumbnail": {text: [1-2 lines <= 16 chars], mood, logos: [<= 6 tickers, <= 10 with layout web], accent, layout,
+    stamps: [<= 3 {"text" <= 6 chars, "sub" <= 12 chars}], shown only when there are no logos}."""
     errs = []
     if not isinstance(th, dict):
         return ["thumbnail must be an object"]
@@ -46,6 +47,13 @@ def check_thumbnail(th, ep=None):
                 or (ep is not None and (Path(ep) / "film" / "logos" / f"{t}.png").exists()))
             if not found:
                 errs.append(f"thumbnail logo not found: {t} (assets/logos/{t}.png)")
+    stamps = th.get("stamps", [])
+    if not isinstance(stamps, list) or len(stamps) > 3 or not all(
+            isinstance(x, dict) and isinstance(x.get("text"), str) and 1 <= len(x["text"]) <= 6
+            and len(str(x.get("sub", ""))) <= 12 for x in stamps):
+        errs.append('thumbnail.stamps must be at most 3 {"text": <= 6 chars, "sub": <= 12 chars}')
+    elif stamps and logos:
+        errs.append("thumbnail.stamps are shown only without logos: remove one of them")
     return errs
 
 

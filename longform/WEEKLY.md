@@ -36,6 +36,8 @@ simple Thai, one question at a time. Never touch the Shorts pipeline (`pipeline/
      green (good news) / yellow. It must be readable at 160 px wide. For a "whole market / many companies" story
      use `"layout": "web"` with up to 10 logos linked as a network (the pilot's final thumbnail:
      `{"text": ["แผนที่หุ้นเทค", "ใครพึ่งใคร?"], "mood": "talk", "accent": "yellow", "layout": "web", "logos": [10 tickers]}`).
+     For a story with no company (a market lesson), leave `logos` empty and add up to 3 `stamps` (big red badges,
+     e.g. `"stamps": [{"text": "-57%", "sub": "ปี 2008"}, {"text": "-34%", "sub": "ปี 2020"}]`, text <= 6 chars).
      Avoid `mood: happy` on thumbnails (its raised-finger pose can read as rude when small).
    - `music` (optional): background track file name from `longform/music/` (upbeat tracks for the long videos;
      the owner found the slow ambient track in the pilot sleepy). Pick a lively one that fits the story; without

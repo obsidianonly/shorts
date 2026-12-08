@@ -1,6 +1,7 @@
 // 1280x720 YouTube thumbnail (lemo page contract: READY, DUR, render(t)). Spec: spec.json next to this page:
 // {"text": ["line 1", "line 2"], "mood": "talk|happy|worried", "logos": ["NVDA", ...], "accent": "red|green|yellow",
-//  "layout": "fan" (default, <= 6 logos) | "web" (<= 10 logos linked as a network)}
+//  "layout": "fan" (default, <= 6 logos) | "web" (<= 10 logos linked as a network),
+//  "stamps": [{"text": "-57%", "sub": "2008"}, ...] (<= 3 rubber stamps in the logo area; for stories with no company)}
 (async function () {
   const spec = await (await fetch('spec.json')).json();
   const ACC = { red: '#ff3b3b', green: '#2bff88', yellow: '#ffd21f' };
@@ -42,7 +43,21 @@
   });
 
   const web = spec.layout === 'web';
-  if (!web) {
+  const stamps = (spec.stamps || []).slice(0, 3);
+  if (stamps.length && !(spec.logos || []).length) {
+    // rubber stamps (big number + small label) tilted along the bottom right, in the accent colour
+    const n = stamps.length, w = 210, step = n > 1 ? Math.min(235, (700 - w) / (n - 1)) : 0;
+    const x0 = (700 - (w + step * (n - 1))) / 2;
+    stamps.forEach((st, i) => {
+      const el = document.createElement('div'); el.className = 'stamp';
+      el.style.color = accent;
+      el.style.left = (x0 + i * step) + 'px'; el.style.top = (10 + (i % 2) * 22) + 'px';
+      el.style.transform = `rotate(${[-8, 6, -4][i]}deg)`;
+      const b = document.createElement('b'); b.textContent = st.text || '';
+      const sub = document.createElement('i'); sub.textContent = st.sub || '';
+      el.append(b, sub); $('logos').appendChild(el);
+    });
+  } else if (!web) {
     // logos: white rounded tiles in a slight fan along the bottom right
     const logos = (spec.logos || []).slice(0, 6);
     const n = logos.length, step = n > 1 ? Math.min(176, (700 - 158) / (n - 1)) : 0;

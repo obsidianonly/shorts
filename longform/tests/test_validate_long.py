@@ -144,3 +144,12 @@ def test_music_field_must_name_an_existing_track():
     data = json.loads((ep / "data.json").read_text(encoding="utf-8"))
     assert not any("music" in e for e in v.check({**script, "music": "Dan Henig - Eternal Garden.mp3"}, data, ep))
     assert any("music track not found" in e for e in v.check({**script, "music": "nope.mp3"}, data, ep))
+
+
+def test_thumbnail_stamps():
+    from validate_long import check_thumbnail
+    ok = {"text": ["a"], "stamps": [{"text": "-57%", "sub": "2008"}, {"text": "-34%", "sub": "2020"}]}
+    assert check_thumbnail(ok) == []
+    assert check_thumbnail({"text": ["a"], "stamps": [{"text": "x" * 7}]})
+    assert check_thumbnail({"text": ["a"], "stamps": [{"text": "1"}] * 4})
+    assert check_thumbnail({"text": ["a"], "logos": ["AAPL"], "stamps": [{"text": "1"}]})
