@@ -163,7 +163,7 @@ export function CH5({ K, N, V, SR, TITLE, CH }) {
       headline('กลัว เมื่อคนอื่นโลภ', 470, 440, 92, k.greedy, { col: INK.navy });
       headline('โลภ เมื่อคนอื่นกลัว', 470, 590, 92, k.fearful, { col: INK.red, shadow: INK.navy });
       label('วอร์เรน บัฟเฟตต์ · จดหมายถึงผู้ถือหุ้น ปี 1986 (แปลความ)', 476, 720, 36, k.y86);
-      stamp([['ทำยากมาก', 56]], 1440, 760, k.hard, INK.red, -8);
+      stamp([['ทำยากมาก', 56]], 1470, 300, k.hard, INK.red, 8);
     }),
     C(k.vix, 'VIX: the fear gauge', t => {
       headline('VIX = ดัชนีความกลัว', 120, 190, 70, k.vix);
@@ -337,8 +337,8 @@ export function CH6({ K, N, V, TITLE, CH }) {
         arrow(900, y, 990, y, ta, INK.navy, { w: 8 });
         chip(how, 1020, y, 40, ta + .1, { bg: col, col: col === INK.yellow ? INK.navy : INK.paper, shadow: INK.navy });
       });
-      chip('+ กันกระสุนไว้ใช้ตอนตลาดกลัว', 1020, 570, 32, k.ammo, { bg: INK.navy });
-      stamp([['แย่ที่สุด', 40], ['รอไปเรื่อยๆ', 76]], 1500, 790, k.worst, INK.red, -7);
+      chip('+ กันกระสุนไว้ใช้ตอนตลาดกลัว', 1020, 690, 32, k.ammo, { bg: INK.navy });
+      stamp([['แย่ที่สุด', 40], ['รอไปเรื่อยๆ', 76]], 1580, 800, k.worst, INK.red, -7);
     }),
   ];
 }

@@ -186,8 +186,8 @@ export function CH2({ K, N, V, SR, TITLE, CH }) {
       label('ตุลาคม 1987 · ตลาดหุ้นทั่วโลกดิ่งพร้อมกัน', 196, 430, 40, k.mon + .4);
       numeral('-' + N('crash_1987', 1), 190, 690, 230, k.d87, { fill: INK.red, dot: INK.navy });
       chip(`S&P ${N('crash_1987', 0)} ร่วงใน ${N('crash_1987', 2)} วัน`, 200, 790, 38, k.d101);
-      arrow(1180, 780, 1560, 380, k.bull - .1, INK.teal, { w: 18, d: .6 });
-      stamp([['ขาขึ้นลากยาว', 46], ['ถึงปี 2000', 76]], 1440, 640, k.bull + .3, INK.teal, -6);
+      arrow(1100, 620, 1520, 290, k.bull - .1, INK.teal, { w: 18, d: .6 });
+      stamp([['ขาขึ้นลากยาว', 46], ['ถึงปี 2000', 76]], 1500, 730, k.bull + .3, INK.teal, -6);
     }),
     C(k.f2, 'file 02: 2008', t => {
       const g = S.g;
