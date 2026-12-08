@@ -81,3 +81,5 @@ version as a NEW private video: on the work branch `git mv <ep>/youtube.json <ep
 version that record belongs to), raise `version` in `approved.json`, commit, push (L2 starts). L2 uploads only
 when main's record is archived like this on the branch, and saves both records on main. YouTube's upload-only
 access cannot change or delete the old video: tell the owner to delete it in YouTube Studio.
+After the upload, when merging main into the branch, git may apply main's new `youtube.json` to `youtube_vN.json`
+(rename detection): fix it with `git checkout origin/main -- <ep>/youtube.json <ep>/youtube_vN.json`.
