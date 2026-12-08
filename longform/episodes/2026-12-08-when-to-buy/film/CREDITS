@@ -1,0 +1,14 @@
+Body film of "ซื้อหุ้นตอนไหนดีที่สุด?" (halftone-dossier look)
+
+Code: written for this channel (ht.js, film.js, ch123.js, ch456.js, index.html), after the halftone-dossier style
+guide of the Lemo-Opuscar library (https://github.com/lemomo-ai/lemo-opuscar, MIT). No library code is copied.
+The cue mechanism (film.js) is the channel's own, shared with the earlier long videos.
+
+Data drawn:
+- series.json: S&P 500 (SP500) and CBOE VIX (VIXCLS) daily closes from FRED, Federal Reserve Bank of St. Louis
+  (https://fred.stlouisfed.org). S&P 500 is a product of S&P Dow Jones Indices LLC; VIX is a CBOE index.
+- Chapter 3 bear-market bars: Hartford Funds, "Bear Markets", table of S&P 500 declines of 20% or more, source
+  Ned Davis Research (3/25).
+- All numbers written on screen come from ../data.json (sources in ../ที่มา.md).
+
+Fonts: Mitr and Itim (SIL Open Font License 1.1), copied in by the renderer.

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><title>ซื้อหุ้นตอนไหนดีที่สุด?: body film</title>
+<style>
+@font-face{font-family:'Mitr';font-weight:500;src:url('lf/fonts/Mitr-Medium.ttf')}
+@font-face{font-family:'Mitr';font-weight:700;src:url('lf/fonts/Mitr-Bold.ttf')}
+@font-face{font-family:'Itim';src:url('lf/fonts/Itim-Regular.ttf')}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#F3E8D2}
+#s{position:relative;width:1920px;height:1080px}canvas{position:absolute;left:0;top:0;display:block}
+</style></head>
+<body><div id="s"><canvas id="c" width="1920" height="1080"></canvas></div>
+<script src="lf/subs.js"></script>
+<script type="module">
+import { init, frame, texts, prints, BEATS } from './film.js';
+const ch = parseInt(new URLSearchParams(location.search).get('ch') || '1', 10);
+const tm = await (await fetch('lf/timings.json')).json();
+const seg = tm.segments['ch' + ch];
+const data = await (await fetch('lf/data.json')).json();
+const series = await (await fetch('series.json')).json();
+// subtitles: the pipeline's layer (lf/subs.js), restyled as a dark ink pill with a misregistered cobalt shadow
+const subs = LF.mountSubs(document.getElementById('s'));
+Object.assign(subs.style, { background: '#1E2140', color: '#F3E8D2', borderRadius: '999px', padding: '10px 40px', boxShadow: '7px 7px 0 #4361EE' });
+await document.fonts.load('500 40px Mitr', 'ก'); await document.fonts.load('700 40px Mitr', 'ก'); await document.fonts.load('400 40px Itim', 'ก');
+const g = document.getElementById('c').getContext('2d');
+init(g, data, seg, ch, series);
+window.DUR = seg.total;
+window.BEATS = BEATS; window.PRINTS = prints();
+window.render = t => { frame(g, t); LF.drawSubs(subs, seg.subs, t); };
+window.TEXTS = t => { window.render(t); return texts(); };
+window.render(0); window.READY = true;
+</script></body></html>
