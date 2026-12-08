@@ -74,3 +74,10 @@ When the owner says ผ่าน: first make sure the `voice:` commit after your
 L2 renders and uploads private (the final mux needs ffmpeg 7, which GitHub L2 downloads; the cloud session can't, so full
 renders happen on GitHub only; `--only` and `--stills` work locally). Tell the owner: when it finishes, open YouTube Studio → Content → make it Public.
 After pushing, watch the L2 run (`gh api "repos/obsidianonly/shorts/actions/runs?branch=<branch>&per_page=3"`, check every few minutes, or use a background wait) and report to the owner in Thai: the YouTube link from the log (`UPLOADED:` line) or the failure.
+
+## Re-upload (a fixed version of an uploaded episode)
+L2 never uploads an episode twice: once `<ep>/youtube.json` is on main it skips the upload. To upload a fixed
+version as a NEW private video: on the work branch `git mv <ep>/youtube.json <ep>/youtube_vN.json` (N = the
+version that record belongs to), raise `version` in `approved.json`, commit, push (L2 starts). L2 uploads only
+when main's record is archived like this on the branch, and saves both records on main. YouTube's upload-only
+access cannot change or delete the old video: tell the owner to delete it in YouTube Studio.

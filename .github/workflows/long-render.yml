@@ -115,7 +115,13 @@ jobs:
         run: |
           git fetch -q origin main || true
           if git cat-file -e "origin/main:$D/youtube.json" 2>/dev/null; then
-            git show "origin/main:$D/youtube.json" > "$D/youtube.json"; echo "already uploaded (record on main) - skipping"; exit 0
+            # A re-upload is allowed only when this branch archived main's record as an older version
+            # (youtube.json renamed to youtube_vN.json, see longform/WEEKLY.md "Re-upload").
+            vid=$(git show "origin/main:$D/youtube.json" | python3 -c 'import json,sys; print(json.load(sys.stdin)["video_id"])')
+            if [ -f "$D/youtube.json" ] || ! grep -qs "\"$vid\"" "$D"/youtube_v*.json; then
+              git show "origin/main:$D/youtube.json" > "$D/youtube.json"; echo "already uploaded (record on main) - skipping"; exit 0
+            fi
+            echo "record on main ($vid) is archived on this branch as an older version - uploading the new version"
           fi
           python longform/tools/upload_long.py "$D"
       - if: steps.ep.outputs.dir != '' && steps.ep.outputs.upload == 'true'
@@ -125,6 +131,7 @@ jobs:
         run: |
           [ -f "$D/youtube.json" ] || { echo "not uploaded, nothing to save"; exit 0; }
           mkdir -p /tmp/ep && cp "$D/script.json" "$D/data.json" "$D/youtube.json" "$D/ที่มา.md" /tmp/ep/
+          cp "$D"/youtube_v*.json /tmp/ep/ 2>/dev/null || true      # records of earlier uploads (re-uploads)
           git config user.name "shorts-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # build/ and film/lf/ are big generated files (ignored only on the work branch): never commit them
@@ -133,6 +140,7 @@ jobs:
           git fetch -q origin main && git checkout -q -B main origin/main
           mkdir -p "$D" && cp /tmp/ep/* "$D/"
           git add "$D/script.json" "$D/data.json" "$D/youtube.json" "$D/ที่มา.md"
+          git add "$D"/youtube_v*.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "uploaded: $D [skip ci]"
           for i in 1 2 3; do
