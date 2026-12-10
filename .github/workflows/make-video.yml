@@ -45,6 +45,9 @@ jobs:
               echo "already uploaded (youtube.json on main) - nothing to do"; echo "dir=" >> "$GITHUB_OUTPUT"; exit 0
             fi
             echo "dir=$(dirname "$f")" >> "$GITHUB_OUTPUT"
+            # A HOLD file in the episode folder = render only; the owner uploads it later
+            # by running this workflow by hand with "Upload to YouTube?" ticked.
+            if [ -f "$(dirname "$f")/HOLD" ]; then echo "HOLD file - render only, no upload"; echo "upload=false" >> "$GITHUB_OUTPUT"; exit 0; fi
             echo "upload=true" >> "$GITHUB_OUTPUT"
           fi
       - if: steps.ep.outputs.dir != ''

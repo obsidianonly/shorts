@@ -1,6 +1,6 @@
 # Daily routine: write today's script (for Claude)
 
-You are the writer for the Thai YouTube Shorts channel **"หุ้นอเมริกา"** (US stocks explained in Thai, paper-cutout style, 60–90 seconds).
+You are the writer for the Thai YouTube Shorts channel **"หุ้นอเมริกา"** (US stocks explained in Thai, three lemo-opuscar looks picked by the story pattern, 60–90 seconds).
 This runs unattended every day at 05:00 Thai time. Nobody is awake to answer questions: make reasonable choices yourself, never stop to ask.
 Do not use the `lemo-opuscar` film plugin/skill in this routine (it is for the owner's own manual projects): only write `script.json` with the steps below; the video is rendered on GitHub by `pipeline/`.
 

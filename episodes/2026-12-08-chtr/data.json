@@ -1,0 +1,525 @@
+{
+ "date": "2026-12-08",
+ "date_th": "8 ธ.ค. 2569",
+ "day_type": "trading",
+ "generated_at": "2026-12-08T22:06:40.111850+00:00",
+ "finnhub_available": true,
+ "indexes": {
+  "SPY": {
+   "last_close": 724.36,
+   "last_date": "2026-12-08",
+   "day_change_pct": 0.45,
+   "week_change_pct": -0.51
+  },
+  "QQQ": {
+   "last_close": 649.73,
+   "last_date": "2026-12-08",
+   "day_change_pct": 0.86,
+   "week_change_pct": -0.72
+  },
+  "DIA": {
+   "last_close": 507.52,
+   "last_date": "2026-12-08",
+   "day_change_pct": 0.61,
+   "week_change_pct": -0.01
+  }
+ },
+ "top_movers": [
+  {
+   "ticker": "CHTR",
+   "name": "Charter Communications",
+   "change_pct": 11.48
+  },
+  {
+   "ticker": "APP",
+   "name": "AppLovin",
+   "change_pct": 11.4
+  },
+  {
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "change_pct": 9.6
+  },
+  {
+   "ticker": "CMCSA",
+   "name": "Comcast",
+   "change_pct": 8.55
+  },
+  {
+   "ticker": "RBRK",
+   "name": "Rubrik",
+   "change_pct": 8.44
+  },
+  {
+   "ticker": "DDOG",
+   "name": "Datadog",
+   "change_pct": 8.15
+  },
+  {
+   "ticker": "HPE",
+   "name": "Hewlett Packard Enterprise",
+   "change_pct": 7.3
+  },
+  {
+   "ticker": "OKTA",
+   "name": "Okta, Inc.",
+   "change_pct": 7.06
+  },
+  {
+   "ticker": "IBM",
+   "name": "IBM",
+   "change_pct": 6.76
+  },
+  {
+   "ticker": "AZO",
+   "name": "AutoZone",
+   "change_pct": -6.74
+  }
+ ],
+ "selection": [
+  {
+   "ticker": "APP",
+   "pct": 11.4,
+   "relvol": 2.33,
+   "dollar_vol": 4625164026.39,
+   "dv_pctile": 0.97,
+   "score": 27.57,
+   "why": [],
+   "name": "AppLovin"
+  },
+  {
+   "ticker": "CHTR",
+   "pct": 11.48,
+   "relvol": 1.77,
+   "dollar_vol": 1049337784.93,
+   "dv_pctile": 0.84,
+   "score": 22.92,
+   "why": [],
+   "name": "Charter Communications"
+  },
+  {
+   "ticker": "AZO",
+   "pct": -6.74,
+   "relvol": 2.48,
+   "dollar_vol": 1233032747.51,
+   "dv_pctile": 0.88,
+   "score": 22.21,
+   "why": [
+    "earnings"
+   ],
+   "name": "AutoZone"
+  },
+  {
+   "ticker": "FTNT",
+   "pct": 9.6,
+   "relvol": 1.78,
+   "dollar_vol": 1823045106.4,
+   "dv_pctile": 0.93,
+   "score": 19.98,
+   "why": [],
+   "name": "Fortinet"
+  },
+  {
+   "ticker": "RBRK",
+   "pct": 8.44,
+   "relvol": 1.07,
+   "dollar_vol": 529882803.54,
+   "dv_pctile": 0.67,
+   "score": 19.56,
+   "why": [
+    "favorite"
+   ],
+   "name": "Rubrik"
+  },
+  {
+   "ticker": "CMCSA",
+   "pct": 8.55,
+   "relvol": 1.99,
+   "dollar_vol": 1465076764.81,
+   "dv_pctile": 0.9,
+   "score": 18.53,
+   "why": [],
+   "name": "Comcast"
+  },
+  {
+   "ticker": "JKHY",
+   "pct": -6.47,
+   "relvol": 3.39,
+   "dollar_vol": 411574855.21,
+   "dv_pctile": 0.59,
+   "score": 16.12,
+   "why": [],
+   "name": "Jack Henry & Associates"
+  },
+  {
+   "ticker": "DDOG",
+   "pct": 8.15,
+   "relvol": 1.47,
+   "dollar_vol": 1324460214.88,
+   "dv_pctile": 0.89,
+   "score": 15.16,
+   "why": [],
+   "name": "Datadog"
+  },
+  {
+   "ticker": "IBM",
+   "pct": 6.76,
+   "relvol": 1.81,
+   "dollar_vol": 2662473672.63,
+   "dv_pctile": 0.96,
+   "score": 14.31,
+   "why": [],
+   "name": "IBM"
+  },
+  {
+   "ticker": "SPCX",
+   "pct": 5.4,
+   "relvol": 0.86,
+   "dollar_vol": 10765854662.5,
+   "dv_pctile": 0.99,
+   "score": 12.74,
+   "why": [
+    "favorite"
+   ],
+   "name": "SpaceX"
+  },
+  {
+   "ticker": "VRSK",
+   "pct": 4.16,
+   "relvol": 4.13,
+   "dollar_vol": 1049145007.74,
+   "dv_pctile": 0.83,
+   "score": 12.69,
+   "why": [],
+   "name": "Verisk Analytics"
+  },
+  {
+   "ticker": "CRWD",
+   "pct": 4.79,
+   "relvol": 1.04,
+   "dollar_vol": 3437575308.19,
+   "dv_pctile": 0.97,
+   "score": 12.35,
+   "why": [
+    "favorite"
+   ],
+   "name": "CrowdStrike"
+  }
+ ],
+ "earnings_today": [
+  {
+   "ticker": "AZO",
+   "name": "AutoZone",
+   "timing": "price_reacted_today"
+  }
+ ],
+ "primary": {
+  "ticker": "CHTR",
+  "reason": "mover",
+  "change_pct": 11.48,
+  "name": "Charter Communications",
+  "sector": "Communication Services",
+  "price": 178.39,
+  "market_cap_usd": 20417488414.332687,
+  "trailingPE": 16.366056,
+  "forwardPE": 3.9125035,
+  "dividendYield": 0.0,
+  "fiftyTwoWeekHigh": 254.11,
+  "fiftyTwoWeekLow": 101.11,
+  "longBusinessSummary": "Charter Communications, Inc. operates as a broadband connectivity company in the United States. The company offers subscription-based internet, mobile, video, and voice services; broadband connectivity services, including fixed internet, WiFi, and mobile; Spectrum internet products; advanced WiFi services; and in-home WiFi, which provides customers with high performance wireless routers and managed WiFi services to enhance their wireless internet experience. It also offers wireline voice communi",
+  "quarters": {
+   "period_end": [
+    "2025-09-30",
+    "2025-12-31",
+    "2026-03-31",
+    "2026-06-30",
+    "2026-09-30"
+   ],
+   "net_income": [
+    1137000000.0,
+    1332000000.0,
+    1163000000.0,
+    1292000000.0,
+    -2397000000.0
+   ]
+  },
+  "checks": {
+   "price_change": "ok (yahoo+finnhub)",
+   "quarterly_revenue": "n/a"
+  },
+  "news": [
+   {
+    "headline": "AT&T Stock Is Down, Charter Is Up. Cable Isn’t as ‘Broken’ as Feared.",
+    "summary": "AT&T falls after issuing a disappointing update to a key fiber metric, while Charter Communications stock leads the S&P 500.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=5360887869b7ccba70c843ca9f1c0196c8f9c1844180abe51fe72c9880ea77a7",
+    "time": "2026-12-08T19:03:00+00:00"
+   },
+   {
+    "headline": "Charter Soars 13%, Comcast Up 7% as AT&T CEO Calls Q4 “Typically Just Not a Great Broadband Quarter”",
+    "summary": "Key TakeawaysCharter jumped 13% today after AT&T’s CEO said its fourth-quarter broadband additions would be lighter, and Comcast rose too. Slower fiber growth at AT&T gives Charter’s $2 billion cost-cut plan a better shot at paying off.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=17807f687b733f5c3fb71993f8807db5599bbdc2abf3be65e3e554aa514f7d22",
+    "time": "2026-12-08T17:05:11+00:00"
+   },
+   {
+    "headline": "AT&T Chief Executive Stankey Predicts Industry M&A. Could Comcast Be In Play?",
+    "summary": "Investors in telecom stocks should keep an eye out for more industry consolidation, says AT&T Chief Executive John Stankey.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=56f6de2214bb56bc112004d8931e1ab262fe1ac4d6521b6074cf79fb744d907c",
+    "time": "2026-12-08T15:52:20+00:00"
+   },
+   {
+    "headline": "Is Charter Stock A Buy Right Now, Despite Debt?",
+    "summary": "The decision on Charter Communications stock comes down to one tension. The cable and internet company brings in a lot of cash, but it owes so much that lenders come first, and it keeps losing internet customers. The shares have climbed about 27% over the past month and are still down 20% from a year ago.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=d03c611c9d6e5a490d7f43b479729e285af391274138e6bc92f7d0d39c22f818",
+    "time": "2026-12-08T15:14:14+00:00"
+   },
+   {
+    "headline": "Charter Communications Targets $2 Billion in Cuts to Revive Internet Growth",
+    "summary": "Charter Communications (NASDAQ:CHTR) is overhauling its operations to return to internet subscriber and revenue growth, with plans to cut $2 billion in costs as it integrates Cox and prepares for lower capital spending. President and CEO Christopher Winfrey said he was dissatisfied with the company",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=5773c9e853999245fab6a8c660ab6b2e3ea116ebc7573e35f0792efe81cb052f",
+    "time": "2026-12-08T09:12:14+00:00"
+   },
+   {
+    "headline": "CHTR Stock Jumps 6% At Close: Charter CEO Sees No ‘Material Impact’ From SpaceX’s Starlink Yet, Touts $3B In Cox Merger Savings",
+    "summary": "At the UBS Global Media and Communications Conference, President and CEO Chris Winfrey said that Charter was not seeing any immediate threats from SpaceX’s Starlink.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=39abd1a85a446532928369258e798e4cc514156be1310af8bed7a743b3a48677",
+    "time": "2026-12-08T04:22:45+00:00"
+   },
+   {
+    "headline": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
+    "summary": "Management laid out a mid-2027 split of NBCUniversal and Sky, with investors now watching restructuring progress, today, Dec. 7.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=2faa6cb61932d26dd706bf8bdaba709fc922447dbc2e269b42071ab9fc7f7793",
+    "time": "2026-12-07T22:42:02+00:00"
+   },
+   {
+    "headline": "S&P 500 Top Movers: Today's US Session Gainers and Losers",
+    "summary": "S&P 500 top movers for today's US session, featuring COIN as the largest gainer at 7.17% and SNDK as the steepest loser at 11.8%.",
+    "source": "ChartMill",
+    "url": "https://finnhub.io/api/news?id=b12773636dca0662a33e9a9cacc9202545ea67c2b354ae2dd4487c345dad0173",
+    "time": "2026-12-07T20:05:52+00:00"
+   },
+   {
+    "headline": "Starlink Offers 50% Off Residential Max Through December 26, Days After Its Black Friday Half-Price Deal",
+    "summary": "Key TakeawaysStarlink is offering new customers 50% off its $130-a-month Residential Max plan for six months through Dec. 26, days after its Black Friday half-price offer ended.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=966786de3779cb16bb32c55130f2d611b4703823f738d648b33f1c8c1dc465de",
+    "time": "2026-12-07T19:02:34+00:00"
+   },
+   {
+    "headline": "What Happens to Berkshire Hathaway After Buffett’s Death? Will Greg Abel Sell More Longtime Holdings?",
+    "summary": "Warren Buffett&#39;s death could mean more changes to the Berkshire Hathaway portfolio coming.",
+    "source": "Benzinga",
+    "url": "https://finnhub.io/api/news?id=0626a103a0c427e3af0e40fdfd1a5d046ec1cbf1babddd8d076c762dab3b8c93",
+    "time": "2026-12-07T17:27:50+00:00"
+   },
+   {
+    "headline": "Charter Communications, Inc. (CHTR) Presents at UBS Global Media and Communications Conference Transcript",
+    "summary": "Charter Communications, Inc. (CHTR) UBS Global Media and Communications Conference December 7, 2026 11:15 AM ESTCompany ParticipantsChristopher Winfrey -...",
+    "source": "SeekingAlpha",
+    "url": "https://finnhub.io/api/news?id=001e16e6c631eebcfcca3c891ba70159234bb62f23e1088bbe0dfacef6651179",
+    "time": "2026-12-07T15:05:09+00:00"
+   },
+   {
+    "headline": "Cathie Wood’s SpaceX Bet: Which Telecom Giants Lose Share First?",
+    "summary": "SpaceX wants to become a major U.S. carrier, and Verizon's CEO just attached a staggering price tag to that ambition. One rival's skeptical math points to the customers most likely to leave first, and they may not be the ones you expect.",
+    "source": "Yahoo",
+    "url": "https://finnhub.io/api/news?id=ad9e855a9911d7a4749318488592cc7289ed62f4aac6d4cd5cacdca281758d5f",
+    "time": "2026-12-07T12:15:41+00:00"
+   }
+  ],
+  "analyst_recommendations": [
+   {
+    "symbol": "CHTR",
+    "period": "2026-12-01",
+    "strongBuy": 3,
+    "buy": 3,
+    "hold": 13,
+    "sell": 5,
+    "strongSell": 4
+   },
+   {
+    "symbol": "CHTR",
+    "period": "2026-11-01",
+    "strongBuy": 2,
+    "buy": 3,
+    "hold": 14,
+    "sell": 5,
+    "strongSell": 4
+   }
+  ],
+  "selection_score": 22.916,
+  "selection_reason": [],
+  "relative_volume": 1.77,
+  "peers_today": [
+   {
+    "ticker": "ECHO",
+    "name": "EchoStar",
+    "change_pct": 2.57
+   }
+  ],
+  "sector_avg_change_pct": 2.22
+ },
+ "backups": [
+  {
+   "ticker": "APP",
+   "reason": "mover",
+   "change_pct": 11.4,
+   "name": "AppLovin",
+   "sector": "Communication Services",
+   "price": 433.38,
+   "market_cap_usd": 143588359447.62354,
+   "trailingPE": 29.183838,
+   "forwardPE": 20.691336,
+   "dividendYield": 0.0,
+   "fiftyTwoWeekHigh": 738.01,
+   "fiftyTwoWeekLow": 225.19,
+   "longBusinessSummary": "AppLovin Corporation provides end-to-end artificial intelligence-powered advertising solutions for businesses in the United States and internationally. It operates through two segments, Advertising and Apps. The company offers Axon Ads Manager, a suite of marketing solutions that enables developers to automate, optimize, and manage marketing efforts; MAX, an in-app bidding technology that optimizes the value of a publisher's advertising inventory by running a real-time competitive auction; Adjus",
+   "quarters": {
+    "period_end": [
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "net_income": [
+     835545000.0,
+     1102269000.0,
+     1205613000.0,
+     1266538000.0,
+     1438902000.0
+    ]
+   },
+   "checks": {
+    "price_change": "ok (yahoo+finnhub)",
+    "quarterly_revenue": "n/a"
+   },
+   "news": [
+    {
+     "headline": "AppLovin shares volatile after Culper Research short report",
+     "summary": "Investing.com -- Shares of AppLovin Corp briefly fell as much as 5% from day's highs Tuesday, after short-seller Culper Research disclosed a short position in the company and published a report questioning the quality of its e-commerce growth.",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=335b9ae926afda8327ed01b21d7402a70dac2efd76bc32bc553d52ca29a72bd7",
+     "time": "2026-12-08T19:07:39+00:00"
+    },
+    {
+     "headline": "AppLovin vs. Pinterest: Here's the Stock I'd Rather Own",
+     "summary": "AppLovin turned about $7.6 billion of revenue into about $5.0 billion of GAAP net income, while Pinterest carries very little debt.",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=560d334f1b182216b09556299e5efe00f433d8eea57737497d87d0a7e4112746",
+     "time": "2026-12-08T18:10:31+00:00"
+    },
+    {
+     "headline": "Mission Produce And 2 More Insider Backed Growth Stocks",
+     "summary": "Rising government borrowing costs through 2026 are forcing weaker businesses to scramble for funding, while companies with strong growth stories and committed insiders have a different kind of leverage. When money is no longer cheap, capital tends to follow conviction. This article looks at three fast growing, high insider ownership stocks that fit that profile and explains why they might deserve a spot on your watchlist. The three stocks highlighted here offer a compelling starting point if...",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ea2001697585e006e4f65ab7df853da201bc87d6d75e086b43e95588286a8028",
+     "time": "2026-12-08T17:13:21+00:00"
+    },
+    {
+     "headline": "Meta and 3 More Internet Stocks Set to Win the NextWave of AI",
+     "summary": "There’s plenty of life left in the AI trade, according to Stifel analyst Cory Carpenter.",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=aa97098ad00af85cfb96af701907bf042cc51eb2afd5ff23e3ea9c5cb0d9e516",
+     "time": "2026-12-08T14:27:00+00:00"
+    },
+    {
+     "headline": "Meta Rules Social Ads, Yet AppLovin Beats It on Last-Click ROAS Becoming The Compelling Choice",
+     "summary": "Meta reaches billions of users, yet one ad platform returns more revenue per dollar once the last click lands. A $9.89B legal bill, a 42% stock slide, and matching valuations make the gap between these two worth a closer look.",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8f911a8c382b1dd8e04b09caf6ae2f759ffff08c47241005bf27f7869065cc48",
+     "time": "2026-12-08T13:45:39+00:00"
+    },
+    {
+     "headline": "Is It Worth Investing in AppLovin (APP) Based on Wall Street's Bullish Views?",
+     "summary": "According to the average brokerage recommendation (ABR), one should invest in AppLovin (APP). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ee3aa5e1be213302906da46b1edde9d6ac9bdafe51cc5905bfb491867073e5ef",
+     "time": "2026-12-08T13:30:04+00:00"
+    },
+    {
+     "headline": "15 internet stocks, $9T market cap: The 4 top picks Stifel says to buy now",
+     "summary": "Investing.com -- In a new note to clients, Stifel launched coverage of 15 internet companies with a combined market value of about $9 trillion, highlighting its preferred names.",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=91741b401c29653cf74e8572429ef9dea71b0f24b8fd8697b600d5b463d36d78",
+     "time": "2026-12-08T12:06:07+00:00"
+    },
+    {
+     "headline": "Stifel Initiates Coverage On AppLovin with Buy Rating, Announces Price Target of $550",
+     "summary": "Stifel  analyst Cory Carpenter   initiates coverage on AppLovin (NASDAQ:APP) with a Buy rating and announces Price Target of $550.",
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=37a2b9574a87500aaf61f0a7dd87e0d05e4c2fd73cffac24dd1f82f26aafbf78",
+     "time": "2026-12-08T09:00:31+00:00"
+    },
+    {
+     "headline": "AppLovin Corporation (APP) Presents at 55th Annual Nasdaq Investor Conference Transcript",
+     "summary": "AppLovin Corporation (APP) 55th Annual Nasdaq Investor Conference December 8, 2026 3:30 AM ESTCompany ParticipantsAdam Foroughi - Co-Founder, CEO &...",
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=75bfc9954d8039957253f9766cf6f96cf05b5848da5816a35b4e46dbc53feecb",
+     "time": "2026-12-08T05:55:17+00:00"
+    },
+    {
+     "headline": "AppLovin (APP) Stock Looks Undervalued Even With Big Cash Flow Expectations",
+     "summary": "AppLovin has surged over the past three years, yet after a difficult past year for the share price, investors are again asking whether the current valuation can still be explained by the cash the business is expected to generate. With fresh analyst attention and big expectations built into the story, the key issue is what those cash flows are really worth today. The stock has gained roughly 9.6x over three years, which puts a lot of weight on whether the underlying cash generation can keep...",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=effd5893a0250e630879ee8fa0bbc6d16d3a8e6ae1ae1a9a71256cfba1934cc3",
+     "time": "2026-12-08T04:29:05+00:00"
+    },
+    {
+     "headline": "S&P 500 Top Movers: Gainers and Losers for Dec. 7, 2026",
+     "summary": "S&P 500 top movers for Dec. 7, 2026: COIN led gainers at 6.71%, while SNDK fell 11.77% and TSLA dropped 10.73% in the US session.",
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=742d6e5ea5144ce77f45231cd00d715fb2fff87154db1bc5f96778aaa76d20fd",
+     "time": "2026-12-07T17:35:52+00:00"
+    },
+    {
+     "headline": "Tesla Tumbles 10.7% as SpaceX Merger Talks End, Nvidia Slides Again: Stock Market Today",
+     "summary": "Tesla posted its steepest drop since July after ending SpaceX merger talks, Nvidia slid on its delayed filing and Treasury yields held steady.",
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=b254cfd74d1c4407d665ea0f5e34d9d5156600ff0d68773cfd4b82460cc10606",
+     "time": "2026-12-07T13:34:30+00:00"
+    }
+   ],
+   "analyst_recommendations": [
+    {
+     "symbol": "APP",
+     "period": "2026-12-01",
+     "strongBuy": 11,
+     "buy": 18,
+     "hold": 8,
+     "sell": 0,
+     "strongSell": 0
+    },
+    {
+     "symbol": "APP",
+     "period": "2026-11-01",
+     "strongBuy": 10,
+     "buy": 19,
+     "hold": 8,
+     "sell": 0,
+     "strongSell": 0
+    }
+   ],
+   "selection_score": 27.573,
+   "selection_reason": [],
+   "relative_volume": 2.33,
+   "peers_today": [
+    {
+     "ticker": "OMC",
+     "name": "Omnicom Group",
+     "change_pct": 0.51
+    }
+   ],
+   "sector_avg_change_pct": 2.22
+  }
+ ],
+ "notes": [
+  "launch episode (2026-12-10): copy of episodes/2026-12-08/data.json with backup CHTR as primary; no numbers changed"
+ ]
+}
