@@ -263,7 +263,7 @@
     if (cat !== strap.catLast) { strap.tab.el.textContent = cat; strap.catLast = cat; }
     const tl = TK.local(t, i);
     strap.tab.el.style.background = i > 0 && tl < 0.12 ? '#fff' : C.acc;
-    const sb = TK.sub(t) || (t < (TK.SUBS[0] || {}).start ? Object.assign({ idx: 0, key: TK.keyOf(TK.SUBS[0].text) }, TK.SUBS[0], { start: -1 }) : null), idx = sb ? sb.idx : -1;
+    const sb = TK.sub(t), idx = sb ? sb.idx : -1;
     if (idx !== strap.subLast) {
       strap.b.innerHTML = strap.a.innerHTML; strap.a.innerHTML = sb ? TK.subHTML(sb.text, sb.key, 'k') : '';
       strap.a.querySelectorAll('.k').forEach(k => { k.style.cssText = `background:${C.acc};padding:0 10px;margin:0 2px`; });

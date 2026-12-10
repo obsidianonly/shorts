@@ -48,7 +48,7 @@
     // 2.6x -> 1x in the first 35 % (ease-in), then a damped bounce
     slam: p => {
       if (p < 0.35) { const q = easeIn(p / 0.35); return { s: 2.6 - 1.6 * q, r: (1 - q) * -12, o: clamp(p * 8) }; }
-      const q = (p - 0.35) / 0.65; return { s: 1 + Math.cos(q * Math.PI * 3) * 0.06 * (1 - q) };
+      const q = Math.min(1, (p - 0.35) / 0.65); return { s: 1 + Math.cos(q * Math.PI * 3) * 0.06 * (1 - q) };
     },
     print: p => ({ s: 1.1 - 0.1 * ease(p), o: clamp(p * 6) }),
   };
@@ -107,11 +107,15 @@
     if (num) return num;
     return words.reduce((a, w) => (graphemes(w).length > graphemes(a).length ? w : a), '');
   };
+  // before the first chunk -> the first chunk (start -1: shown without an entry animation, so frame 0 has text);
+  // after the last chunk -> the last chunk stays up
   TK.sub = function (t) {
-    const k = TK.SUBS.findIndex(s => t >= s.start && t < s.end);
+    const S = TK.SUBS; if (!S.length) return null;
+    let k = S.findIndex(s => t >= s.start && t < s.end);
+    if (k < 0) k = t < S[0].start ? 0 : t >= S[S.length - 1].end ? S.length - 1 : -1;
     if (k < 0) return null;
-    const s = TK.SUBS[k];
-    return { idx: k, text: s.text, key: TK.keyOf(s.text), start: s.start, end: s.end };
+    const s = S[k];
+    return { idx: k, text: s.text, key: TK.keyOf(s.text), start: k === 0 && t < s.start ? -1 : s.start, end: s.end };
   };
   TK.subHTML = (text, key, cls = 'key') => {
     if (!key) return esc(text);
@@ -157,6 +161,8 @@
     const S = window.SHOW, T = window.THEMES[S.theme];
     if (!T) throw new Error('unknown theme ' + S.theme);
     TK.init(S); T.build(S);
+    // frame 0 must be full: a hook builds its own full first frame; any other first scene starts at rest
+    if ((S.script.scenes[0] || {}).type !== 'hook') TK.nodes.forEach(n => { if (n.scene === 0) n.at = Math.min(n.at, -2); });
   };
   window.render = function (t) { window.THEMES[window.SHOW.theme].render(t); };
 })();

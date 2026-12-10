@@ -269,8 +269,7 @@
     x.fill();
   }
   function renderCaption(t) {
-    const first = TK.SUBS[0];
-    const sb = TK.sub(t) || (first && t < first.start ? { idx: 0, text: first.text, key: TK.keyOf(first.text), start: -1 } : null);
+    const sb = TK.sub(t);
     const idx = sb ? sb.idx : -1;
     if (idx !== cap.last) {
       cap.pill.el.innerHTML = sb ? TK.subHTML(sb.text, sb.key, 'k') : '';
