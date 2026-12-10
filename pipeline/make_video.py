@@ -1,7 +1,8 @@
 """Build the final short from episodes/<date>/script.json.
 
 Steps: Gemini TTS voice -> scene/subtitle timing -> Playwright render -> mix voice + music.
-Usage: python pipeline/make_video.py episodes/2026-11-27 [--silent]
+Usage: python pipeline/make_video.py episodes/2026-11-27 [--silent] [--theme dossier|popart|newsdesk|classic]
+The look comes from config.json + the story pattern (pipeline/look.py); a theme that fails falls back to newsdesk, then classic.
 Env: GEMINI_API_KEY, GEMINI_TTS_MODELS (comma list), GEMINI_VOICE
 """
 import base64
@@ -15,6 +16,7 @@ from pathlib import Path
 
 import requests
 
+import look
 from common import ROOT, env, logo_file, pick_music, read_json, write_json
 
 VOICE = env("GEMINI_VOICE", "Charon")
@@ -167,6 +169,24 @@ def timing(scenes, voice_len, sil):
     return {"scenes": sc, "subs": subs, "total": round(total, 3)}
 
 
+def render_with_fallback(show, work, themes, runner=None):
+    """Render the silent video with the first theme that works; returns the theme used."""
+    runner = runner or run
+    last = None
+    for k, theme in enumerate(themes):
+        show["theme"] = theme
+        write_json(work / "show.json", show)
+        try:
+            runner(["node", str(ROOT / "render" / "render.js"), str(work / "show.json"), str(work / "video_silent.mp4")])
+            print("look:", theme)
+            return theme
+        except subprocess.CalledProcessError as e:
+            last = e
+            if k + 1 < len(themes):
+                print(f"::warning::theme {theme} failed ({e}) - falling back to {themes[k + 1]}")
+    raise SystemExit(f"render failed with every theme {themes}: {last}")
+
+
 def main():
     ep = Path(sys.argv[1]).resolve()
     silent = "--silent" in sys.argv
@@ -207,14 +227,15 @@ def main():
     logos = {t: logo_file(t).as_uri() for t in tickers if logo_file(t)}
     logo_bg = {t: logo_background(logo_file(t)) for t in logos}
     channel = ROOT / "assets" / "channel.png"
-    mouth = mouth_levels(voice, tm["total"], silent=silent, subs=tm["subs"])
+    theme = sys.argv[sys.argv.index("--theme") + 1] if "--theme" in sys.argv else look.pick_theme(script, look.read_config())
+    themes = look.fallbacks(theme)
+    mouth = mouth_levels(voice, tm["total"], silent=silent, subs=tm["subs"]) if "classic" in themes else []
     show = {"script": script, "timing": tm, "mouth": mouth, "logos": logos, "logo_bg": logo_bg, "channel": channel.as_uri() if channel.exists() else None}
-    write_json(work / "show.json", show)
     silent_mp4 = work / "video_silent.mp4"
-    run(["node", str(ROOT / "render" / "render.js"), str(work / "show.json"), str(silent_mp4)])
+    used = render_with_fallback(show, work, themes)
 
     final = ep / "final.mp4"
-    track = pick_music(script)
+    track = pick_music(script, theme=used)
     T = tm["total"]
     vf = f"adelay={int(LEAD * 1000)}|{int(LEAD * 1000)},apad,atrim=0:{T}"
     if track:

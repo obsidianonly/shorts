@@ -68,5 +68,26 @@ class HookRuleTest(unittest.TestCase):
         self.assertEqual(validate_script.hook_errors(0, {"type": "hook", "narration": "หุ้นร่วงหนัก ทำไม?"}), [])
 
 
+class FallbackTest(unittest.TestCase):
+    def _runner(self, bad):
+        import subprocess
+        def run(cmd):
+            import json
+            theme = json.loads(Path(cmd[2]).read_text())["theme"]
+            if theme in bad:
+                raise subprocess.CalledProcessError(1, cmd)
+        return run
+
+    def test_falls_back_in_order(self):
+        import make_video
+        with tempfile.TemporaryDirectory() as d:
+            used = make_video.render_with_fallback({"x": 1}, Path(d), ["dossier", "newsdesk", "classic"], self._runner({"dossier"}))
+            self.assertEqual(used, "newsdesk")
+            used = make_video.render_with_fallback({"x": 1}, Path(d), ["popart", "newsdesk", "classic"], self._runner({"popart", "newsdesk"}))
+            self.assertEqual(used, "classic")
+            with self.assertRaises(SystemExit):
+                make_video.render_with_fallback({}, Path(d), ["classic"], self._runner({"classic"}))
+
+
 if __name__ == "__main__":
     unittest.main()
