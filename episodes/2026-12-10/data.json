@@ -1,0 +1,561 @@
+{
+  "date": "2026-12-10",
+  "date_th": "10 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-10T22:11:57.856869+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 703.5,
+      "last_date": "2026-12-10",
+      "day_change_pct": -2.93,
+      "week_change_pct": -3.38
+    },
+    "QQQ": {
+      "last_close": 632.6,
+      "last_date": "2026-12-10",
+      "day_change_pct": -3.23,
+      "week_change_pct": -3.33
+    },
+    "DIA": {
+      "last_close": 491.58,
+      "last_date": "2026-12-10",
+      "day_change_pct": -3.16,
+      "week_change_pct": -3.15
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "CIEN",
+      "name": "Ciena",
+      "change_pct": -11.61
+    },
+    {
+      "ticker": "URI",
+      "name": "United Rentals",
+      "change_pct": -10.24
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "change_pct": -9.87
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials",
+      "change_pct": -8.92
+    },
+    {
+      "ticker": "PFG",
+      "name": "Principal Financial Group",
+      "change_pct": -8.71
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "change_pct": -8.55
+    },
+    {
+      "ticker": "GNRC",
+      "name": "Generac",
+      "change_pct": -8.37
+    },
+    {
+      "ticker": "VRT",
+      "name": "Vertiv",
+      "change_pct": -7.87
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar Inc.",
+      "change_pct": -7.77
+    },
+    {
+      "ticker": "SW",
+      "name": "Smurfit Westrock",
+      "change_pct": -7.58
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "CIEN",
+      "pct": -11.61,
+      "relvol": 2.3,
+      "dollar_vol": 1495692636.02,
+      "dv_pctile": 0.89,
+      "score": 32.99,
+      "why": [
+        "earnings"
+      ],
+      "name": "Ciena"
+    },
+    {
+      "ticker": "NBIS",
+      "pct": -9.87,
+      "relvol": 0.7,
+      "dollar_vol": 2147416783.84,
+      "dv_pctile": 0.93,
+      "score": 20.64,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nebius Group"
+    },
+    {
+      "ticker": "VRT",
+      "pct": -7.87,
+      "relvol": 0.94,
+      "dollar_vol": 1011525873.54,
+      "dv_pctile": 0.83,
+      "score": 18.31,
+      "why": [
+        "favorite"
+      ],
+      "name": "Vertiv"
+    },
+    {
+      "ticker": "URI",
+      "pct": -10.24,
+      "relvol": 1.4,
+      "dollar_vol": 822429014.42,
+      "dv_pctile": 0.78,
+      "score": 17.78,
+      "why": [],
+      "name": "United Rentals"
+    },
+    {
+      "ticker": "AVGO",
+      "pct": 1.99,
+      "relvol": 1.83,
+      "dollar_vol": 17891015149.02,
+      "dv_pctile": 1.0,
+      "score": 16.47,
+      "why": [
+        "earnings",
+        "favorite"
+      ],
+      "name": "Broadcom"
+    },
+    {
+      "ticker": "AMAT",
+      "pct": -8.92,
+      "relvol": 1.16,
+      "dollar_vol": 2775003107.75,
+      "dv_pctile": 0.96,
+      "score": 15.09,
+      "why": [],
+      "name": "Applied Materials"
+    },
+    {
+      "ticker": "CAT",
+      "pct": -7.77,
+      "relvol": 1.48,
+      "dollar_vol": 2614766722.4,
+      "dv_pctile": 0.95,
+      "score": 14.84,
+      "why": [],
+      "name": "Caterpillar Inc."
+    },
+    {
+      "ticker": "PFG",
+      "pct": -8.71,
+      "relvol": 1.92,
+      "dollar_vol": 208116035.01,
+      "dv_pctile": 0.21,
+      "score": 13.62,
+      "why": [],
+      "name": "Principal Financial Group"
+    },
+    {
+      "ticker": "MET",
+      "pct": -7.56,
+      "relvol": 1.69,
+      "dollar_vol": 511726445.8,
+      "dv_pctile": 0.62,
+      "score": 13.49,
+      "why": [],
+      "name": "MetLife"
+    },
+    {
+      "ticker": "ASML",
+      "pct": -4.75,
+      "relvol": 1.26,
+      "dollar_vol": 2860941491.81,
+      "dv_pctile": 0.96,
+      "score": 13.47,
+      "why": [
+        "favorite"
+      ],
+      "name": "ASML Holding"
+    },
+    {
+      "ticker": "SKYD",
+      "pct": 7.44,
+      "relvol": 2.42,
+      "dollar_vol": 227576024.58,
+      "dv_pctile": 0.25,
+      "score": 13.33,
+      "why": [],
+      "name": "Skydance"
+    },
+    {
+      "ticker": "SOFI",
+      "pct": -5.1,
+      "relvol": 1.23,
+      "dollar_vol": 795124973.17,
+      "dv_pctile": 0.77,
+      "score": 13.26,
+      "why": [
+        "favorite"
+      ],
+      "name": "SoFi Technologies"
+    }
+  ],
+  "earnings_today": [
+    {
+      "ticker": "CIEN",
+      "name": "Ciena",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe Inc.",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "timing": "price_reacted_today"
+    }
+  ],
+  "primary": {
+    "ticker": "CIEN",
+    "reason": "earnings",
+    "change_pct": -11.61,
+    "name": "Ciena",
+    "sector": "Information Technology",
+    "price": 233.57,
+    "market_cap_usd": 33122218222.886658,
+    "trailingPE": 53.571102,
+    "forwardPE": 19.670992,
+    "dividendYield": 0.0,
+    "fiftyTwoWeekHigh": 637.51,
+    "fiftyTwoWeekLow": 201.7,
+    "longBusinessSummary": "Ciena Corporation, a network technology company, provides hardware, software, and services for various network operators in the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and India. It operates through Networking Platforms, Platform Software and Services, Blue Planet Automation Software and Services, and Global Services segments. The Networking Platforms segment consists optical networking, routing, and switching products and services. This segment products include the 6",
+    "quarters": {
+      "period_end": [
+        "2025-07-31",
+        "2025-10-31",
+        "2026-01-31",
+        "2026-04-30",
+        "2026-07-31"
+      ],
+      "net_income": [
+        50308000.0,
+        19489000.0,
+        150283000.0,
+        218220000.0,
+        266418000.0
+      ]
+    },
+    "earnings": {
+      "date": "2026-12-10",
+      "hour": "bmo",
+      "quarter": 4,
+      "year": 2026,
+      "epsActual": 1.89,
+      "epsEstimate": 2.1299,
+      "revenueActual": 1797580000,
+      "revenueEstimate": 1794467956
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "n/a",
+      "eps": "ok (finnhub+yahoo)"
+    },
+    "news": [
+      {
+        "headline": "Ciena Corporation Q4 2026 Earnings Call Summary",
+        "summary": "Moby summary of Ciena Corporation's Q4 2026 earnings call",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=edc29ffed01fce112e4b145119cd7c3e883d7c3a8c5938df4961f80d20eacdb2",
+        "time": "2026-12-10T21:55:15+00:00"
+      },
+      {
+        "headline": "Ciena (CIEN) Q4 2026 Earnings Call Transcript",
+        "summary": "Backlog doubled as hyperscale demand surged, though supply constraints persist.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=cea1492e732ad21f895022849a1513784ee21253442fa3923c768a98a71e9d67",
+        "time": "2026-12-10T21:28:55+00:00"
+      },
+      {
+        "headline": "Credo Sinks 8% as Ciena’s Earnings Miss Deepens AI Networking Selloff: Barclays Sees “Endless Pessimism”",
+        "summary": "Key TakeawaysCredo Technology fell 8% today as Ciena’s earnings miss hit AI networking stocks, including Corning, Applied Optoelectronics and Fervo Energy. Ciena missed on an inventory charge for older products and raised its fiscal 2027 revenue outlook to $8.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=fbe82d83c9b8d23620023081f6eb2a0b3e0d845e9e0494160e7f035e155529cf",
+        "time": "2026-12-10T20:59:40+00:00"
+      },
+      {
+        "headline": "Ciena earnings analysis: questions answered and next catalysts",
+        "summary": "Investing.com -- Ciena Corp (CIEN) fell 13.14% to $229.54 as of Dec 10, 2026, 3:06 PM EST. That is a much steeper drop than the 5.5% premarket dip. The stock is down 21.78% over the past week and 47.20% over six months. The 52-week range is $201.70–$637.51.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=1a01954cf530c19e83efac4e2b798823819f8b2b8a826aab78ef1a38b039eefe",
+        "time": "2026-12-10T20:46:21+00:00"
+      },
+      {
+        "headline": "Ciena Stocks Plunge 10.81% as Fourth-Quarter Earnings Miss by 19 Cents",
+        "summary": "Revenue beat and optical networking grew 40%, but an inventory charge cut gross margin by about 3.4 points and the shares gave back a year of re-rating.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=81f9f1e855d0085616184395a79a29e91e54cd05753fed38194f5f5ccc8f8493",
+        "time": "2026-12-10T19:12:16+00:00"
+      },
+      {
+        "headline": "Corning Stocks Fall 4.05% as the AI Optical Trade Unwinds With the Chip Group",
+        "summary": "The fibre and glass maker still trades 42% above GuruFocus fair value on 42 times earnings, with a 17.4% operating margin.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=af47086f055a3fbfdb07a874f7d0415aa72ea4e54cc67c7fd1538223c901250f",
+        "time": "2026-12-10T18:59:00+00:00"
+      },
+      {
+        "headline": "Own the iShares Telecom ETF? Ciena's 11% Plunge Just Hit About 2.6% of Your Fund",
+        "summary": "Ciena's earnings stumble rattled a telecom ETF, but the bigger story sits elsewhere in the fund. One networking giant quietly dominates the portfolio, and it may be doubling up in your other holdings too.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=f4f35f806aeec837b19d31371cd62b824eb34c99387b893000dfbcfbda2fa917",
+        "time": "2026-12-10T18:13:15+00:00"
+      },
+      {
+        "headline": "Update: Equities Fall Intraday Amid Nvidia Drop as Markets Evaluate CPI Report",
+        "summary": "(Updates with latest market prices and developments.) US benchmark equity indexes were lower intr",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=ee653ad9e5db85794e633cf48f2ff6ad01f15ea3760a509bba270283c2a45e60",
+        "time": "2026-12-10T17:51:17+00:00"
+      },
+      {
+        "headline": "Nvidia, Broadcom, Anthropic, Micron, CoreWeave, Ciena, and More Stocks That Explain Today’s Market",
+        "summary": "Broadcom rises as AI chip sales soar 270% from a year ago.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=553245cece667d8da5ae4dd5fa9fff12e3315e9dfeebe90691a29527c33c6062",
+        "time": "2026-12-10T17:37:00+00:00"
+      },
+      {
+        "headline": "What Ciena (CIEN) Said on Its Q4 Earnings Call",
+        "summary": "Ciena (NYSE:CIEN) expects fiscal 2027 revenue of approximately $8.6 billion as demand for optical networking equipment builds, though executives said supply constraints will continue to limit how quickly the company can fill orders. The networking company ended fiscal 2026 with $10.9 billion in bac",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=414589e144a90bd80e331a82d4b3f3de6c922063f1137e4a237a80aaadc59f63",
+        "time": "2026-12-10T17:15:06+00:00"
+      },
+      {
+        "headline": "Ciena Stock Tumbles as AI Selloff Deepens. Why the CEO Isn’t Worried.",
+        "summary": "Ciena stock falls even as the optical networking company’s guidance and a $5 billion stock buyback program signal demand strength in the AI buildout.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=f2a90672d7af948ecdfc1daefb94e74309ccfbb76eaf7e84259389dfc3bab9de",
+        "time": "2026-12-10T16:51:00+00:00"
+      },
+      {
+        "headline": "Ciena Sinks 11% on Inventory-Driven Earnings Miss: CEO Insists “AI Cannot Scale Without the Network”",
+        "summary": "Key TakeawaysCiena shares fell 11% today after fiscal fourth-quarter adjusted EPS of $1. 89 missed expectations, as an inventory charge took about 3.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=79bf6e612debd5cc0c4c8dfa5c442e45eb71daac8947040c32aefb463d785e83",
+        "time": "2026-12-10T16:24:20+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "CIEN",
+        "period": "2026-12-01",
+        "strongBuy": 9,
+        "buy": 13,
+        "hold": 6,
+        "sell": 0,
+        "strongSell": 0
+      },
+      {
+        "symbol": "CIEN",
+        "period": "2026-11-01",
+        "strongBuy": 9,
+        "buy": 13,
+        "hold": 6,
+        "sell": 0,
+        "strongSell": 0
+      }
+    ],
+    "selection_score": 32.992,
+    "selection_reason": [
+      "earnings"
+    ],
+    "relative_volume": 2.3,
+    "earnings_timing": "price_reacted_today",
+    "peers_today": [
+      {
+        "ticker": "CSCO",
+        "name": "Cisco",
+        "change_pct": -3.72
+      },
+      {
+        "ticker": "ANET",
+        "name": "Arista Networks",
+        "change_pct": -3.55
+      },
+      {
+        "ticker": "MSI",
+        "name": "Motorola Solutions",
+        "change_pct": -1.06
+      },
+      {
+        "ticker": "LITE",
+        "name": "Lumentum",
+        "change_pct": -5.15
+      }
+    ],
+    "sector_avg_change_pct": -4.38
+  },
+  "backups": [
+    {
+      "ticker": "NBIS",
+      "reason": "mover",
+      "change_pct": -9.87,
+      "name": "Nebius Group",
+      "sector": "Other",
+      "price": 90.23,
+      "market_cap_usd": 26428584986.403923,
+      "forwardPE": -29.640556,
+      "dividendYield": 0.0,
+      "fiftyTwoWeekHigh": 299.86,
+      "fiftyTwoWeekLow": 73.52,
+      "longBusinessSummary": "Nebius Group N.V., a technology company, engages in building full-stack infrastructure to service the global AI industry in the United States, the United Kingdom, and internationally. It offers Nebius builds full-stack infrastructure for AI, including large-scale GPU clusters, cloud platforms, and tools and services for developers. The company also provides TripleTen, an edtech platform for re-skilling individuals for careers in technolgy; and Avride, which develops autonomous driving technology",
+      "quarters": {
+        "period_end": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "net_income": [
+          -119600000.0,
+          -268800000.0,
+          621200000.0,
+          -190400000.0,
+          -37500000.0
+        ]
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "n/a"
+      },
+      "news": [
+        {
+          "headline": "US stocks tumble as investors bet on rate rises",
+          "summary": "US stock markets have tumbled as investors brace for higher interest rates.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=213adbc2b394da9b9722c2c07ba1bc087da1a8f343a038451550866c53262152",
+          "time": "2026-12-10T20:05:15+00:00"
+        },
+        {
+          "headline": "Elon Musk Just Warned That AI Data Center Money Is Running Out. Are Nebius and CoreWeave Stocks in Trouble?",
+          "summary": "A stalled data center project and a blunt warning from Elon Musk hit AI cloud stocks on Thursday. Here's how exposed Nebius and CoreWeave are if lenders pull back.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=17872439a93cf2d61e2dffcd091f8a064fa003f47eae377018306465b85d6831",
+          "time": "2026-12-10T19:22:39+00:00"
+        },
+        {
+          "headline": "Nvidia Stock (NVDA) Gains a New Bull in Canaccord as “Risk/Reward Skews Positively” After Recent Selloff",
+          "summary": "Canaccord Genuity extended its artificial intelligence (AI) coverage to include chip stocks Nvidia (NVDA), Astera Labs (ALAB), and Cerebras (CBRS), neoclouds that rent these chips, including CoreWeave (CRWV) and Nebius (NBIS), and quantum computing company IonQ (IONQ). For Nvidia, analyst Kingsley Crane initiated coverage with a Buy rating and a price target of $180, saying, “At ~7x forward earnings, we think risk/reward skews positively with management guiding FY28 revenue growth of roughly 75%",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=cdccd556917793c7e04c3297db8566ccaff9ef5de8a304c077c26bd4fe7a46fe",
+          "time": "2026-12-10T18:30:00+00:00"
+        },
+        {
+          "headline": "Michael Dell’s Stake in Dell Has Lost $62 Billion Since September. He Had Already Halved His Class C Shares",
+          "summary": "Key TakeawaysMichael Dell’s Dell shares were worth $61. 52 billion less at the Dec.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b041134a72e996504ac348ab42cf37ea9cef9722f2ed009147b316202c5e2994",
+          "time": "2026-12-10T18:20:37+00:00"
+        },
+        {
+          "headline": "Nebius Drops 7% and Is Down 34% in a Month as Nscale’s Paused West Virginia Data Center Puts AI Cloud Funding in Focus",
+          "summary": "One rival's stalled construction site, a blunt warning from Elon Musk, and a Fed rate hike have all landed on Nebius at once. Can a prepayment-heavy business model hold up when lenders get nervous?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=2cd471d0623f58ad6c2b751a92a5f7fd91c6c4f81b4ba7cdd4a600163af65c3c",
+          "time": "2026-12-10T18:03:27+00:00"
+        },
+        {
+          "headline": "Nebius Sinks 7% as Nvidia Flags Neocloud Financing Delays: Cramer Says “The Winnowing Out Is Beginning”",
+          "summary": "Key TakeawaysNebius shares fell 7% today after Nvidia warned that neoclouds have run into delays in raising capital, and CoreWeave fell too. Nvidia’s help goes to neoclouds that can already raise money, like Nebius, so today’s drop looks like guilt by association.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=6a7dbd1e62226830d22ce05e58bf3aa20c3d0f69e1ae7835759bbd80cfd4b77e",
+          "time": "2026-12-10T17:40:32+00:00"
+        },
+        {
+          "headline": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward",
+          "summary": "Nscale's data center pause shows how thin AI build-out finances have become.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=cd2badd3afa7ee1a6bd375331429b8cb248008a225837ab47d9b4abf6dfe78c6",
+          "time": "2026-12-10T16:03:10+00:00"
+        },
+        {
+          "headline": "Nscale’s Data-Center Pause—and Elon Musk—Rattle CoreWeave and Other Neocloud Stocks",
+          "summary": "Nscale pauses work on its West Virginia data center, fueling fears of a cash crunch for AI cloud computing providers.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=2855296e7ee7db959e6c451bb93d9234836286dce36da6344a705163140ac2cb",
+          "time": "2026-12-10T16:01:00+00:00"
+        },
+        {
+          "headline": "After CoreWeave Halved in 3 Months This Wall Street Analyst Says It Will Triple in Price",
+          "summary": "Investors fled CoreWeave over debt worries even as its revenue more than doubled. Analysts still see a huge payoff, but one financing test will decide whether the bulls or the skeptics are right.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=97c5c4cf5d2059d98759de442a8ff873019064e18cdb61397691ce74eace8115",
+          "time": "2026-12-10T15:45:58+00:00"
+        },
+        {
+          "headline": "Nebius’ IR Head on Nvidia: “There’s No Guarantees, Backstop, Revenue Share.” Nvidia’s 10-Q Can Check That",
+          "summary": "Key TakeawaysNebius head of investor relations Gili Naftalovich said on Dec. 2 that Nvidia gives Nebius “no guarantees, backstop, revenue share,” a week before Nvidia filed its delayed 10-Q.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=84565785cc4fd05546855b4ccaceee4cd23f048aacf5a9b279ce3f4f3fc7cae0",
+          "time": "2026-12-10T15:21:09+00:00"
+        },
+        {
+          "headline": "Nscale Hits Pause on a Campus Built for Anthropic",
+          "summary": "The AI cloud company halted work on its West Virginia campus due to finance",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=e75e6e21ace271a61c447d280ffdec51b71419a46b0f02f332fa858c023ef5d8",
+          "time": "2026-12-10T14:57:53+00:00"
+        },
+        {
+          "headline": "Elon Musk's AI Cash Crunch Warning Comes A Month Early With Anthropic Hit First",
+          "summary": "Elon Musk warned of an AI cash shortage. Weeks later, Nscale paused the site behind Anthropic's $45 billion deal.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=0bd5a551c1b3c8bd5eab8b46d02a07c0587c2f26fa15fd03f24edc867a519abb",
+          "time": "2026-12-10T14:47:06+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "NBIS",
+          "period": "2026-12-01",
+          "strongBuy": 8,
+          "buy": 13,
+          "hold": 9,
+          "sell": 0,
+          "strongSell": 0
+        },
+        {
+          "symbol": "NBIS",
+          "period": "2026-11-01",
+          "strongBuy": 8,
+          "buy": 13,
+          "hold": 9,
+          "sell": 0,
+          "strongSell": 0
+        }
+      ],
+      "selection_score": 20.644,
+      "selection_reason": [
+        "favorite"
+      ],
+      "relative_volume": 0.7,
+      "peers_today": []
+    }
+  ],
+  "notes": []
+}
