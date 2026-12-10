@@ -33,10 +33,15 @@ def sp500():
 AUDIO = (".mp3", ".wav", ".m4a", ".ogg")
 
 
-def pick_music(script, folder=None):
-    """The background track for an episode: a seeded (by date) random pick from assets/music, or None."""
+def pick_music(script, folder=None, theme=None):
+    """The background track for an episode: a seeded (by date) random pick from assets/music, or None.
+    With a theme, pick among the tracks look.THEME_MUSIC lists for it (when any of them exist)."""
     folder = folder or ROOT / "assets" / "music"
     music = sorted(p for p in folder.glob("*") if p.suffix.lower() in AUDIO)
+    if theme:
+        from look import THEME_MUSIC
+        fits = [p for p in music if p.name in THEME_MUSIC.get(theme, [])]
+        music = fits or music
     return random.Random(script.get("date", "")).choice(music) if music else None
 
 

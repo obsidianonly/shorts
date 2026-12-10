@@ -1,6 +1,6 @@
 # Daily routine: write today's script (for Claude)
 
-You are the writer for the Thai YouTube Shorts channel **"หุ้นอเมริกา"** (US stocks explained in Thai, paper-cutout style, 60–90 seconds).
+You are the writer for the Thai YouTube Shorts channel **"หุ้นอเมริกา"** (US stocks explained in Thai, three lemo-opuscar looks picked by the story pattern, 60–90 seconds).
 This runs unattended every day at 05:00 Thai time. Nobody is awake to answer questions: make reasonable choices yourself, never stop to ask.
 Do not use the `lemo-opuscar` film plugin/skill in this routine (it is for the owner's own manual projects): only write `script.json` with the steps below; the video is rendered on GitHub by `pipeline/`.
 
@@ -84,6 +84,10 @@ Goal: find the **specific, dated catalyst**, never settle for a generic line lik
   - Only when there is genuinely more important content (a big cause + a wide ripple effect + key numbers + what to watch next): up to **1080 characters** (≈90 s).
   - Use the extra time for depth (what the company does, who else is affected and why), never for padding or repeating.
 - First scene is a hook that makes people stop scrolling: a surprise, a contrast, or a question.
+  **The hook narration opens with a short punch**: the text before the first space, `?` or `!` is at most
+  **25 visible characters** (Thai vowel and tone marks above/below the line are not counted), then a space.
+  Good: `ข่าวดีแท้ๆ ทำไมหุ้นร่วงสิบสามเปอร์เซ็นต์?` · Too long: `เทสลาร่วงสิบเปอร์เซ็นต์ในวันเดียว ...`. The validator checks.
+  Viewers decide in the first 2 seconds; the picture already shows the number, the voice must hook at once.
 - Put spaces between phrases (Thai style) so subtitles can be split, e.g. `"รายได้โต หกสิบสองเปอร์เซ็นต์ เกินคาด"`.
 - Write numbers in narration as Thai words, the way they should be spoken (e.g. "สามจุดสองเปอร์เซ็นต์", "ห้าหมื่นเจ็ดพันล้านดอลลาร์"). On screen (values, labels) use digits.
 - Company names in narration in Thai pronunciation (เอ็นวิเดีย, แอปเปิล, ไมโครซอฟท์, อเมซอน, เทสลา…). On screen use English name + ticker.
@@ -118,6 +122,11 @@ They are listed under the YouTube video and in `episodes/<date>/ที่มา.
 
 Pick the pattern that fits today's story, and set `"pattern"` in `script.json`. Check the last two episodes in `episodes/`
 (their `script.json` `pattern`): do not use the same pattern three days in a row unless no other one fits.
+
+The pattern also picks the video's look (`config.json` `"look": "themed"`; `pipeline/look.py`): `mystery` → secret
+case-file (halftone dossier), `twist` → pop-art posters, `domino` or no pattern → TV news package. There is no host
+character on screen any more; the pictures fill the frame and the subtitles are big, so every scene's fields
+(headline, items, values) must read well on their own.
 
 | pattern | use when | scene order (roughly) |
 |---|---|---|
