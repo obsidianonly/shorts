@@ -122,7 +122,9 @@
   TK.disclaimer = t => clamp((t - (TK.TOTAL - 8)) / 0.4);
 
   // ---------- logos and data ----------
-  TK.logo = ticker => ({ src: (TK.S.logos || {})[ticker], bg: (TK.S.logo_bg || {})[ticker] || '#fffdf7' });
+  // logo_bg comes from make_video.logo_background() as the classic template's CSS variables
+  const BG = { 'var(--ink)': '#1d1a17', 'var(--white)': '#fffdf7' };
+  TK.logo = ticker => { const b = (TK.S.logo_bg || {})[ticker] || '#fffdf7'; return { src: (TK.S.logos || {})[ticker], bg: BG[b] || b }; };
   TK.logoHTML = (ticker, pad = 12) => {
     const l = TK.logo(ticker);
     return `<div style="width:100%;height:100%;background:${l.bg};padding:${pad}px;display:flex;align-items:center;justify-content:center">` +

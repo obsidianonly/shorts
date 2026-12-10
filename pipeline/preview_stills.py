@@ -46,10 +46,10 @@ def main():
         for sc in show["timing"]["scenes"][1:]:
             times += [round(sc["start"] + 0.5, 2), round(sc["start"] + (sc["end"] - sc["start"]) * 0.7, 2)]
     write_json(out / f"{theme}_show.json", show)
-    env = dict(os.environ, FRAMES_ONLY=",".join(str(t) for t in times))
+    env = dict(os.environ, FRAMES_ONLY=",".join(f"{t:g}" for t in times))
     subprocess.run(["node", str(ROOT / "render" / "render.js"), str(out / f"{theme}_show.json"), str(out / f"{theme}.mp4")],
                    check=True, env=env)
-    files = [out / f"{theme}_t{t}.jpg" for t in times]
+    files = [out / f"{theme}_t{t:g}.jpg" for t in times]
     cols, tw, th = 6, 270, 480
     rows = (len(files) + cols - 1) // cols
     sheet = Image.new("RGB", (cols * tw, rows * th), "white")
