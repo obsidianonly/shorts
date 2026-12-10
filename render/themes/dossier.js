@@ -48,9 +48,10 @@
   function headline(L, i, text, o) {
     const n = node(L, { x: o.x || X0, y: o.y, w: o.w || CW, h: o.h || 130, scene: i, at: o.at || 0.1, anim: 'none', dur: 0, idle: 0.8, cls: 'fit',
       style: `${SERIF}font-size:${o.size || 80}px;line-height:1.2;color:${o.color || C.ink};${MIS};overflow:hidden;` + (o.style || '') });
-    const gs = TK.graphemes(text);
-    n.el.innerHTML = gs.map(g => g === ' ' ? ' ' : `<span style="display:inline-block">${esc(g)}</span>`).join('');
-    const spans = [...n.el.querySelectorAll('span')], st = o.stagger || 0.025;
+    // letters pop one by one, but each Thai word stays in one box so a line never breaks mid-word
+    const words = [...new Intl.Segmenter('th', { granularity: 'word' }).segment(String(text || ''))].map(x => x.segment);
+    n.el.innerHTML = words.map(w => /^\s+$/.test(w) ? ' ' : `<span class="w" style="display:inline-block;white-space:nowrap">${TK.graphemes(w).map(g => `<span style="display:inline-block">${esc(g)}</span>`).join('')}</span>`).join('');
+    const spans = [...n.el.querySelectorAll('span:not(.w)')], st = o.stagger || 0.025;
     n.tick = lt => spans.forEach((sp, k) => {
       const q = (lt - k * st) / 0.32;
       if (q >= 1) { if (sp.dataset.done) return; sp.style.transform = 'none'; sp.style.opacity = 1; sp.dataset.done = 1; return; }
