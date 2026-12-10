@@ -1,0 +1,566 @@
+{
+  "date": "2026-12-09",
+  "date_th": "9 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-09T22:06:45.174793+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 724.75,
+      "last_date": "2026-12-09",
+      "day_change_pct": 0.05,
+      "week_change_pct": -0.46
+    },
+    "QQQ": {
+      "last_close": 653.69,
+      "last_date": "2026-12-09",
+      "day_change_pct": 0.61,
+      "week_change_pct": -0.11
+    },
+    "DIA": {
+      "last_close": 507.6,
+      "last_date": "2026-12-09",
+      "day_change_pct": 0.02,
+      "week_change_pct": 0.01
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "change_pct": 11.11
+    },
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys",
+      "change_pct": 8.94
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "change_pct": 8.84
+    },
+    {
+      "ticker": "RBRK",
+      "name": "Rubrik",
+      "change_pct": -8.53
+    },
+    {
+      "ticker": "NU",
+      "name": "Nu Holdings",
+      "change_pct": 8.49
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "change_pct": 8.19
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Robinhood Markets",
+      "change_pct": 7.16
+    },
+    {
+      "ticker": "CMG",
+      "name": "Chipotle Mexican Grill",
+      "change_pct": 6.95
+    },
+    {
+      "ticker": "SMCI",
+      "name": "Supermicro",
+      "change_pct": 6.85
+    },
+    {
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "change_pct": -6.67
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "NU",
+      "pct": 8.49,
+      "relvol": 1.85,
+      "dollar_vol": 1540894359.5,
+      "dv_pctile": 0.9,
+      "score": 28.47,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nu Holdings"
+    },
+    {
+      "ticker": "SNPS",
+      "pct": 8.94,
+      "relvol": 2.59,
+      "dollar_vol": 1988334954.61,
+      "dv_pctile": 0.93,
+      "score": 28.41,
+      "why": [
+        "earnings"
+      ],
+      "name": "Synopsys"
+    },
+    {
+      "ticker": "MU",
+      "pct": 11.11,
+      "relvol": 1.38,
+      "dollar_vol": 36341021930.84,
+      "dv_pctile": 1.0,
+      "score": 20.9,
+      "why": [],
+      "name": "Micron Technology"
+    },
+    {
+      "ticker": "COIN",
+      "pct": 8.84,
+      "relvol": 1.45,
+      "dollar_vol": 1584801257.81,
+      "dv_pctile": 0.91,
+      "score": 16.43,
+      "why": [],
+      "name": "Coinbase"
+    },
+    {
+      "ticker": "NBIS",
+      "pct": 8.19,
+      "relvol": 0.63,
+      "dollar_vol": 2114915663.87,
+      "dv_pctile": 0.94,
+      "score": 16.19,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nebius Group"
+    },
+    {
+      "ticker": "RBRK",
+      "pct": -8.53,
+      "relvol": 0.81,
+      "dollar_vol": 377907038.52,
+      "dv_pctile": 0.5,
+      "score": 15.96,
+      "why": [
+        "favorite"
+      ],
+      "name": "Rubrik"
+    },
+    {
+      "ticker": "ADBE",
+      "pct": -5.66,
+      "relvol": 3.13,
+      "dollar_vol": 2517710617.94,
+      "dv_pctile": 0.95,
+      "score": 15.73,
+      "why": [],
+      "name": "Adobe Inc."
+    },
+    {
+      "ticker": "CMG",
+      "pct": 6.95,
+      "relvol": 1.57,
+      "dollar_vol": 846313649.77,
+      "dv_pctile": 0.81,
+      "score": 12.94,
+      "why": [],
+      "name": "Chipotle Mexican Grill"
+    },
+    {
+      "ticker": "HOOD",
+      "pct": 7.16,
+      "relvol": 1.21,
+      "dollar_vol": 1773815869.35,
+      "dv_pctile": 0.92,
+      "score": 12.22,
+      "why": [],
+      "name": "Robinhood Markets"
+    },
+    {
+      "ticker": "CASY",
+      "pct": 2.42,
+      "relvol": 2.15,
+      "dollar_vol": 631371269.13,
+      "dv_pctile": 0.71,
+      "score": 11.04,
+      "why": [
+        "earnings"
+      ],
+      "name": "Casey's"
+    },
+    {
+      "ticker": "LULU",
+      "pct": 3.66,
+      "relvol": 3.92,
+      "dollar_vol": 1215772498.19,
+      "dv_pctile": 0.87,
+      "score": 11.03,
+      "why": [],
+      "name": "Lululemon Athletica"
+    },
+    {
+      "ticker": "SNDK",
+      "pct": 4.26,
+      "relvol": 0.97,
+      "dollar_vol": 10808736574.51,
+      "dv_pctile": 0.99,
+      "score": 10.72,
+      "why": [
+        "favorite"
+      ],
+      "name": "Sandisk"
+    }
+  ],
+  "earnings_today": [
+    {
+      "ticker": "CASY",
+      "name": "Casey's",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys",
+      "timing": "price_reacted_today"
+    }
+  ],
+  "primary": {
+    "ticker": "NU",
+    "reason": "mover",
+    "change_pct": 8.49,
+    "name": "Nu Holdings",
+    "sector": "Other",
+    "price": 13.03,
+    "market_cap_usd": 63046100832.42194,
+    "trailingPE": 16.49367,
+    "forwardPE": 12.361725,
+    "dividendYield": 0.0,
+    "fiftyTwoWeekHigh": 18.98,
+    "fiftyTwoWeekLow": 11.2,
+    "longBusinessSummary": "Nu Holdings Ltd. provides digital banking platform in Brazil, Mexico, Colombia, the Cayman Islands, and the United States. The company provides spending solutions comprising Nu credit and prepaid card, a digitally enabled card that acts as a credit and a prepaid card; Nubank+ Tier, an evolution of the Nu experience; Ultraviolet credit and prepaid card, a premium metal credit card; mobile payment solutions for NuAccount customers to make and receive transfers, pay bills, and make everyday purchas",
+    "quarters": {
+      "period_end": [
+        "2025-09-30",
+        "2025-12-31",
+        "2026-03-31",
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "net_income": [
+        782473000.0,
+        892378000.0,
+        872056000.0,
+        1060199000.0,
+        1090836000.0
+      ]
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "n/a"
+    },
+    "news": [
+      {
+        "headline": "Nu Holdings Ltd. (NU) Analyst/Investor Day Transcript",
+        "summary": "Nu Holdings Ltd. (NU) Analyst/Investor Day December 8, 2026 1:30 PM ESTCompany ParticipantsDavid Velez-Osomo - Founder, Chairman & CEOLivia Chanes -...",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=65bc607baaf93491e9f405766a6ec8ed78b579fb32e983e2864a1724cfd3fdbc",
+        "time": "2026-12-09T14:05:23+00:00"
+      },
+      {
+        "headline": "Nu Holdings Authorizes New Share Repurchase Program of up to US$2.0 Billion",
+        "summary": "",
+        "source": "Fintel",
+        "url": "https://finnhub.io/api/news?id=500ad99ad4e17a1654260acd47b702a6c8b7e5ac53a8421fdb6649d95931b86a",
+        "time": "2026-12-09T03:18:31+00:00"
+      },
+      {
+        "headline": "Top 3 Founder Led Stocks To Watch In December 2026",
+        "summary": "Global debt has reached a record $372t as governments and AI focused companies compete harder for capital, and higher interest costs make every borrowed dollar matter more. That kind of pressure can reward businesses where founders still run the show and think in decades, not quarters. This article highlights three founder led stocks from our screener that align leadership, ownership and long term decision making. The three stocks highlighted here offer a compelling starting point if you want...",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=8a53f181d4cf377583925110d1453747c319f80a0c4b24e57bd99d7fd69a6344",
+        "time": "2026-12-09T02:08:10+00:00"
+      },
+      {
+        "headline": "NU Stock Rises Overnight: Nu Holdings Announces Share Repurchase Program Of Up To $2B",
+        "summary": "Nu Holdings announced a fresh share repurchase program of up to $2 billion on Tuesday.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=36fdaf9f07e5f56857596743b7e61d8c9491724d4ddec5d4493068c2f02a249f",
+        "time": "2026-12-09T01:36:51+00:00"
+      },
+      {
+        "headline": "Nu Holdings stock rises on $2B share repurchase program launch",
+        "summary": "Investing.com -- Nu Holdings Ltd (NYSE:NU) stock rose 3.3% in after-hours trading Tuesday after the company announced its board of directors approved a new $2 billion share repurchase program.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=81981567c2d6cb46f02f822c5a7430ffa9fc0e3e234f0668ac590da6eecb6185",
+        "time": "2026-12-08T23:16:55+00:00"
+      },
+      {
+        "headline": "Nu Holdings  Authorizes New Share Repurchase Program Of Up To $2.0B",
+        "summary": "São Paulo, December 8, 2026 – Nu Holdings Ltd. (NYSE:NU) announced today that its board of directors has approved a new share repurchase program under which Nu, or any of its affiliates, as determined by management, may",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=f7b62cd6b254c7a26d32dcf1f4c55fbac08a41ea7719d1f47f8afd00de26a0a4",
+        "time": "2026-12-08T18:10:30+00:00"
+      },
+      {
+        "headline": "Nu CEO David Vélez Talks Its U.S. Expansion + Five Years since Its NYSE IPO",
+        "summary": "How has Nu Holdings grown from a fintech challenger in Latin America into one of the largest digital banking platforms in the world? At the New York Stock Exchange, Kristen Scholer spoke with David Vélez, Founder + CEO, Nu Holdings, as the company celebrated its first Investor Day and five years as a publicly traded company following its NYSE debut. A major theme throughout the conversation is growth. David Vélez reflects on the transformation of Nu Holdings over the past five years, highlighting the company's rapid expansion in customers, revenue, profitability, and market presence across Lat",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=154ea7d95dab1277c42b2d1783bebd96575f31bd887e376b09a448fdedbc835b",
+        "time": "2026-12-08T17:33:54+00:00"
+      },
+      {
+        "headline": "3 ETFs For Owning Nu As Its US Push Changes The Mix",
+        "summary": "You can own Nu Holdings outright or hold it inside a fund that spreads your money across many businesses. If you buy the single stock, you carry company specific issues on your own, including what Simply Wall St flags as significant insider selling in recent months and a high level of bad loans at 9.1%. An exchange traded fund that owns Nu alongside other holdings can soften how much those specific risks move your total portfolio, and it also trims how much Nu’s gains matter on their own. Nu...",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=9d3b426ac99c31b47023af0c43d13fe4ab8257d32e5e83354b4c3868aac5fe0b",
+        "time": "2026-12-08T17:14:10+00:00"
+      },
+      {
+        "headline": "Nu Holdings Ltd - Five Years After Our NYSE Debut: A Letter to Our Investors",
+        "summary": "NEW YORK, December 08, 2026--On the fifth anniversary of its listing on the New York Stock Exchange, Nu Holdings Ltd. (NYSE: NU), the largest digital bank in Latin America, is hosting its first Investor Day. Founder and CEO David Vélez shared the following letter with investors, setting out the strategy presented. The replay and all materials will be available at 6:00pm ET at nu.com/en/investors/investor-day-2026.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=3b232ada5f799dadc2f066e8255e45b1002f1fcad5fa3508363bfd57d4ad8b65",
+        "time": "2026-12-08T14:30:00+00:00"
+      },
+      {
+        "headline": "LATAM Fintech Nu Months into U.S. Product Suite Expansion: NYSE Content Update",
+        "summary": "The New York Stock Exchange (NYSE) provides a daily pre-market update directly from the NYSE Trading Floor. Access today's NYSE Pre-market update for market insights before trading begins.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=521a0c7f0a5cd82cf5a0dd7dd3b1e806efbff4e2163bdda20f1cbf9237faa10d",
+        "time": "2026-12-08T13:55:00+00:00"
+      },
+      {
+        "headline": "This Week In Digital Payment - Euronet and Upgrade Expand Revolving Credit Accessibility",
+        "summary": "The digital payment landscape is evolving as Euronet partners with Upgrade to expand the accessibility of revolving credit programs. Leveraging Euronet’s CoreCard, Upgrade is rolling out the OneCard, which offers customers multiple payment options including immediate payment, interest-free installments, and flexible monthly plans. This development highlights the growing demand for versatile credit solutions and the technological advancements enabling their deployment, as financial...",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=89ee2367adc4a393e9aea7d59594b01ce38118f4b8d7fabfff54a5ad30f0e3a8",
+        "time": "2026-12-07T12:37:28+00:00"
+      },
+      {
+        "headline": "Nu Holdings: On Track For End Of Decade EPS Of Over $2",
+        "summary": "",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=f71b2e7270f9d53dbabdbab2be70317302d0cdb4156286d44994308dc2c2df2f",
+        "time": "2026-12-07T02:45:00+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "NU",
+        "period": "2026-12-01",
+        "strongBuy": 6,
+        "buy": 17,
+        "hold": 4,
+        "sell": 1,
+        "strongSell": 0
+      },
+      {
+        "symbol": "NU",
+        "period": "2026-11-01",
+        "strongBuy": 5,
+        "buy": 17,
+        "hold": 4,
+        "sell": 1,
+        "strongSell": 0
+      }
+    ],
+    "selection_score": 28.467,
+    "selection_reason": [
+      "favorite"
+    ],
+    "relative_volume": 1.85,
+    "peers_today": []
+  },
+  "backups": [
+    {
+      "ticker": "SNPS",
+      "reason": "earnings",
+      "change_pct": 8.94,
+      "name": "Synopsys",
+      "sector": "Information Technology",
+      "price": 457.33,
+      "market_cap_usd": 87641184741.93402,
+      "trailingPE": 76.99158,
+      "forwardPE": 19.533957,
+      "dividendYield": 0.0,
+      "fiftyTwoWeekHigh": 539.48,
+      "fiftyTwoWeekLow": 362.55,
+      "longBusinessSummary": "Synopsys, Inc. provides design IP solutions in the semiconductor and electronics industries. It operates in two segments, Design Automation and Design IP. The company offers Digital and Custom IC Design solution that provides digital design implementation solutions; Verification solution that offers virtual prototyping, static and formal verification, simulation, emulation, field programmable gate array (FPGA)-based prototyping, and debug solutions; FPGA design products that are programmed to pe",
+      "quarters": {
+        "period_end": [
+          "2025-07-31",
+          "2025-10-31",
+          "2026-01-31",
+          "2026-04-30",
+          "2026-07-31"
+        ],
+        "net_income": [
+          242509000.0,
+          448696000.0,
+          64958000.0,
+          17105000.0,
+          545800000.0
+        ]
+      },
+      "earnings": {
+        "date": "2026-12-08",
+        "hour": "amc",
+        "quarter": 4,
+        "year": 2026,
+        "epsActual": 4.42,
+        "epsEstimate": 4.2059,
+        "revenueActual": 2612350000,
+        "revenueEstimate": 2609825611
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "n/a",
+        "eps": "ok (finnhub+yahoo)"
+      },
+      "news": [
+        {
+          "headline": "Synopsys Q4 Earnings Call Highlights AI Sales and Record Backlog",
+          "summary": "SNPS holds its fiscal 2027 outlook after hitting a record $14 billion backlog, with AI-driven license demand and customized chip technology fueling growth.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b53cc62836ccd9ee08e80d106235a854b9afa1f35a893e60366a87f59b12f4a4",
+          "time": "2026-12-09T18:21:00+00:00"
+        },
+        {
+          "headline": "Why Synopsys Investors May Look To ETFs After Its Strong Q4",
+          "summary": "You can own Synopsys directly or hold it through a fund that spreads your money across several businesses. Owning only Synopsys leaves you carrying company specific issues on your own. Simply Wall St flags the risk of large one off items affecting results and points out that profit margins of 11.4% are lower than 18.1% last year. An exchange traded fund can blunt how much any single problem or success at Synopsys moves your total portfolio, and it also limits how much its wins help you. The...",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=79ef40cedef3ba8b1818a0abe4a858c0009915778d182001ac37869fa329ee98",
+          "time": "2026-12-09T18:13:31+00:00"
+        },
+        {
+          "headline": "Synopsys Stocks Jump 5.4% After Record $2.61 Billion Quarter and $14 Billion Backlog",
+          "summary": "Fiscal 2027 guidance calls for about $11.15 billion of revenue and non-GAAP EPS near $19.08, with $3.1 billion of free cash flow.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a256dfb986edfef8881bff70984c3f824f7113459ca631962a76f8befe6eebe8",
+          "time": "2026-12-09T18:12:06+00:00"
+        },
+        {
+          "headline": "Stock Market Today: Nasdaq Leads Charge As Fed Decision, Warsh Comments Loom; AI Stock Surges (Live Coverage)",
+          "summary": "The Dow Jones index wavers Wednesday ahead of the Fed's rate decision and Warsh's comments. Nvidia's 10-Q report is due today.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b032fd067dcdbb0c6544f600b9d2a7e935f746dd69ad9ef737650d1b9736991a",
+          "time": "2026-12-09T15:21:59+00:00"
+        },
+        {
+          "headline": "Apple Could Be Synopsys' Unnamed AI Customer, Says Citi: 'IP Issues Weighing On SNPS Are Behind Us'",
+          "summary": "The firm reiterated its ‘Buy’ rating and $610 price target on Synopsys, which implies a potential upside of around 45% from Tuesday’s closing price of roughly $420.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=073ab2aa646e4e318efc6fa4e9810a89ad45839b7bc3851bff02058b7153c420",
+          "time": "2026-12-09T15:15:35+00:00"
+        },
+        {
+          "headline": "Synopsys Soars 6% on Record $14 Billion Backlog: CEO Hails “Emergence of a New Synopsys”",
+          "summary": "Key TakeawaysSynopsys shares jumped 6% after a fourth-quarter beat and a record backlog of about $14 billion. First-quarter adjusted EPS guidance of $5.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=614bf9a3c71f2b2c79252b794807f52ad2878f6a7b7cb80e9b1a45c7273f39ed",
+          "time": "2026-12-09T15:13:54+00:00"
+        },
+        {
+          "headline": "Synopsys Stock Is Still 31% Below Its Record After a Blowout Quarter. Is It a Buy?",
+          "summary": "Synopsys crushed estimates and posted record backlog, yet Wall Street still refuses to restore its old premium. Cheaper AI chip names with faster growth are competing for the same dollars, and one number could change the story.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=3f3f2a623061d6293dc2553f3583f17df669471f4f471cf10768bd62ad479822",
+          "time": "2026-12-09T15:08:41+00:00"
+        },
+        {
+          "headline": "Synopsys (SNPS) Q4 2026 Earnings Call Transcript",
+          "summary": "Backlog climbed to roughly $14 billion on a multiyear Amazon deal.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=5daf78d1532dfcecfd9740bedbff18f885fdc6e5b4a3975e99a9355ed204a559",
+          "time": "2026-12-09T15:01:25+00:00"
+        },
+        {
+          "headline": "Synopsys Q4: Record $14 Billion Backlog Strengthens The Custom Silicon Thesis",
+          "summary": "The bull case for Synopsys, Inc.: its $14 billion backlog and 1.27x book-to-bill support custom AI silicon growth, with Design IP up 29% in Q4.",
+          "source": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=6556694427060eb74b7da8efdd7411ae4979b4f932673e11f43bbc1e0f21f92a",
+          "time": "2026-12-09T14:11:33+00:00"
+        },
+        {
+          "headline": "Synopsys shares rise 7% as record backlog and strong 2027 outlook boost sentiment",
+          "summary": "Synopsys Inc (NASDAQ:SNPS, XETRA:SYP), the chip design software company, saw its shares rise more than 7% in premarket trading on Wednesday after fourth-quarter revenue and adjusted earnings beat analysts' forecasts and its fiscal 2027 guidance exceeded expectations. Adjusted earnings were...",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=2c3c1d97ddf401ae0ea0b952583d1486e753f58d15e1bbe94aebebfaf7d126a1",
+          "time": "2026-12-09T14:11:00+00:00"
+        },
+        {
+          "headline": "Synopsys Q4 Earnings Surpass Estimates, Revenues Rise Y/Y",
+          "summary": "SNPS beats fiscal Q4 earnings and revenue estimates as Ansys growth, strong chip design demand and margin expansion fuel results.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=5b436d0b72b82c30b109f6ec4b37e347676154243e45c88104242878f34c8bca",
+          "time": "2026-12-09T14:11:00+00:00"
+        },
+        {
+          "headline": "Nvidia Gave Beijing Assurances to Win Mellanox, per Bloomberg. A Senator Now Wants an “Immediate Pause”",
+          "summary": "Key TakeawaysNvidia’s general counsel told lawmakers that China’s 2020 approval of its roughly $7 billion Mellanox deal came with a nonpublic promise not to move Mellanox engineers to the US. Sen.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=574b74284cf911a582b0f729fb99a72aa0375c2ffdaff833e5b8106a6a7b1725",
+          "time": "2026-12-09T14:06:09+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "SNPS",
+          "period": "2026-12-01",
+          "strongBuy": 9,
+          "buy": 20,
+          "hold": 2,
+          "sell": 0,
+          "strongSell": 0
+        },
+        {
+          "symbol": "SNPS",
+          "period": "2026-11-01",
+          "strongBuy": 9,
+          "buy": 19,
+          "hold": 2,
+          "sell": 0,
+          "strongSell": 0
+        }
+      ],
+      "selection_score": 28.408,
+      "selection_reason": [
+        "earnings"
+      ],
+      "relative_volume": 2.59,
+      "earnings_timing": "price_reacted_today",
+      "peers_today": [
+        {
+          "ticker": "PLTR",
+          "name": "Palantir Technologies",
+          "change_pct": 2.16
+        },
+        {
+          "ticker": "CRM",
+          "name": "Salesforce",
+          "change_pct": -4.7
+        },
+        {
+          "ticker": "CDNS",
+          "name": "Cadence Design Systems",
+          "change_pct": 1.59
+        },
+        {
+          "ticker": "ADBE",
+          "name": "Adobe Inc.",
+          "change_pct": -5.66
+        },
+        {
+          "ticker": "INTU",
+          "name": "Intuit",
+          "change_pct": 0.51
+        },
+        {
+          "ticker": "DDOG",
+          "name": "Datadog",
+          "change_pct": -2.14
+        }
+      ],
+      "sector_avg_change_pct": 0.97
+    }
+  ],
+  "notes": []
+}
