@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-10",
+  "date_th": "10 ธ.ค. 2569",
+  "day_type": "trading",
+  "pattern": "twist",
+  "title": "Ciena ออเดอร์ล้นมือ แต่หุ้นร่วงเกิน 11% ทำไม? 📉 #shorts",
+  "description": "Ciena (CIEN) ประกาศงบไตรมาสล่าสุด รายได้เกินคาด ออเดอร์ค้างส่งมอบเพิ่มเท่าตัว แต่หุ้นร่วงเกิน 11%\nสาเหตุคือค่าตัดจำหน่ายสินค้าคงคลังรุ่นเก่า ทำให้กำไรต่อหุ้นต่ำกว่าที่ตลาดคาด\nบวกกับวันนี้ตลาดเทขายหุ้นเอไอทั้งแถว หลังข่าวโครงการศูนย์ข้อมูลเอไอของ Nscale หยุดชะงัก",
+  "tags": ["หุ้นอเมริกา", "หุ้นสหรัฐ", "CIEN", "Ciena", "งบการเงิน", "หุ้นเอไอ", "shorts"],
+  "sources": [
+    {"name": "Benzinga", "title": "Why Is Ciena Stock Tanking Today? Inventory charge", "url": "https://www.benzinga.com/markets/earnings/26/12/64049227/ciena-stock-tanks-after-earnings-miss-what-an-128-million-inventory-charge-means-for-investors"},
+    {"name": "Investing.com", "title": "Earnings call transcript: Ciena Q4 2026 results miss EPS, stock falls", "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-ciena-q4-2026-results-miss-eps-stock-falls-93CH-5079765"},
+    {"name": "Bloomberg", "title": "Caterpillar shares drop as Nscale pause raises AI trade fears", "url": "https://bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears"},
+    {"name": "TechCrunch", "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites", "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"}
+  ],
+  "scenes": [
+    {"type": "hook", "ticker": "CIEN", "name": "Ciena · เซียนา", "change_pct": -11.61, "headline": "ออเดอร์ล้นมือ แต่หุ้นร่วง", "narration": "ออเดอร์ล้น แต่หุ้นร่วง! เซียนาร่วงสิบเอ็ดจุดหกเปอร์เซ็นต์ ในวันเดียว ทั้งที่รายได้เกินคาด เกิดอะไรขึ้น?"},
+    {"type": "business", "ticker": "CIEN", "title": "เซียนาทำอะไร?", "items": [
+      {"icon": "cloud", "label": "ลูกค้าคลาวด์ยักษ์ใหญ่", "sub": "ส่งข้อมูลระหว่างศูนย์ข้อมูล"},
+      {"icon": "building", "label": "ผู้ให้บริการเครือข่าย", "sub": "โครงข่ายใยแก้วนำแสง"},
+      {"icon": "factory", "label": "อุปกรณ์ออปติคัล", "sub": "ฮาร์ดแวร์ ซอฟต์แวร์ บริการ"}],
+     "fact": {"label": "มูลค่าบริษัท", "value": "$33.1B"},
+     "narration": "ก่อนอื่น เซียนาทำอะไร? บริษัทนี้ขายอุปกรณ์เครือข่ายใยแก้วนำแสง ที่ส่งข้อมูลระยะไกล ระหว่างศูนย์ข้อมูลเอไอ ลูกค้าคือบริษัทคลาวด์ยักษ์ใหญ่ และผู้ให้บริการเครือข่าย"},
+    {"type": "stats", "title": "งบไตรมาสล่าสุด", "items": [
+      {"label": "กำไรต่อหุ้น", "value": "$1.89", "sub": "คาด $2.13", "trend": "down"},
+      {"label": "ราคาหุ้น", "value": "$233.57", "sub": "▼11.61%", "trend": "down"},
+      {"label": "สูงสุดรอบปี", "value": "$637.51", "sub": "ราคาตอนนี้ต่ำกว่ามาก", "trend": "down"}],
+     "narration": "รายได้ไตรมาสนี้สูงกว่าที่ตลาดคาด แต่กำไรต่อหุ้น หรือ อีพีเอส ได้หนึ่งจุดแปดเก้าดอลลาร์ ต่ำกว่าที่คาดไว้ สองจุดหนึ่งสามดอลลาร์ ราคาหุ้นต่ำกว่าจุดสูงสุดของปี ไปมาก"},
+    {"type": "news", "ticker": "CIEN", "source": "Benzinga", "headline": "ค่าตัดสินค้าคงคลังเก่ากินกำไร", "bullets": ["ตัดจำหน่ายสต๊อกรุ่นเก่า ไม่ใช่เงินสดจริง", "ดึงอัตรากำไรขั้นต้นลงราวสามจุดสี่", "ผู้บริหารบอกไม่กระทบเป้าสามปี"],
+     "narration": "สาเหตุคือ บริษัทตัดจำหน่ายสินค้าคงคลังรุ่นเก่า เป็นค่าใช้จ่ายก้อนเดียวที่ไม่ใช่เงินสดจริง แต่ทำให้อัตรากำไรลดลง และกำไรต่อหุ้นพลาดเป้า ผู้บริหารบอกว่า ไม่กระทบเป้าหมายสามปี"},
+    {"type": "news", "ticker": "CIEN", "source": "Investing.com", "headline": "ออเดอร์ล้น แต่ผลิตไม่ทัน", "bullets": ["ออเดอร์ค้างส่งมอบมากกว่าปีก่อนเท่าตัว", "ปรับเป้ารายได้ปีหน้าขึ้น", "อนุมัติซื้อหุ้นคืนห้าพันล้านดอลลาร์"],
+     "narration": "แต่ที่น่าสนใจกว่านั้นคือ ออเดอร์ค้างส่งมอบ มากกว่าปีก่อนเท่าตัว บริษัทยังปรับเป้ารายได้ปีหน้าขึ้น ข้อจำกัดคือกำลังผลิต ไม่ใช่ความต้องการ"},
+    {"type": "chain", "title": "ตลาดเทขายหุ้นเอไอทั้งแถว", "from": {"label": "ข่าว Nscale พักสร้างศูนย์ข้อมูล", "note": "ตลาดกลัวเงินทุนเอไอตึง"},
+     "nodes": [
+       {"ticker": "LITE", "value": "▼5.15%", "trend": "down", "note": "ชิ้นส่วนออปติคัล"},
+       {"ticker": "CSCO", "value": "▼3.72%", "trend": "down", "note": "อุปกรณ์เครือข่าย"},
+       {"ticker": "ANET", "value": "▼3.55%", "trend": "down", "note": "สวิตช์ศูนย์ข้อมูล"}],
+     "narration": "แล้วทำไมเพื่อนก็ร่วงด้วย? เพราะวันนี้ตลาดกลัวเรื่องเงินทุนสร้างศูนย์ข้อมูลเอไอ หลังเอ็นสเกลพักโครงการใหญ่ ลูเมนทัมร่วงห้าจุดหนึ่งห้า ซิสโก้ร่วงสามจุดเจ็ดสอง อาริสต้าร่วงสามจุดห้าห้า"},
+    {"type": "news", "ticker": "CIEN", "source": "Investing.com", "headline": "สิ่งที่ต้องจับตาต่อไป", "bullets": ["ไตรมาสหน้ากำไรขั้นต้นฟื้นตามเป้าไหม", "ค่าตัดสต๊อกจะเกิดซ้ำหรือไม่"],
+     "narration": "สิ่งที่ต้องจับตาต่อไป คือไตรมาสหน้า อัตรากำไรจะฟื้นตามที่บริษัทคาดหรือไม่ และค่าตัดจำหน่ายสต๊อก จะเกิดซ้ำอีกหรือเปล่า"},
+    {"type": "outro", "cta": "กดติดตาม", "narration": "กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดทุกเช้า"}
+  ]
+}
