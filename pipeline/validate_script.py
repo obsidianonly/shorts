@@ -5,6 +5,7 @@ Exit code 1 with a list of problems if anything is wrong.
 """
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 from common import logo_file, read_json
@@ -51,6 +52,26 @@ def check_chain_value(i, node, changes, errs):
         errs.append(f"scene {i}: chain node {t} value {node['value']} does not match data.json ({', '.join(f'{x:+.2f}%' for x in vals)})")
 
 
+HOOK_MAX = 25  # visible characters in the hook's first phrase: viewers decide to stay in the first 2 s
+
+
+def hook_first_phrase_len(narration):
+    """Visible characters (Thai combining marks not counted) before the first space, ? or !."""
+    first = re.split(r"[\s?!？！]", narration.strip(), maxsplit=1)[0]
+    return sum(1 for c in first if unicodedata.category(c) != "Mn")
+
+
+def hook_errors(i, sc):
+    if sc.get("type") != "hook" or not sc.get("narration"):
+        return []
+    n = hook_first_phrase_len(sc["narration"])
+    if n <= HOOK_MAX:
+        return []
+    first = re.split(r"[\s?!？！]", sc["narration"].strip(), maxsplit=1)[0]
+    return [f'scene {i} (hook): first phrase "{first}" is {n} characters (max {HOOK_MAX}). Open with a short punch '
+            f'(a question or a contrast, e.g. "ข่าวดีแท้ๆ ทำไมหุ้นร่วง?") and put a space after it']
+
+
 def main():
     ep = Path(sys.argv[1])
     s = read_json(ep / "script.json")
@@ -89,6 +110,7 @@ def main():
         for it in sc.get("items", []) or []:
             if it.get("ticker") and not logo_file(it["ticker"]):
                 errs.append(f"scene {i}: no logo for {it['ticker']}")
+        errs += hook_errors(i, sc)
         if t == "hook" and not sc.get("ticker") and not (sc.get("kicker") and sc.get("badge")):
             errs.append(f"scene {i}: market-wide hook (no ticker) needs 'kicker' and 'badge' so the opening frame is not empty")
         if t == "bars":
