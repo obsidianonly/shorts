@@ -180,7 +180,16 @@ def main():
         run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", f"{est:.2f}", str(voice)])
     else:
         # blank line between scenes encourages a pause we can detect
-        tts("\n\n".join(s["narration"] for s in scenes), voice)
+        text = "\n\n".join(s["narration"] for s in scenes)
+        chars = sum(len(s["narration"]) for s in scenes)
+        max_len = chars / 8.0  # normal pace is ~12 chars/s; slower than 8 means a glitched take
+        for take in range(1, 4):
+            tts(text, voice)
+            vlen = duration(voice)
+            if vlen <= max_len:
+                break
+            print(f"::warning::voice take {take} is {vlen:.1f} s for {chars} chars "
+                  f"(limit {max_len:.1f} s) - generating it again")
     vlen = duration(voice)
     tm = timing(scenes, vlen, [] if silent else silences(voice))
     print("voice", round(vlen, 2), "s; video", tm["total"], "s")
