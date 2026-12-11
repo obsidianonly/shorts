@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><title>เงินย้ายบ้าน ในหุ้นอเมริกา: body film</title>
+<style>
+@font-face{font-family:'Mitr';font-weight:500;src:url('lf/fonts/Mitr-Medium.ttf')}
+@font-face{font-family:'Mitr';font-weight:700;src:url('lf/fonts/Mitr-Bold.ttf')}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#F2E6D0}
+#s{position:relative;width:1920px;height:1080px}canvas{position:absolute;left:0;top:0;display:block}
+</style></head>
+<body><div id="s"><canvas id="c" width="1920" height="1080"></canvas></div>
+<script src="lf/subs.js"></script>
+<script type="module">
+import { init, frame, TX } from './film.js';
+const ch = parseInt(new URLSearchParams(location.search).get('ch') || '1', 10);
+const tm = await (await fetch('lf/timings.json')).json();
+const seg = tm.segments['ch' + ch];
+const data = await (await fetch('lf/data.json')).json();
+const imgs = {};
+await Promise.all(['NVDA', 'PG', 'KO'].map(k => new Promise(ok => {
+  const im = new Image(); im.onload = () => { imgs[k] = im; ok(); }; im.onerror = () => ok(); im.src = 'logos/' + k + '.png';
+})));
+// subtitle: the pipeline's layer, restyled as a pale card with an ink border (same as the cards)
+const subs = LF.mountSubs(document.getElementById('s'));
+Object.assign(subs.style, { background: '#FBF6EC', color: '#2E2522', border: '3px solid #2E2522', boxShadow: '6px 8px 0 rgba(46,37,34,.14)' });
+await document.fonts.load('500 40px Mitr'); await document.fonts.load('700 40px Mitr');
+const g = document.getElementById('c').getContext('2d');
+init(g, data, imgs, seg, ch);
+window.DUR = seg.total;
+window.render = t => { g.setTransform(1, 0, 0, 1, 0, 0); frame(g, t); LF.drawSubs(subs, seg.subs, t); };
+window.TEXTS = t => { window.render(t); return TX.slice(); };
+window.render(0); window.READY = true;
+</script></body></html>
