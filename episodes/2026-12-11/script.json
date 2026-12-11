@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-11",
+ "date_th": "11 ธ.ค. 2569",
+ "day_type": "trading",
+ "pattern": "domino",
+ "title": "แบรอดคอมเด้งแรง 8.72% ลากหุ้นชิปทั้งแถว! 🚀 #shorts",
+ "description": "หุ้นชิป AI เด้งกลับหลังตกหนักช่วงปลายเดือนพฤศจิกายน แบรอดคอม (AVGO) พุ่ง 8.72% หลังงบแรงและนักวิเคราะห์ซิตี้บอกว่าความต้องการจากกูเกิลเพิ่มขึ้น ลากไมครอนและหุ้นออปติคัลขึ้นตามไปด้วย\nมาดูว่าโดมิโนตัวแรกคืออะไร และใครล้มตามบ้าง",
+ "tags": [
+  "หุ้นอเมริกา",
+  "หุ้นสหรัฐ",
+  "AVGO",
+  "Broadcom",
+  "แบรอดคอม",
+  "หุ้นชิป",
+  "AI",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "name": "CNBC",
+   "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+  },
+  {
+   "name": "Broadcom Investor Relations",
+   "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results",
+   "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "Broadcom Climbs 8% as Citi Says 'Google Demand Is Increasing,' Weeks After Reports That Google Cut Its Chip Orders Sank the Stock",
+   "url": "https://finance.yahoo.com/markets/stocks/"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "Coherent Soars 5% as Broadcom CEO Says AI Chip Revenue Increased 245% Year-Over-Year",
+   "url": "https://finance.yahoo.com/markets/stocks/"
+  },
+  {
+   "name": "TIKR",
+   "title": "Broadcom Sinks 15% in a Week to a 52-Week Low as Google Reportedly Cuts TPU Orders",
+   "url": "https://www.tikr.com/blog/broadcom-sinks-15-in-a-week-to-a-52-week-low-as-google-reportedly-cuts-tpu-orders-is-the-selling-overdone"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "ticker": "AVGO",
+   "name": "Broadcom · แบรอดคอม",
+   "change_pct": 8.72,
+   "headline": "หุ้นชิปเด้งแรง!",
+   "narration": "หุ้นชิปเด้งแรง! แบรอดคอมพุ่งแปดจุดเจ็ดสองเปอร์เซ็นต์ในวันเดียว ทั้งที่ไม่กี่สัปดาห์ก่อนเพิ่งร่วงต่ำสุดในรอบปี อะไรพลิกเกม?"
+  },
+  {
+   "type": "business",
+   "ticker": "AVGO",
+   "title": "แบรอดคอมทำอะไร?",
+   "items": [
+    {
+     "icon": "chip",
+     "label": "ชิป AI สั่งทำพิเศษ",
+     "sub": "ออกแบบให้ยักษ์ใหญ่อย่างกูเกิล"
+    },
+    {
+     "icon": "cloud",
+     "label": "ซอฟต์แวร์องค์กร",
+     "sub": "ระบบหลังบ้านของบริษัทใหญ่"
+    },
+    {
+     "icon": "phone",
+     "label": "ชิปเครือข่ายและมือถือ",
+     "sub": "เชื่อมต่อข้อมูลในดาต้าเซ็นเตอร์"
+    }
+   ],
+   "fact": {
+    "label": "มูลค่าตลาด",
+    "value": "$1.67T"
+   },
+   "narration": "แบรอดคอมออกแบบชิปสั่งทำพิเศษสำหรับงาน เอไอ ให้บริษัทเทคยักษ์ใหญ่ พร้อมชิปเครือข่ายและซอฟต์แวร์องค์กร"
+  },
+  {
+   "type": "news",
+   "ticker": "AVGO",
+   "headline": "งบแรง บวกคำเตือนจากซิตี้",
+   "bullets": [
+    "ยอดขายชิป AI โต 245% จากปีก่อน",
+    "คาดรายได้ไตรมาสหน้า $38.7B",
+    "ซิตี้ชี้ ความต้องการจากกูเกิลเพิ่มขึ้น"
+   ],
+   "source": "CNBC / Yahoo Finance",
+   "narration": "โดมิโนตัวแรกคืองบเมื่อวันพุธ ยอดขายชิป เอไอ โตสองร้อยสี่สิบห้าเปอร์เซ็นต์ และคาดรายได้ไตรมาสหน้าราวสามหมื่นแปดพันเจ็ดร้อยล้านดอลลาร์ วันนี้ซิตี้ยังบอกว่าความต้องการจากกูเกิลเพิ่มขึ้น"
+  },
+  {
+   "type": "news",
+   "ticker": "AVGO",
+   "headline": "ทำไมก่อนหน้านี้ถึงร่วงหนัก?",
+   "bullets": [
+    "ปลายพ.ย. มีรายงานว่ากูเกิลลดออเดอร์ชิป",
+    "หุ้นร่วงถึงจุดต่ำสุดรอบปี",
+    "บริษัทยังไม่ได้ยืนยันรายงานนี้"
+   ],
+   "source": "TIKR",
+   "narration": "แต่ที่น่าสนใจกว่านั้นคือ ปลายเดือนพฤศจิกายน มีรายงานว่ากูเกิลลดออเดอร์ชิปปีหน้า หุ้นเลยร่วงหนัก วันนี้ตลาดโล่งใจ เพราะตัวเลขจริงดีกว่าที่กลัว"
+  },
+  {
+   "type": "chain",
+   "title": "โดมิโนล้มทั้งแถว",
+   "from": {
+    "label": "แบรอดคอม งบแรง",
+    "note": "ชิป AI ยังขายดี",
+    "ticker": "AVGO"
+   },
+   "nodes": [
+    {
+     "ticker": "MU",
+     "value": "▲6.62%",
+     "trend": "up",
+     "note": "ชิปหน่วยความจำ"
+    },
+    {
+     "ticker": "COHR",
+     "value": "▲6.96%",
+     "trend": "up",
+     "note": "ออปติคัลดาต้า"
+    },
+    {
+     "ticker": "AMD",
+     "value": "▲3.15%",
+     "trend": "up",
+     "note": "คู่แข่งชิป AI"
+    },
+    {
+     "ticker": "NVDA",
+     "value": "▲1.56%",
+     "trend": "up",
+     "note": "เจ้าตลาดชิป"
+    }
+   ],
+   "narration": "ข่าวดีนี้ลากหุ้นชิปขึ้นทั้งแถว ไมครอนขึ้นหกจุดหกสอง โคเฮอเรนต์เกือบเจ็ดเปอร์เซ็นต์ เอเอ็มดีสามจุดหนึ่งห้า เอ็นวิเดียหนึ่งจุดห้าหก นี่คือแรงเด้งของทั้งกลุ่ม"
+  },
+  {
+   "type": "stats",
+   "title": "แบรอดคอมวันนี้",
+   "items": [
+    {
+     "label": "ราคาหุ้น",
+     "value": "$350.80",
+     "sub": "วันนี้ ▲8.72%",
+     "trend": "up"
+    },
+    {
+     "label": "สูงสุด 52 สัปดาห์",
+     "value": "$495",
+     "sub": "ยังห่างจากจุดสูงสุด",
+     "trend": ""
+    },
+    {
+     "label": "P/E ล่วงหน้า",
+     "value": "18.2",
+     "sub": "ราคาเทียบกำไรปีหน้า",
+     "trend": ""
+    }
+   ],
+   "narration": "ราคาวันนี้สามร้อยห้าสิบจุดแปดดอลลาร์ ยังห่างจุดสูงสุดสี่ร้อยเก้าสิบห้า ค่าพีอีล่วงหน้าราวสิบแปดจุดสอง นักวิเคราะห์ส่วนใหญ่ยังให้ซื้อ"
+  },
+  {
+   "type": "news",
+   "headline": "สัปดาห์หน้าดูอะไร?",
+   "bullets": [
+    "รายงานกูเกิลสั่งชิปมีผลจริงไหม",
+    "ผลงานไมครอนที่ใกล้ประกาศ",
+    "ทิศทางดอกเบี้ยของเฟด"
+   ],
+   "source": "Yahoo Finance",
+   "narration": "ต้องจับตาว่ากูเกิลจะสั่งชิปตามที่ซิตี้บอกจริงไหม ผลงานไมครอนที่ใกล้ประกาศ และท่าทีเฟดเรื่องดอกเบี้ย"
+  },
+  {
+   "type": "outro",
+   "cta": "กดติดตาม",
+   "narration": "กดติดตามช่อง หุ้นอเมริกา ไว้ เจอกันทุกเช้านะ"
+  }
+ ]
+}

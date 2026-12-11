@@ -1,0 +1,567 @@
+{
+  "date": "2026-12-11",
+  "date_th": "11 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-11T22:06:37.100879+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 705.29,
+      "last_date": "2026-12-11",
+      "day_change_pct": 0.25,
+      "week_change_pct": -3.13
+    },
+    "QQQ": {
+      "last_close": 640.57,
+      "last_date": "2026-12-11",
+      "day_change_pct": 1.26,
+      "week_change_pct": -2.11
+    },
+    "DIA": {
+      "last_close": 490.21,
+      "last_date": "2026-12-11",
+      "day_change_pct": -0.28,
+      "week_change_pct": -3.42
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "UAL",
+      "name": "United Airlines Holdings",
+      "change_pct": 10.81
+    },
+    {
+      "ticker": "PRCT",
+      "name": "PROCEPT BioRobotics",
+      "change_pct": 9.4
+    },
+    {
+      "ticker": "DELL",
+      "name": "Dell Technologies",
+      "change_pct": -8.85
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "change_pct": 8.72
+    },
+    {
+      "ticker": "PFG",
+      "name": "Principal Financial Group",
+      "change_pct": -8.63
+    },
+    {
+      "ticker": "APA",
+      "name": "APA Corporation",
+      "change_pct": -8.26
+    },
+    {
+      "ticker": "HAL",
+      "name": "Halliburton",
+      "change_pct": -7.97
+    },
+    {
+      "ticker": "CF",
+      "name": "CF Industries",
+      "change_pct": -7.39
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave",
+      "change_pct": -7.24
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "change_pct": 6.96
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "AVGO",
+      "pct": 8.72,
+      "relvol": 1.84,
+      "dollar_vol": 20363733371.79,
+      "dv_pctile": 0.99,
+      "score": 30.23,
+      "why": [
+        "favorite"
+      ],
+      "name": "Broadcom"
+    },
+    {
+      "ticker": "PFG",
+      "pct": -8.63,
+      "relvol": 4.69,
+      "dollar_vol": 490508732.06,
+      "dv_pctile": 0.55,
+      "score": 24.84,
+      "why": [],
+      "name": "Principal Financial Group"
+    },
+    {
+      "ticker": "UAL",
+      "pct": 10.81,
+      "relvol": 2.04,
+      "dollar_vol": 1010194964.47,
+      "dv_pctile": 0.81,
+      "score": 22.91,
+      "why": [],
+      "name": "United Airlines Holdings"
+    },
+    {
+      "ticker": "HBAN",
+      "pct": -6.65,
+      "relvol": 5.98,
+      "dollar_vol": 1483931211.83,
+      "dv_pctile": 0.87,
+      "score": 22.64,
+      "why": [],
+      "name": "Huntington Bancshares"
+    },
+    {
+      "ticker": "META",
+      "pct": 5.85,
+      "relvol": 1.51,
+      "dollar_vol": 15259112183.12,
+      "dv_pctile": 0.99,
+      "score": 18.37,
+      "why": [
+        "favorite"
+      ],
+      "name": "Meta Platforms"
+    },
+    {
+      "ticker": "DELL",
+      "pct": -8.85,
+      "relvol": 1.43,
+      "dollar_vol": 4368312174.73,
+      "dv_pctile": 0.97,
+      "score": 16.73,
+      "why": [],
+      "name": "Dell Technologies"
+    },
+    {
+      "ticker": "CRWV",
+      "pct": -7.24,
+      "relvol": 0.86,
+      "dollar_vol": 2192153381.25,
+      "dv_pctile": 0.91,
+      "score": 16.63,
+      "why": [
+        "favorite"
+      ],
+      "name": "CoreWeave"
+    },
+    {
+      "ticker": "HAL",
+      "pct": -7.97,
+      "relvol": 2.14,
+      "dollar_vol": 532476352.08,
+      "dv_pctile": 0.58,
+      "score": 15.73,
+      "why": [],
+      "name": "Halliburton"
+    },
+    {
+      "ticker": "DDOG",
+      "pct": -5.19,
+      "relvol": 3.67,
+      "dollar_vol": 3034716778.87,
+      "dv_pctile": 0.96,
+      "score": 15.65,
+      "why": [],
+      "name": "Datadog"
+    },
+    {
+      "ticker": "SPCX",
+      "pct": 3.98,
+      "relvol": 2.37,
+      "dollar_vol": 31770287372.14,
+      "dv_pctile": 1.0,
+      "score": 15.65,
+      "why": [
+        "favorite"
+      ],
+      "name": "SpaceX"
+    },
+    {
+      "ticker": "CF",
+      "pct": -7.39,
+      "relvol": 2.54,
+      "dollar_vol": 460234560.31,
+      "dv_pctile": 0.53,
+      "score": 15.54,
+      "why": [],
+      "name": "CF Industries"
+    },
+    {
+      "ticker": "PRCT",
+      "pct": 9.4,
+      "relvol": 1.05,
+      "dollar_vol": 36175191.69,
+      "dv_pctile": 0.0,
+      "score": 15.46,
+      "why": [
+        "favorite"
+      ],
+      "name": "PROCEPT BioRobotics"
+    }
+  ],
+  "earnings_today": [
+    {
+      "ticker": "COST",
+      "name": "Costco",
+      "timing": "price_reacted_today"
+    }
+  ],
+  "primary": {
+    "ticker": "AVGO",
+    "reason": "mover",
+    "change_pct": 8.72,
+    "name": "Broadcom",
+    "sector": "Information Technology",
+    "price": 350.8,
+    "market_cap_usd": 1674589298370.1511,
+    "trailingPE": 44.517765,
+    "forwardPE": 18.190378,
+    "dividendYield": 0.81,
+    "fiftyTwoWeekHigh": 495.0,
+    "fiftyTwoWeekLow": 278.0,
+    "longBusinessSummary": "Broadcom Inc. designs, develops, and supplies various semiconductor devices and infrastructure software solutions internationally. The company operates in two segments: Semiconductor Solutions and Infrastructure Software. The company offers networking connectivity, such as custom silicon solutions, ethernet switching & routing, ethernet NIC controllers, physical layer devices, and fiber optic components; wireless device connectivity, including RF semiconductor devices, connectivity solutions, cu",
+    "quarters": {
+      "period_end": [
+        "2025-07-31",
+        "2025-10-31",
+        "2026-01-31",
+        "2026-04-30",
+        "2026-07-31"
+      ],
+      "net_income": [
+        4140000000.0,
+        8518000000.0,
+        7349000000.0,
+        9310000000.0,
+        13088000000.0
+      ]
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "n/a"
+    },
+    "news": [
+      {
+        "headline": "Coherent Soars 5% as Broadcom CEO Says AI Chip Revenue “Increased 245% Year-Over-Year”",
+        "summary": "Key TakeawaysCoherent jumped 5% today as AI hardware stocks rebounded on Broadcom’s 245% jump in AI semiconductor revenue. Broadcom’s growth backs the demand Coherent says it has booked into 2028.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=3fb1fad46ea807bcb452cb940d87e7fcd44d9a81ac169e5b5804c96bad6de734",
+        "time": "2026-12-11T19:51:41+00:00"
+      },
+      {
+        "headline": "Why IREN Stock Is Falling Again",
+        "summary": "IREN still has $6 billion to raise.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=07cbcab5688ca948d23a3493ed0aa10038cd4ed8e14250138da343e987d5d675",
+        "time": "2026-12-11T19:50:01+00:00"
+      },
+      {
+        "headline": "Investing.com’s stocks of the week",
+        "summary": "Investing.com -- The Federal Reserve’s final meeting of 2026 delivered a rate hike and a hawkish signal for next year, weighing on bank stocks and impacting the AI trade.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=4b1ad2278623de74c82cec63475f48d77ae4be29a3953d050324312a82faf00a",
+        "time": "2026-12-11T19:41:20+00:00"
+      },
+      {
+        "headline": "Broadcom Soars 9% in Chip Rebound as Analyst Eyes Mystery Customer: “Perhaps the Fifth Is xAI”",
+        "summary": "Key TakeawaysBroadcom rose 9% as chips rebounded, two days after reporting revenue up 97% to $35. 4 billion.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=b7f178547b4dc772ebe1360adca951fcc6f9b20ff12deb0a8dd2c36afe7b1b87",
+        "time": "2026-12-11T19:40:37+00:00"
+      },
+      {
+        "headline": "Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck",
+        "summary": "Memory and storage leader Micron is still growing rapidly as earnings approach, but Micron stock is still on a downtrend.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=00a63fc42d6d1421d1f2b9c67b4bb44edbebf958e75b3baab716483588f848ea",
+        "time": "2026-12-11T19:18:54+00:00"
+      },
+      {
+        "headline": "Update: Technology Powers US Equity Indexes Rebound While Crude Oil Plunges",
+        "summary": "(Updates with index/price moves, macroeconomic data, and company/geopolitical news from the first pa",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=5c1d4b348dd8cfc9e26284616e7b8e8ac2d6e0ce2f5214c1ad3f35b69954ed75",
+        "time": "2026-12-11T19:12:22+00:00"
+      },
+      {
+        "headline": "Broadcom Climbs 8% as Citi Says ‘Google Demand Is Increasing,’ Weeks After Reports That Google Cut Its Chip Orders Sank the Stock",
+        "summary": "A November scare over Google's chip orders pushed Broadcom to a 52-week low, yet a blowout quarter and one bullish analyst call are changing the story. Will Google's 2027 demand match the optimism, or will the doubters be proven right?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=c7c3fb12d47fa8fa4f2b71eaab8348bbf15b9f38584b46c0ea2767f0683e6ac2",
+        "time": "2026-12-11T18:08:37+00:00"
+      },
+      {
+        "headline": "Broadcom Is Emerging as Wall Street’s New Favorite AI Chip Stock",
+        "summary": "Analysts favor Broadcom’s limited exposure to Chinese export restrictions and strong artificial-intelligence chip demand.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=9584b97b72b98cf351ecb33483548e3c65d62b9012b60813e3bef9954867ad12",
+        "time": "2026-12-11T17:56:00+00:00"
+      },
+      {
+        "headline": "Wall Street’s Hopes for a December Rally Fade With the Winter Sunlight",
+        "summary": "…and gains for the year might disappear along with them.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=6fc6ccce30594e8506e1a8fe6de12cb56e364063f11c8d912d3630d27108b5ee",
+        "time": "2026-12-11T17:47:00+00:00"
+      },
+      {
+        "headline": "Record Backlogs and a $38.7 Billion Quarterly Forecast Cap a Big Week for AI Hardware",
+        "summary": "Chip Stocks News Commentary - Three of the companies that design, connect and license the building blocks of artificial intelligence reported results between Tuesday and Thursday, and all three tied their outlooks to AI demand. A chip design software leader posted record revenue and a record backlog, a custom silicon giant guided to a quarter of roughly $38.7 billion in revenue, and an optical networking specialist raised its outlook for the coming fiscal year. Companies reporting AI infrastruct",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=ffc4148e834b5fb65fe59b0725d47cdb2f040b14594500589aeca15b424141e8",
+        "time": "2026-12-11T17:46:00+00:00"
+      },
+      {
+        "headline": "Nvidia Pays CFO $20.2M for 11-Day Stint—Broadcom Guides Q1 to $38.7B",
+        "summary": "Both chip giants posted blowout AI quarters, yet only one is stuck answering questions about a boardroom shake-up and shaky financial controls. Which stock offers the cleaner path to AI profits, and what hidden exposures could change that?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=1cbd1e39b823d37dcdad456f6df344049a59e96f1e1ead7711836cc9ca97e5c0",
+        "time": "2026-12-11T17:45:19+00:00"
+      },
+      {
+        "headline": "Stock Market Midday, Dec. 11: Tech Shares Show Signs of Recovery, Micron Climbs 7%",
+        "summary": "Today, Dec. 11, 2026, technology shares lead a rebound from Thursday's sell-off while energy stocks slide as crude prices drop.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=d2d899bbc8221aea73e8c921d644f3c2e57d484550388fd1c5145c6676e7319a",
+        "time": "2026-12-11T17:41:29+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "AVGO",
+        "period": "2026-12-01",
+        "strongBuy": 17,
+        "buy": 36,
+        "hold": 4,
+        "sell": 0,
+        "strongSell": 0
+      },
+      {
+        "symbol": "AVGO",
+        "period": "2026-11-01",
+        "strongBuy": 17,
+        "buy": 37,
+        "hold": 3,
+        "sell": 0,
+        "strongSell": 0
+      }
+    ],
+    "selection_score": 30.225,
+    "selection_reason": [
+      "favorite"
+    ],
+    "relative_volume": 1.84,
+    "peers_today": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "change_pct": 1.56
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology",
+        "change_pct": 6.62
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices",
+        "change_pct": 3.15
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel",
+        "change_pct": 2.57
+      },
+      {
+        "ticker": "TXN",
+        "name": "Texas Instruments",
+        "change_pct": 2.25
+      },
+      {
+        "ticker": "QCOM",
+        "name": "Qualcomm",
+        "change_pct": 2.43
+      }
+    ],
+    "sector_avg_change_pct": 0.8
+  },
+  "backups": [
+    {
+      "ticker": "PFG",
+      "reason": "mover",
+      "change_pct": -8.63,
+      "name": "Principal Financial Group",
+      "sector": "Financials",
+      "price": 89.64,
+      "market_cap_usd": 19037426372.25569,
+      "trailingPE": 9.982183,
+      "forwardPE": 8.935549,
+      "dividendYield": 3.47,
+      "fiftyTwoWeekHigh": 121.18,
+      "fiftyTwoWeekLow": 84.95,
+      "longBusinessSummary": "Principal Financial Group, Inc. provides retirement, asset management, and insurance products and services to businesses, individuals, and institutional clients worldwide. The company operates through Retirement and Income Solutions, Principal Asset Management, and Benefits and Protection segments. The Retirement and Income Solutions segment provides retirement, and related financial products and services. This segment offers products and services for defined contribution plans, including 401(k)",
+      "quarters": {
+        "period_end": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "net_income": [
+          213800000.0,
+          517000000.0,
+          424600000.0,
+          403400000.0,
+          631900000.0
+        ]
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "n/a"
+      },
+      "news": [
+        {
+          "headline": "Retirement plan outage offers glimpse of life in an age of cyberattacks",
+          "summary": "Principal Financial Group is in its ninth day of grappling with a suspected cyberattack, with many of its 11 million retirement plan participants still shut out of their accounts and with little indication of when they'll get back in.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a5a745455397eb1c04a2a67b0a3245221a1a1e2a3e3fab1a36cd5c3d88558ad2",
+          "time": "2026-12-11T19:44:17+00:00"
+        },
+        {
+          "headline": "Update: Principal Financial Shares Fall After Cyber Incident Causes 401(k) Disruptions for American Express, McCormick",
+          "summary": "(Updates with recent stock movement in headline and first paragraph.) Principal Financial Group (",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=1986845874d513bdb61b4382ee67540129c14ca9150f97cb2e210acc6d3c9452",
+          "time": "2026-12-11T19:09:10+00:00"
+        },
+        {
+          "headline": "Sector Update: Financial Stocks Mixed in Afternoon Trading",
+          "summary": "Financial stocks were mixed in Friday afternoon trading with the NYSE Financial Index gaining 0.1% a",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=16bc70dc9f553d6a74b7e5af1b2e863efb31e6d9ce7e25c03e4f78b0e7ed573c",
+          "time": "2026-12-11T18:51:02+00:00"
+        },
+        {
+          "headline": "3 Non Bank Financial Stocks To Watch As Big Bank Shares Slide",
+          "summary": "When big U.S. banks slide into bear market territory and headlines focus on loan stress and credit fears, attention often shifts to financial stocks that live outside the deposit game. That creates a rare reset point where overlooked insurers and asset managers can move from watchlist to action plan. This article walks through 3 stocks exposed to the same news shock and explains why each might belong on your radar now. The three stocks below are just a sampling of this theme, and the full...",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=54c2204f04822db8ce84dc890079872c4734a6f0cca5cda837d09ba93896654e",
+          "time": "2026-12-11T18:20:49+00:00"
+        },
+        {
+          "headline": "Principal Financial locked out 11M retirement savers, and nobody knows why",
+          "summary": "About 11 million people were locked out of their Principal Financial retirement savings accounts, with no restoration date or cause announced. Scott Melker discusses the details. \"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=5831fb06dbbc4552546d5a94366a1bd9fb3da4c3cd5497659e99822d74064b19",
+          "time": "2026-12-11T17:07:08+00:00"
+        },
+        {
+          "headline": "Bitcoin flashes historic bottom signals",
+          "summary": "bitcoin (BTC-USD) continues to flash bottom signals previously seen only at the depths of past bear markets, but history offers no guarantees that the lows are in. Coinbase (COIN) beats Washington in its $4 million staking case, marking another important development in the fight over crypto regulation. And Principal (PFG) locks customers out of their retirement accounts, leaving them with little explanation beyond a notice that the company detected \"suspicious activity.\" We examine the latest news in bitcoin (BTC-USD), as well as the acceptance of stablecoin by some banks.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=83c324d761c9e03cf33d337feeb150736d66835d81c057074abbe9e41a5c930f",
+          "time": "2026-12-11T16:58:58+00:00"
+        },
+        {
+          "headline": "Cyberattacks hit Australia, weigh on Huntington Bank stock",
+          "summary": "Huntington Bancshares (HBAN) stock is falling in response to a newly reported cyber incident, coming at a time when the banking sector has come under pressure. The 8:30 Hosts Julie Hyman, Jake Conley, and Pras Subramanian review the cyberattacks targeting both Huntington and various companies across Australia.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=ffd163b3e7a9672dac29ca7fc4a1b22266766a395453eefacf0d0f9f48889244",
+          "time": "2026-12-11T14:38:19+00:00"
+        },
+        {
+          "headline": "Principal outage escalates, triggering 401(k) blackouts at AmEx, McCormick, others",
+          "summary": "Investing.com -- The unprecedented web outage at major financial player Principal Financial (NASDAQ:PFG) entered its ninth day on Friday and is now impacting retirement plans at at least four major U.S. employers.American Express, McCormick, Casey’s General Stores and First Community Bankshares have disclosed retirement-plan blackouts tied to Principal’s prolonged systems outage, leaving affected participants unable to make key account transactions with no firm date for access to return.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=bccc5f486d3a7434591f75e4f97ed993c9e49cbcd41774aa246da4bba8308976",
+          "time": "2026-12-11T13:55:33+00:00"
+        },
+        {
+          "headline": "S&P 500 Premarket Movers: Gainers and Decliners Ahead of Dec. 11 Open",
+          "summary": "Premarket S&P 500 movers ahead of the Dec. 11 US open: IDEXX, United Airlines, AppLovin, Southwest and Delta gained, while Principal, Dell and APA declined.",
+          "source": "ChartMill",
+          "url": "https://finnhub.io/api/news?id=e24281e5fe3b3e31147e0e0ff4b93d594bc9038d5f24063e8ce3af1abefaf60f",
+          "time": "2026-12-11T13:36:14+00:00"
+        },
+        {
+          "headline": "Why Is Principal Financial Stock Falling?",
+          "summary": "Today's big story: Why Love The Yo-Yo Economy.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=d93477e3df7b0c381e3b4786229c03b35f0cda2eb91f5759f6bce2b385dcb64f",
+          "time": "2026-12-11T13:00:16+00:00"
+        },
+        {
+          "headline": "401(k) accounts impacted by outage",
+          "summary": "CNBC's Sharon Epperson joins 'Squawk on the Street' with the latest news surrounding retirement accounts.",
+          "source": "CNBC",
+          "url": "https://finnhub.io/api/news?id=ea3c82e1125e89c3dbcc6abe29163f48d55b70bef9cfac2b8fde9871919ef094",
+          "time": "2026-12-11T12:15:57+00:00"
+        },
+        {
+          "headline": "Principal Financial Group: A Costly Breach Of Confidence",
+          "summary": "The bear case on Principal Financial Group: its outage restricted retirement-plan transactions, with $25.5 billion in trailing-year net outflows.",
+          "source": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=7c3e124da7b57384d28ff973006c0d5a7e3b7327a5bb06fca8d1ce02c2978843",
+          "time": "2026-12-11T10:31:54+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "PFG",
+          "period": "2026-12-01",
+          "strongBuy": 0,
+          "buy": 2,
+          "hold": 13,
+          "sell": 7,
+          "strongSell": 1
+        },
+        {
+          "symbol": "PFG",
+          "period": "2026-11-01",
+          "strongBuy": 0,
+          "buy": 2,
+          "hold": 13,
+          "sell": 6,
+          "strongSell": 1
+        }
+      ],
+      "selection_score": 24.838,
+      "selection_reason": [],
+      "relative_volume": 4.69,
+      "peers_today": [
+        {
+          "ticker": "AFL",
+          "name": "Aflac",
+          "change_pct": -2.29
+        },
+        {
+          "ticker": "MET",
+          "name": "MetLife",
+          "change_pct": -3.1
+        },
+        {
+          "ticker": "PRU",
+          "name": "Prudential Financial",
+          "change_pct": -2.88
+        },
+        {
+          "ticker": "GL",
+          "name": "Globe Life",
+          "change_pct": -0.32
+        }
+      ],
+      "sector_avg_change_pct": -1.37
+    }
+  ],
+  "notes": []
+}
