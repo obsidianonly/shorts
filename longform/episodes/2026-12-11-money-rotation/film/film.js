@@ -341,7 +341,7 @@ const timelineCard = (g, x, y, u, a, b) => {
   ev.forEach((e, i) => {
     const k = b.sub && b.sub[i] != null ? eo(sgm(u, b.sub[i] - b.tb, b.sub[i] - b.tb + .5)) : reveal(u, i);
     const yy = top + i * step;
-    g.save(); g.globalAlpha *= k; g.beginPath(); g.arc(x0, yy, 13 * back(k), 0, TAU); g.fillStyle = RED; g.fill();
+    g.save(); g.globalAlpha *= k; g.beginPath(); g.arc(x0, yy, Math.max(0, 13 * back(k)), 0, TAU); g.fillStyle = RED; g.fill();
     tx(g, e[0], x0 + 34, yy + 11, { s: 32, w: 700 }); if (e[1]) tx(g, e[1], x0 + 220, yy + 10, { s: 28, c: MUTE }); g.restore();
   });
 };
