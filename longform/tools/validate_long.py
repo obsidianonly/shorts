@@ -33,14 +33,16 @@ def check_thumbnail(th, ep=None):
         errs.append(f"thumbnail.mood must be one of {'/'.join(MOODS)}")
     if "accent" in th and th["accent"] not in ACCENTS:
         errs.append(f"thumbnail.accent must be one of {'/'.join(ACCENTS)}")
-    if "layout" in th and th["layout"] not in ("fan", "web"):
-        errs.append("thumbnail.layout must be fan or web")
-    cap = 10 if th.get("layout") == "web" else 6
+    if "layout" in th and th["layout"] not in ("fan", "web", "domino"):
+        errs.append("thumbnail.layout must be fan, web or domino")
+    cap = {"web": 10, "domino": 4}.get(th.get("layout"), 6)
     logos = th.get("logos", [])
     if not isinstance(logos, list) or len(logos) > cap:
         errs.append(f"thumbnail.logos must be a list of at most {cap} tickers ({th.get('layout', 'fan')} layout)")
     else:
         for t in logos:
+            if th.get("layout") == "domino" and t in ("@house", "@bank"):
+                continue
             found = isinstance(t, str) and re.fullmatch(r"[A-Za-z0-9.\-]+", t) and (
                 (ROOT / "assets" / "logos" / f"{t}.png").exists()
                 or (ep is not None and (Path(ep) / "film" / "logos" / f"{t}.png").exists()))

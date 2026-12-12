@@ -67,6 +67,8 @@ def build(ep, out):
     for f in FONTS:
         shutil.copy(f, work / "fonts")
     for t in spec.get("logos", []):
+        if t.startswith("@"):
+            continue  # built-in icon (domino layout)
         p = logo_path(ep, t)
         if p:
             copy_logo(p, work / "logos" / f"{t}.png")

@@ -1,6 +1,7 @@
 // 1280x720 YouTube thumbnail (lemo page contract: READY, DUR, render(t)). Spec: spec.json next to this page:
 // {"text": ["line 1", "line 2"], "mood": "talk|happy|worried", "logos": ["NVDA", ...], "accent": "red|green|yellow",
-//  "layout": "fan" (default, <= 6 logos) | "web" (<= 10 logos linked as a network)}
+//  "layout": "fan" (default, <= 6 logos) | "web" (<= 10 logos linked as a network)
+//  | "domino" (no host: a red FED domino falling into <= 4 logo dominoes; optional "first": label on the red one)}
 (async function () {
   const spec = await (await fetch('spec.json')).json();
   const ACC = { red: '#ff3b3b', green: '#2bff88', yellow: '#ffd21f' };
@@ -26,7 +27,10 @@
   g += `<g transform="translate(${e[0] - 40} ${e[1] + (up ? 40 : -40)}) rotate(${ang * 180 / Math.PI})" opacity=".55"><polygon points="40,0 -26,-34 -26,34" fill="${col}"/></g>`;
   bg.innerHTML = g;
 
-  $('host').innerHTML = hostSVG(mood, mood === 'worried' ? 3 : mood === 'talk' ? 2 : 0, false);
+  const domino = spec.layout === 'domino';
+  if (domino) $('host').remove();
+  else $('host').innerHTML = hostSVG(mood, mood === 'worried' ? 3 : mood === 'talk' ? 2 : 0, false);
+  if (domino) $('text').classList.add('wide');
 
   // text lines: Thai chunks never break (nowrap), each line shrinks to fit the text column
   const lines = (spec.text || []).slice(0, 2);
@@ -42,7 +46,39 @@
   });
 
   const web = spec.layout === 'web';
-  if (!web) {
+  if (domino) {
+    // a chain of dominoes falling left to right, each leaning on the next: the first (accent, labelled) starts it.
+    // logos: tickers, or built-in icons "@house" / "@bank" (drawn here, no file)
+    const ICON = {
+      house: `<svg viewBox="0 0 100 100"><path d="M10 50 L50 14 L90 50" fill="none" stroke="#111" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/><path d="M22 46 V88 H78 V46" fill="#111"/><rect x="42" y="62" width="16" height="26" fill="#f4efe3"/></svg>`,
+      bank: `<svg viewBox="0 0 100 100"><path d="M8 36 L50 12 L92 36 Z" fill="#111"/><rect x="14" y="40" width="72" height="7" fill="#111"/><g fill="#111"><rect x="20" y="50" width="10" height="30"/><rect x="38" y="50" width="10" height="30"/><rect x="56" y="50" width="10" height="30"/><rect x="74" y="50" width="10" height="30" transform="translate(-4 0)"/></g><rect x="10" y="82" width="80" height="9" fill="#111"/></svg>` };
+    const L = $('logos'); L.classList.add('domino');
+    const logos = (spec.logos || []).slice(0, 4), n = logos.length + 1;
+    const W = 160, H = 330, base = 372;
+    const tilts = [56, 41, 27, 14, 3].slice(5 - n);
+    const PIPS = [[1], [0, 2], [0, 1, 2], [0, 2, 3, 5], [0, 1, 2, 3, 4, 5]];
+    let x = 70;
+    for (let i = 0; i < n; i++) {
+      const th = tilts[i] * Math.PI / 180;
+      const el = document.createElement('div'); el.className = 'dom' + (i === 0 ? ' first' : '');
+      el.style.left = x + 'px'; el.style.top = (base - H) + 'px';
+      el.style.transform = `rotate(${tilts[i]}deg)`; el.style.zIndex = 10 - i;
+      const top = document.createElement('div'); top.className = 'half';
+      if (i === 0) { el.style.background = accent; top.innerHTML = `<b>${spec.first || 'FED'}</b>`; }
+      else {
+        const t = logos[i - 1];
+        if (t.startsWith('@')) top.innerHTML = ICON[t.slice(1)] || '';
+        else { const img = document.createElement('img'); img.src = `logos/${t}.png`; top.appendChild(img); }
+      }
+      const bot = document.createElement('div'); bot.className = 'half pips';
+      if (i === 0) bot.innerHTML = '<b class="pct">%</b>';
+      else for (let k = 0; k < 6; k++) bot.innerHTML += `<span style="opacity:${PIPS[(i + 1) % 5].includes(k) ? 1 : 0}"></span>`;
+      el.append(top, bot);
+      L.appendChild(el);
+      // the next domino's left face sits where this one's top corner lands
+      x = x + W + H * Math.sin(th) * 0.8 - W * (1 - Math.cos(th)) - 4;
+    }
+  } else if (!web) {
     // logos: white rounded tiles in a slight fan along the bottom right
     const logos = (spec.logos || []).slice(0, 6);
     const n = logos.length, step = n > 1 ? Math.min(176, (700 - 158) / (n - 1)) : 0;
@@ -77,8 +113,8 @@
 
   await document.fonts.load('700 100px Mitr');
   await document.fonts.ready;
-  await Promise.all([...document.images].map(i => i.decode().catch(() => {})));
-  const colW = web ? 800 : 760, maxPx = web ? 132 : 170, minPx = 60;
+  await Promise.all([...document.images].filter(i => i.src).map(i => i.decode().catch(() => {})));
+  const colW = domino ? 1180 : web ? 800 : 760, maxPx = domino ? 150 : web ? 132 : 170, minPx = 60;
   box.querySelectorAll('.line').forEach(el => {
     el.style.fontSize = maxPx + 'px';
     const w = el.getBoundingClientRect().width;

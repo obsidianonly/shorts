@@ -22,6 +22,18 @@
   #logos.web{left:470px;top:350px;width:780px;height:370px}
   .tile.sm{width:108px;height:108px;border-radius:24px;box-shadow:0 6px 0 rgba(0,0,0,.45),0 10px 22px rgba(0,0,0,.6)}
   .tile.sm img{width:76px;height:76px}
+  #text.wide{left:48px;top:18px;width:1200px}
+  #logos.domino{left:0;top:340px;width:1280px;height:380px}
+  .dom{position:absolute;width:160px;height:330px;border-radius:20px;background:#f4efe3;transform-origin:100% 100%;
+    border:7px solid #05070f;box-shadow:12px 10px 0 #05070f,0 22px 40px rgba(0,0,0,.65);
+    display:flex;flex-direction:column}
+  .dom .half{flex:1;display:flex;align-items:center;justify-content:center}
+  .dom .half:first-child{border-bottom:7px solid #05070f}
+  .dom .half img,.dom .half svg{width:118px;height:118px;object-fit:contain}
+  .dom .pips{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);padding:20px 28px;gap:6px}
+  .dom .pips span{width:30px;height:30px;border-radius:50%;background:#05070f;justify-self:center;align-self:center}
+  .dom.first b{font:700 70px/1 'Mitr';color:#fff;-webkit-text-stroke:4px #05070f;paint-order:stroke fill}
+  .dom.first b.pct{font-size:96px}
 </style></head>
 <body>
 <div id="stage">
