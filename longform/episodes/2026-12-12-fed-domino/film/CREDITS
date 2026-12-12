@@ -1,0 +1,16 @@
+Third-party assets in the body film of "โดมิโนดอกเบี้ย Fed" (2026-12-12)
+
+Imagery (fetched through the Microsoft Planetary Computer data API, tools/fetch_plates.py; plates/plates.json logs
+each plate's collection, zoom, tile bounds and date window):
+- USGS NAIP aerial imagery (2022-2025), public domain. Washington DC, Queen Creek AZ, Santa Clara CA, Lower Manhattan NY.
+- Copernicus Sentinel-2 L2A (May-Sep 2025): "Contains modified Copernicus Sentinel data 2025". Free, credit required.
+- NASA MODIS MOD09A1 8-day surface reflectance (June 10-17, 2025), public domain.
+No borders are drawn; no map data beyond the imagery.
+
+Data drawn as traces (series.json): FRED, Federal Reserve Bank of St. Louis (DFEDTARU, DFEDTARL, MORTGAGE30US
+(Freddie Mac), DGS10, SP500, NASDAQCOM), downloaded 2026-12-12. Readings: ../data.json (sources listed there).
+
+Fonts: Mitr (SIL OFL 1.1), IBM Plex Mono (SIL OFL 1.1), from assets/fonts.
+Voice: Google Gemini TTS (voice Charon), made by the channel's L1 workflow.
+Music: chosen in script.json from longform/music (see longform/music/credits.json).
+Techniques follow the Lemo-Opuscar "Satellite Briefing" style guide (MIT); no demo code or assets are used.
