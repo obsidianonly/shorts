@@ -2,3 +2,5 @@ node_modules/
 __pycache__/
 episodes/*/build/
 episodes/*/final.mp4
+storybook/*/build/
+storybook/*/final.mp4

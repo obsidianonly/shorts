@@ -15,11 +15,11 @@ const path = require('path');
   const themed = show.theme && show.theme !== 'classic';
   const errors = [];
   page.on('pageerror', e => errors.push(String(e)));
-  await page.goto('file://' + path.resolve(__dirname, themed ? 'themed.html' : 'template.html'));
+  await page.goto('file://' + path.resolve(__dirname, show.page || (themed ? 'themed.html' : 'template.html')));
   await page.evaluate(s => { window.SHOW = s; }, show);
   await page.evaluate(async () => {
     const T = window.THEMES && window.SHOW.theme && window.THEMES[window.SHOW.theme];
-    const fonts = (T && T.fonts) || ['700 40px Mitr', '500 40px Mitr', '40px Itim'];
+    const fonts = window.SHOW.fonts || (T && T.fonts) || ['700 40px Mitr', '500 40px Mitr', '40px Itim'];
     for (const f of fonts) await document.fonts.load(f, 'กขคABC123');
     await document.fonts.ready;
     await Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; })));

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8">
+<style>
+  @font-face{font-family:'Kanit';font-weight:700;font-display:block;src:url('../assets/fonts/Kanit-Bold.ttf')}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:#24163a}
+  #stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+  .art{position:absolute;inset:0}
+  #shade{position:absolute;left:0;right:0;top:1080px;height:560px;background:linear-gradient(180deg,rgba(28,14,40,0) 0%,rgba(28,14,40,.38) 45%,rgba(28,14,40,.38) 60%,rgba(28,14,40,0) 100%)}
+  #sub{position:absolute;left:70px;right:70px;top:1235px;text-align:center;font:700 86px/1.22 Kanit;color:#fff;
+    -webkit-text-stroke:16px #2a1638;paint-order:stroke fill;text-shadow:0 8px 0 rgba(30,14,44,.55);transform-origin:50% 60%}
+</style></head>
+<body>
+<div id="stage"><div class="art" id="a0"></div><div class="art" id="a1"></div><div id="shade"></div><div id="sub"></div></div>
+<script src="storybook/kit.js"></script>
+<script src="storybook/scenes.js"></script>
+<script>
+  const FADE = 0.45;
+  window.build = function () {
+    const S = window.SHOW; window.SC = S.timing.scenes; window.SUBS = S.timing.subs; window.ARTS = S.script.scenes.map(s => s.art);
+  };
+  function idx(t) { let i = 0; SC.forEach((s, k) => { if (t >= s.start) i = k; }); return i; }
+  window.render = function (t) {
+    const i = idx(t), sc = SC[i], d = sc.end - sc.start, lt = t - sc.start;
+    const a0 = document.getElementById('a0'), a1 = document.getElementById('a1');
+    if (i > 0 && lt < FADE) {
+      const p = SC[i - 1], pd = p.end - p.start;
+      a0.innerHTML = SBScenes.scene(ARTS[i - 1], t - p.start, pd); a0.style.opacity = 1;
+      a1.innerHTML = SBScenes.scene(ARTS[i], lt, d); a1.style.opacity = (lt / FADE).toFixed(3);
+    } else {
+      a0.innerHTML = SBScenes.scene(ARTS[i], lt, d); a0.style.opacity = 1; a1.innerHTML = ''; a1.style.opacity = 0;
+    }
+    const el = document.getElementById('sub');
+    const sb = SUBS.find(x => t >= x.start && t < x.end);
+    if (!sb) { el.textContent = ''; return; }
+    if (el.textContent !== sb.text) el.textContent = sb.text;
+    const q = Math.min(1, (t - sb.start) / 0.14);
+    el.style.opacity = q.toFixed(3);
+    el.style.transform = `scale(${(0.9 + 0.1 * q).toFixed(3)})`;
+  };
+</script>
+</body></html>
