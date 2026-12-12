@@ -43,9 +43,9 @@
     const flash = Math.max(0, 1 - Math.abs(((t + 0.6) % 3.2) - 0.15) / 0.15);
     const layers = [
       [0, SB.sky(C.storm, C.storm2, 'g2') + `<rect x="-400" y="-400" width="1880" height="2720" fill="#fff6d8" opacity="${f(flash * 0.18)}"/>`],
-      [0.2, SB.cloud(200 + t * 12, 260, 2.2, '#3a2d52') + SB.cloud(820 - t * 10, 420, 2.6, '#33284a') + SB.lightning(170, 430, 1.4, flash)],
+      [0.2, SB.cloud(200 + t * 12, 260, 2.2, '#3a2d52') + SB.cloud(820 - t * 10, 420, 2.6, '#33284a') + SB.lightning(860, 300, 1.3, flash)],
       [0.5, SB.hill('M-300,1500 L-300,1180 C200,1120 700,1150 1400,1100 L1400,1500Z', '#2a2040') +
-        SB.sapling(880, 1180, 0.9, 1, t * 3) + SB.rain(t, 70, 9, [-200, -200, 1500, 1700], C.lav3, 0.35)],
+        SB.sapling(150, 1190, 0.9, 1, t * 3) + SB.rain(t, 70, 9, [-200, -200, 1500, 1700], C.lav3, 0.35)],
       [1, SB.sage(470, 860, 1.45, { t, hand: true, look: -6 })],
       [1.2, `<rect x="-400" y="1500" width="1880" height="900" fill="#1f1830" opacity="0.0"/>`],
     ];
@@ -77,8 +77,8 @@
 
   // 4. Weak trees are taken out and stronger ones planted: the index changes its members.
   S.replace = (t, d) => {
-    const p = clamp((t - 0.6) / Math.max(1, d * 0.45));      // withered tree fades/tilts
-    const q = clamp((t - d * 0.35) / Math.max(1, d * 0.45)); // sapling grows
+    const p = clamp((t - d * 0.12) / Math.max(1, d * 0.3));   // withered tree fades/tilts
+    const q = clamp((t - d * 0.3) / Math.max(1, d * 0.35));  // sapling grows
     let leaves = '';
     const r = rng(21);
     for (let i = 0; i < 9; i++) {
@@ -94,7 +94,7 @@
         SB.roundTree(560, 1000, 0.6, { seed: 6, leaf: C.lav3, fruit: C.orange })],
       [0.6, SB.hill('M-300,2300 L-300,1340 C200,1300 800,1320 1400,1290 L1400,2300Z', C.plum2)],
       [1, SB.witheredTree(330, 1440, 1.25, { tilt: -p * 10, op: 1 - p * 0.85 }) + leaves +
-        SB.sapling(760, 1440, 1.5, ease(q), t) + sparkle +
+        SB.sapling(760, 1440, 1.8, ease(q), t) + sparkle +
         `<ellipse cx="330" cy="1446" rx="120" ry="20" fill="${C.bark}" opacity="0.5"/>`],
     ];
     return compose(layers, { s0: 1.0, s1: 1.08, x0: 20, x1: -20 }, t / d);
