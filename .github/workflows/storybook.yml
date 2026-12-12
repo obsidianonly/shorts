@@ -57,6 +57,17 @@ jobs:
             ${{ steps.ep.outputs.dir }}/build/*.jpg
             ${{ steps.ep.outputs.dir }}/build/show.json
           retention-days: 7
+      - name: Save preview stills on this branch (render-only runs)
+        if: ${{ hashFiles(format('{0}/HOLD', steps.ep.outputs.dir)) != '' }}
+        run: |
+          D="${{ steps.ep.outputs.dir }}"
+          mkdir -p "$D/preview" && rm -f "$D/preview/"*.jpg
+          for f in "$D"/build/*_t*.jpg; do ffmpeg -y -loglevel error -i "$f" -vf scale=540:-1 -q:v 4 "$D/preview/$(basename "$f")"; done
+          python3 -c "import json;t=json.load(open('$D/build/show.json'))['timing'];json.dump({'total':t['total'],'scenes':t['scenes'],'subs':t['subs']},open('$D/preview/timing.json','w'),ensure_ascii=False,indent=1)"
+          git config user.name "shorts-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$D/preview"
+          git commit -m "storybook preview stills [skip ci]" && git push origin HEAD:${{ github.ref_name }} || true
       - name: Upload to YouTube (private)
         if: ${{ hashFiles(format('{0}/HOLD', steps.ep.outputs.dir)) == '' && hashFiles(format('{0}/youtube.json', steps.ep.outputs.dir)) == '' }}
         env:
