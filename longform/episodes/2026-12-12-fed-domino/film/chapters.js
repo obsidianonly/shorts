@@ -286,12 +286,14 @@ export const CHAPTERS = {
       g.save(); g.globalAlpha = a_; dimRect(g, 1);
       txt(g, 'JPMorgan · รายได้ดอกเบี้ยสุทธิ (พันล้านดอลลาร์)', 200, 230, 42);
       txt(g, 'ที่มา: JPMorgan Chase งบการเงินปี 2023', 200, 900, 24, '#8E979B');
+      halo(g, () => { g.beginPath(); g.moveTo(220, 800); g.lineTo(1120, 800); }, 1.4);
       nii.forEach(([t0, yr, v], n) => {
-        const p = easeOut(prog(t, t0, 1)); if (p <= 0) return;
-        const x = 260 + n * 300, y1 = 800, hh = 520 * parseFloat(v) / 100 * p;
+        const x = 260 + n * 300, y1 = 800;
+        txt(g, yr, x + 80, y1 + 46, 30, '#C9D0D3', 500, 'center');
+        const p = easeOut(prog(t, t0 - .4, 1)); if (p <= 0) return;
+        const hh = 520 * parseFloat(v) / 100 * p;
         g.fillStyle = n === 2 ? 'rgba(255,190,85,.7)' : 'rgba(242,245,246,.3)'; g.fillRect(x, y1 - hh, 160, hh);
         halo(g, () => { g.beginPath(); g.rect(x, y1 - hh, 160, hh); }, 1.6);
-        txt(g, yr, x + 80, y1 + 46, 30, '#C9D0D3', 500, 'center');
         txt(g, v, x + 80, y1 - hh - 20, 44, n === 2 ? AMBER : WHITE, 700, 'center', clamp(p * 2 - 1));
       });
       g.restore();
