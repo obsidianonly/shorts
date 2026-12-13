@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-13",
+  "date_th": "13 ธ.ค. 2569",
+  "day_type": "sunday",
+  "pattern": "mystery",
+  "title": "สัปดาห์หน้าต้องจับตา! Oracle-Micron-Nike ประกาศงบ 📅 #shorts",
+  "description": "หลังตลาดหุ้นสหรัฐฯ ร่วงทั้งสัปดาห์ เพราะกังวลเรื่องเงินทุนสร้างศูนย์ข้อมูลเอไอและดอกเบี้ยที่อาจขึ้นอีก\nสัปดาห์หน้ามีงบของ Oracle (14 ธ.ค.), Nike (16 ธ.ค.) และ Micron (17 ธ.ค.) ที่ตลาดรอดู",
+  "tags": ["หุ้นอเมริกา", "หุ้นสหรัฐ", "ORCL", "MU", "NKE", "งบการเงิน", "shorts"],
+  "sources": [
+    {"name": "CNBC", "title": "AI financing fears and a hawkish Fed hammer stocks", "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html"},
+    {"name": "Reuters", "title": "Wall St tumbles as AI fears jolt tech, more rate hikes seen", "url": "https://www.devdiscourse.com/article/international/4019684-us-stocks-wall-st-tumbles-as-ai-fears-jolt-tech-more-rate-hikes-seen"},
+    {"name": "S&P Global Market Intelligence", "title": "Micron: a look at memory ahead of Q1 2027 earnings", "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/micron-a-look-at-memory-ahead-of-q1-2027-earning"},
+    {"name": "Yahoo Finance", "title": "SPY QQQ DIA weekly prices", "url": "https://finance.yahoo.com/"}
+  ],
+  "scenes": [
+    {"type": "hook", "kicker": "สัปดาห์หน้า", "name": "ใครจะประกาศงบ?", "badge": "S&P ▼3.1%", "icon": "calendar", "headline": "ตลาดร่วงทั้งสัปดาห์ แล้วต่อไปล่ะ?",
+     "narration": "ตลาดร่วงหนัก! สัปดาห์ที่แล้ว ดัชนีเอสแอนด์พี ลดลงสามจุดหนึ่งเปอร์เซ็นต์ แล้วสัปดาห์หน้า จะเป็นยังไงต่อ?"},
+    {"type": "stats", "title": "สัปดาห์ที่ผ่านมา",
+     "items": [
+       {"label": "S&P 500", "value": "▼3.13%", "sub": "รายสัปดาห์", "trend": "down"},
+       {"label": "Nasdaq 100", "value": "▼2.11%", "sub": "รายสัปดาห์", "trend": "down"},
+       {"label": "Dow Jones", "value": "▼3.42%", "sub": "รายสัปดาห์", "trend": "down"}
+     ],
+     "narration": "ทั้งสามดัชนีหลักของสหรัฐฯ ติดลบหมด เอสแอนด์พีลดสามจุดหนึ่งสาม แนสแด็กลดสองจุดหนึ่งหนึ่ง ส่วนดาวโจนส์ลดหนักสุด สามจุดสี่สองเปอร์เซ็นต์"},
+    {"type": "news", "headline": "ทำไมตลาดถึงสะดุ้ง?", "bullets": ["กังวลเงินทุนสร้างศูนย์ข้อมูลเอไอ", "เฟดส่งสัญญาณอาจขึ้นดอกเบี้ยอีก", "หุ้นเทคโนโลยีโดนหนักสุด"], "source": "CNBC / Reuters",
+     "narration": "สาเหตุหลักมีสองอย่าง อย่างแรก คือความกังวลว่า บริษัทที่สร้างศูนย์ข้อมูลเอไอ หาเงินทุนไม่ทัน อย่างที่สอง คือเฟดส่งสัญญาณว่า อาจขึ้นดอกเบี้ยอีก หุ้นเทคโนโลยีเลยโดนหนักสุด"},
+    {"type": "list", "title": "งบที่ต้องจับตาสัปดาห์หน้า",
+     "items": [
+       {"ticker": "ORCL", "name": "Oracle", "value": "จ. 14 ธ.ค.", "trend": ""},
+       {"ticker": "NKE", "name": "Nike", "value": "พ. 16 ธ.ค.", "trend": ""},
+       {"ticker": "MU", "name": "Micron", "value": "พฤ. 17 ธ.ค.", "trend": ""},
+       {"ticker": "ACN", "name": "Accenture", "value": "พฤ. 17 ธ.ค.", "trend": ""}
+     ],
+     "narration": "แต่ที่น่าสนใจคือ สัปดาห์หน้ามีงบบริษัทใหญ่เรียงกันมา วันจันทร์ออราเคิล วันพุธไนกี้ วันพฤหัสไมครอน กับแอคเซนเจอร์ ตลาดจะได้ดูกันว่า เอไอยังไปต่อไหม"},
+    {"type": "news", "ticker": "ORCL", "headline": "ออราเคิล: ตัวชี้วัดเรื่องเงินทุนเอไอ", "bullets": ["ประกาศหลังตลาดปิด วันจันทร์", "นักวิเคราะห์คาด EPS $1.93", "ตลาดดูเรื่องหนี้และลูกค้าเอไอ"], "source": "ข้อมูลจาก data.json / Reuters",
+     "narration": "ออราเคิลประกาศหลังตลาดปิดวันจันทร์ นักวิเคราะห์คาดกำไรต่อหุ้น หรือ EPS หนึ่งจุดเก้าสามดอลลาร์ ตลาดจะดูว่าบริษัทแบกหนี้แค่ไหน เพื่อสร้างศูนย์ข้อมูลเอไอ"},
+    {"type": "news", "ticker": "MU", "headline": "ไมครอน: ชิปหน่วยความจำเอไอ", "bullets": ["ประกาศหลังตลาดปิด วันพฤหัส", "ราคาชิปความจำพุ่งแรง", "ถามว่าบูมนี้อยู่ได้อีกนานไหม"], "source": "S&P Global Market Intelligence",
+     "narration": "ส่วนไมครอน ผู้ผลิตชิปหน่วยความจำ ประกาศวันพฤหัส ราคาชิปความจำสูงขึ้นมาก เพราะกำลังผลิตใหม่ยังไม่มา คำถามใหญ่คือ ช่วงบูมนี้จะอยู่ได้อีกนานแค่ไหน"},
+    {"type": "outro", "cta": "กดติดตาม",
+     "narration": "ติดตามช่อง หุ้นอเมริกา ไว้ แล้วมาดูกันว่า งบของสัปดาห์หน้า จะทำให้ตลาดฟื้น หรือร่วงต่อ"}
+  ]
+}
