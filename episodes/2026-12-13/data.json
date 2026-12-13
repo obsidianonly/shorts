@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-13",
+  "date_th": "13 ธ.ค. 2569",
+  "day_type": "sunday",
+  "generated_at": "2026-12-13T09:18:28.191583+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 705.29,
+      "last_date": "2026-12-11",
+      "day_change_pct": 0.25,
+      "week_change_pct": -3.13
+    },
+    "QQQ": {
+      "last_close": 640.57,
+      "last_date": "2026-12-11",
+      "day_change_pct": 1.26,
+      "week_change_pct": -2.11
+    },
+    "DIA": {
+      "last_close": 490.21,
+      "last_date": "2026-12-11",
+      "day_change_pct": -0.28,
+      "week_change_pct": -3.42
+    }
+  },
+  "upcoming_earnings": [
+    {
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "date": "2026-12-17",
+      "hour": "amc",
+      "eps_estimate": 39.3915,
+      "market_cap_usd": 858861541362.75
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "date": "2026-12-14",
+      "hour": "amc",
+      "eps_estimate": 1.9338,
+      "market_cap_usd": 302978868861.729
+    },
+    {
+      "ticker": "ACN",
+      "name": "Accenture",
+      "date": "2026-12-17",
+      "hour": "bmo",
+      "eps_estimate": 3.9896,
+      "market_cap_usd": 141144900575.0595
+    },
+    {
+      "ticker": "CTAS",
+      "name": "Cintas",
+      "date": "2026-12-17",
+      "hour": "bmo",
+      "eps_estimate": 1.393,
+      "market_cap_usd": 88583481043.23758
+    },
+    {
+      "ticker": "NKE",
+      "name": "Nike, Inc.",
+      "date": "2026-12-16",
+      "hour": "amc",
+      "eps_estimate": 0.3801,
+      "market_cap_usd": 50738149371.99986
+    },
+    {
+      "ticker": "CCL",
+      "name": "Carnival Corporation",
+      "date": "2026-12-18",
+      "hour": "bmo",
+      "eps_estimate": 0.2214,
+      "market_cap_usd": 39612213169.31266
+    },
+    {
+      "ticker": "PAYX",
+      "name": "Paychex",
+      "date": "2026-12-17",
+      "hour": "",
+      "eps_estimate": 1.3009,
+      "market_cap_usd": 39378560900.98957
+    },
+    {
+      "ticker": "DRI",
+      "name": "Darden Restaurants",
+      "date": "2026-12-18",
+      "hour": "bmo",
+      "eps_estimate": 2.2831,
+      "market_cap_usd": 26240176302.90857
+    }
+  ],
+  "next_week_trading_days": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+  ],
+  "market_news": [
+    {
+      "headline": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters",
+      "summary": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
+      "time": "2026-12-13T03:16:52+00:00"
+    },
+    {
+      "headline": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
+      "summary": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
+      "time": "2026-12-12T20:54:19+00:00"
+    },
+    {
+      "headline": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "time": "2026-12-12T20:28:14+00:00"
+    },
+    {
+      "headline": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says - Reuters",
+      "summary": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
+      "time": "2026-12-12T18:34:20+00:00"
+    },
+    {
+      "headline": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority - Reuters",
+      "summary": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlhzZzN0aHF2dmJJMDVtWElUQ1NnTXQzd3oxLXlNSVlKNEh2bVNQRGw1VFVOY1V3cGNseUpvM0VvYTFyYlZOZ1ZoT1EtLU1NV2xGVUxqUmVzSWo2SmZDVUI0RlNsa0ljMXZEMHA0RThNQ0tMWXhrQUFYN2h2am9aalFVM3Q0ZEd1aC1NVlJzX0MxN0FYdU9OanFERV9IVUxYSFc5U0tBNHpVYWZfdHdDekNtSVpSTjJwR2ZlMGp6ZzhpcFRRcXpubDNUSVU5WjA?oc=5",
+      "time": "2026-12-12T16:50:49+00:00"
+    },
+    {
+      "headline": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says - Reuters",
+      "summary": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2dMMmNTcTAwNXlSQUNVaU9Kdk9ZQl85d3NSWGF0dEdNSnUwSzV2eTh0c2RlcXVwcDR1ZEFFNjd5SU5ZQ3lTWnQ2VUVzczUzX3A2a1lvNzh6NTVuMGgtTVR2MVA5S0hyalhTUGNxeHNrYk91WlJwS2RmbEl1Y19zN0FFMUZkVzFPbHVVMVJzdkhCVzk3dG80TFREZ0QtZXVDc2FIVWxRc0dYc3d6MVpBWFlNVjRfYzVrWnRmSWtHZlgwUGJm?oc=5",
+      "time": "2026-12-12T16:44:31+00:00"
+    },
+    {
+      "headline": "Trump to host Xi for dinner at end of G20 summit - Reuters",
+      "summary": "Trump to host Xi for dinner at end of G20 summit  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
+      "time": "2026-12-12T16:23:57+00:00"
+    },
+    {
+      "headline": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+      "summary": "We trimmed a number of trim positions and selectively bought the dip in other names.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+      "time": "2026-12-12T15:33:14+00:00"
+    },
+    {
+      "headline": "Egypt gains access to $2.3 billion after IMF completes final reviews - Reuters",
+      "summary": "Egypt gains access to $2.3 billion after IMF completes final reviews  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZUJSOWhubEFSdEw2d21uZWFsQm5VYjZUTnpFbThBZy1ZaVRpVm1zZXJFS21wWldwY1JaVXJ5Qm1SdkFjZXNJbmVBdWwyWmJXSE5KSmJ5RHJpNnV2WjJaOEhZUTFSdFRWQWp2aVpSZjFYWVp5cHluTXU3SmRGSlVDU0FybzVraUdmSkJ3UWJONVNHa19ldXZrU1J6clBGQXpHYmZRaDJIbS1qTnlZcEdEMWVB?oc=5",
+      "time": "2026-12-12T15:26:16+00:00"
+    },
+    {
+      "headline": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say - Reuters",
+      "summary": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLVU5MXNHdzhzajhENFlvWENDa1hYaHVDeXZBYzAxT0hnaTZOdlNNc1pmX0tCRDJzazRNeXhqZ0dJc1hpdVVzR3VqdUs3bFlLN1MxWWFtbUR4LUE1QnB0dVV3bF90LS1MVTJYSGdZMXBQSEo3ODlKeFNHRmZUaVZfV3lsSmk0ZXowMW5uNDhjbF9KSTNVaEhyWGpXZnNLZ0JYMzY1dEMwMndwamJHeFd6dlFtUE0xZUVKQTlVeDZNN0cwV1pTNWFfaG5JRnRSSTg?oc=5",
+      "time": "2026-12-12T15:01:34+00:00"
+    }
+  ],
+  "notes": []
+}
