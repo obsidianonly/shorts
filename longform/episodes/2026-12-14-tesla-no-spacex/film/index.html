@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><title>Tesla ไม่มี SpaceX: body film</title>
+<style>
+@font-face{font-family:'Itim';font-weight:400;src:url('lf/fonts/Itim-Regular.ttf')}
+@font-face{font-family:'Mitr';font-weight:500;src:url('lf/fonts/Mitr-Medium.ttf')}
+@font-face{font-family:'IBM Plex Mono';font-weight:400;src:url('lf/fonts/IBMPlexMono-SemiBold.ttf')}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#0D1116}
+#s{position:relative;width:1920px;height:1080px}canvas{position:absolute;left:0;top:0;display:block}
+#note{position:absolute;left:52px;bottom:46px;width:150px;height:30px;font:400 22px 'IBM Plex Mono';color:#E7F0F9;letter-spacing:2px;z-index:3}
+</style></head>
+<body><div id="s"><canvas id="c" width="1920" height="1080"></canvas><div id="note"></div></div>
+<script src="lf/subs.js"></script>
+<script type="module">
+import { init, frame, texts, BEATS } from './bp.js';
+import { CHAPTERS } from './chapters.js';
+const ch = parseInt(new URLSearchParams(location.search).get('ch') || '1', 10);
+const tm = await (await fetch('lf/timings.json')).json();
+const seg = tm.segments['ch' + ch];
+const data = await (await fetch('lf/data.json')).json();
+// subtitles as drawing notes: a translucent blue box with a double white rule, bottom left
+const subs = LF.mountSubs(document.getElementById('s'));
+Object.assign(subs.style, { left: '52px', bottom: '40px', transform: 'none', textAlign: 'left', maxWidth: '1380px',
+  borderRadius: '0', border: '1.5px solid #E7F0F9', outline: '1px solid rgba(231,240,249,.7)', outlineOffset: '5px',
+  padding: '16px 30px 16px 128px', background: 'rgba(12,28,62,.80)', color: '#F2F7FC', fontFamily: 'Itim', fontWeight: '400' });
+await document.fonts.load('400 40px Itim', 'ก'); await document.fonts.load('500 40px Mitr', 'ก'); await document.fonts.load("400 26px 'IBM Plex Mono'", 'A');
+const g = document.getElementById('c').getContext('2d');
+init(g, data, seg, ch, CHAPTERS);
+window.DUR = seg.total;
+window.BEATS = BEATS;
+const note = document.getElementById('note');
+window.render = t => {
+  frame(g, t); LF.drawSubs(subs, seg.subs, t);
+  const k = (seg.subs || []).findIndex(s => t >= s.start && t < s.end);
+  note.textContent = k >= 0 ? `NOTE ${ch}.${k + 1}` : '';
+  note.style.bottom = (40 + subs.offsetHeight - 44) + 'px';
+};
+window.TEXTS = t => { window.render(t); return texts(); };
+window.render(0); window.READY = true;
+</script></body></html>
