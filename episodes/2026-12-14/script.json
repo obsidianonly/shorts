@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-14",
+  "date_th": "14 ธ.ค. 2569",
+  "day_type": "trading",
+  "pattern": "mystery",
+  "title": "ยาเม็ดแห่งความหวังล้มเหลว! BMY ร่วงหนัก 💊 #shorts",
+  "description": "บริสตอล ไมเออร์ส สควิบบ์ (BMY) ร่วง 8.4% หลังยาป้องกันโรคหลอดเลือดสมองตัวใหม่ milvexian ที่พัฒนาร่วมกับ J&J ไม่ผ่านเป้าหมายหลักในการทดลองเฟส 3\nหุ้นเพื่อนในกลุ่มยาแทบไม่ขยับ แปลว่าเป็นข่าวของบริษัทเอง\nรอดูผลการทดลองอีกตัวต้นปี 2570",
+  "tags": [
+    "หุ้นอเมริกา",
+    "หุ้นสหรัฐ",
+    "BMY",
+    "Bristol Myers Squibb",
+    "หุ้นยา",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "name": "Bloomberg",
+      "title": "Bristol Myers and J&J's Stroke Drug Fails in Late-Stage Study",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/bristol-myers-and-j-j-s-stroke-drug-fails-in-late-stage-study"
+    },
+    {
+      "name": "Fierce Biotech",
+      "title": "BMS, J&J's blood thinner suffers 2nd phase 3 flop, pinning blockbuster hopes on AF readout",
+      "url": "https://www.fiercebiotech.com/biotech/bms-and-jjs-blood-thinner-suffers-second-phase-3-flop-leaving-blockbuster-hopes-afib"
+    },
+    {
+      "name": "Clinical Trials Arena",
+      "title": "BMS and J&J's milvexian fails in second Phase III trial",
+      "url": "https://www.clinicaltrialsarena.com/news/bms-milvexian-phase-iii-librexia-stroke-secondary-stroke-prevention-fail/"
+    },
+    {
+      "name": "Benzinga",
+      "title": "Why Is Bristol Myers Squibb Stock Falling Today?",
+      "url": "https://www.benzinga.com/news/health-care/26/12/64112056/bristol-myers-squibb-johnson-johnson-milvexian-stroke-trial-falls-short-of-primary-goal"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "ticker": "BMY",
+      "name": "Bristol Myers Squibb · บริสตอล ไมเออร์ส",
+      "change_pct": -8.4,
+      "headline": "ยาความหวังล้มเหลวในด่านสำคัญ",
+      "narration": "ยาล้มเหลว! หุ้นบริสตอล ไมเออร์ส สควิบบ์ ร่วงแปดจุดสี่เปอร์เซ็นต์ ในวันเดียว ทั้งที่ตลาดทั้งกลุ่มยาแทบไม่ขยับ เกิดอะไรขึ้น?"
+    },
+    {
+      "type": "business",
+      "ticker": "BMY",
+      "title": "บริสตอลทำอะไร?",
+      "items": [
+        {
+          "icon": "pill",
+          "label": "คิดค้นยารักษามะเร็ง",
+          "sub": "ยาตัวดังอย่าง Opdivo"
+        },
+        {
+          "icon": "people",
+          "label": "ยาภูมิคุ้มกัน-หัวใจ",
+          "sub": "ขายให้โรงพยาบาลทั่วโลก"
+        },
+        {
+          "icon": "building",
+          "label": "ยักษ์ใหญ่วงการยา",
+          "sub": "ลงทุนวิจัยตัวใหม่ต่อเนื่อง"
+        }
+      ],
+      "fact": {
+        "label": "มูลค่าบริษัท",
+        "value": "$112B"
+      },
+      "narration": "บริสตอล เป็นบริษัทยาใหญ่ของอเมริกา ขายยารักษามะเร็ง โรคภูมิคุ้มกัน และโรคหัวใจ แต่ยาหลักหลายตัวกำลังหมดสิทธิบัตร จึงต้องมียาตัวใหม่มาแทน"
+    },
+    {
+      "type": "stats",
+      "title": "เบาะแสในตลาด",
+      "items": [
+        {
+          "label": "BMY วันนี้",
+          "value": "▼8.4%",
+          "sub": "ราคา $54.87",
+          "trend": "down"
+        },
+        {
+          "label": "กลุ่มสุขภาพเฉลี่ย",
+          "value": "▼0.47%",
+          "sub": "ลงนิดเดียว",
+          "trend": "down"
+        },
+        {
+          "label": "ปริมาณซื้อขาย",
+          "value": "4 เท่า",
+          "sub": "จากปกติ",
+          "trend": "up"
+        }
+      ],
+      "narration": "เบาะแสแรก กลุ่มสุขภาพโดยเฉลี่ยลงแค่ศูนย์จุดสี่เจ็ดเปอร์เซ็นต์ แต่บริสตอลลงหนักกว่ามาก และมีคนซื้อขายราวสี่เท่าของปกติ แปลว่าเป็นข่าวของบริษัทเอง"
+    },
+    {
+      "type": "news",
+      "ticker": "BMY",
+      "headline": "ยาป้องกันสมองขาดเลือดสอบตก",
+      "bullets": [
+        "ยา milvexian ทำร่วมกับ J&J",
+        "ทดลองเฟส 3 ไม่ผ่านเป้าหมายหลัก",
+        "ประกาศวันนี้ 14 ธ.ค."
+      ],
+      "source": "Bloomberg / Fierce Biotech",
+      "narration": "คำตอบคือ วันนี้บริษัทประกาศว่า ยาป้องกันโรคหลอดเลือดสมองซ้ำ ชื่อ มิลเวกเซียน ที่ทำร่วมกับเจแอนด์เจ ไม่ผ่านเป้าหมายหลักในการทดลองระยะสุดท้าย แม้ยาจะปลอดภัย"
+    },
+    {
+      "type": "news",
+      "ticker": "BMY",
+      "headline": "ทำไมตลาดตกใจ?",
+      "bullets": [
+        "นี่คือความล้มเหลวครั้งที่สอง",
+        "คู่แข่งจากไบเออร์ ผ่านการทดลองแล้ว",
+        "นักวิเคราะห์เรียกว่า \"stunning\""
+      ],
+      "source": "Fierce Biotech / Benzinga",
+      "narration": "แต่ที่น่าสนใจกว่านั้นคือ นี่เป็นความล้มเหลวครั้งที่สองของยาตัวนี้ ซ้ำยาคู่แข่งของไบเออร์ ผ่านการทดลองแบบเดียวกัน นักวิเคราะห์จึงเรียกผลนี้ว่า ช็อก"
+    },
+    {
+      "type": "stats",
+      "title": "ราคาหุ้นตอนนี้",
+      "items": [
+        {
+          "label": "ราคาล่าสุด",
+          "value": "$54.87",
+          "sub": "▼8.4% วันนี้",
+          "trend": "down"
+        },
+        {
+          "label": "ต่ำสุด 52 สัปดาห์",
+          "value": "$52.06",
+          "sub": "ใกล้แล้ว",
+          "trend": "down"
+        },
+        {
+          "label": "จ่ายปันผล",
+          "value": "4.24%",
+          "sub": "ต่อปี",
+          "trend": ""
+        }
+      ],
+      "narration": "ตอนนี้ราคาหุ้นอยู่ที่ห้าสิบสี่จุดแปดเจ็ดดอลลาร์ ใกล้จุดต่ำสุดในรอบปี ที่ห้าสิบสองจุดศูนย์หกดอลลาร์ ส่วนเจแอนด์เจ ขยับขึ้นศูนย์จุดสี่เปอร์เซ็นต์"
+    },
+    {
+      "type": "news",
+      "ticker": "BMY",
+      "headline": "สิ่งที่ต้องจับตาต่อ",
+      "bullets": [
+        "ผลทดลองโรคหัวใจเต้นผิดจังหวะ",
+        "คาดประกาศไตรมาสแรก ปี 2570",
+        "นี่คือความหวังสุดท้ายของยา"
+      ],
+      "source": "Fierce Biotech",
+      "narration": "ความหวังที่เหลือ อยู่ที่การทดลองในผู้ป่วยหัวใจเต้นผิดจังหวะ ซึ่งคาดว่าจะรู้ผลไตรมาสแรกปีสองพันห้าร้อยเจ็ดสิบ"
+    },
+    {
+      "type": "outro",
+      "cta": "กดติดตาม",
+      "narration": "กดติดตามช่อง หุ้นอเมริกา ไว้ แล้วมาดูกันต่อ ว่าความหวังสุดท้ายของยาตัวนี้ จะรอดไหม"
+    }
+  ]
+}
