@@ -1,0 +1,546 @@
+{
+  "date": "2026-12-14",
+  "date_th": "14 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-14T22:06:56.030559+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 697.43,
+      "last_date": "2026-12-14",
+      "day_change_pct": -1.11,
+      "week_change_pct": -1.11
+    },
+    "QQQ": {
+      "last_close": 631.8,
+      "last_date": "2026-12-14",
+      "day_change_pct": -1.37,
+      "week_change_pct": -1.37
+    },
+    "DIA": {
+      "last_close": 485.31,
+      "last_date": "2026-12-14",
+      "day_change_pct": -1.0,
+      "week_change_pct": -1.0
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "SKYD",
+      "name": "Skydance",
+      "change_pct": 9.63
+    },
+    {
+      "ticker": "TTWO",
+      "name": "Take-Two Interactive",
+      "change_pct": -9.4
+    },
+    {
+      "ticker": "BMY",
+      "name": "Bristol Myers Squibb",
+      "change_pct": -8.4
+    },
+    {
+      "ticker": "HIMS",
+      "name": "Hims & Hers Health",
+      "change_pct": -6.66
+    },
+    {
+      "ticker": "ACHR",
+      "name": "Archer Aviation",
+      "change_pct": -6.6
+    },
+    {
+      "ticker": "DDOG",
+      "name": "Datadog",
+      "change_pct": 6.44
+    },
+    {
+      "ticker": "PCG",
+      "name": "PG&E Corporation",
+      "change_pct": 6.18
+    },
+    {
+      "ticker": "EXPE",
+      "name": "Expedia Group",
+      "change_pct": -6.02
+    },
+    {
+      "ticker": "INCY",
+      "name": "Incyte",
+      "change_pct": 5.9
+    },
+    {
+      "ticker": "CMG",
+      "name": "Chipotle Mexican Grill",
+      "change_pct": -5.8
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "BMY",
+      "pct": -8.4,
+      "relvol": 3.96,
+      "dollar_vol": 2603106275.13,
+      "dv_pctile": 0.95,
+      "score": 26.25,
+      "why": [],
+      "name": "Bristol Myers Squibb"
+    },
+    {
+      "ticker": "SKYD",
+      "pct": 9.63,
+      "relvol": 2.58,
+      "dollar_vol": 296415613.31,
+      "dv_pctile": 0.39,
+      "score": 19.08,
+      "why": [],
+      "name": "Skydance"
+    },
+    {
+      "ticker": "HIMS",
+      "pct": -6.66,
+      "relvol": 2.13,
+      "dollar_vol": 270596732.28,
+      "dv_pctile": 0.34,
+      "score": 18.73,
+      "why": [
+        "favorite"
+      ],
+      "name": "Hims & Hers Health"
+    },
+    {
+      "ticker": "CMG",
+      "pct": -5.8,
+      "relvol": 2.79,
+      "dollar_vol": 1470515813.17,
+      "dv_pctile": 0.89,
+      "score": 14.83,
+      "why": [],
+      "name": "Chipotle Mexican Grill"
+    },
+    {
+      "ticker": "BA",
+      "pct": -5.44,
+      "relvol": 2.73,
+      "dollar_vol": 2750534639.77,
+      "dv_pctile": 0.96,
+      "score": 14.14,
+      "why": [],
+      "name": "Boeing"
+    },
+    {
+      "ticker": "TTWO",
+      "pct": -9.4,
+      "relvol": 1.0,
+      "dollar_vol": 1060519212.25,
+      "dv_pctile": 0.82,
+      "score": 14.02,
+      "why": [],
+      "name": "Take-Two Interactive"
+    },
+    {
+      "ticker": "PFG",
+      "pct": 5.0,
+      "relvol": 4.06,
+      "dollar_vol": 535474202.15,
+      "dv_pctile": 0.64,
+      "score": 13.93,
+      "why": [],
+      "name": "Principal Financial Group"
+    },
+    {
+      "ticker": "ACHR",
+      "pct": -6.6,
+      "relvol": 1.05,
+      "dollar_vol": 79790901.08,
+      "dv_pctile": 0.02,
+      "score": 10.93,
+      "why": [
+        "favorite"
+      ],
+      "name": "Archer Aviation"
+    },
+    {
+      "ticker": "META",
+      "pct": -4.1,
+      "relvol": 1.07,
+      "dollar_vol": 10771903409.79,
+      "dv_pctile": 0.98,
+      "score": 10.81,
+      "why": [
+        "favorite"
+      ],
+      "name": "Meta Platforms"
+    },
+    {
+      "ticker": "TSLA",
+      "pct": 3.84,
+      "relvol": 1.21,
+      "dollar_vol": 15420796370.49,
+      "dv_pctile": 0.99,
+      "score": 10.76,
+      "why": [
+        "favorite"
+      ],
+      "name": "Tesla, Inc."
+    },
+    {
+      "ticker": "PCG",
+      "pct": 6.18,
+      "relvol": 1.53,
+      "dollar_vol": 562993922.22,
+      "dv_pctile": 0.66,
+      "score": 10.68,
+      "why": [],
+      "name": "PG&E Corporation"
+    },
+    {
+      "ticker": "JPM",
+      "pct": -2.91,
+      "relvol": 1.9,
+      "dollar_vol": 4089696363.82,
+      "dv_pctile": 0.97,
+      "score": 10.14,
+      "why": [
+        "favorite"
+      ],
+      "name": "JPMorgan Chase"
+    }
+  ],
+  "earnings_today": [],
+  "primary": {
+    "ticker": "BMY",
+    "reason": "mover",
+    "change_pct": -8.4,
+    "name": "Bristol Myers Squibb",
+    "sector": "Health Care",
+    "price": 54.87,
+    "market_cap_usd": 112158987363.65079,
+    "trailingPE": 12.166296,
+    "forwardPE": 8.194139,
+    "dividendYield": 4.24,
+    "fiftyTwoWeekHigh": 68.64,
+    "fiftyTwoWeekLow": 52.06,
+    "longBusinessSummary": "Bristol-Myers Squibb Company discovers, develops, licenses, manufactures, markets, distributes, and sells biopharmaceutical products worldwide. The company offers products for oncology, hematology, immunology, cardiovascular, and neuroscience indications. Its products include Opdivo for anti-cancer indications; Opdivo Qvantig, a subcutaneous PD-1 inhibitor for solid tumors; Orencia for active rheumatoid arthritis and psoriatic arthritis; Yervoy for the treatment of unresectable or metastatic mel",
+    "quarters": {
+      "period_end": [
+        "2025-09-30",
+        "2025-12-31",
+        "2026-03-31",
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "net_income": [
+        2201000000.0,
+        1087000000.0,
+        2677000000.0,
+        3317000000.0,
+        2162000000.0
+      ]
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "n/a"
+    },
+    "news": [
+      {
+        "headline": "Sector Update: Healthcare Stocks Decline Monday Afternoon",
+        "summary": "Healthcare stocks were lower Monday afternoon, with the NYSE Healthcare Index decreasing 0.7% and th",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=569cdee8b092631a672005a436f876d2576612026357e80364163973802bb1ed",
+        "time": "2026-12-14T18:46:38+00:00"
+      },
+      {
+        "headline": "BMY Stock Slides After Another Setback For Experimental Blood Thinner. Here's What ChatGPT Thinks Investors Should Watch",
+        "summary": "Quick Read Bristol Myers Squibb (NYSE:BMY) shares fell after its Phase 3 LIBREXIA Stroke trial failed to meet its primary endpoint, marking another setback for its experimental blood thinner, milvexian. The disappointment follows the discontinuation of a separate milvexian trial...",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=ac1c5d7316b02684f37c66188c4e6696255a834d7cdd9c702ce5acffbe064c16",
+        "time": "2026-12-14T18:43:15+00:00"
+      },
+      {
+        "headline": "Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today’s Market",
+        "summary": "Oracle advances in the run-up to the software company’s earnings, while Anthropic rises ahead of its post-IPO lockup expiring.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=a66cb5ddb746ff727b1302d025023d30b62b50348861530cc560d2cb74687a79",
+        "time": "2026-12-14T18:03:00+00:00"
+      },
+      {
+        "headline": "Bristol-Myers Squibb's Milvexian Phase 3 Stroke Miss an 'Efficacy Disappointment' Despite Reassuring Bleeding Profile, Truist Says",
+        "summary": "Bristol-Myers Squibb's (BMY) failed phase 3 LIBREXIA stroke trial of milvexian is an \"efficacy disap",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=3b973c34cd8dcc7635a9ff1e4cc4d77bbe0a66463f43b6d3ac09d37cda12fca2",
+        "time": "2026-12-14T18:00:30+00:00"
+      },
+      {
+        "headline": "Does Bristol Myers' 'Stunning' Late-Stage Failure Put M&A Back On The Table?",
+        "summary": "Bristol Myers Squibb reported a \"stunning\" failure on Monday. Its stroke prevention drug, milvexian, missed Phase 3 expectations.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=8191a38041bdbba8b2ae74b95af0d8c434dc3f93b33c1a041623da9006585fcf",
+        "time": "2026-12-14T17:58:12+00:00"
+      },
+      {
+        "headline": "Equities Fall Intraday; Boeing Declines Amid Fresh 777X Delay Fears",
+        "summary": "US benchmark equity indexes were lower intraday Monday as fresh 777X delay concerns pulled down Boei",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=53470f403ff1d1749ec581281c1406a2cabbc7bf1666a6fba60392202cee4f44",
+        "time": "2026-12-14T17:44:58+00:00"
+      },
+      {
+        "headline": "Bristol Myers Squibb Stocks Plunge 8.21% After Milvexian Misses Its Stroke Endpoint",
+        "summary": "The Phase 3 LIBREXIA Stroke trial failed to show superiority over placebo, leaving one indication standing in a programme that enrolled nearly 50,000 patients.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=f43bc59465a2f36318330e14d4fefcae47ba1239e9a56f4cfc6498ce63db02b7",
+        "time": "2026-12-14T17:42:21+00:00"
+      },
+      {
+        "headline": "BMS and J&J’s milvexian fails in second Phase III trial",
+        "summary": "Milvexian is one of the drugs BMS is betting on to drive its growth to 2030 and beyond as key drugs in its portfolio lose market exclusivity.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=d2e0932281b866bdcca82e1ec06215d95f3f61090abc84b6bd90e645ba67a7ee",
+        "time": "2026-12-14T17:21:02+00:00"
+      },
+      {
+        "headline": "Johnson And Johnson Stock Tops Defensive Dividend Picks For Lower Volatility",
+        "summary": "When a rare Nasdaq-100 signal flashes the kind of weakness historically linked to deeper pullbacks, attention usually swings to whatever is most volatile. That skips an important corner of the market. Periods like this often reshape how investors think about dependable cash flows and steadier price moves, and that shift can reward those who prepare early. This article explains the backdrop and then walks through 3 dividend stocks from our defensive screener that appear closely tied to the...",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=a84c856784e171dee4320a3298525297cc13ab1908655320300e6c997d50debc",
+        "time": "2026-12-14T17:10:37+00:00"
+      },
+      {
+        "headline": "Bristol Myers, J&J blood thinner suffers ‘stunning’ failure in stroke study",
+        "summary": "Milvexian’s second negative readout in a large trial sparked a share sell-off and surprised some analysts, as a rival Bayer drug recently approved by U.S. regulators succeeded in a similar setting.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=9537abd8e2677cd0337deadea8c6873679d0328c09168c404627ce182b0b43b5",
+        "time": "2026-12-14T16:34:00+00:00"
+      },
+      {
+        "headline": "Bristol Myers Squibb stock falls on a stroke trial miss",
+        "summary": "\"We are disappointed\": Bristol Myers stock falls as milvexian stroke trial misses",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=4afe3039b371820198f8c993f3175961e7c4c9c99aefa5bcb67ff05008362bfc",
+        "time": "2026-12-14T15:31:58+00:00"
+      },
+      {
+        "headline": "Autologous Cell Therapies Market Forecast to Grow from $5.3 Billion (2025) to $22.3 Billion by 2032, Profiling Bristol Myers Squibb, Vericel, JW Therapeutics & 7 Other Key Players",
+        "summary": "CAR-T therapies are forecast to reach $9.2 billion by 2032, growing 26% a year, as gene editing and automated cell processing make patient-specific treatments more scalable.Dublin, Dec. 14, 2026 (GLOBE NEWSWIRE) -- \"Autologous Cell Therapies - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. Global Autologous Cell Therapies Market to Reach US$22.3 Billion by 2032 The global autologous cell therapies market was valued at US$5.3 billion in 2025 and is pro",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=e46d4c8cc3e4921be91380dcc2075b5fc53be868303ad3d3a7a1eb9cdbe962a1",
+        "time": "2026-12-14T15:23:00+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "BMY",
+        "period": "2026-12-01",
+        "strongBuy": 6,
+        "buy": 8,
+        "hold": 19,
+        "sell": 1,
+        "strongSell": 0
+      },
+      {
+        "symbol": "BMY",
+        "period": "2026-11-01",
+        "strongBuy": 6,
+        "buy": 8,
+        "hold": 19,
+        "sell": 1,
+        "strongSell": 0
+      }
+    ],
+    "selection_score": 26.248,
+    "selection_reason": [],
+    "relative_volume": 3.96,
+    "peers_today": [
+      {
+        "ticker": "LLY",
+        "name": "Lilly (Eli)",
+        "change_pct": -0.84
+      },
+      {
+        "ticker": "JNJ",
+        "name": "Johnson & Johnson",
+        "change_pct": 0.41
+      },
+      {
+        "ticker": "MRK",
+        "name": "Merck & Co.",
+        "change_pct": -0.13
+      },
+      {
+        "ticker": "PFE",
+        "name": "Pfizer",
+        "change_pct": 0.5
+      },
+      {
+        "ticker": "ZTS",
+        "name": "Zoetis",
+        "change_pct": -1.28
+      },
+      {
+        "ticker": "VTRS",
+        "name": "Viatris",
+        "change_pct": 2.14
+      }
+    ],
+    "sector_avg_change_pct": -0.47
+  },
+  "backups": [
+    {
+      "ticker": "HIMS",
+      "reason": "mover",
+      "change_pct": -6.66,
+      "name": "Hims & Hers Health",
+      "sector": "Other",
+      "price": 12.05,
+      "market_cap_usd": 2824669729.8106213,
+      "forwardPE": 40.166664,
+      "dividendYield": 0.0,
+      "fiftyTwoWeekHigh": 39.05,
+      "fiftyTwoWeekLow": 11.71,
+      "longBusinessSummary": "Hims & Hers Health, Inc. operates as a consumer-first health and wellness platform that connects consumers to licensed healthcare professionals in the United States, the United Kingdom, Canada, Germany, the Republic of Ireland, France, Spain, Australia, and internationally. The company offers a range of curated prescription and non-prescription health and wellness products and services available to purchase on its websites and mobile application directly by customers. It also provides personaliz",
+      "quarters": {
+        "period_end": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "net_income": [
+          15774000.0,
+          20601000.0,
+          -92115000.0,
+          -86290000.0,
+          -33040000.0
+        ]
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "n/a"
+      },
+      "news": [
+        {
+          "headline": "Hims & Hers stock falls 6% as Barclays slashes price target to $14",
+          "summary": "Investing.com -- Hims & Hers Health (NYSE: HIMS) shares fell around 6% on Monday after Barclays downgraded the telehealth company to Equal Weight from Overweight and slashed its price target to $14 from $35, warning that intensifying competition could undermine the durability of its growth.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=d7fb7f4aa46c6a0c185eb260abb8d883fdfd22edceb87db239aa9b984e9db08c",
+          "time": "2026-12-14T16:07:42+00:00"
+        },
+        {
+          "headline": "Hims & Hers Sinks 6% to 2.5-Year Low as Barclays Slashes Its Price Target by 60%",
+          "summary": "Key TakeawaysHims & Hers shares fell 6% to their lowest level since May 2024 after Barclays downgraded the stock and cut its price target to $14 from $35. Consensus normalized EPS for 2027 has fallen to $0.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=49df01afa253015151b35f55da1394965ea9e142dbd7bfe89f9a03b9cb4eaa1f",
+          "time": "2026-12-14T15:48:01+00:00"
+        },
+        {
+          "headline": "Intel downgraded, Marvell upgraded: Wall Street's top analyst calls",
+          "summary": "Intel downgraded, Marvell upgraded: Wall Street's top analyst calls",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=c9045c53ac19ad80d94a07c2e8320fa134ac76c18ad5824d79898864952688d5",
+          "time": "2026-12-14T14:49:10+00:00"
+        },
+        {
+          "headline": "HIMS Stock Hits 2.5-Year Lows Pre-Market — Barclays Slashes Its Price Target By 60%",
+          "summary": "Barclays believes increasing competition poses a bigger challenge than previously anticipated",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=bdbd3fdcd5b4270d1fb9decc9a6bedeabf074947f989a35b71cf0eda4b01ab5e",
+          "time": "2026-12-14T12:36:48+00:00"
+        },
+        {
+          "headline": "Barclays Downgrades Hims & Hers Health to Equal-Weight, Lowers Price Target to $14",
+          "summary": "Barclays  analyst Glen Santangelo   downgrades Hims &amp; Hers Health (NYSE:HIMS) from Overweight to Equal-Weight and lowers the price target from $35 to $14.",
+          "source": "Benzinga",
+          "url": "https://finnhub.io/api/news?id=f8507262b1f138668cfb4ae1afce7368a277d987cd0d137ec3bb148b66dde9d5",
+          "time": "2026-12-14T09:31:26+00:00"
+        },
+        {
+          "headline": "JPMorgan Just Cut Its Hims & Hers Target From $24 to $16. Even That Looks Generous",
+          "summary": "Key TakeawaysJPMorgan cut its Hims & Hers price target to $16 from $24 on Dec. 11 and kept its Neutral rating, with the stock down 66% over the past year.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=80adc96f6cbf0ed29155bb94de4b2df808262d908dd81d75330c752c7c4bf38f",
+          "time": "2026-12-13T01:41:10+00:00"
+        },
+        {
+          "headline": "Hims & Hers Has Lost 44% Since Its Q3 Report. Is It Time to Sell, or Load Up?",
+          "summary": "Key TakeawaysHims & Hers closed at $12. 91 on Friday, down about 44% since its third-quarter report and 60% this year.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=e3235f5061d1820fb3c94d0a54df760b355d56cc493c711ea4c527b17fcebb83",
+          "time": "2026-12-12T04:54:10+00:00"
+        },
+        {
+          "headline": "HIMS Stock Drops 13% This Week On Price Target Cuts: JPMorgan Says It Favors Internet Companies With ‘Strong Fundamental Execution’",
+          "summary": "JPMorgan cut its target to $16 from $24 and kept a 'Neutral' rating.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=612655ed42dfef950ee9ef97a33177d5ac160bc38996d684b4566016dce92a6d",
+          "time": "2026-12-11T22:11:05+00:00"
+        },
+        {
+          "headline": "Hims & Hers Just Hit a New 52-Week Low, Down 13% in a Week. Is the Selling Overdone?",
+          "summary": "Key TakeawaysHims & Hers fell 13% in a week to a new 52-week low, and on Dec. 10 Bank of America cut its target to $17 from $21, citing rival Ro.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=c38be3e8fb36f1a1f47e2de27ada198e15d8b608cb1613f2a25568d2e13d003d",
+          "time": "2026-12-11T17:35:49+00:00"
+        },
+        {
+          "headline": "Hinge Health's Strong Q3 Performance Prompts 2026 Revenue Outlook Hike",
+          "summary": "HNGE raises its 2026 revenue outlook after third-quarter sales surged 52%, fueled by stronger engagement and improved MSK yield.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=8a7a78b46171ecd74e4ef27211216961bfcd681d0b442022b50aea795e2ae18d",
+          "time": "2026-12-11T16:28:00+00:00"
+        },
+        {
+          "headline": "JP Morgan Maintains Neutral on Hims & Hers Health, Lowers Price Target to $16",
+          "summary": "JP Morgan  analyst Bryan Smilek   maintains Hims &amp; Hers Health (NYSE:HIMS) with a Neutral and lowers the price target from $24 to $16.",
+          "source": "Benzinga",
+          "url": "https://finnhub.io/api/news?id=770c6f5891c7b23c86ee80efc807bf3d5743d2572fc14da675064b84c0841e40",
+          "time": "2026-12-11T15:57:57+00:00"
+        },
+        {
+          "headline": "Novo Nordisk Is Down While Eli Lilly Is Up. The Obesity Race Has a Clear Leader",
+          "summary": "Key TakeawaysNovo Nordisk stock is down 71% since July 2024 while Eli Lilly’s is up 55%, and Joe Terranova thinks finance professors will be teaching the split for years. Analysts expect Lilly’s revenue to nearly double from 2025 to 2028, against about 7% growth for Novo.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f922111d73b56e6028c2d81b47e059732a80457144b13367c063652668834efc",
+          "time": "2026-12-11T14:10:09+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "HIMS",
+          "period": "2026-12-01",
+          "strongBuy": 2,
+          "buy": 7,
+          "hold": 13,
+          "sell": 0,
+          "strongSell": 0
+        },
+        {
+          "symbol": "HIMS",
+          "period": "2026-11-01",
+          "strongBuy": 2,
+          "buy": 7,
+          "hold": 13,
+          "sell": 0,
+          "strongSell": 0
+        }
+      ],
+      "selection_score": 18.726,
+      "selection_reason": [
+        "favorite"
+      ],
+      "relative_volume": 2.13,
+      "peers_today": [
+        {
+          "ticker": "CVS",
+          "name": "CVS Health",
+          "change_pct": -0.57
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "skip SKYD: no logo"
+  ]
+}
