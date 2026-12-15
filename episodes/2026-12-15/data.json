@@ -1,0 +1,586 @@
+{
+  "date": "2026-12-15",
+  "date_th": "15 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-15T15:33:49.888257+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 695.3,
+      "last_date": "2026-12-15",
+      "day_change_pct": -0.31,
+      "week_change_pct": -1.42
+    },
+    "QQQ": {
+      "last_close": 632.38,
+      "last_date": "2026-12-15",
+      "day_change_pct": 0.09,
+      "week_change_pct": -1.28
+    },
+    "DIA": {
+      "last_close": 481.68,
+      "last_date": "2026-12-15",
+      "day_change_pct": -0.75,
+      "week_change_pct": -1.74
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "change_pct": 9.29
+    },
+    {
+      "ticker": "RBRK",
+      "name": "Rubrik",
+      "change_pct": 6.22
+    },
+    {
+      "ticker": "ANT",
+      "name": "Anthropic",
+      "change_pct": 5.48
+    },
+    {
+      "ticker": "ILMN",
+      "name": "Illumina, Inc.",
+      "change_pct": 4.65
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "change_pct": -4.29
+    },
+    {
+      "ticker": "PFE",
+      "name": "Pfizer",
+      "change_pct": -4.2
+    },
+    {
+      "ticker": "FLEX",
+      "name": "Flex Ltd.",
+      "change_pct": 4.03
+    },
+    {
+      "ticker": "JKHY",
+      "name": "Jack Henry & Associates",
+      "change_pct": -3.79
+    },
+    {
+      "ticker": "ACHR",
+      "name": "Archer Aviation",
+      "change_pct": -3.67
+    },
+    {
+      "ticker": "NRG",
+      "name": "NRG Energy",
+      "change_pct": 3.56
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "ORCL",
+      "pct": 9.29,
+      "relvol": 1.25,
+      "dollar_vol": 4420130802.5,
+      "dv_pctile": 0.99,
+      "score": 36.09,
+      "why": [
+        "earnings",
+        "favorite"
+      ],
+      "name": "Oracle Corporation"
+    },
+    {
+      "ticker": "ANT",
+      "pct": 5.48,
+      "relvol": 0.28,
+      "dollar_vol": 8483823677.68,
+      "dv_pctile": 1.0,
+      "score": 9.9,
+      "why": [
+        "favorite"
+      ],
+      "name": "Anthropic"
+    },
+    {
+      "ticker": "RBRK",
+      "pct": 6.22,
+      "relvol": 0.13,
+      "dollar_vol": 64010024.93,
+      "dv_pctile": 0.6,
+      "score": 9.56,
+      "why": [
+        "favorite"
+      ],
+      "name": "Rubrik"
+    },
+    {
+      "ticker": "PFE",
+      "pct": -4.2,
+      "relvol": 0.86,
+      "dollar_vol": 711264983.73,
+      "dv_pctile": 0.97,
+      "score": 6.14,
+      "why": [],
+      "name": "Pfizer"
+    },
+    {
+      "ticker": "RKLB",
+      "pct": 3.22,
+      "relvol": 0.3,
+      "dollar_vol": 248973452.5,
+      "dv_pctile": 0.89,
+      "score": 5.57,
+      "why": [
+        "favorite"
+      ],
+      "name": "Rocket Lab"
+    },
+    {
+      "ticker": "SNDK",
+      "pct": -2.78,
+      "relvol": 0.28,
+      "dollar_vol": 2779244196.41,
+      "dv_pctile": 0.99,
+      "score": 5.02,
+      "why": [
+        "favorite"
+      ],
+      "name": "Sandisk"
+    },
+    {
+      "ticker": "CRWV",
+      "pct": 2.68,
+      "relvol": 0.31,
+      "dollar_vol": 729493806.79,
+      "dv_pctile": 0.97,
+      "score": 4.79,
+      "why": [
+        "favorite"
+      ],
+      "name": "CoreWeave"
+    },
+    {
+      "ticker": "ACHR",
+      "pct": -3.67,
+      "relvol": 0.29,
+      "dollar_vol": 21662081.95,
+      "dv_pctile": 0.21,
+      "score": 4.67,
+      "why": [
+        "favorite"
+      ],
+      "name": "Archer Aviation"
+    },
+    {
+      "ticker": "ILMN",
+      "pct": 4.65,
+      "relvol": 0.29,
+      "dollar_vol": 92302645.58,
+      "dv_pctile": 0.7,
+      "score": 4.67,
+      "why": [],
+      "name": "Illumina, Inc."
+    },
+    {
+      "ticker": "COIN",
+      "pct": -4.29,
+      "relvol": 0.24,
+      "dollar_vol": 232814488.82,
+      "dv_pctile": 0.88,
+      "score": 4.62,
+      "why": [],
+      "name": "Coinbase"
+    },
+    {
+      "ticker": "UBER",
+      "pct": -2.64,
+      "relvol": 0.21,
+      "dollar_vol": 258858126.35,
+      "dv_pctile": 0.89,
+      "score": 4.59,
+      "why": [
+        "favorite"
+      ],
+      "name": "Uber"
+    },
+    {
+      "ticker": "NVDA",
+      "pct": -2.35,
+      "relvol": 0.26,
+      "dollar_vol": 10468090623.5,
+      "dv_pctile": 1.0,
+      "score": 4.26,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nvidia"
+    }
+  ],
+  "earnings_today": [
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "timing": "price_reacted_today"
+    }
+  ],
+  "primary": {
+    "ticker": "ORCL",
+    "reason": "earnings",
+    "change_pct": 9.29,
+    "name": "Oracle Corporation",
+    "sector": "Information Technology",
+    "price": 107.65,
+    "market_cap_usd": 335621275909.14496,
+    "trailingPE": 18.366894,
+    "forwardPE": 9.878707,
+    "dividendYield": 2.03,
+    "fiftyTwoWeekHigh": 250.25,
+    "fiftyTwoWeekLow": 92.27,
+    "longBusinessSummary": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing management SCM, Oracle Fusion cloud human capital management HCM, and NetSuite applications suite, O",
+    "quarters": {
+      "period_end": [
+        "2025-08-31",
+        "2025-11-30",
+        "2026-02-28",
+        "2026-05-31",
+        "2026-08-31"
+      ],
+      "net_income": [
+        2927000000.0,
+        6135000000.0,
+        3721000000.0,
+        4304000000.0,
+        4760000000.0
+      ]
+    },
+    "earnings": {
+      "date": "2026-12-14",
+      "hour": "amc",
+      "quarter": 2,
+      "year": 2027,
+      "epsActual": 2.04,
+      "epsEstimate": 1.9322,
+      "revenueActual": 22089000000,
+      "revenueEstimate": 21741804991
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "n/a",
+      "eps": "ok (finnhub+yahoo)"
+    },
+    "news": [
+      {
+        "headline": "ORCL vs NET: balance sheet and valuation compared",
+        "summary": "Investing.com -- Oracle Corporation (ORCL) offers stronger current earnings and valuation support. Cloudflare Inc (NET) offers faster growth, but its valuation leaves far less margin for disappointment.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=5ae398fca3013e17fd7231da10c7dc7b899ad3c7539090172acf1fa85e99f012",
+        "time": "2026-12-15T13:39:19+00:00"
+      },
+      {
+        "headline": "S&P 500 Premarket Gainers: Oracle Leads With 5.49% Rise",
+        "summary": "S&P 500 premarket gainers led by Oracle at 5.49%, followed by Teradyne, Micron, Coherent, CenterPoint Energy, Comcast, Marvell, Tesla, Bloom Energy and Sandisk.",
+        "source": "ChartMill",
+        "url": "https://finnhub.io/api/news?id=73050b5d3401512d635cee6d29576cd0e69a9d2ccd5fdecb0a323c1ff90a69cc",
+        "time": "2026-12-15T13:35:40+00:00"
+      },
+      {
+        "headline": "Oracle Introduces Single-Contract Purchasing Model for Cloud and AI Services",
+        "summary": "Oracle (NYSE:ORCL) has launched Oracle Cloud Universal Credits, a purchasing programme that enables customers to access eligible cloud computing and artificial intelligence services through a single contract with pricing established in advance. The programme covers eligible services across Oracle Cloud Infrastructure (OCI), Oracle AI Database, Oracle Fusion Cloud and Oracle Industry applications, alongside offerings available through Oracle Marketplace.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=2947ad77966e9a762f688f73e00adbb9397e3a43c5757dc8fbe75b46b8494502",
+        "time": "2026-12-15T13:26:03+00:00"
+      },
+      {
+        "headline": "Oracle’s Backlog Just Shrank by $26 Billion",
+        "summary": "Oracle beat on revenue and earnings, yet its contract backlog slipped for a reason the company did not control. A new federal chip rule pulled deals out of the count, and the stock's recovery now hinges on what happens next.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=7eb821cd3863e40b0155dbad97989191ac169e58de756655b41e170481992d7c",
+        "time": "2026-12-15T13:22:54+00:00"
+      },
+      {
+        "headline": "TSX futures edge up as gold firms ahead of U.S. producer price gauge",
+        "summary": "Investing.com - Futures linked to Canada’s main stock index rose on Tuesday, buoyed by a climb in gold prices as investors awaited the release of fresh U.S. inflation data.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=97a79baffe056bc2f3113710edef30d6810b22e4897d797c9076f9d06e1e1f8f",
+        "time": "2026-12-15T13:18:09+00:00"
+      },
+      {
+        "headline": "Stock Futures Rise as Investors Assess Oracle Results, Await Wholesale Inflation Data",
+        "summary": "US stock futures pointed higher on Tuesday as traders digested better-than-expected quarterly result",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=57500ad298ffb83dd5d902d15ed4ae4d02f4b3f0915b2f3fbb3e90e52f9eaa8c",
+        "time": "2026-12-15T13:06:43+00:00"
+      },
+      {
+        "headline": "Should WEC Energy Stock's New High Stop You From Buying?",
+        "summary": "The old rule says to buy low, never at the top. By that rule WEC Energy Group, the Wisconsin electric and gas utility, looks like a stock you should have bought sooner. It closed at a 52-week high on December 3 and has slipped only a little since. Has buying near a high really been a mistake with this stock.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=6fbd152de7bf4892c19df71a444fff0307ebb869acbccaab179ff946a9efbba4",
+        "time": "2026-12-15T13:01:56+00:00"
+      },
+      {
+        "headline": "Stock Market Today: Dow Rises Ahead Of Critical Inflation Report; Oracle Jumps On Earnings News (Live Coverage)",
+        "summary": "The Dow Jones index rises Tuesday ahead of the PPI inflation report. Oracle stock jumps on earnings.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=01b92adffb4fad7008ca1c6fa4f97f2e6bd84158dd7745494b1df1ec4e3cc2e2",
+        "time": "2026-12-15T13:00:19+00:00"
+      },
+      {
+        "headline": "New Survey Shows 94% of IT Leaders Call PostgreSQL Strategic, With Expertise and Support Key to Enterprise Scale",
+        "summary": "Spinnaker Support, the third-party software support leader trusted by more than 1,300 organizations in 104 countries, today announced findings from The Enterprise PostgreSQL Readiness Gap: What IT Leaders Need to Know, a new survey report showing that 94% of IT leaders call PostgreSQL strategically important to their database roadmap over the next two to three years, and 72% of organizations using it or evaluating it expect it to support mission- or business-critical workloads.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=8218caa46ded71fe3287bc2ce7d021ad0d4e35b0e51522db4ecc5e3825094ac3",
+        "time": "2026-12-15T13:00:00+00:00"
+      },
+      {
+        "headline": "Salesforce Has 41 Buy Ratings and Only One Sell. Is the Selloff Overdone?",
+        "summary": "Salesforce crushed earnings for the seventh straight quarter, yet investors dumped the stock anyway. One number in the outlook spooked the market, and it may explain why analysts refuse to blink while the shares keep falling.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=a6caa57c0f508ccd1105270443bcea94a57474174addfee16c914e8f48d00ddb",
+        "time": "2026-12-15T12:47:24+00:00"
+      },
+      {
+        "headline": "Oracle Just Fell 60%, Worse Than the S&P 500 Did in 2008. Retiring in 2027 Means You Can’t Wait That Out",
+        "summary": "A single stock can sink further than the whole market did in 2008, and a retiree who sells shares to pay the bills makes the damage permanent. The math behind that gap is harsher than most savers expect.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=a70b818b64326943c6f437b9e660176b66714f9993bf1ea0e2ef9ab1b6cce9f6",
+        "time": "2026-12-15T12:38:52+00:00"
+      },
+      {
+        "headline": "The Stock Market Passed the Oracle Test. Anthropic Is Next.",
+        "summary": "How Anthropic stock trades today could be the real test of AI sentiment.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=423205cddd2a0fced669c645a90517e7c3242d5890cf4cbbb44feb2ae5b40fa4",
+        "time": "2026-12-15T12:37:00+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "ORCL",
+        "period": "2026-12-01",
+        "strongBuy": 15,
+        "buy": 25,
+        "hold": 6,
+        "sell": 1,
+        "strongSell": 0
+      },
+      {
+        "symbol": "ORCL",
+        "period": "2026-11-01",
+        "strongBuy": 15,
+        "buy": 23,
+        "hold": 8,
+        "sell": 1,
+        "strongSell": 0
+      }
+    ],
+    "selection_score": 36.092,
+    "selection_reason": [
+      "earnings",
+      "favorite"
+    ],
+    "relative_volume": 1.25,
+    "earnings_timing": "price_reacted_today",
+    "peers_today": [
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "change_pct": 0.4
+      },
+      {
+        "ticker": "ANT",
+        "name": "Anthropic",
+        "change_pct": 5.48
+      },
+      {
+        "ticker": "PANW",
+        "name": "Palo Alto Networks",
+        "change_pct": 2.16
+      },
+      {
+        "ticker": "CRWD",
+        "name": "CrowdStrike",
+        "change_pct": 1.47
+      },
+      {
+        "ticker": "FTNT",
+        "name": "Fortinet",
+        "change_pct": 1.9
+      },
+      {
+        "ticker": "NOW",
+        "name": "ServiceNow",
+        "change_pct": -1.03
+      }
+    ],
+    "sector_avg_change_pct": 0.2
+  },
+  "backups": [
+    {
+      "ticker": "ANT",
+      "reason": "mover",
+      "change_pct": 5.48,
+      "name": "Anthropic",
+      "sector": "Other",
+      "price": 129.78,
+      "market_cap_usd": 1734722818003.018,
+      "forwardPE": -336.3599,
+      "dividendYield": 0.0,
+      "fiftyTwoWeekHigh": 131.84,
+      "fiftyTwoWeekLow": 73.85,
+      "longBusinessSummary": "Anthropic, PBC develops and maintains advanced artificial intelligence (AI) models in the United States and internationally. The company's Claude Platform lets developers and businesses build, manage, and deploy agentic AI applications on infrastructure. Its direct applications and integrations include Claude Code, a coding agent that handles multi-step software development tasks; Claude Cowork, a work agent that has computer-use capability and enables it to work with professionals on end-to-end",
+      "quarters": {
+        "period_end": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-09-30"
+        ],
+        "net_income": [
+          -12138000000.0,
+          -16858000000.0,
+          -23291000000.0
+        ]
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "n/a"
+      },
+      "news": [
+        {
+          "headline": "Anthropic Stock Jumps on Massive 15-Year Australian Data Center Deal",
+          "summary": "Anthropic Bets Big on AI Infrastructure With 55-MW Data Center Lease Through 2042",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=8921a473660517063151900974b04d58684d3586672c583800ce3c7e1421f21a",
+          "time": "2026-12-15T14:00:35+00:00"
+        },
+        {
+          "headline": "Irregular Raises $200M, More Than Tripling Its Valuation to $1.5B as Frontier AI Security Enters a New Era",
+          "summary": "Led by Greenoaks, the funding will accelerate 's work at the AI frontier, from understanding emerging capabilities to developing stronger defenses.SAN FRANCISCO, CA / ACCESS Newswire / December 15, 2026 / , the frontier security lab, today announced a $200 million Series B at a $1.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f41fd1b8c865ff0738477a8f8589358d97ebab5bccb0242dd64dbdec8df48e93",
+          "time": "2026-12-15T14:00:00+00:00"
+        },
+        {
+          "headline": "Kyndryl Launches Security Service for Mission-Critical Systems with Anthropic's Claude Mythos",
+          "summary": "Kyndryl (NYSE: KD), a leading provider of mission-critical enterprise technology services, today announced availability of an AI-enhanced security and modernization service that combines Kyndryl's deep cybersecurity expertise with Claude Mythos to help customers identify and fix vulnerabilities across infrastructure, applications and AI systems.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=c9f2e515fd2da071188218ca88ab418b5b8cab39062cdf4b7546d20545a7bcce",
+          "time": "2026-12-15T14:00:00+00:00"
+        },
+        {
+          "headline": "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027?",
+          "summary": "Anthropic's record-breaking IPO was exciting, but does the stock offer a better risk-reward profile than long-established Alphabet?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=8f32d62a04ea1ee18575b4fc20ee285531cdde7ecda66f891ca18aef8a066a93",
+          "time": "2026-12-15T13:42:02+00:00"
+        },
+        {
+          "headline": "EXCLUSIVE: Anthropic’s 303 Million-Share Unlock Tests Scarcity Before Another 1 Billion Shares Arrive",
+          "summary": "Up to 303 million Anthropic (NASDAQ:ANT) shares became eligible for sale Tuesday, testing whether demand driven by limited supply can absorb another 1 billion shares scheduled for release by Feb. 2. Former JPMorgan executive Chan Ahn, founder of Tessera PE,...",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a37caacb20435e8df58764012a32b15ef01cee0bcfb9609162eb35175dc0fa07",
+          "time": "2026-12-15T13:09:46+00:00"
+        },
+        {
+          "headline": "The Top 1% of AI Spenders on Ramp Drive “About 80%” of Anthropic and OpenAI Revenue. Anthropic’s Unlock Tests It",
+          "summary": "Key TakeawaysUp to 303 million Anthropic shares, worth about $36. 9 billion at Friday’s close, become eligible for sale on Tuesday.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=4ba79c1467f7c789929150519982f1ae4dd33f52904aa046df68390c6df249ca",
+          "time": "2026-12-15T13:07:18+00:00"
+        },
+        {
+          "headline": "About “20% of Consumers” Will Reach AI Through an Apple Device, per Dan Ives. Anthropic and Meta Want That Spot",
+          "summary": "Key TakeawaysWedbush’s Dan Ives expects 20% of consumers to reach AI through an Apple device, which would make Apple a gatekeeper for consumer AI. Anthropic and Meta are building agents and devices that make the iPhone matter less, and they’re aiming at Siri, Apple’s weak spot.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b72fee69bfdfec6d607101451a9416c0893ab17df47bcd6229139c1354446b84",
+          "time": "2026-12-15T12:51:28+00:00"
+        },
+        {
+          "headline": "Microsoft Just Warned That AI Could Break Encryption Before Quantum Computers. Will New AI Safety Rules Really Save Crypto?",
+          "summary": "New restrictions could have an unintended consequence for cryptocurrency investors.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=322120a9a9411e524409e27066baa3287ccc34a22b9b3c104934f64bdc4e4fc1",
+          "time": "2026-12-15T12:45:02+00:00"
+        },
+        {
+          "headline": "Cloudflare Makes Strategic Pivot In $8.6 Billion AI Compute Deal. Here's What Investors Should Know.",
+          "summary": "Cloudflare stock climbed amid a seven-year, $8.6 billion deal to provide computing infrastructure to an unnamed, AI model maker.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=92b443f3e126263ec7205a29828054692b0791fc6e1512b1ee8f50f823f80e74",
+          "time": "2026-12-15T12:39:16+00:00"
+        },
+        {
+          "headline": "The Stock Market Passed the Oracle Test. Anthropic Is Next.",
+          "summary": "How Anthropic stock trades today could be the real test of AI sentiment.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=423205cddd2a0fced669c645a90517e7c3242d5890cf4cbbb44feb2ae5b40fa4",
+          "time": "2026-12-15T12:37:00+00:00"
+        },
+        {
+          "headline": "Nasdaq-100 Rebalancing: What QQQ ETF Investors Should Know",
+          "summary": "Anthropic joins the Nasdaq-100, while CoreWeave exits. What do the latest index changes mean for QQQ and other Nasdaq-100 ETFs?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f57fd274b50af7009bde7f13e83997d93ef9f2696714149459b077449a2f89fb",
+          "time": "2026-12-15T12:00:00+00:00"
+        },
+        {
+          "headline": "OpenAI's GPT-6.3 Astra costs a tenth of Anthropic's best",
+          "summary": "OpenAI's new GPT-6.3 Astra can see and hear better than most people, and it costs about one-tenth of Anthropic's best model. Host Ejaaz Ahamadeen breaks down how it found a shipwreck lost for over 100 years, what it can do with video and audio, and why he thinks OpenAI is back in the lead.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=8af982dfe3afbfada48b575941fc8f2b7ec811df423249568144a02faa22f8c3",
+          "time": "2026-12-15T12:00:00+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "ANT",
+          "period": "2026-12-01",
+          "strongBuy": 9,
+          "buy": 8,
+          "hold": 3,
+          "sell": 0,
+          "strongSell": 0
+        }
+      ],
+      "selection_score": 9.903,
+      "selection_reason": [
+        "favorite"
+      ],
+      "relative_volume": 0.28,
+      "peers_today": [
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft",
+          "change_pct": 0.4
+        },
+        {
+          "ticker": "PANW",
+          "name": "Palo Alto Networks",
+          "change_pct": 2.16
+        },
+        {
+          "ticker": "ORCL",
+          "name": "Oracle Corporation",
+          "change_pct": 9.29
+        },
+        {
+          "ticker": "CRWD",
+          "name": "CrowdStrike",
+          "change_pct": 1.47
+        },
+        {
+          "ticker": "FTNT",
+          "name": "Fortinet",
+          "change_pct": 1.9
+        },
+        {
+          "ticker": "NOW",
+          "name": "ServiceNow",
+          "change_pct": -1.03
+        }
+      ]
+    }
+  ],
+  "notes": []
+}
