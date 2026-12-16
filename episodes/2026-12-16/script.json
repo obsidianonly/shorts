@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-16",
+  "date_th": "16 ธ.ค. 2569",
+  "day_type": "trading",
+  "pattern": "domino",
+  "title": "Jabil พุ่ง 21% งบเดียวปลุกหุ้นเอไอทั้งแถว! 🚀 #shorts",
+  "description": "Jabil บริษัทรับผลิตอุปกรณ์อิเล็กทรอนิกส์ รายงานงบดีกว่าตลาดคาด และปรับเป้ารายได้ทั้งปีขึ้น เพราะธุรกิจเอไอโตแรง\nข่าวนี้ดึงหุ้นเอไอที่ร่วงหนักเมื่อวานให้เด้งกลับทั้งแถว ทั้ง Flex, CoreWeave และ Supermicro",
+  "tags": [
+    "หุ้นอเมริกา",
+    "หุ้นสหรัฐ",
+    "JBL",
+    "Jabil",
+    "จาบิล",
+    "หุ้นเอไอ",
+    "งบการเงิน",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "name": "Jabil Investor Relations",
+      "title": "Jabil Posts First Quarter Results",
+      "url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx"
+    },
+    {
+      "name": "Yahoo Finance",
+      "title": "CoreWeave Soars 12% as Jabil's AI Beat Sparks Rebound in Battered AI Stocks",
+      "url": "https://finance.yahoo.com/markets/stocks/"
+    },
+    {
+      "name": "CNBC",
+      "title": "Stocks making the biggest moves Wednesday: Fervo Energy, Rocket Lab, Jabil, Ciena & more",
+      "url": "https://cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html"
+    },
+    {
+      "name": "Benzinga",
+      "title": "Jabil Stock Jumps on Q1 Earnings Beat, Raised Guidance",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64225618/jabil-stock-jumps-on-q1-earnings-beat-raised-guidance"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "ticker": "JBL",
+      "name": "Jabil · จาบิล",
+      "change_pct": 20.99,
+      "headline": "งบเดียว ปลุกหุ้นเอไอทั้งแถว",
+      "narration": "หุ้นเดียว ปลุกทั้งวงการเอไอ! จาบิลพุ่งยี่สิบเปอร์เซ็นต์ ทั้งที่ไม่ได้ขายชิป"
+    },
+    {
+      "type": "news",
+      "ticker": "JBL",
+      "headline": "โดมิโนตัวแรก: งบจาบิล",
+      "bullets": [
+        "ปรับเป้ารายได้ทั้งปีเป็น $50.4B",
+        "รายได้เอไอปีนี้ ~$27.6B โต 92%",
+        "วันก่อนหุ้นเอไอเพิ่งร่วงหนัก"
+      ],
+      "source": "Jabil IR · CNBC",
+      "narration": "เช้านี้จาบิลปรับเป้ารายได้ทั้งปีขึ้น เป็นห้าหมื่นสี่ร้อยล้านดอลลาร์ รายได้เอไอโตเก้าสิบสองเปอร์เซ็นต์ ในวันที่หุ้นเอไอเพิ่งร่วงหนัก"
+    },
+    {
+      "type": "business",
+      "ticker": "JBL",
+      "title": "จาบิลทำอะไร?",
+      "items": [
+        {
+          "icon": "factory",
+          "label": "โรงงานรับจ้างผลิต",
+          "sub": "ประกอบอุปกรณ์ให้บริษัทอื่น"
+        },
+        {
+          "icon": "chip",
+          "label": "อุปกรณ์ดาต้าเซ็นเตอร์",
+          "sub": "เซิร์ฟเวอร์ ระบบเครือข่าย ระบบทำความเย็น"
+        },
+        {
+          "icon": "phone",
+          "label": "สินค้าอุปกรณ์ทั่วไป",
+          "sub": "เครื่องใช้ อุปกรณ์การแพทย์"
+        }
+      ],
+      "fact": {
+        "label": "มูลค่าบริษัท",
+        "value": "$29.5B"
+      },
+      "narration": "จาบิลทำอะไร? เป็นโรงงานรับจ้างผลิต ใครออกแบบสินค้า จาบิลก็ประกอบให้ ตอนนี้ทำเซิร์ฟเวอร์และระบบระบายความร้อน ให้ดาต้าเซ็นเตอร์เอไอ"
+    },
+    {
+      "type": "stats",
+      "title": "งบไตรมาสล่าสุด",
+      "items": [
+        {
+          "label": "รายได้",
+          "value": "$12.55B",
+          "sub": "คาด $11.03B",
+          "trend": "up"
+        },
+        {
+          "label": "กำไรต่อหุ้น",
+          "value": "$4.96",
+          "sub": "คาด $4.09",
+          "trend": "up"
+        },
+        {
+          "label": "ราคาหุ้น",
+          "value": "$287.42",
+          "sub": "▲20.99%",
+          "trend": "up"
+        }
+      ],
+      "narration": "ตัวเลขดีกว่าคาดทั้งคู่ รายได้หมื่นสองพันห้าร้อยล้านดอลลาร์ กำไรต่อหุ้น หรือ อีพีเอส สี่จุดเก้าหกดอลลาร์ ตลาดคาดแค่สี่ดอลลาร์เศษ"
+    },
+    {
+      "type": "chain",
+      "title": "โดมิโนล้มทั้งแถว",
+      "from": {
+        "label": "งบจาบิล",
+        "note": "AI โตแรง",
+        "ticker": "JBL"
+      },
+      "nodes": [
+        {
+          "ticker": "FLEX",
+          "value": "▲9.15%",
+          "trend": "up",
+          "note": "คู่แข่งผลิต"
+        },
+        {
+          "ticker": "CRWV",
+          "value": "▲14.35%",
+          "trend": "up",
+          "note": "เช่าพลังเอไอ"
+        },
+        {
+          "ticker": "SMCI",
+          "value": "▲9.25%",
+          "trend": "up",
+          "note": "ขายเซิร์ฟเวอร์"
+        }
+      ],
+      "narration": "แล้วโดมิโนตัวต่อไปคือใคร? เฟล็กซ์ คู่แข่งรับจ้างผลิต ขึ้นเก้าเปอร์เซ็นต์ คอร์วีฟ ที่ให้เช่าพลังเอไอ ขึ้นสิบสี่ และซูเปอร์ไมโคร ขึ้นเก้า เพราะจาบิลขายดี แปลว่ายังมีคนสั่งของเอไอ"
+    },
+    {
+      "type": "news",
+      "ticker": "JBL",
+      "headline": "ทำไมจาบิลขึ้นแรงสุด?",
+      "bullets": [
+        "เอไอเกินครึ่งของรายได้ที่คาดปีนี้",
+        "ลูกค้าใหญ่เพิ่มจากรายเดียวเป็นหลายราย",
+        "ราคาลงมาก่อนหน้านี้ ซื้อคืนง่าย"
+      ],
+      "source": "Jabil IR · Benzinga",
+      "narration": "แต่ที่น่าสนใจกว่านั้นคือ ทำไมจาบิลแรงสุด? เพราะเอไอเกินครึ่งของรายได้ที่คาด ลูกค้าก็ไม่ได้พึ่งรายเดียวแล้ว และหุ้นเพิ่งตกมาก่อน เลยเด้งแรง"
+    },
+    {
+      "type": "stats",
+      "title": "สิ่งที่ต้องจับตา",
+      "items": [
+        {
+          "label": "ราคาหุ้น",
+          "value": "$287.42",
+          "sub": "สูงสุด 52 สัปดาห์ $428.93",
+          "trend": "up"
+        },
+        {
+          "label": "P/E ล่วงหน้า",
+          "value": "13.0",
+          "sub": "P/E ปัจจุบัน 29.0",
+          "trend": ""
+        }
+      ],
+      "narration": "ต้องจับตา รายได้ไตรมาสหน้า ที่จาบิลคาดไว้ราวสิบเอ็ดครึ่งถึงสิบสองครึ่งพันล้านดอลลาร์ ราคายังต่ำกว่าจุดสูงสุดเมื่อปีก่อนอยู่พอสมควร"
+    },
+    {
+      "type": "outro",
+      "cta": "กดติดตาม",
+      "narration": "กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดทุกเช้า"
+    }
+  ]
+}

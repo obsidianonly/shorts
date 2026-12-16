@@ -1,0 +1,570 @@
+{
+  "date": "2026-12-16",
+  "date_th": "16 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-16T22:06:47.641553+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 696.15,
+      "last_date": "2026-12-16",
+      "day_change_pct": 1.1,
+      "week_change_pct": -1.3
+    },
+    "QQQ": {
+      "last_close": 638.94,
+      "last_date": "2026-12-16",
+      "day_change_pct": 1.98,
+      "week_change_pct": -0.25
+    },
+    "DIA": {
+      "last_close": 479.43,
+      "last_date": "2026-12-16",
+      "day_change_pct": 0.39,
+      "week_change_pct": -2.2
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "JBL",
+      "name": "Jabil",
+      "change_pct": 20.99
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave",
+      "change_pct": 14.35
+    },
+    {
+      "ticker": "CIEN",
+      "name": "Ciena",
+      "change_pct": 13.68
+    },
+    {
+      "ticker": "P",
+      "name": "Everpure",
+      "change_pct": 11.88
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "change_pct": 11.87
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "change_pct": 11.14
+    },
+    {
+      "ticker": "WDC",
+      "name": "Western Digital",
+      "change_pct": 11.06
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "change_pct": 9.3
+    },
+    {
+      "ticker": "SMCI",
+      "name": "Supermicro",
+      "change_pct": 9.25
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "change_pct": 9.15
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "JBL",
+      "pct": 20.99,
+      "relvol": 4.0,
+      "dollar_vol": 1347297983.3,
+      "dv_pctile": 0.84,
+      "score": 69.15,
+      "why": [
+        "earnings"
+      ],
+      "name": "Jabil"
+    },
+    {
+      "ticker": "CRWV",
+      "pct": 14.35,
+      "relvol": 1.18,
+      "dollar_vol": 3250928514.16,
+      "dv_pctile": 0.96,
+      "score": 39.34,
+      "why": [
+        "favorite"
+      ],
+      "name": "CoreWeave"
+    },
+    {
+      "ticker": "SNDK",
+      "pct": 11.87,
+      "relvol": 0.89,
+      "dollar_vol": 9636583292.58,
+      "dv_pctile": 0.98,
+      "score": 28.52,
+      "why": [
+        "favorite"
+      ],
+      "name": "Sandisk"
+    },
+    {
+      "ticker": "RKLB",
+      "pct": -5.66,
+      "relvol": 3.08,
+      "dollar_vol": 2400931698.27,
+      "dv_pctile": 0.92,
+      "score": 24.64,
+      "why": [
+        "favorite"
+      ],
+      "name": "Rocket Lab"
+    },
+    {
+      "ticker": "FICO",
+      "pct": 7.88,
+      "relvol": 1.65,
+      "dollar_vol": 595080564.47,
+      "dv_pctile": 0.61,
+      "score": 22.15,
+      "why": [
+        "favorite"
+      ],
+      "name": "Fair Isaac"
+    },
+    {
+      "ticker": "NBIS",
+      "pct": 9.15,
+      "relvol": 0.9,
+      "dollar_vol": 2408481742.15,
+      "dv_pctile": 0.92,
+      "score": 21.54,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nebius Group"
+    },
+    {
+      "ticker": "CIEN",
+      "pct": 13.68,
+      "relvol": 1.04,
+      "dollar_vol": 985265703.55,
+      "dv_pctile": 0.79,
+      "score": 20.54,
+      "why": [],
+      "name": "Ciena"
+    },
+    {
+      "ticker": "VRT",
+      "pct": 7.67,
+      "relvol": 1.13,
+      "dollar_vol": 1239244761.87,
+      "dv_pctile": 0.83,
+      "score": 19.58,
+      "why": [
+        "favorite"
+      ],
+      "name": "Vertiv"
+    },
+    {
+      "ticker": "WDC",
+      "pct": 11.06,
+      "relvol": 1.21,
+      "dollar_vol": 2757141623.83,
+      "dv_pctile": 0.94,
+      "score": 19.06,
+      "why": [],
+      "name": "Western Digital"
+    },
+    {
+      "ticker": "STX",
+      "pct": 11.14,
+      "relvol": 1.05,
+      "dollar_vol": 2366198494.14,
+      "dv_pctile": 0.91,
+      "score": 17.71,
+      "why": [],
+      "name": "Seagate Technology"
+    },
+    {
+      "ticker": "ANET",
+      "pct": 7.16,
+      "relvol": 1.03,
+      "dollar_vol": 1628393258.85,
+      "dv_pctile": 0.86,
+      "score": 17.66,
+      "why": [
+        "favorite"
+      ],
+      "name": "Arista Networks"
+    },
+    {
+      "ticker": "FLEX",
+      "pct": 9.15,
+      "relvol": 1.63,
+      "dollar_vol": 638656460.88,
+      "dv_pctile": 0.64,
+      "score": 16.15,
+      "why": [],
+      "name": "Flex Ltd."
+    }
+  ],
+  "earnings_today": [
+    {
+      "ticker": "JBL",
+      "name": "Jabil",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "NDSN",
+      "name": "Nordson Corporation",
+      "timing": "price_reacted_today"
+    }
+  ],
+  "primary": {
+    "ticker": "JBL",
+    "reason": "earnings",
+    "change_pct": 20.99,
+    "name": "Jabil",
+    "sector": "Information Technology",
+    "price": 287.42,
+    "market_cap_usd": 29501294600.346222,
+    "trailingPE": 28.973791,
+    "forwardPE": 12.963426,
+    "dividendYield": 0.14,
+    "fiftyTwoWeekHigh": 428.93,
+    "fiftyTwoWeekLow": 206.76,
+    "longBusinessSummary": "Jabil Inc. provides engineering, manufacturing, and supply chain solutions worldwide. It operates in three segments: Regulated Industries, Intelligent Infrastructure, and Connected Living and Digital Commerce. The company offers electronic hardware, and embedded software design services for analog, digital, radio frequency, power, sensor, and optical component applications; creates, develops, and connects concepts and specifications that optimize the function, value, and appearance of products f",
+    "quarters": {
+      "period_end": [
+        "2025-08-31",
+        "2025-11-30",
+        "2026-02-28",
+        "2026-05-31",
+        "2026-08-31"
+      ],
+      "net_income": [
+        218000000.0,
+        146000000.0,
+        223000000.0,
+        275000000.0,
+        398000000.0
+      ]
+    },
+    "earnings": {
+      "date": "2026-12-16",
+      "hour": "bmo",
+      "quarter": 1,
+      "year": 2027,
+      "epsActual": 4.96,
+      "epsEstimate": 4.0907,
+      "revenueActual": 12546000000,
+      "revenueEstimate": 11029594910
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "n/a",
+      "eps": "ok (finnhub+yahoo)"
+    },
+    "news": [
+      {
+        "headline": "Jabil (JBL) Q1 2027 Earnings Call Transcript",
+        "summary": "AI infrastructure demand drove a 51% revenue surge and a raised full-year outlook.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=225c16686c58883714af6686484af619add1ec7901b3b6726c21364c4d3f9389",
+        "time": "2026-12-16T19:43:57+00:00"
+      },
+      {
+        "headline": "Bloom Energy Soars 7%, GE Vernova Up 8% as AI Power Stocks Rebound From Selloff",
+        "summary": "Key TakeawaysBloom Energy shares rose 7% today with no news of their own, as GE Vernova, Vertiv and other AI power stocks recovered from Tuesday’s selloff. Oracle saying its AI build-out is fully funded gives analysts one less reason to cut Bloom’s estimates, but no new reason to raise them.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=da0f1aaa6912aa0141a2f12e5883d0002b1bc006acd625892b2e310f67c213d8",
+        "time": "2026-12-16T19:42:59+00:00"
+      },
+      {
+        "headline": "Ciena Soars 12% as Susquehanna Starts Coverage, Calls It One of AI’s “Major Beneficiaries”",
+        "summary": "Key TakeawaysCiena shares jumped 12% after Susquehanna initiated coverage at Positive with a $350 price target. The Dec.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=33f63dc418e041a2ab49c04e0a4bf1049c6ebe625e6be36ee6205bec47208a1c",
+        "time": "2026-12-16T19:41:29+00:00"
+      },
+      {
+        "headline": "Nebius Soars 8%, ASE Technology Holding Co. Up 8% as AI Stocks Rebound, Shrugging Off Baird’s Target Cut",
+        "summary": "Key TakeawaysNebius shares rose 8% today as AI stocks rebounded, after Jabil raised its outlook and now expects about $27. 6 billion of AI-related revenue, up 92%.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=f0d9d6b30d85a706e9b328e5f6f6df3521b5225fa3a1c215276229a7364ea1f6",
+        "time": "2026-12-16T19:38:58+00:00"
+      },
+      {
+        "headline": "CoreWeave Soars 12% as Jabil’s AI Beat Sparks Rebound in Battered AI Stocks",
+        "summary": "Key TakeawaysCoreWeave stock jumped 12% today after Jabil raised its outlook and said it expects AI-related revenue of about $27. 6 billion this fiscal year, up 92%.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=52d40b702fd98c715f19fbc1d83776d58ee630309512d412bbcde72e0a3afa5d",
+        "time": "2026-12-16T19:28:26+00:00"
+      },
+      {
+        "headline": "Sector Update: Tech Stocks Gain Wednesday Afternoon",
+        "summary": "Tech stocks were higher Wednesday afternoon, with the State Street Technology Select Sector SPDR ETF",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=678b43355ffc5f54049d10d62d0b1835921fa213e152c1c29e09e94f96f93544",
+        "time": "2026-12-16T18:30:45+00:00"
+      },
+      {
+        "headline": "Jabil Inc. Q1 2027 Earnings Call Summary",
+        "summary": "Moby summary of Jabil Inc.'s Q1 2027 earnings call",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=5b206569eb77a7787d4d6cc51a1dab8539c85238e2c81f76b5c6432a4f9243bb",
+        "time": "2026-12-16T18:00:50+00:00"
+      },
+      {
+        "headline": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today’s Market",
+        "summary": "Many AI-related stocks rise on Wednesday.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=7ded866927ea83ef5d81c234fb88dec077646c819ee20fdb5f9ab8f42ef938bd",
+        "time": "2026-12-16T17:52:00+00:00"
+      },
+      {
+        "headline": "Jabil Stocks Surge 13.66% After Raising Fiscal 2027 AI Revenue Outlook to $27.6 Billion",
+        "summary": "First-quarter revenue rose 51% to $12.5 billion and core earnings beat estimates by 22%; AI now exceeds half of forecast sales.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=5d35942356de4bbe4b9102f75cc015f62a283c611d431d1debbb38c94fd2a0b3",
+        "time": "2026-12-16T17:02:33+00:00"
+      },
+      {
+        "headline": "Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate”",
+        "summary": "Key TakeawaysWestern Digital shares jumped 7% after Chinese state media said President Trump and Xi Jinping agreed to cooperate in the chip sector. Seagate, Sandisk and AMD rose too, so most of the jump looks like the whole chip group rallying on a vague headline.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=51ec2aecdc5e1ca73453e4044005c57e6487f131831ddca8ab3c7729b91ef3e7",
+        "time": "2026-12-16T17:00:02+00:00"
+      },
+      {
+        "headline": "JBL Stock Hits Over One-Month High After Q1 Beat: CEO Says AI Revenue Set To Hit $27.6B In 2027",
+        "summary": "CEO Mike Dastoor said Jabil expects the strength reported in the first quarter to continue through the remainder of fiscal 2027.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=b2387df77629fceeda9028450c270912543b7a23ff62228de93d5c74ae241e44",
+        "time": "2026-12-16T16:58:28+00:00"
+      },
+      {
+        "headline": "Jabil Lifts Full-Year Guidance Amid Surging AI Demand; Shares Soar",
+        "summary": "Jabil (JBL) raised its full-year outlook after posting stronger-than-expected fiscal first-quarter r",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=53b736d86b3daafc9ce72608358256cb6f13c198017f77a9bd8b24eb4848eb71",
+        "time": "2026-12-16T16:37:45+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "JBL",
+        "period": "2026-12-01",
+        "strongBuy": 7,
+        "buy": 8,
+        "hold": 2,
+        "sell": 0,
+        "strongSell": 0
+      },
+      {
+        "symbol": "JBL",
+        "period": "2026-11-01",
+        "strongBuy": 7,
+        "buy": 8,
+        "hold": 2,
+        "sell": 0,
+        "strongSell": 0
+      }
+    ],
+    "selection_score": 69.147,
+    "selection_reason": [
+      "earnings"
+    ],
+    "relative_volume": 4.0,
+    "earnings_timing": "price_reacted_today",
+    "peers_today": [
+      {
+        "ticker": "FLEX",
+        "name": "Flex Ltd.",
+        "change_pct": 9.15
+      }
+    ],
+    "sector_avg_change_pct": 4.13
+  },
+  "backups": [
+    {
+      "ticker": "CRWV",
+      "reason": "mover",
+      "change_pct": 14.35,
+      "name": "CoreWeave",
+      "sector": "Other",
+      "price": 47.16,
+      "market_cap_usd": 26557009057.913834,
+      "forwardPE": -29.379883,
+      "dividendYield": 0.0,
+      "fiftyTwoWeekHigh": 138.25,
+      "fiftyTwoWeekLow": 37.4,
+      "longBusinessSummary": "CoreWeave, Inc. operates as a cloud infrastructure technology company in the United States, Denmark, Middle East and Asia Pacific. The company offers CoreWeave Cloud platform that comprises proprietary software and cloud services that deliver the automation and efficiency needed to manage complex artificial intelligence (AI) infrastructure at scale. It also offers data and storage solutions, such as Local Object Transport Accelerator; infrastructure control solutions, including CoreWeave Kuberne",
+      "quarters": {
+        "period_end": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "net_income": [
+          -110000000.0,
+          -451726000.0,
+          -740000000.0,
+          -626000000.0,
+          -709000000.0
+        ]
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "n/a"
+      },
+      "news": [
+        {
+          "headline": "CoreWeave Soars 12% as Jabil’s AI Beat Sparks Rebound in Battered AI Stocks",
+          "summary": "Key TakeawaysCoreWeave stock jumped 12% today after Jabil raised its outlook and said it expects AI-related revenue of about $27. 6 billion this fiscal year, up 92%.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=52d40b702fd98c715f19fbc1d83776d58ee630309512d412bbcde72e0a3afa5d",
+          "time": "2026-12-16T19:28:26+00:00"
+        },
+        {
+          "headline": "Neocloud Capex Forecast Cut “From $1.2 Trillion Down to $700 Billion,” per George Noble. CoreWeave’s Landlords Feel It First",
+          "summary": "Key TakeawaysBloomberg Intelligence cut its 2027-2030 forecast for neocloud spending by about $515 billion, to $754. 8 billion.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=8b37bebfd40173b21b59747adf188a1b3d79fa98f811f875a7ed4c814ecc79b3",
+          "time": "2026-12-16T19:17:25+00:00"
+        },
+        {
+          "headline": "Inside a $115.8 Billion Quarter: The Vera Rubin Ramp and the Partners Building Around It",
+          "summary": "Market Updates News Commentary - NVIDIA closed its fiscal third quarter with revenue of $115.8 billion, up 103% from a year ago, and called its Vera Rubin NVL72 ramp the fastest product ramp in the company's history. Since that report on November 17, the company has also come through a leadership change and reinstatement, while the cloud, power and server partners around it have kept building. Active companies from around the markets with current developments this week include NVIDIA Corporation",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=9b4f9beddfff42090d47614e5872dc632cea7c2119e4dd224123358312592880",
+          "time": "2026-12-16T18:23:00+00:00"
+        },
+        {
+          "headline": "The One Number Applied Digital Stock Investors Should Watch",
+          "summary": "Applied Digital rents data centers to artificial intelligence companies on leases that run at least 15 years, and that rent is the one number to watch if you're weighing the stock. Yet the shares have lost about 63% since December 12, 2025, the company still loses money, and you may know it mainly as a host for Bitcoin miners. So is the rent real enough to matter.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=6186a213949a21a077bb212933776add575f25b283fa3bdf0690e884dea1acef",
+          "time": "2026-12-16T18:00:10+00:00"
+        },
+        {
+          "headline": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today’s Market",
+          "summary": "Many AI-related stocks rise on Wednesday.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=7ded866927ea83ef5d81c234fb88dec077646c819ee20fdb5f9ab8f42ef938bd",
+          "time": "2026-12-16T17:52:00+00:00"
+        },
+        {
+          "headline": "Flox Lets Enterprises Own and Secure their Software Supply Chain With Launch of Flox Enterprise",
+          "summary": "Early Flox Enterprise Customers Include CoreWeave, NVIDIA and The D.E. Shaw GroupNEW YORK, Dec. 16, 2026 (GLOBE NEWSWIRE) -- Flox, the software supply chain automation company, today announced the general availability of Flox Enterprise, a new edition of its platform that automatically keeps a company’s software stack up to date with updates and security fixes across its sources. Flox Enterprise tracks everything a company's software depends on down to the system libraries and then rebuilds and",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=5ab8c895d88985e589009c10c0efa21a2837993c95cefb558f11cb754e73fcec",
+          "time": "2026-12-16T17:03:00+00:00"
+        },
+        {
+          "headline": "Citizens JMP’s $180 Target Says CoreWeave’s 70% Selloff Went Too Far",
+          "summary": "Key TakeawaysCitizens JMP reiterated its Market Outperform rating and $180 target on CoreWeave (CRWV:NASDAQ) on Dec. 15.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=67747bf7893e65b88f3a281d4fa1141fef16f0d7a3ad4c11c73e4cf2a938208a",
+          "time": "2026-12-16T16:07:43+00:00"
+        },
+        {
+          "headline": "Oracle Stock Jumped 10% To $108. Its Last 10 Big Jumps All Faded. Will This One?",
+          "summary": "Today's big story: 3 Things To Watch This Week: Oracle's $1.61, Micron's 57% And The Yen At 160.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=2c5686034bb5cfd9db1bc19f942c492c4910ed4589e15307a85da4e164966457",
+          "time": "2026-12-16T15:54:47+00:00"
+        },
+        {
+          "headline": "Micron, Nvidia, GE Vernova, Caterpillar, Jabil, and More Stocks That Explain Today’s Market",
+          "summary": "Micron leads a rebound in AI stocks after announcing a $8.5 billion partnership with Apple.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=50c09dc681ad8cacbeb5e37932fb6752c5bd556960ebcf58359ab39093867b12",
+          "time": "2026-12-16T15:21:00+00:00"
+        },
+        {
+          "headline": "Nebius: I Missed It Last Year, I Won't This Time",
+          "summary": "Nebius is a Platinum-rated neocloud with a backlog of $38.7B. Management expects 2027 revenue to quadruple, citing strong confidence in building and selling their capacity.",
+          "source": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=2ef9ba3b7265de5808675a1e916a88e4cc4670920f50b1a08b3eca6315716d1b",
+          "time": "2026-12-16T15:00:42+00:00"
+        },
+        {
+          "headline": "Nebius Pushed Its $7-9 Billion ARR Target to “Perhaps in February or March,” per Ankur Crawford. Neocloud Delays Keep Spreading",
+          "summary": "Key TakeawaysNebius now expects annualized revenue to pass $7 billion in February 2027. It had targeted $7 billion to $9 billion by December, and Alger’s Ankur Crawford calls the slip “a quarter and a half.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=0574d15c642416a4428ca477fe7299863d0efc73f727ca1d0198305501b83a45",
+          "time": "2026-12-16T14:37:09+00:00"
+        },
+        {
+          "headline": "Nvidia Stock Gave Back Its 31% Huang Jump. It Now Waits 64 Days To Get Paid",
+          "summary": "Today's big story: 3 Things To Watch This Week: Oracle's $1.61, Micron's 57% And The Yen At 160.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b1e41500a284c6d4f1b3ed9f250bb70109e02e12ffadd0dc11ef92405ddbfef9",
+          "time": "2026-12-16T14:14:53+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "CRWV",
+          "period": "2026-12-01",
+          "strongBuy": 11,
+          "buy": 26,
+          "hold": 13,
+          "sell": 1,
+          "strongSell": 1
+        },
+        {
+          "symbol": "CRWV",
+          "period": "2026-11-01",
+          "strongBuy": 11,
+          "buy": 26,
+          "hold": 13,
+          "sell": 1,
+          "strongSell": 1
+        }
+      ],
+      "selection_score": 39.337,
+      "selection_reason": [
+        "favorite"
+      ],
+      "relative_volume": 1.18,
+      "peers_today": [
+        {
+          "ticker": "OKTA",
+          "name": "Okta, Inc.",
+          "change_pct": 1.45
+        },
+        {
+          "ticker": "TWLO",
+          "name": "Twilio",
+          "change_pct": 1.39
+        },
+        {
+          "ticker": "VRSN",
+          "name": "Verisign",
+          "change_pct": 1.06
+        },
+        {
+          "ticker": "AKAM",
+          "name": "Akamai Technologies",
+          "change_pct": 1.3
+        },
+        {
+          "ticker": "GDDY",
+          "name": "GoDaddy",
+          "change_pct": 1.25
+        }
+      ]
+    }
+  ],
+  "notes": []
+}
