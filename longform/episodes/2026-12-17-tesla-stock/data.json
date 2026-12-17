@@ -1,0 +1,230 @@
+{
+ "asof": "2026-12-14",
+ "topic": "วิเคราะห์หุ้น Tesla สำหรับมือใหม่: ราคาแพงหรือถูกเมื่อเทียบกำไร, เงินจริงมาจากไหน, ราคาคือความหวังกี่ส่วน, ความเสี่ยง, นักวิเคราะห์มองยังไง, สัญญาณที่ควรติดตาม",
+ "companies": {
+  "TSLA": {
+   "name": "Tesla",
+   "tier": "main",
+   "role": "บริษัทหลักของเรื่อง"
+  }
+ },
+ "facts": {
+  "drop_dec7": {
+   "text": "หุ้น Tesla ร่วงราว 10% ในวันที่ 7 ธ.ค. 2026 หลังประกาศยุติการเจรจา (รายงานต่างกัน 9.6%-10.4%)",
+   "numbers": [
+    "10%"
+   ],
+   "source": {
+    "name": "Al Jazeera: Tesla-SpaceX merger fails to take off amid valuation roadblock",
+    "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock",
+    "date": "2026-12-07"
+   }
+  },
+  "ttm": {
+   "text": "รายได้ย้อนหลัง 4 ไตรมาส (Q4/2025-Q3/2026) = 24,901+22,387+28,236+28,046 = 103,570 ล้านดอลลาร์ (เกิน 100 พันล้าน); กำไรสุทธิ GAAP 4 ไตรมาส = 840+477+1,114+787 = 3,218 ล้าน (ราว 3.2 พันล้าน)",
+   "numbers": [
+    "100",
+    "3.2"
+   ],
+   "source": {
+    "name": "Tesla Q3 2026 Update (Exhibit 99.1 ของ Form 8-K 21 ต.ค. 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "date": "2026-10-21"
+   }
+  },
+  "pe": {
+   "text": "มูลค่าตลาด 1.43 ล้านล้าน หาร กำไรสุทธิ 4 ไตรมาส 3.218 พันล้าน = ราว 445 เท่า (กว่า 400 เท่า, คำนวณเอง)",
+   "numbers": [
+    "400",
+    "1.43",
+    "3.2"
+   ],
+   "source": {
+    "name": "Tesla Q3 2026 Update (Exhibit 99.1 ของ Form 8-K 21 ต.ค. 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "date": "2026-10-21"
+   }
+  },
+  "q3_mix": {
+   "text": "Q3/2026 รายได้รวม 28,046 ล้าน: รถยนต์ 20,560 (73%), พลังงาน 2,881 (10%), บริการและอื่นๆ 4,605 (16%)",
+   "numbers": [
+    "28.0",
+    "20.6",
+    "73%",
+    "2.9",
+    "10%",
+    "4.6",
+    "16%"
+   ],
+   "source": {
+    "name": "Tesla, Inc. Form 10-Q ไตรมาส 3/2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "date": "2026-10-22"
+   }
+  },
+  "auto": {
+   "text": "Q3/2026 ส่งมอบรถ 486,532 คัน ลดลง 2% YoY; รายได้รถยนต์รวม 20,560 ล้าน ลดลง 3% จาก 21,205; อัตรากำไรขั้นต้นรถยนต์ 18.5%; เครดิตคาร์บอน 113 ล้าน จาก 417 ล้าน (-73%); Model S และ Model X เลิกผลิตกลางปี 2026; แบตเตอรี่เป็นตัวจำกัดการผลิต; ส่งมอบคันที่ 10 ล้าน",
+   "numbers": [
+    "486,532",
+    "2%",
+    "3%",
+    "18.5%",
+    "113",
+    "417",
+    "73%",
+    "10"
+   ],
+   "source": {
+    "name": "Tesla, Inc. Form 10-Q ไตรมาส 3/2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "date": "2026-10-22"
+   }
+  },
+  "energy": {
+   "text": "Q3/2026 รายได้พลังงาน 2,881 ล้าน ลดลง 16% (คืนภาษีนำเข้าให้ลูกค้า Megapack บางราย ราคาเฉลี่ยต่ำลง); กำไรขั้นต้น 954 ล้าน อัตรากำไรขั้นต้น 33.1%; ติดตั้งแบตเตอรี่ 13.7 GWh; Megafactory Texas เริ่มผลิต กำลังผลิต 50 GWh; ยอดสั่งซื้อและ backlog สูงสุดเป็นประวัติการณ์ ดีมานด์จากดาต้าเซ็นเตอร์",
+   "numbers": [
+    "2.9",
+    "16%",
+    "954",
+    "33.1%",
+    "13.7",
+    "50",
+    "18.5%"
+   ],
+   "source": {
+    "name": "Tesla Q3 2026 Update (Exhibit 99.1 ของ Form 8-K 21 ต.ค. 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "date": "2026-10-21"
+   }
+  },
+  "fsd": {
+   "text": "Active FSD subscriptions (รวมจ่ายครั้งเดียวและรายเดือน ไม่รวมทดลองฟรี) 1.74 ล้าน ณ Q3/2026 จาก 1.04 ล้าน ใน Q3/2025 (+67%); FSD (Supervised) ต้องมีคนขับคุม; ใช้ได้ใน 9 ประเทศยุโรป; Tesla ไม่แยกตัวเลขรายได้ FSD",
+   "numbers": [
+    "1.74",
+    "1.04",
+    "67%",
+    "9"
+   ],
+   "source": {
+    "name": "Tesla Q3 2026 Update (Exhibit 99.1 ของ Form 8-K 21 ต.ค. 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "date": "2026-10-21"
+   }
+  },
+  "robotaxi": {
+   "text": "Robotaxi เปิดบริการ มิ.ย. 2025 ที่ออสติน; เริ่มรับผู้โดยสารด้วย Cybercab 3 ก.ย. 2026; ระยะทางสะสมแบบไม่มีคนคุมเกือบ 2 ล้านไมล์ ณ สิ้น Q3/2026; ไม่มีตัวเลขรายได้แยก",
+   "numbers": [
+    "2",
+    "3"
+   ],
+   "source": {
+    "name": "Tesla Q3 2026 Update (Exhibit 99.1 ของ Form 8-K 21 ต.ค. 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "date": "2026-10-21"
+   }
+  },
+  "optimus": {
+   "text": "Optimus เริ่มผลิตในสายการผลิตปริมาณมากที่ Fremont (Early Ramp) โรงงานเท็กซัสยังก่อสร้าง ยังไม่มีรายได้; ค่าวิจัยพัฒนา Q3/2026 2,761 ล้าน จาก 1,630 ล้าน (+69%); งบลงทุน 9 เดือน 13.01 พันล้าน จาก 6.13 พันล้าน",
+   "numbers": [
+    "2.76",
+    "1.63",
+    "69%",
+    "13.0",
+    "6.1"
+   ],
+   "source": {
+    "name": "Tesla, Inc. Form 10-Q ไตรมาส 3/2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "date": "2026-10-22"
+   }
+  },
+  "profit_q3": {
+   "text": "Q3/2026 กำไรสุทธิ 787 ล้าน ลดลง 43% จาก 1,373 ล้าน; กำไรจากการดำเนินงาน 718 ล้าน ลดลง 56% จาก 1,624 ล้าน",
+   "numbers": [
+    "787",
+    "43%",
+    "718",
+    "56%"
+   ],
+   "source": {
+    "name": "Tesla, Inc. Form 10-Q ไตรมาส 3/2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "date": "2026-10-22"
+   }
+  },
+  "cash": {
+   "text": "เงินสดและเงินลงทุนระยะสั้น 45,447 ล้าน ณ สิ้น Q3/2026",
+   "numbers": [
+    "45.4"
+   ],
+   "source": {
+    "name": "Tesla Q3 2026 Update (Exhibit 99.1 ของ Form 8-K 21 ต.ค. 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "date": "2026-10-21"
+   }
+  },
+  "wb_80": {
+   "text": "Jed Dorsheimer (William Blair) ให้สัมภาษณ์ Yahoo Finance ว่าธุรกิจรถยนต์และพลังงานของ Tesla อาจมีมูลค่าราว 80 ดอลลาร์ต่อหุ้น (sum of the parts) ส่วนที่เหลือของราคาหุ้นคือการเดิมพันกับหุ่นยนต์และรถขับเอง; 362.57 - 80 = 282.57 (ราว 280) = 78% ของราคา (ราวสามในสี่)",
+   "numbers": [
+    "80",
+    "363",
+    "280"
+   ],
+   "source": {
+    "name": "Yahoo Finance (Brian Sozzi) สัมภาษณ์ Jed Dorsheimer, William Blair",
+    "url": "https://money.whatfinger.com/2026/12/10/teslas-car-and-energy-businesses-may-be-worth-80-a-share-an-analyst-says-sozzi-unleashed/",
+    "date": "2026-12-10"
+   }
+  },
+  "targets": {
+   "text": "Wells Fargo เริ่มวิเคราะห์ Equal Weight ราคาเป้าหมาย 345 ดอลลาร์ (11 ธ.ค. 2026) มองว่า Robotaxi คือส่วนใหญ่ของมูลค่า; BNP Paribas Exane ลดเป็น Underperform เป้าหมาย 268 ดอลลาร์ จาก 420 (8 ธ.ค. 2026)",
+   "numbers": [
+    "345",
+    "268",
+    "420"
+   ],
+   "source": {
+    "name": "BigGo Finance (Wells Fargo initiation); Yahoo Finance (BNP Paribas downgrade)",
+    "url": "https://finance.biggo.com/news/32b1321f-cfae-49e8-a84d-c92bab05f73f",
+    "date": "2026-12-11"
+   }
+  },
+  "price_dec3": {
+   "text": "TSLA ปิดวันที่ 3 ธ.ค. 2026 ที่ 424.76 ดอลลาร์ (ราว 425)",
+   "numbers": [
+    "425"
+   ],
+   "source": {
+    "name": "Gotrade: Tesla Stock (TSLA) Flat at $424.76 (Dec 3)",
+    "url": "https://www.heygotrade.com/en/news/tesla-tsla-stock-news-december-4-2026/",
+    "date": "2026-12-03"
+   }
+  },
+  "price_dec14": {
+   "text": "TSLA ปิดวันที่ 14 ธ.ค. 2026 ที่ 362.57 ดอลลาร์ (ราว 363) มูลค่าตลาดราว 1.43 ล้านล้านดอลลาร์ (หุ้นสามัญ 3,952,757,946 หุ้น ณ 15 ต.ค. 2026 ตาม 10-Q x 362.57); จาก 424.76 (3 ธ.ค.) ลดลง 14.6% (ราว 15%, คำนวณเอง)",
+   "numbers": [
+    "363",
+    "1.43",
+    "14",
+    "15%"
+   ],
+   "source": {
+    "name": "Gotrade: Tesla Stock (TSLA) Rises 3.8% (Dec 14); จำนวนหุ้นจาก Tesla 10-Q Q3 2026",
+    "url": "https://www.heygotrade.com/en/news/tesla-tsla-stock-news-december-15-2026/",
+    "date": "2026-12-14"
+   }
+  },
+  "high_52w": {
+   "text": "จุดสูงสุดรอบ 52 สัปดาห์ของ TSLA 498.83 ดอลลาร์ (ราว 499); ราคา 362.57 ต่ำกว่าจุดสูงสุด 27.3% (ราว 27%, คำนวณเอง)",
+   "numbers": [
+    "499",
+    "27%"
+   ],
+   "source": {
+    "name": "Gotrade: Tesla Stock (TSLA) Falls 10.4% After SpaceX Merger Talks End (Dec 7) — 52-week high $498.83",
+    "url": "https://www.heygotrade.com/en/news/tesla-tsla-stock-news-december-8-2026/",
+    "date": "2026-12-07"
+   }
+  }
+ }
+}

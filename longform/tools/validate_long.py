@@ -18,7 +18,7 @@ ACCENTS = ("red", "green", "yellow")
 
 
 def check_thumbnail(th, ep=None):
-    """Optional script.json "thumbnail": {text: [1-2 lines <= 16 chars], mood, logos: [<= 6 tickers, <= 10 with layout web], accent, layout}."""
+    """Optional script.json "thumbnail": {text: [1-2 lines <= 16 chars], mood, logos: [<= 6 tickers, <= 10 with layout web, 1 with board], accent, layout; board: price, change}."""
     errs = []
     if not isinstance(th, dict):
         return ["thumbnail must be an object"]
@@ -33,9 +33,13 @@ def check_thumbnail(th, ep=None):
         errs.append(f"thumbnail.mood must be one of {'/'.join(MOODS)}")
     if "accent" in th and th["accent"] not in ACCENTS:
         errs.append(f"thumbnail.accent must be one of {'/'.join(ACCENTS)}")
-    if "layout" in th and th["layout"] not in ("fan", "web", "domino"):
-        errs.append("thumbnail.layout must be fan, web or domino")
-    cap = {"web": 10, "domino": 4}.get(th.get("layout"), 6)
+    if "layout" in th and th["layout"] not in ("fan", "web", "domino", "board"):
+        errs.append("thumbnail.layout must be fan, web, domino or board")
+    if th.get("layout") == "board":
+        for k, n in (("price", 8), ("change", 8)):
+            if k in th and (not isinstance(th[k], str) or not 1 <= len(th[k]) <= n):
+                errs.append(f"thumbnail.{k} must be a short string (<= {n} characters) for the board layout")
+    cap = {"web": 10, "domino": 4, "board": 1}.get(th.get("layout"), 6)
     logos = th.get("logos", [])
     if not isinstance(logos, list) or len(logos) > cap:
         errs.append(f"thumbnail.logos must be a list of at most {cap} tickers ({th.get('layout', 'fan')} layout)")
