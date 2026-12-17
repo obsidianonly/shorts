@@ -1,0 +1,190 @@
+{
+ "asof": "2026-12-11",
+ "topic": "Fed ขึ้นหรือลดดอกเบี้ย ส่งผลต่อหุ้นอเมริกาแต่ละกลุ่มอย่างไร (บ้าน หุ้นเทค ธนาคาร)",
+ "companies": {
+  "JPM": {
+   "name": "JPMorgan Chase",
+   "tier": "bank",
+   "role": "ธนาคารใหญ่ ได้ประโยชน์จากส่วนต่างดอกเบี้ย"
+  },
+  "SIVB": {
+   "name": "Silicon Valley Bank",
+   "tier": "bank",
+   "role": "ธนาคารของบริษัทเทค ล้มปี 2023"
+  }
+ },
+ "facts": {
+  "fed_dec2026": {
+   "text": "FOMC ขึ้นกรอบดอกเบี้ยนโยบาย 1/4 จุด เป็น 4 ถึง 4-1/4% (มติ 12-0) แถลงการณ์: Inflation remains elevated ... return of inflation to the Committee's 2 percent goal",
+   "numbers": [
+    "0.25%",
+    "4%",
+    "4.25%",
+    "2%"
+   ],
+   "source": {
+    "name": "Federal Reserve: FOMC statement, December 9, 2026",
+    "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+    "date": "2026-12-09"
+   }
+  },
+  "fed_sep2026": {
+   "text": "FOMC ขึ้นกรอบดอกเบี้ยเป็น 3.75 ถึง 4% ในการประชุม 15-16 กันยายน 2026 (ขึ้นครั้งแรกของปี 2026)",
+   "numbers": [
+    "3.75%",
+    "4%"
+   ],
+   "source": {
+    "name": "Federal Reserve: FOMC Minutes, September 15-16, 2026",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+    "date": "2026-10-07"
+   }
+  },
+  "fed_path": {
+   "text": "เพดานกรอบดอกเบี้ยนโยบาย (DFEDTARU): 0.25% ตั้งแต่ 16 มี.ค. 2020; ขึ้น 11 ครั้ง 17 มี.ค. 2022 ถึง 27 ก.ค. 2023 จนกรอบ 5.25-5.5%; ลดตั้งแต่ 19 ก.ย. 2024 จนกรอบ 3.5-3.75% วันที่ 11 ธ.ค. 2025; ขึ้นเป็น 4% (17 ก.ย. 2026) และ 4.25% (10 ธ.ค. 2026)",
+   "numbers": [
+    "0%",
+    "0.25%",
+    "11",
+    "5.25%",
+    "5.5%",
+    "3.5%",
+    "3.75%",
+    "4%",
+    "4.25%"
+   ],
+   "source": {
+    "name": "FRED: Federal Funds Target Range - Upper/Lower Limit (DFEDTARU, DFEDTARL)",
+    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+    "date": "2026-12-12"
+   }
+  },
+  "fed_2023_hikes": {
+   "text": "ในปี 2023 Fed ขึ้นดอกเบี้ย 4 ครั้ง (2 ก.พ., 23 มี.ค., 4 พ.ค., 27 ก.ค.)",
+   "numbers": [
+    "4"
+   ],
+   "source": {
+    "name": "FRED: DFEDTARU",
+    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+    "date": "2026-12-12"
+   }
+  },
+  "mortgage": {
+   "text": "ดอกเบี้ยเงินกู้บ้าน 30 ปีเฉลี่ย (Freddie Mac PMMS): 2.65% (7 ม.ค. 2021 ต่ำสุดตั้งแต่เริ่มสถิติปี 1971), 7.08% (27 ต.ค. 2022), 7.79% (26 ต.ค. 2023), 7.23% (10 ธ.ค. 2026)",
+   "numbers": [
+    "30",
+    "2.65%",
+    "7.08%",
+    "7.79%",
+    "7.23%"
+   ],
+   "source": {
+    "name": "FRED: 30-Year Fixed Rate Mortgage Average (MORTGAGE30US), Freddie Mac",
+    "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+    "date": "2026-12-10"
+   }
+  },
+  "payment": {
+   "text": "คำนวณค่าผ่อนรายเดือนแบบผ่อนเท่ากัน 360 งวด เงินกู้ 400,000 ดอลลาร์: ที่ 2.65% = 1,611.86; ที่ 7.79% = 2,876.71 (สูงขึ้น 78%)",
+   "numbers": [
+    "400,000",
+    "30",
+    "2.65%",
+    "1,612",
+    "7.79%",
+    "2,877",
+    "78%"
+   ],
+   "source": {
+    "name": "คำนวณเองจากสูตรผ่อนชำระมาตรฐาน ด้วยอัตราจาก FRED MORTGAGE30US",
+    "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+    "date": "2026-12-12"
+   }
+  },
+  "ten_year": {
+   "text": "ผลตอบแทนพันธบัตรรัฐบาลสหรัฐ 10 ปี (DGS10): 1.52% (31 ธ.ค. 2021), 3.88% (30 ธ.ค. 2022), 4.93% (10 ธ.ค. 2026)",
+   "numbers": [
+    "10",
+    "1.52%",
+    "3.88%",
+    "4.93%"
+   ],
+   "source": {
+    "name": "FRED: Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity (DGS10)",
+    "url": "https://fred.stlouisfed.org/series/DGS10",
+    "date": "2026-12-10"
+   }
+  },
+  "idx_2022": {
+   "text": "ปี 2022 (ปิด 31 ธ.ค. 2021 ถึง 30 ธ.ค. 2022): S&P 500 4,766.18 -> 3,839.50 = -19.4%; Nasdaq Composite 15,644.97 -> 10,466.48 = -33.1%",
+   "numbers": [
+    "500",
+    "19.4%",
+    "33.1%"
+   ],
+   "source": {
+    "name": "FRED: SP500 และ NASDAQCOM (คำนวณจากราคาปิดสิ้นปี)",
+    "url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+    "date": "2026-12-12"
+   }
+  },
+  "sp_years": {
+   "text": "S&P 500 รายปี (ราคาปิดสิ้นปี): 2023 +24.2% (3,839.50 -> 4,769.83), 2024 +23.3% (-> 5,881.63), 2025 +16.4% (-> 6,845.50); ปิด 11 ธ.ค. 2026 ที่ 7,066.17",
+   "numbers": [
+    "500",
+    "24.2%",
+    "23.3%",
+    "16.4%",
+    "7,066",
+    "11"
+   ],
+   "source": {
+    "name": "FRED: S&P 500 (SP500), คำนวณจากราคาปิดสิ้นปี",
+    "url": "https://fred.stlouisfed.org/series/SP500",
+    "date": "2026-12-11"
+   }
+  },
+  "jpm_nii": {
+   "text": "JPMorgan Chase รายได้ดอกเบี้ยสุทธิ (Net interest income): 2021 = 52,311 ล้านดอลลาร์, 2022 = 66,710 ล้าน, 2023 = 89,267 ล้าน (+71% จากปี 2021)",
+   "numbers": [
+    "52.3",
+    "66.7",
+    "89.3",
+    "71%"
+   ],
+   "source": {
+    "name": "JPMorgan Chase & Co. Audited Financial Statements 2023 (Consolidated statements of income)",
+    "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/audited-financial-statements-2023.pdf",
+    "date": "2024-02-16"
+   }
+  },
+  "svb": {
+   "text": "Fed review of SVB: tripled in size 2019-2021; on March 8, 2023 announced it had sold $21 billion of AFS securities booking a $1.8 billion after-tax loss; on March 9 lost over $40 billion in deposits, expected over $100 billion more on March 10; failed March 10, 2023; ~$212 billion in total assets",
+   "numbers": [
+    "3",
+    "21",
+    "1.8",
+    "40",
+    "100",
+    "212"
+   ],
+   "source": {
+    "name": "Federal Reserve: Review of the Federal Reserve's Supervision and Regulation of Silicon Valley Bank",
+    "url": "https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf",
+    "date": "2023-04-28"
+   }
+  },
+  "fomc_8": {
+   "text": "FOMC ประชุมตามกำหนดปีละ 8 ครั้ง แถลงการณ์ออกเวลา 14:00 น. ตามเวลาฝั่งตะวันออกของสหรัฐ (ตรงกับ 02:00 น. เวลาไทยในฤดูหนาว)",
+   "numbers": [
+    "8"
+   ],
+   "source": {
+    "name": "Federal Reserve: Meeting calendars and information",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "date": "2026-12-12"
+   }
+  }
+ }
+}
