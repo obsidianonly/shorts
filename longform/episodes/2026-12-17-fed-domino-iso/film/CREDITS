@@ -1,0 +1,12 @@
+โดมิโนดอกเบี้ย Fed — body film, Isometric Infographic style (re-cut of the 2026-12-12 episode)
+
+All picture is drawn in code (Canvas 2D). No generated or photographic imagery.
+
+Code
+- engine.js: Isometric Infographic engine from Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar, styles/iso-infographic/demo/engine.js, commit 439b98a), MIT, (c) 2026 Lemomo (LemoLab). Unchanged.
+- film.js, world.js, chapters.js: written for this episode.
+
+Fonts
+- Mitr (Cadson Demak), SIL Open Font License 1.1 — from the channel's longform/frame fonts.
+
+Data: see ../ที่มา.md (FRED, Federal Reserve, Freddie Mac, JPMorgan Chase 10-K, Fed SVB review, S&P/Nasdaq).

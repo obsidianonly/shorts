@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><title>โดมิโนดอกเบี้ย Fed: body film (isometric)</title>
+<style>
+@font-face{font-family:'Mitr';font-weight:500;src:url('lf/fonts/Mitr-Medium.ttf')}
+@font-face{font-family:'Mitr';font-weight:700;src:url('lf/fonts/Mitr-Bold.ttf')}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#E8EDF1}
+#s{position:relative;width:1920px;height:1080px}canvas{position:absolute;left:0;top:0;display:block}
+.lf-subs::before{content:'';position:absolute;left:22px;top:50%;width:18px;height:18px;margin-top:-9px;background:linear-gradient(135deg,#E46A5C 0 50%,#B3352B 50% 100%);transform:rotate(45deg) skew(-8deg,-8deg);border-radius:2px}
+</style></head>
+<body><div id="s"><canvas id="c" width="1920" height="1080"></canvas></div>
+<script src="lf/subs.js"></script>
+<script type="module">
+import { init, frame, texts, BEATS } from './film.js';
+const ch = parseInt(new URLSearchParams(location.search).get('ch') || '1', 10);
+const tm = await (await fetch('lf/timings.json')).json();
+const seg = tm.segments['ch' + ch];
+const data = await (await fetch('lf/data.json')).json();
+// subtitles as the style's map label: a pale card, ink border, an iso cube chip, bottom centre
+const subs = LF.mountSubs(document.getElementById('s'));
+Object.assign(subs.style, { background: '#FBFAF6', color: '#26232E', border: '2px solid #26232E', borderRadius: '10px',
+  padding: '8px 30px 10px 62px', bottom: '48px', boxShadow: '6px 9px 0 rgba(38,35,46,.12)', font: "500 42px/1.35 'Mitr',sans-serif" });
+await document.fonts.load('500 40px Mitr', 'ก'); await document.fonts.load('700 40px Mitr', 'ก');
+const g = document.getElementById('c').getContext('2d');
+await init(g, data, seg, ch);
+window.DUR = seg.total;
+window.BEATS = BEATS;
+window.render = t => { frame(g, t); LF.drawSubs(subs, seg.subs, t); };
+window.TEXTS = t => { window.render(t); return texts(); };
+window.render(0); window.READY = true;
+</script></body></html>
