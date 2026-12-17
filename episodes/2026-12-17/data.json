@@ -1,0 +1,621 @@
+{
+  "date": "2026-12-17",
+  "date_th": "17 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-17T22:06:55.476358+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 719.14,
+      "last_date": "2026-12-17",
+      "day_change_pct": 3.3,
+      "week_change_pct": 1.96
+    },
+    "QQQ": {
+      "last_close": 667.39,
+      "last_date": "2026-12-17",
+      "day_change_pct": 4.45,
+      "week_change_pct": 4.19
+    },
+    "DIA": {
+      "last_close": 490.23,
+      "last_date": "2026-12-17",
+      "day_change_pct": 2.25,
+      "week_change_pct": 0.0
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile",
+      "change_pct": 12.77
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Robinhood Markets",
+      "change_pct": 12.12
+    },
+    {
+      "ticker": "NVDA",
+      "name": "Nvidia",
+      "change_pct": 11.75
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "change_pct": 11.6
+    },
+    {
+      "ticker": "MPWR",
+      "name": "Monolithic Power Systems",
+      "change_pct": 11.38
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "change_pct": 11.14
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "change_pct": 11.02
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "change_pct": 10.96
+    },
+    {
+      "ticker": "LITE",
+      "name": "Lumentum",
+      "change_pct": 10.94
+    },
+    {
+      "ticker": "SKYD",
+      "name": "Skydance",
+      "change_pct": 10.6
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "NVDA",
+      "pct": 11.75,
+      "relvol": 1.16,
+      "dollar_vol": 52633686185.9,
+      "dv_pctile": 1.0,
+      "score": 32.45,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nvidia"
+    },
+    {
+      "ticker": "MRNA",
+      "pct": 9.61,
+      "relvol": 4.36,
+      "dollar_vol": 9136636776.09,
+      "dv_pctile": 0.97,
+      "score": 31.79,
+      "why": [],
+      "name": "Moderna"
+    },
+    {
+      "ticker": "ASTS",
+      "pct": 12.77,
+      "relvol": 1.03,
+      "dollar_vol": 426656115.51,
+      "dv_pctile": 0.51,
+      "score": 27.01,
+      "why": [
+        "favorite"
+      ],
+      "name": "AST SpaceMobile"
+    },
+    {
+      "ticker": "CRWV",
+      "pct": 9.44,
+      "relvol": 1.11,
+      "dollar_vol": 3384186184.97,
+      "dv_pctile": 0.96,
+      "score": 25.05,
+      "why": [
+        "favorite"
+      ],
+      "name": "CoreWeave"
+    },
+    {
+      "ticker": "NBIS",
+      "pct": 9.57,
+      "relvol": 0.94,
+      "dollar_vol": 2727473885.76,
+      "dv_pctile": 0.94,
+      "score": 23.23,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nebius Group"
+    },
+    {
+      "ticker": "AVGO",
+      "pct": 7.87,
+      "relvol": 1.23,
+      "dollar_vol": 15966357449.38,
+      "dv_pctile": 0.99,
+      "score": 22.22,
+      "why": [
+        "favorite"
+      ],
+      "name": "Broadcom"
+    },
+    {
+      "ticker": "LEN",
+      "pct": -5.49,
+      "relvol": 3.85,
+      "dollar_vol": 1105641226.26,
+      "dv_pctile": 0.83,
+      "score": 22.13,
+      "why": [
+        "earnings"
+      ],
+      "name": "Lennar"
+    },
+    {
+      "ticker": "MPWR",
+      "pct": 11.38,
+      "relvol": 1.46,
+      "dollar_vol": 1902064649.88,
+      "dv_pctile": 0.9,
+      "score": 21.16,
+      "why": [],
+      "name": "Monolithic Power Systems"
+    },
+    {
+      "ticker": "HOOD",
+      "pct": 12.12,
+      "relvol": 1.27,
+      "dollar_vol": 1820952569.9,
+      "dv_pctile": 0.89,
+      "score": 20.97,
+      "why": [],
+      "name": "Robinhood Markets"
+    },
+    {
+      "ticker": "STX",
+      "pct": 11.14,
+      "relvol": 1.39,
+      "dollar_vol": 3494696088.37,
+      "dv_pctile": 0.96,
+      "score": 20.68,
+      "why": [],
+      "name": "Seagate Technology"
+    },
+    {
+      "ticker": "SKYD",
+      "pct": 10.6,
+      "relvol": 2.36,
+      "dollar_vol": 345629480.3,
+      "dv_pctile": 0.42,
+      "score": 20.39,
+      "why": [],
+      "name": "Skydance"
+    },
+    {
+      "ticker": "ANET",
+      "pct": 7.62,
+      "relvol": 1.12,
+      "dollar_vol": 1912412955.21,
+      "dv_pctile": 0.9,
+      "score": 19.84,
+      "why": [
+        "favorite"
+      ],
+      "name": "Arista Networks"
+    }
+  ],
+  "earnings_today": [
+    {
+      "ticker": "ACN",
+      "name": "Accenture",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "CTAS",
+      "name": "Cintas",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "FDS",
+      "name": "FactSet",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "LEN",
+      "name": "Lennar",
+      "timing": "price_reacted_today"
+    }
+  ],
+  "primary": {
+    "ticker": "NVDA",
+    "reason": "mover",
+    "change_pct": 11.75,
+    "name": "Nvidia",
+    "sector": "Information Technology",
+    "price": 137.77,
+    "market_cap_usd": 3306480102539.0625,
+    "trailingPE": 14.798066,
+    "forwardPE": 8.288198,
+    "dividendYield": 0.81,
+    "fiftyTwoWeekHigh": 243.37,
+    "fiftyTwoWeekLow": 118.25,
+    "longBusinessSummary": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce ",
+    "quarters": {
+      "period_end": [
+        "2025-10-31",
+        "2026-01-31",
+        "2026-04-30",
+        "2026-07-31",
+        "2026-10-31"
+      ],
+      "revenue": [
+        57006000000.0,
+        68127000000.0,
+        81615000000.0,
+        96221000000.0,
+        115844000000.0
+      ],
+      "net_income": [
+        31910000000.0,
+        42960000000.0,
+        58321000000.0,
+        59688000000.0,
+        null
+      ],
+      "eps_diluted": [
+        1.3,
+        1.76,
+        2.39,
+        2.46,
+        2.7
+      ],
+      "revenue_check": "sec_not_found"
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "sec_not_found"
+    },
+    "news": [
+      {
+        "headline": "Here's Where I Think Procter & Gamble Stock Will Be in 5 Years",
+        "summary": "The Tide maker's earnings have grown faster than its stock price for five years, and I expect that to continue.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=adf8b6056f078bd3181d8ffcb1dfa39ace562c7cccc3996fa5ca456def99ca31",
+        "time": "2026-12-17T19:49:01+00:00"
+      },
+      {
+        "headline": "Washington Is Restricting China's Access To Nvidia Chips. Alibaba And Tencent Are Eyeing US Data Centers Instead.",
+        "summary": "Alibaba and Tencent are reportedly exploring access to advanced AI computing power through US data centers as Washington tightens semiconductor export restrictions.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=2fa70418b36fb71f8e6126fe931f1b52303b76ef08986701249e14248b74b338",
+        "time": "2026-12-17T19:42:47+00:00"
+      },
+      {
+        "headline": "Should You Buy Nvidia Stock Before Jan. 5?",
+        "summary": "Nvidia could make big announcements next month that could boost investor confidence in the stock.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=28163cdf5ad3419ccf49e5e83a9ca761b1d921f0a6b4d028d1d69bc5bb8ee093",
+        "time": "2026-12-17T19:39:02+00:00"
+      },
+      {
+        "headline": "From AI Ambition to Earnings Acceleration: Is Wall Street Underpricing Jabil?",
+        "summary": "Jabil's fiscal Q1 2027 results beat estimates with 51% revenue growth, driven by AI infrastructure demand, prompting raised guidance, strong buybacks, and a mixed analyst response.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=194bf6bdbc913972e172f8045f7c3592246a9281def3339ad07f1b21efcc77f3",
+        "time": "2026-12-17T19:35:00+00:00"
+      },
+      {
+        "headline": "Is The AI Boom Over?",
+        "summary": "Cracks are continuing to emerge in the AI trade; most recently thanks. to the growing opposition to data centers.  24/7 Wall St. Analysts Lee Jackson and Doug McIntyre examine some of the questions that are being raised, as well as whether market momentum resembles the late 1990s dot-com era. During the discussion, the duo point to funding hurdles and circular-financing questions around Nvidia-backed Nscale as a key warning sign that capital for massive AI infrastructure projects is facing tighter scrutiny. The conversation also touches on memory and storage stocks - including Micron, SanDisk,",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=a9c2269abd7de335f724ddef5a704c5957cb3f30ca3a94a3b0f60fd74dcc5e61",
+        "time": "2026-12-17T19:34:53+00:00"
+      },
+      {
+        "headline": "Taiwan Semi Locks in on Texas County For $22.6 Billion Project",
+        "summary": "U.S. chip designers are getting a second domestic home for leading-edge manufacturing.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=9ce10c9c308e3e87d56b9e691106ea59ce5207aff4fdaad53c92e7853369478b",
+        "time": "2026-12-17T19:34:19+00:00"
+      },
+      {
+        "headline": "Pathway Software Makes the Core Math Behind AI Over 20% Faster on Chips Already in Data Centers",
+        "summary": "PALO ALTO, Calif., December 17, 2026--Pathway today announced a software method that speeds up matrix multiplication, the most important calculation in training and running large AI models, by 20% to 37% on flagship AI chips already deployed in data centers, including NVIDIA and AMD GPUs, and 50% to 60%+ if chipmakers adjust firmware and compilers. The speedup needs no hardware changes and gives equal or higher mathematical accuracy. For AI labs and cloud providers, which are limited by how many",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=081ba835ed77866ca7a64011102607f6983b380380267c76463734b0ffcbf6d5",
+        "time": "2026-12-17T19:33:00+00:00"
+      },
+      {
+        "headline": "Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors?",
+        "summary": "Nvidia is helping set up the financing its customers use to buy its chips. Here's what that means for one of the market's most-watched stocks.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=c30a0992d6bb1c7bdbce175bb729176eb58597b9d3842562520c1d818f8a93a4",
+        "time": "2026-12-17T19:23:08+00:00"
+      },
+      {
+        "headline": "US Senators Warren And Scott Summon Nvidia Board For A Public Hearing",
+        "summary": "Senate Banking Committee leaders called on Nvidia board members and its top lawyer to testify publicly within six weeks, or face subpoenas",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=132d2adfb9fc450ac36ee36fdcc37719755ddea39f00884aa9ef8f2ebca0c960",
+        "time": "2026-12-17T19:23:00+00:00"
+      },
+      {
+        "headline": "Nvidia mulls rev-sharing for non-US data centers to avoid chip diversions",
+        "summary": "Investing.com -- Nvidia has begun presenting pricing terms for a new business model in which it would retain ownership of data center servers outside the United States and share revenue with cloud computing companies, according to a Bloomberg report Thursday.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=3c0ebcf2655b954390400c7e4cf36ff7c85f568c1e1477a5c45f36f248f6107a",
+        "time": "2026-12-17T19:21:12+00:00"
+      },
+      {
+        "headline": "Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears",
+        "summary": "Key TakeawaysApplied Materials shares rose 6% today, a second straight gain, as chip stocks climbed on signs that US-China tensions over chip trade are easing. Lam Research and Seagate rose in the same rally.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=fd9abf408cf451cc70c3c4317244b1a6ceecad47bbbdc28833c885eb985f4899",
+        "time": "2026-12-17T19:16:54+00:00"
+      },
+      {
+        "headline": "The Semiconductor Sell-Off Is a Buying Opportunity. Here Are My Top 3 Picks.",
+        "summary": "Semiconductors are in hot demand despite what the stock charts are telling you.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=c5cea215ad548dd9ac9d529dfd130cb4fef9c4c1cb1a0d6b24e5da7c65c0297b",
+        "time": "2026-12-17T19:05:02+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "NVDA",
+        "period": "2026-12-01",
+        "strongBuy": 21,
+        "buy": 37,
+        "hold": 11,
+        "sell": 1,
+        "strongSell": 1
+      },
+      {
+        "symbol": "NVDA",
+        "period": "2026-11-01",
+        "strongBuy": 25,
+        "buy": 41,
+        "hold": 2,
+        "sell": 1,
+        "strongSell": 0
+      }
+    ],
+    "selection_score": 32.448,
+    "selection_reason": [
+      "favorite"
+    ],
+    "relative_volume": 1.16,
+    "peers_today": [
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom",
+        "change_pct": 7.87
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology",
+        "change_pct": 7.24
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices",
+        "change_pct": 11.6
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel",
+        "change_pct": 9.21
+      },
+      {
+        "ticker": "TXN",
+        "name": "Texas Instruments",
+        "change_pct": 6.45
+      },
+      {
+        "ticker": "QCOM",
+        "name": "Qualcomm",
+        "change_pct": 6.87
+      }
+    ],
+    "sector_avg_change_pct": 4.67
+  },
+  "backups": [
+    {
+      "ticker": "MRNA",
+      "reason": "mover",
+      "change_pct": 9.61,
+      "name": "Moderna",
+      "sector": "Health Care",
+      "price": 242.05,
+      "market_cap_usd": 97938508233.55522,
+      "forwardPE": -59.73549,
+      "dividendYield": 0.0,
+      "fiftyTwoWeekHigh": 282.47,
+      "fiftyTwoWeekLow": 29.06,
+      "longBusinessSummary": "Moderna, Inc., a biotechnology company, provides messenger RNA medicines in the United States, Europe, and internationally. The company's respiratory vaccines include spikevax, mNEXSPIKE, mRESVIA, COVID, RSV, seasonal influenza, combination, and pandemic influenza vaccine; latent vaccines comprise cytomegalovirus, epstein-barr virus, and human immunodeficiency virus vaccines; enteric viruses include norovirus; public health vaccines consist of Zika, Nipah, and Mpox vaccines; and bacterial diseas",
+      "quarters": {
+        "period_end": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "revenue": [
+          1016000000.0,
+          678000000.0,
+          389000000.0,
+          145000000.0,
+          1313000000.0
+        ],
+        "net_income": [
+          -200000000.0,
+          -826000000.0,
+          -1343000000.0,
+          -782000000.0,
+          162000000.0
+        ],
+        "eps_diluted": [
+          -0.51,
+          -2.11,
+          -3.4,
+          -1.97,
+          0.38
+        ],
+        "revenue_check": "ok",
+        "revenue_sec_latest": 1313000000
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "ok"
+      },
+      "news": [
+        {
+          "headline": "Merck Stocks Rise 2.05% as Cancer Vaccine Clears Early Bladder Cancer Hurdle",
+          "summary": "The Moderna-partnered therapy with Keytruda met an interim disease-free survival bar, though no formal statistics were run.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=050359071216f08873835ad2048a9d5570f3a0bfefdf174a8ed47df61e08d236",
+          "time": "2026-12-17T18:58:56+00:00"
+        },
+        {
+          "headline": "Moderna Stocks Soar 12.25% as Bladder Cancer Vaccine Data Lifts Oncology Hopes",
+          "summary": "An interim win in a 210-patient trial with Merck's Keytruda sends Moderna sharply higher, though efficacy numbers remain undisclosed.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=6e85c0e958694e3d999296465d8989a8933427a65dd4635b68d77a01423a39ed",
+          "time": "2026-12-17T18:58:53+00:00"
+        },
+        {
+          "headline": "Sector Update: Healthcare Stocks Advance Thursday Afternoon",
+          "summary": "Healthcare stocks rose Thursday afternoon, with the NYSE Healthcare Index up 0.3% and the State Stre",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a66750fd74edbcae26f660fd6fe7ca7903e8b4d8f2ebb131c889461e0e784242",
+          "time": "2026-12-17T18:44:29+00:00"
+        },
+        {
+          "headline": "Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism",
+          "summary": "Today, Dec. 17, 2026, a broad tech rebound is lifting major indexes as investors weigh chip export news and positive employment data.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a8cca13695284c32fb9935fb30ec40c29e9049f9ce1dd1cdd3a8242564ad4e50",
+          "time": "2026-12-17T17:42:03+00:00"
+        },
+        {
+          "headline": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
+          "summary": "Nvidia rises following testimony from Commerce Secretary Howard Lutnick before the Senate, while Moderna is the best stock in the S&P 500 for the trading session after its cancer vaccine shows promise in a mid-stage trial.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=5b3a763038a573f74342fd61a8087e3c429fad32b29a0ef01693ce97064afffb",
+          "time": "2026-12-17T17:29:00+00:00"
+        },
+        {
+          "headline": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
+          "summary": "News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=36aa2c0d6a33716c30337c5bcb1ac7aa310ef47907629a1131d17e6ad3bfb5a2",
+          "time": "2026-12-17T17:13:00+00:00"
+        },
+        {
+          "headline": "Moderna's Personalized Cancer Vaccine Showed Promise in Bladder Cancer Trial. Its Shares Are Soaring.",
+          "summary": "The experimental mRNA vaccine, used with Keytruda after surgery, helped support plans to expand clinical development. Formal statistical analysis is still pending.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=bcf4e0559774968b155547b93ab25e42756bdf86e8b248223ae19d5910355e26",
+          "time": "2026-12-17T16:57:54+00:00"
+        },
+        {
+          "headline": "Moderna’s Bladder Cancer Vaccine Data Is a Win. Why the Stakes Are Now Higher.",
+          "summary": "Moderna and Merck’s personalized cancer vaccine, intismeran autogene, shows promising results in a mid-stage bladder cancer trial alongside Keytruda.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=14fe8a03b45cff3a5b736ff3f2e68e609e2b8ec0829efd18045c73b720e29045",
+          "time": "2026-12-17T16:31:00+00:00"
+        },
+        {
+          "headline": "He Has Bladder Cancer at 67 as a New Vaccine Clears an Early Test. A Shot Given in a Clinic Falls Outside Medicare’s $2,400 Drug Cap, and His Share Has No Limit",
+          "summary": "Medicare's new drug cap sounds like a shield against runaway cancer bills, but one detail about where a treatment is given can leave a 67-year-old with a bladder cancer diagnosis exposed. Two escape routes exist, and he may have already missed both.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=5f1059165f167fa71f5fbef4c91d4023158dafafba8624964d6a3ca7f6d28e74",
+          "time": "2026-12-17T16:05:28+00:00"
+        },
+        {
+          "headline": "Moderna Rockets on a Win Against Bladder Cancer",
+          "summary": "The numbers are under wraps, but this early read hints that Moderna's personalized vaccine could work beyond melanoma.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=140cc6d3158caedf4fd826e602fc745b25a201782b173fda0e2b1503c924dbca",
+          "time": "2026-12-17T15:20:01+00:00"
+        },
+        {
+          "headline": "Moderna and Merck cancer vaccine clears early test in bladder cancer",
+          "summary": "Moderna Inc (NASDAQ:MRNA, XETRA:0QF) shares jumped 19% to $2262.95 in early US trading Thursday after the company and Merck & Co Inc (NYSE:MRK, XETRA:6MK) reported the first encouraging bladder cancer results for their personalized cancer vaccine, intismeran autogene, in combination with...",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=893ed28e9e8b4b48dea81b22dbc4f2ee17b67ba765e25ba7fd4ed525fabc93d5",
+          "time": "2026-12-17T15:05:00+00:00"
+        },
+        {
+          "headline": "Nvidia, Micron, Moderna, Accenture, Lennar, and More Stocks That Explain Today’s Market",
+          "summary": "Moderna jumps after its cancer vaccine, developed with Merck, shows promise in a mid-stage trial.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b8568d6413b5d19c33c042d5c2c188c0131695c4fcea1e88297d2cd304e27940",
+          "time": "2026-12-17T14:54:00+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "MRNA",
+          "period": "2026-12-01",
+          "strongBuy": 1,
+          "buy": 4,
+          "hold": 17,
+          "sell": 5,
+          "strongSell": 3
+        },
+        {
+          "symbol": "MRNA",
+          "period": "2026-11-01",
+          "strongBuy": 3,
+          "buy": 7,
+          "hold": 17,
+          "sell": 3,
+          "strongSell": 1
+        }
+      ],
+      "selection_score": 31.794,
+      "selection_reason": [],
+      "relative_volume": 4.36,
+      "peers_today": [
+        {
+          "ticker": "AMGN",
+          "name": "Amgen",
+          "change_pct": 1.08
+        },
+        {
+          "ticker": "GILD",
+          "name": "Gilead Sciences",
+          "change_pct": -0.44
+        },
+        {
+          "ticker": "VRTX",
+          "name": "Vertex Pharmaceuticals",
+          "change_pct": 2.21
+        },
+        {
+          "ticker": "REGN",
+          "name": "Regeneron Pharmaceuticals",
+          "change_pct": 0.12
+        },
+        {
+          "ticker": "BIIB",
+          "name": "Biogen",
+          "change_pct": -0.78
+        }
+      ],
+      "sector_avg_change_pct": 0.9
+    }
+  ],
+  "notes": []
+}
