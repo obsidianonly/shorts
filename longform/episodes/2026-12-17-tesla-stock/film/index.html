@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><title>วิเคราะห์หุ้น Tesla: body film (news package)</title>
+<style>
+@font-face{font-family:'Mitr';font-weight:500;src:url('lf/fonts/Mitr-Medium.ttf')}
+@font-face{font-family:'Mitr';font-weight:700;src:url('lf/fonts/Mitr-Bold.ttf')}
+@font-face{font-family:'Barlow';font-weight:800;src:url('fonts/barlow800.woff2')}
+@font-face{font-family:'Barlow';font-weight:600;src:url('fonts/barlow600.woff2')}
+@font-face{font-family:'Plex';font-weight:500;src:url('fonts/plexmono500.woff2')}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#121417}
+#s{position:relative;width:1920px;height:1080px}canvas{position:absolute;left:0;top:0;display:block}
+</style></head>
+<body><div id="s"><canvas id="c" width="1920" height="1080"></canvas></div>
+<script src="lf/subs.js"></script>
+<script type="module">
+import { init, frame, texts, BEATS } from './film.js';
+const ch = parseInt(new URLSearchParams(location.search).get('ch') || '1', 10);
+const tm = await (await fetch('lf/timings.json')).json();
+const seg = tm.segments['ch' + ch];
+const data = await (await fetch('lf/data.json')).json();
+// subtitles live in the paper strap (x 110-1704, y 904-1008): ink Mitr on paper, left aligned, one line
+const subs = LF.mountSubs(document.getElementById('s'));
+Object.assign(subs.style, { left: '132px', top: '904px', bottom: 'auto', transform: 'none', maxWidth: '1548px', height: '104px',
+  padding: '0', borderRadius: '0', background: 'transparent', color: '#121417', textAlign: 'left',
+  font: "500 46px/104px 'Mitr',sans-serif" });
+await Promise.all(['500 40px Mitr', '700 40px Mitr', '800 40px Barlow', '600 40px Barlow', '500 20px Plex'].map(f => document.fonts.load(f, f.includes('Mitr') ? 'ก1' : 'A1')));
+const g = document.getElementById('c').getContext('2d');
+await init(g, data, seg, ch);
+window.DUR = seg.total;
+window.BEATS = BEATS;
+window.render = t => { frame(g, t); LF.drawSubs(subs, seg.subs, t); };
+window.TEXTS = t => { window.render(t); return texts(); };
+window.render(0); window.READY = true;
+</script></body></html>

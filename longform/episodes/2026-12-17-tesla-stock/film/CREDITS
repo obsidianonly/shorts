@@ -1,0 +1,5 @@
+วิเคราะห์หุ้น Tesla — body film (Broadcast News Package style)
+- Style grammar: lemo-opuscar "news-package" style (MIT, github.com/lemomo-ai/lemo-opuscar); drawing code written for this episode,
+  split-flap tile and band wipe adapted from the style's demo (MIT).
+- Fonts: Mitr (SIL OFL 1.1), Barlow Condensed 800/600 (SIL OFL 1.1), IBM Plex Mono 500 (SIL OFL 1.1), from Google Fonts.
+- No logos (names set in type); no generated images; all numbers from data.json (sources in ที่มา.md).

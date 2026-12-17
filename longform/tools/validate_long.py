@@ -36,7 +36,7 @@ def check_thumbnail(th, ep=None):
     if "layout" in th and th["layout"] not in ("fan", "web", "domino", "board"):
         errs.append("thumbnail.layout must be fan, web, domino or board")
     if th.get("layout") == "board":
-        for k, n in (("price", 8), ("change", 8)):
+        for k, n in (("ticker", 6), ("price", 8), ("change", 8)):
             if k in th and (not isinstance(th[k], str) or not 1 <= len(th[k]) <= n):
                 errs.append(f"thumbnail.{k} must be a short string (<= {n} characters) for the board layout")
     cap = {"web": 10, "domino": 4, "board": 1}.get(th.get("layout"), 6)

@@ -34,6 +34,18 @@
   .dom .pips span{width:30px;height:30px;border-radius:50%;background:#05070f;justify-self:center;align-self:center}
   .dom.first b{font:700 70px/1 'Mitr';color:#fff;-webkit-text-stroke:4px #05070f;paint-order:stroke fill}
   .dom.first b.pct{font-size:96px}
+  #logos.board{left:48px;top:420px;width:1200px;height:280px;display:flex;align-items:center;gap:22px}
+  .board .plate{height:150px;padding:0 46px 0 60px;background:linear-gradient(#F8DE4A,#D8B30C);transform:skewX(-14deg);
+    display:flex;align-items:center;box-shadow:10px 10px 0 #05070f;border-left:26px solid #05070f}
+  .board .plate b{transform:skewX(14deg);font:700 104px/1 'Mitr';color:#05070f;letter-spacing:2px}
+  .board .flaps{display:flex;gap:10px}
+  .board .flap{position:relative;width:118px;height:196px;border-radius:12px;background:linear-gradient(#2B3038 50%,#22262C 50%);
+    box-shadow:0 8px 0 rgba(0,0,0,.5),0 14px 28px rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center}
+  .board .flap::after{content:'';position:absolute;left:0;right:0;top:97px;height:3px;background:rgba(0,0,0,.7)}
+  .board .flap i{font:700 150px/1 'Mitr';font-style:normal;color:#fff}
+  .board .chg{font:700 84px/1 'Mitr';color:#fff;padding:22px 26px;border-radius:14px;-webkit-text-stroke:3px #05070f;paint-order:stroke fill;
+    box-shadow:0 8px 0 rgba(0,0,0,.5);transform:rotate(-5deg)}
+  .tile.bt{position:relative;width:150px;height:150px;flex:none;margin-left:auto}
 </style></head>
 <body>
 <div id="stage">

@@ -1,7 +1,8 @@
 // 1280x720 YouTube thumbnail (lemo page contract: READY, DUR, render(t)). Spec: spec.json next to this page:
 // {"text": ["line 1", "line 2"], "mood": "talk|happy|worried", "logos": ["NVDA", ...], "accent": "red|green|yellow",
 //  "layout": "fan" (default, <= 6 logos) | "web" (<= 10 logos linked as a network)
-//  | "domino" (no host: a red FED domino falling into <= 4 logo dominoes; optional "first": label on the red one)}
+//  | "domino" (no host: a red FED domino falling into <= 4 logo dominoes; optional "first": label on the red one)
+//  | "board" (no host: a news-desk price board for one stock: ticker plate, split-flap "price", a "change" badge, <= 1 logo)}
 (async function () {
   const spec = await (await fetch('spec.json')).json();
   const ACC = { red: '#ff3b3b', green: '#2bff88', yellow: '#ffd21f' };
@@ -27,10 +28,10 @@
   g += `<g transform="translate(${e[0] - 40} ${e[1] + (up ? 40 : -40)}) rotate(${ang * 180 / Math.PI})" opacity=".55"><polygon points="40,0 -26,-34 -26,34" fill="${col}"/></g>`;
   bg.innerHTML = g;
 
-  const domino = spec.layout === 'domino';
-  if (domino) $('host').remove();
+  const domino = spec.layout === 'domino', board = spec.layout === 'board';
+  if (domino || board) $('host').remove();
   else $('host').innerHTML = hostSVG(mood, mood === 'worried' ? 3 : mood === 'talk' ? 2 : 0, false);
-  if (domino) $('text').classList.add('wide');
+  if (domino || board) $('text').classList.add('wide');
 
   // text lines: Thai chunks never break (nowrap), each line shrinks to fit the text column
   const lines = (spec.text || []).slice(0, 2);
@@ -46,7 +47,17 @@
   });
 
   const web = spec.layout === 'web';
-  if (domino) {
+  if (board) {
+    // ticker plate + split-flap price tiles + change badge (+ the company's logo tile), along the bottom
+    const L = $('logos'); L.classList.add('board');
+    const tick = (spec.logos || [])[0] || '';
+    let h = `<div class="plate"><b>${spec.ticker || tick || '?'}</b></div><div class="flaps">`;
+    for (const ch of String(spec.price || '')) h += `<span class="flap"><i>${ch}</i></span>`;
+    h += '</div>';
+    if (spec.change) h += `<div class="chg" style="background:${/^[▲+]/.test(spec.change) ? '#14a85a' : accent}">${spec.change}</div>`;
+    L.innerHTML = h;
+    if (tick) { const el = document.createElement('div'); el.className = 'tile bt'; const img = document.createElement('img'); img.src = `logos/${tick}.png`; el.appendChild(img); L.appendChild(el); }
+  } else if (domino) {
     // a chain of dominoes falling left to right, each leaning on the next: the first (accent, labelled) starts it.
     // logos: tickers, or built-in icons "@house" / "@bank" (drawn here, no file)
     const ICON = {
@@ -114,7 +125,7 @@
   await document.fonts.load('700 100px Mitr');
   await document.fonts.ready;
   await Promise.all([...document.images].filter(i => i.src).map(i => i.decode().catch(() => {})));
-  const colW = domino ? 1180 : web ? 800 : 760, maxPx = domino ? 150 : web ? 132 : 170, minPx = 60;
+  const colW = domino || board ? 1180 : web ? 800 : 760, maxPx = domino ? 150 : board ? 165 : web ? 132 : 170, minPx = 60;
   box.querySelectorAll('.line').forEach(el => {
     el.style.fontSize = maxPx + 'px';
     const w = el.getBoundingClientRect().width;

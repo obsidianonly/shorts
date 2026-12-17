@@ -22,14 +22,12 @@
    "วิเคราะห์หุ้น",
    "Tesla แพงไป?"
   ],
-  "mood": "worried",
   "accent": "red",
-  "logos": [
-   "TSLA"
-  ],
   "layout": "board",
+  "ticker": "TSLA",
   "price": "$363",
-  "change": "▼27%"
+  "change": "▼27%",
+  "logos": []
  },
  "pronounce": {
   "SpaceX": "สเปซเอ็กซ์",
