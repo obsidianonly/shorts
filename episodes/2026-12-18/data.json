@@ -1,0 +1,621 @@
+{
+  "date": "2026-12-18",
+  "date_th": "18 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-18T22:11:41.467726+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 727.39,
+      "last_date": "2026-12-18",
+      "day_change_pct": 1.15,
+      "week_change_pct": 3.13
+    },
+    "QQQ": {
+      "last_close": 677.9,
+      "last_date": "2026-12-18",
+      "day_change_pct": 1.57,
+      "week_change_pct": 5.83
+    },
+    "DIA": {
+      "last_close": 495.34,
+      "last_date": "2026-12-18",
+      "day_change_pct": 1.04,
+      "week_change_pct": 1.05
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "ANT",
+      "name": "Anthropic",
+      "change_pct": 12.78
+    },
+    {
+      "ticker": "RBRK",
+      "name": "Rubrik",
+      "change_pct": 9.67
+    },
+    {
+      "ticker": "APP",
+      "name": "AppLovin",
+      "change_pct": 9.25
+    },
+    {
+      "ticker": "ACHR",
+      "name": "Archer Aviation",
+      "change_pct": 9.19
+    },
+    {
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile",
+      "change_pct": 8.32
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave",
+      "change_pct": 7.56
+    },
+    {
+      "ticker": "RDDT",
+      "name": "Reddit",
+      "change_pct": 7.27
+    },
+    {
+      "ticker": "NCLH",
+      "name": "Norwegian Cruise Line Holdings",
+      "change_pct": 6.96
+    },
+    {
+      "ticker": "NKE",
+      "name": "Nike, Inc.",
+      "change_pct": -6.65
+    },
+    {
+      "ticker": "CCL",
+      "name": "Carnival Corporation",
+      "change_pct": 6.51
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "ANT",
+      "pct": 12.78,
+      "relvol": 2.53,
+      "dollar_vol": 86864500206.65,
+      "dv_pctile": 1.0,
+      "score": 52.0,
+      "why": [
+        "favorite"
+      ],
+      "name": "Anthropic"
+    },
+    {
+      "ticker": "CCL",
+      "pct": 6.51,
+      "relvol": 4.65,
+      "dollar_vol": 2356302656.25,
+      "dv_pctile": 0.84,
+      "score": 27.09,
+      "why": [
+        "earnings"
+      ],
+      "name": "Carnival Corporation"
+    },
+    {
+      "ticker": "RBRK",
+      "pct": 9.67,
+      "relvol": 1.54,
+      "dollar_vol": 936682687.5,
+      "dv_pctile": 0.56,
+      "score": 25.58,
+      "why": [
+        "favorite"
+      ],
+      "name": "Rubrik"
+    },
+    {
+      "ticker": "CRWV",
+      "pct": 7.56,
+      "relvol": 1.6,
+      "dollar_vol": 5263280797.42,
+      "dv_pctile": 0.94,
+      "score": 23.87,
+      "why": [
+        "favorite"
+      ],
+      "name": "CoreWeave"
+    },
+    {
+      "ticker": "APP",
+      "pct": 9.25,
+      "relvol": 2.55,
+      "dollar_vol": 6492954713.83,
+      "dv_pctile": 0.96,
+      "score": 23.22,
+      "why": [],
+      "name": "AppLovin"
+    },
+    {
+      "ticker": "DRI",
+      "pct": 5.99,
+      "relvol": 3.39,
+      "dollar_vol": 900209512.17,
+      "dv_pctile": 0.54,
+      "score": 20.62,
+      "why": [
+        "earnings"
+      ],
+      "name": "Darden Restaurants"
+    },
+    {
+      "ticker": "CRWD",
+      "pct": 5.82,
+      "relvol": 1.86,
+      "dollar_vol": 6462104259.74,
+      "dv_pctile": 0.95,
+      "score": 19.98,
+      "why": [
+        "favorite"
+      ],
+      "name": "CrowdStrike"
+    },
+    {
+      "ticker": "MU",
+      "pct": -6.22,
+      "relvol": 1.69,
+      "dollar_vol": 56281305027.54,
+      "dv_pctile": 1.0,
+      "score": 18.92,
+      "why": [
+        "earnings"
+      ],
+      "name": "Micron Technology"
+    },
+    {
+      "ticker": "RDDT",
+      "pct": 7.27,
+      "relvol": 3.18,
+      "dollar_vol": 1362071563.99,
+      "dv_pctile": 0.71,
+      "score": 18.47,
+      "why": [],
+      "name": "Reddit"
+    },
+    {
+      "ticker": "ACHR",
+      "pct": 9.19,
+      "relvol": 1.45,
+      "dollar_vol": 105374668.44,
+      "dv_pctile": 0.0,
+      "score": 17.77,
+      "why": [
+        "favorite"
+      ],
+      "name": "Archer Aviation"
+    },
+    {
+      "ticker": "NKE",
+      "pct": -6.65,
+      "relvol": 2.99,
+      "dollar_vol": 2331761275.0,
+      "dv_pctile": 0.83,
+      "score": 17.24,
+      "why": [],
+      "name": "Nike, Inc."
+    },
+    {
+      "ticker": "ASTS",
+      "pct": 8.32,
+      "relvol": 1.18,
+      "dollar_vol": 521999449.18,
+      "dv_pctile": 0.29,
+      "score": 17.02,
+      "why": [
+        "favorite"
+      ],
+      "name": "AST SpaceMobile"
+    }
+  ],
+  "earnings_today": [
+    {
+      "ticker": "CCL",
+      "name": "Carnival Corporation",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "DRI",
+      "name": "Darden Restaurants",
+      "timing": "price_reacted_today"
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "timing": "price_reacted_today"
+    }
+  ],
+  "primary": {
+    "ticker": "ANT",
+    "reason": "mover",
+    "change_pct": 12.78,
+    "name": "Anthropic",
+    "sector": "Other",
+    "price": 155.07,
+    "market_cap_usd": 2072765315329.392,
+    "forwardPE": -396.771,
+    "dividendYield": 0.0,
+    "fiftyTwoWeekHigh": 155.99,
+    "fiftyTwoWeekLow": 73.85,
+    "longBusinessSummary": "Anthropic, PBC develops and maintains advanced artificial intelligence (AI) models in the United States and internationally. The company's Claude Platform lets developers and businesses build, manage, and deploy agentic AI applications on infrastructure. Its direct applications and integrations include Claude Code, a coding agent that handles multi-step software development tasks; Claude Cowork, a work agent that has computer-use capability and enables it to work with professionals on end-to-end",
+    "quarters": {
+      "period_end": [
+        "2025-09-30",
+        "2025-12-31",
+        "2026-09-30"
+      ],
+      "revenue": [
+        1382000000.0,
+        2040000000.0,
+        16956000000.0
+      ],
+      "net_income": [
+        -12138000000.0,
+        -16858000000.0,
+        -23291000000.0
+      ],
+      "eps_diluted": [
+        -1.110065,
+        -0.713872,
+        -1.395297
+      ],
+      "revenue_check": "sec_not_found"
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "sec_not_found"
+    },
+    "news": [
+      {
+        "headline": "3 New Reasons Why AI Is Set Up For A Rebound In 2027",
+        "summary": "The AI trade looks attractive for long-term accumulation, particularly among mega-cap and large-cap investment-grade leaders, despite potential volatility.",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=7e69a329bb1ac860c4667b7e86e258be09129c864b68214c1db14e565e3a0b3a",
+        "time": "2026-12-18T14:03:35+00:00"
+      },
+      {
+        "headline": "FT People of the Year: Dario and Daniela Amodei",
+        "summary": "It was never about the money, even though they have made so much of it. That is something that people who know Dario and Daniela Amodei, the...",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=37e2c639ce25356bfbf62af452f30a1ca09888dd7b08a90a8b57bc198ab7785d",
+        "time": "2026-12-18T13:00:10+00:00"
+      },
+      {
+        "headline": "Emburse: Employee-Expensed AI Spending Rises 250%, Raising New Questions for 2027 Corporate Budgets",
+        "summary": "DALLAS, December 18, 2026--Employee-expensed AI spending rose 250% year over year in the first 11 months of 2026, according to new analysis from the Emburse AI Index covering nearly $232 million in recorded AI purchases across comparable periods in 2025 and 2026. The finding is part of a broader shift in purchasing patterns that could complicate financial planning as businesses prepare for potentially higher AI costs in 2027.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=4dcc6978a4fb9b5f23da468d1819c742f82419dde14d9331d4e0c86ad406f69a",
+        "time": "2026-12-18T13:00:00+00:00"
+      },
+      {
+        "headline": "AI Bubble Or Boom? Why The Answer May Lie In Token Economics.",
+        "summary": "Enterprise adoption of artificial intelligence is crucial to AI stocks. But companies are grappling with higher bills even as token prices fall.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=28aa0a96330fad56676f6d2fac407352d147302b5fbd240fad84f37f07b1a86e",
+        "time": "2026-12-18T12:34:02+00:00"
+      },
+      {
+        "headline": "Cybersecurity, AI Natives And Vertical Software Could Emerge As 2027 Winners, Says Wells Fargo — CRWD, PANW, ZS Targets Raised",
+        "summary": "Frontier AI labs are capturing a growing share of enterprise IT spending, leaving Wells Fargo “selective on software” heading into next year, according to the note cited by TheFly.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=905d5ddc135bf0fa5e34ea04e3df7ee1b744c834bd3364056dbd4d07947696a0",
+        "time": "2026-12-18T12:17:02+00:00"
+      },
+      {
+        "headline": "Wary of Anthropic Stock? Invest in These 4 ETFs Instead",
+        "summary": "ANT's volatile IPO highlights risk amid big AI growth. Discover four ETFs that let you capture its upside while managing risk.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=5e5991e5676d1fe7d93de5b9c601ff55cc59aac303f18a568e4b1ea6db51bd4f",
+        "time": "2026-12-18T12:01:00+00:00"
+      },
+      {
+        "headline": "Robots just had their ChatGPT moment",
+        "summary": "Robots are suddenly getting practical. Host Ejaaz Ahamadeen breaks down a new robot brain from Physical Intelligence, why labs, chips and machines are racing to build robots, and why he thinks robotics could break out in 2027, from lab work to the home.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=e40c071eb72278966a8a1c88cdd9c723f22fb5097a9c1121b213f1197c33435f",
+        "time": "2026-12-18T12:00:00+00:00"
+      },
+      {
+        "headline": "States Sue To Stop AI Training. Nvidia Could Pay",
+        "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=89e7e02e788b79d4f943685b519c91c918e8b722bc00a403fe9160baf8a43936",
+        "time": "2026-12-18T11:56:13+00:00"
+      },
+      {
+        "headline": "3 Forces Are Driving Nvidia’s Rollercoaster Stock Moves— the Key One Is the Scariest",
+        "summary": "Of the various factors informing the latest stage of the stock’s rollercoaster, one stands out—and carries the scariest implication for the shares.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=33f45bb1c69a7f0e3a38484d3f7c197b5360b12282384bb92e650f52589d9ef2",
+        "time": "2026-12-18T11:53:00+00:00"
+      },
+      {
+        "headline": "Apple Is “a Year Plus Behind” in AI, per Mark Gurman. Its Premium Multiple Doesn’t Leave Room for That",
+        "summary": "Key TakeawaysBloomberg’s Mark Gurman says Apple is “a year plus behind” in AI agents and would need a cultural overhaul that he doesn’t think it’s ready for. Apple trades at 35x forward earnings against a five-year average of 29x, while analysts expect earnings per share to grow 5% in fiscal 2027.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=7b155ebccae4c519e353bba09aab7a4f729dc90d5b039a934e908515e6f01aa1",
+        "time": "2026-12-18T11:50:24+00:00"
+      },
+      {
+        "headline": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
+        "summary": "Nvidia shares jumped nearly 12% on Thursday after US Commerce Secretary Howard Lutnick told a Senate hearing he did not think CEO Jensen Huang should face criminal charges. The chipmaker is also reportedly pitching a new revenue-sharing model to cloud providers.View on euronews",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=a74c84ae662c096824e5b005ecb60c0658765a6e9fd87fa5628070263da191cc",
+        "time": "2026-12-18T11:40:26+00:00"
+      },
+      {
+        "headline": "Should You Buy Anthropic Stock Ahead of 2027? The Answer Might Surprise You.",
+        "summary": "Anthropic stock is soaring after experiencing a bout of post-IPO volatility.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=2f93381a30d16f55981e20298f02a51e273b464b2be13f215aeb1fd44a35a807",
+        "time": "2026-12-18T11:32:01+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "ANT",
+        "period": "2026-12-01",
+        "strongBuy": 9,
+        "buy": 8,
+        "hold": 3,
+        "sell": 0,
+        "strongSell": 0
+      }
+    ],
+    "selection_score": 51.996,
+    "selection_reason": [
+      "favorite"
+    ],
+    "relative_volume": 2.53,
+    "peers_today": [
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "change_pct": 2.95
+      },
+      {
+        "ticker": "PANW",
+        "name": "Palo Alto Networks",
+        "change_pct": 4.61
+      },
+      {
+        "ticker": "ORCL",
+        "name": "Oracle Corporation",
+        "change_pct": 0.37
+      },
+      {
+        "ticker": "CRWD",
+        "name": "CrowdStrike",
+        "change_pct": 5.82
+      },
+      {
+        "ticker": "FTNT",
+        "name": "Fortinet",
+        "change_pct": 5.76
+      },
+      {
+        "ticker": "NOW",
+        "name": "ServiceNow",
+        "change_pct": 0.44
+      }
+    ]
+  },
+  "backups": [
+    {
+      "ticker": "CCL",
+      "reason": "earnings",
+      "change_pct": 6.51,
+      "name": "Carnival Corporation",
+      "sector": "Consumer Discretionary",
+      "price": 31.25,
+      "market_cap_usd": 42019066531.25,
+      "trailingPE": 13.76652,
+      "forwardPE": 12.188748,
+      "dividendYield": 2.05,
+      "fiftyTwoWeekHigh": 34.03,
+      "fiftyTwoWeekLow": 21.45,
+      "longBusinessSummary": "Carnival Corporation Ltd., a cruise company, provides leisure travel services. The company operates through four segments: North America Cruise Operations, Europe Cruise Operations, Cruise Support, and Tour and Other. It operates port destinations and islands, as well as owns and operates hotels, lodges, glass-domed railcars, and motorcoaches. The company offers its services under the AIDA Cruises, Carnival Cruise Line, Costa Cruises, Cunard, Holland America Line, P&O Cruises (Australia), P&O Cr",
+      "quarters": {
+        "period_end": [
+          "2025-08-31",
+          "2025-11-30",
+          "2026-02-28",
+          "2026-05-31",
+          "2026-08-31"
+        ],
+        "revenue": [
+          8153000000.0,
+          6330000000.0,
+          6165000000.0,
+          6663000000.0,
+          8435000000.0
+        ],
+        "net_income": [
+          1852000000.0,
+          422000000.0,
+          258000000.0,
+          537000000.0,
+          1920000000.0
+        ],
+        "eps_diluted": [
+          1.33,
+          0.31,
+          0.19,
+          0.39,
+          1.4
+        ],
+        "revenue_check": "ok",
+        "revenue_sec_latest": 8435000000
+      },
+      "earnings": {
+        "date": "2026-12-18",
+        "hour": "bmo",
+        "quarter": 4,
+        "year": 2026,
+        "epsActual": 0.24,
+        "epsEstimate": 0.224,
+        "revenueActual": 6463000000,
+        "revenueEstimate": 6460486563
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "ok",
+        "eps": "ok (finnhub+yahoo)"
+      },
+      "news": [
+        {
+          "headline": "Stock Market Today: Dow Jumps 500 Points, Led By Cisco; Fortinet Scores Breakout (Live Coverage)",
+          "summary": "The Dow Jones index rises Friday after the release of a key inflation survey. Micron stock dives on earnings just after the market open.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a523188bcbd6e020862cb2cab9bcef60a759ef954cd95fab4f34a023db274547",
+          "time": "2026-12-18T19:42:15+00:00"
+        },
+        {
+          "headline": "Carnival Q4 Earnings Call Highlights",
+          "summary": "Carnival (NYSE:CCL) expects earnings to grow in 2027 after reporting record annual net income of more than $3.1 billion, as strong bookings and higher onboard spending help offset rising costs and unfavorable currency movements. The cruise operator forecast nearly $3.4 billion in net income, or $2.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b570b94836f48e211d463f80e16f2984f85d8b47a105fed8c30ca7b32930951c",
+          "time": "2026-12-18T19:12:26+00:00"
+        },
+        {
+          "headline": "Carnival Stocks Climb 4.55% as 2027 Guidance Points to About $2.50 a Share",
+          "summary": "Carnival beat its fourth-quarter guide by 20% and lifted its dividend 33%, but expects first-quarter net yields to slip.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=276406ff8aae9935a4ce91fdb7f295dcf0e5c5dca40e666e1f846c2caa8d9fa3",
+          "time": "2026-12-18T18:16:25+00:00"
+        },
+        {
+          "headline": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+          "summary": "Micron stock tumbles after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=665144c464778e72f174d4194b3407bf7f08f877845aef22faaf151b51ad77b9",
+          "time": "2026-12-18T17:59:00+00:00"
+        },
+        {
+          "headline": "Carnival Rallies As Demand Fuels Record Revenue, Analyst Shifts Airline Ratings",
+          "summary": "Carnival stock bolted higher following its Friday results. Raymond James upgrades American Airlines, downgrades Alaska Air.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f2b1eb69d2c984a971a1c4ea00d4ca99003ad909be340b78aafd6dae69a36c47",
+          "time": "2026-12-18T17:23:45+00:00"
+        },
+        {
+          "headline": "Carnival (CCL) Q4 Net Income Hits Record $3.1B",
+          "summary": "AI-generated: Carnival Corporation Ltd (CCL) posted record full-year revenue and net income above $3.1 billion, guided 2027 EPS to $2.50, and raised its dividend 33%.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=dd9d72a7c829d20438da82752e833771bd3eeeec5253f3fd8357c20617832546",
+          "time": "2026-12-18T17:20:31+00:00"
+        },
+        {
+          "headline": "What Do Carnival (CCL) Record 2026 Results And New Leaders Mean Now?",
+          "summary": "Carnival (NYSE: CCL) reported record full year 2026 results, highlighting its strongest annual performance on record for the group. The company announced leadership changes, including a new president at Carnival Cruise Line, one of its flagship brands. Princess Cruises will also see a new president, marking a refreshed executive team across two of Carnival Corporation's largest cruise businesses. The mix of record 2026 results and new brand presidents at Carnival Cruise Line and Princess...",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=67a2b7f547c4d08cbb6dcf72c1c8ed09428a8b1deb154586296e6d557e8f5032",
+          "time": "2026-12-18T17:12:45+00:00"
+        },
+        {
+          "headline": "Royal Caribbean Soars 7% as Carnival CEO Sees Bookings Stretch to “Unprecedented Levels”",
+          "summary": "Key TakeawaysRoyal Caribbean shares rose 7% after Carnival reported record bookings for 2027 and 2028 at historically high prices. Carnival’s earnings guidance for the first quarter and for 2027 came in below analysts’ estimates, but investors bought the demand news anyway, and Norwegian Cruise Line rose too.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=279038d498fde6dd69e8e352b8c7abb445abc41cb6ddbf2fb5dde5d9b8a86d04",
+          "time": "2026-12-18T16:57:53+00:00"
+        },
+        {
+          "headline": "Carnival CEO Says Company Is 'Well Positioned' To Deliver Higher Yields In 2027 — Here's What Q4 Earnings Show",
+          "summary": "Carnival also raised its quarterly dividend by 33% to $0.20 per share from $0.15, payable Feb. 26, 2027, to shareholders of record as of Feb. 5, 2027.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=1526dd860f2dcecb197e363969134edd6aadc14d8b642fbdce5efb5effc9e50c",
+          "time": "2026-12-18T16:43:18+00:00"
+        },
+        {
+          "headline": "Carnival Earnings Just Gave the Signal for Cruise Stocks to Rally",
+          "summary": "It's been anything but smooth sailing for Carnival and other cruise stocks this year.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=73e69a13c7b1ab7aedf6623c1ffb9face058d8e5e4c6962b62e221ddb2b59370",
+          "time": "2026-12-18T15:32:00+00:00"
+        },
+        {
+          "headline": "Micron, Sandisk, Nvidia, Palo Alto, Nike, Carnival, and More Stocks That Explain Today’s Market",
+          "summary": "Micron’s earnings reignite concerns on Wall Street that demand fueled by AI may have peaked.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=05c0ba0416ea21e5f8e5c94d0ae79c8938009e31f0f9aae6c72ad08127832515",
+          "time": "2026-12-18T15:19:00+00:00"
+        },
+        {
+          "headline": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors at the Opening Bell",
+          "summary": "Micron crushed earnings estimates and still watched its stock crater at the open. Why a blowout quarter from an AI leader could keep a floor under market fear, even as the VIX retreats from its November panic.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=2227ad7787311d5da3611819d3791f9b50f5d71ae4e43ff6190944d8435088e6",
+          "time": "2026-12-18T15:11:28+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "CCL",
+          "period": "2026-12-01",
+          "strongBuy": 9,
+          "buy": 18,
+          "hold": 7,
+          "sell": 0,
+          "strongSell": 0
+        },
+        {
+          "symbol": "CCL",
+          "period": "2026-11-01",
+          "strongBuy": 9,
+          "buy": 18,
+          "hold": 7,
+          "sell": 0,
+          "strongSell": 0
+        }
+      ],
+      "selection_score": 27.095,
+      "selection_reason": [
+        "earnings"
+      ],
+      "relative_volume": 4.65,
+      "earnings_timing": "price_reacted_today",
+      "peers_today": [
+        {
+          "ticker": "BKNG",
+          "name": "Booking Holdings",
+          "change_pct": 3.38
+        },
+        {
+          "ticker": "ABNB",
+          "name": "Airbnb",
+          "change_pct": 1.05
+        },
+        {
+          "ticker": "MAR",
+          "name": "Marriott International",
+          "change_pct": 1.19
+        },
+        {
+          "ticker": "RCL",
+          "name": "Royal Caribbean Group",
+          "change_pct": 5.91
+        },
+        {
+          "ticker": "HLT",
+          "name": "Hilton Worldwide",
+          "change_pct": 0.02
+        },
+        {
+          "ticker": "EXPE",
+          "name": "Expedia Group",
+          "change_pct": 0.55
+        }
+      ],
+      "sector_avg_change_pct": 1.05
+    }
+  ],
+  "notes": []
+}
