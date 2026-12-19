@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-19",
+  "date_th": "19 ธ.ค. 2569",
+  "day_type": "saturday",
+  "generated_at": "2026-12-19T22:06:52.377119+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 727.39,
+      "last_date": "2026-12-18",
+      "day_change_pct": 1.15,
+      "week_change_pct": 3.13
+    },
+    "QQQ": {
+      "last_close": 677.9,
+      "last_date": "2026-12-18",
+      "day_change_pct": 1.57,
+      "week_change_pct": 5.83
+    },
+    "DIA": {
+      "last_close": 495.34,
+      "last_date": "2026-12-18",
+      "day_change_pct": 1.04,
+      "week_change_pct": 1.05
+    }
+  },
+  "week": {
+    "from_close": "2026-12-11",
+    "to_close": "2026-12-18",
+    "gainers": [
+      {
+        "ticker": "JBL",
+        "name": "Jabil",
+        "week_change_pct": 34.31
+      },
+      {
+        "ticker": "P",
+        "name": "Everpure",
+        "week_change_pct": 27.02
+      },
+      {
+        "ticker": "FLEX",
+        "name": "Flex Ltd.",
+        "week_change_pct": 25.24
+      },
+      {
+        "ticker": "ORCL",
+        "name": "Oracle Corporation",
+        "week_change_pct": 23.96
+      },
+      {
+        "ticker": "DDOG",
+        "name": "Datadog",
+        "week_change_pct": 22.84
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "LEN",
+        "name": "Lennar",
+        "week_change_pct": -15.66
+      },
+      {
+        "ticker": "CMG",
+        "name": "Chipotle Mexican Grill",
+        "week_change_pct": -10.7
+      },
+      {
+        "ticker": "TTWO",
+        "name": "Take-Two Interactive",
+        "week_change_pct": -9.46
+      },
+      {
+        "ticker": "DHI",
+        "name": "D. R. Horton",
+        "week_change_pct": -9.1
+      },
+      {
+        "ticker": "NVR",
+        "name": "NVR, Inc.",
+        "week_change_pct": -8.68
+      }
+    ]
+  },
+  "market_news": [
+    {
+      "headline": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
+      "summary": "Yemen's Houthis threaten Saudi ports after Ras Isa operation  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+      "time": "2026-12-19T19:47:32+00:00"
+    },
+    {
+      "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "time": "2026-12-19T18:19:58+00:00"
+    },
+    {
+      "headline": "Nvidia board consulted US national security officials before Huang's return - Reuters",
+      "summary": "Nvidia board consulted US national security officials before Huang's return  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+      "time": "2026-12-19T15:58:27+00:00"
+    },
+    {
+      "headline": "Trump administration moves to send Israel nearly $7 billion in arms, officials say - Reuters",
+      "summary": "Trump administration moves to send Israel nearly $7 billion in arms, officials say  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
+      "time": "2026-12-19T15:53:20+00:00"
+    },
+    {
+      "headline": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+      "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+      "time": "2026-12-19T15:30:01+00:00"
+    },
+    {
+      "headline": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+      "summary": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+      "time": "2026-12-19T15:26:28+00:00"
+    },
+    {
+      "headline": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters",
+      "summary": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+      "time": "2026-12-19T14:17:35+00:00"
+    },
+    {
+      "headline": "UN Security Council backs phased UNIFIL exit from Lebanon - Reuters",
+      "summary": "UN Security Council backs phased UNIFIL exit from Lebanon  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5",
+      "time": "2026-12-19T14:02:39+00:00"
+    },
+    {
+      "headline": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+      "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/oldest-gen-zers-are-turning-30/",
+      "time": "2026-12-19T13:10:02+00:00"
+    },
+    {
+      "headline": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+      "summary": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
+      "time": "2026-12-19T13:00:01+00:00"
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-19",
+ "date_th": "19 ธ.ค. 2569",
+ "day_type": "saturday",
+ "pattern": "domino",
+ "title": "สัปดาห์พลิกจากร่วงเป็นพุ่ง! งบเอไอดีดันหุ้นขึ้น แต่บ้านร่วงหนัก 🚀 #shorts",
+ "description": "สรุปสัปดาห์ 15–18 ธ.ค. ตลาดหุ้นสหรัฐฯ เด้งแรงหลังสัปดาห์ที่แล้วร่วงหนัก\nงบของ Jabil, Flex และ Oracle ทำให้หุ้นเอไอพุ่ง ขณะที่ Lennar และกลุ่มสร้างบ้านร่วงเพราะยอดขายบ้านแผ่ว",
+ "tags": ["หุ้นอเมริกา","หุ้นสหรัฐ","สรุปสัปดาห์","AI","Jabil","Oracle","Lennar","shorts"],
+ "sources": [
+  {"name": "Motley Fool", "title": "Why Jabil Rocketed Over 20% Today", "url": "https://www.fool.com/investing/2026/12/16/why-jabil-rocketed-over-20-today/"},
+  {"name": "24/7 Wall St.", "title": "Jabil Stock Soars 21% in Its Best Day Since 2009", "url": "https://247wallst.com/investing/2026/12/17/jabil-stock-soars-21-in-its-best-day-since-2009/"},
+  {"name": "24/7 Wall St.", "title": "Lennar Stock Falls 7% After Hours on a Big Earnings Miss", "url": "https://247wallst.com/investing/2026/12/17/lennar-stock-falls-7-after-hours-on-a-big-earnings-miss-is-it-time-to-buy-the-dip/"},
+  {"name": "CNBC", "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks", "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"},
+  {"name": "Yahoo Finance", "title": "S&P 500 weekly prices", "url": "https://finance.yahoo.com/"}
+ ],
+ "scenes": [
+  {"type": "hook", "kicker": "สรุปสัปดาห์", "name": "หุ้นสหรัฐฯ 15–18 ธ.ค.", "badge": "S&P ▲3.1%", "icon": "chart", "headline": "ร่วงหนักเมื่อวาน เด้งแรงวันนี้!",
+   "narration": "สัปดาห์ที่แล้วเลือดสาด! แต่สัปดาห์นี้ ตลาดกลับเด้งแรง กองทุนตามดัชนีเอสแอนด์พีห้าร้อย ขึ้นสามจุดหนึ่งเปอร์เซ็นต์ แล้วใครพุ่งแรงสุด มาดูกัน"},
+  {"type": "news", "headline": "งบเอไอดี ปลุกตลาดกลับมา", "bullets": ["จาบิลงบเกินคาด ยกเป้ากำไรปีหน้า", "ขึ้น 21% วันเดียว ดีสุดตั้งแต่ปี 2009", "ก่อนหน้านี้หุ้นร่วงมา 38% ใน 24 สัปดาห์"], "source": "Motley Fool / 24/7 Wall St.",
+   "narration": "ตัวจุดชนวนคือจาบิล บริษัทรับประกอบอุปกรณ์อิเล็กทรอนิกส์ ประกาศงบเกินคาด และยกเป้ากำไรปีหน้า หุ้นขึ้นราวยี่สิบเอ็ดเปอร์เซ็นต์ในวันเดียว ดีที่สุดตั้งแต่ปีสองพันห้าร้อยห้าสิบสอง"},
+  {"type": "list", "title": "ขึ้นแรงสุดของสัปดาห์", "items": [
+    {"ticker": "JBL", "name": "Jabil", "value": "▲34.31%", "trend": "up"},
+    {"ticker": "P", "name": "Everpure", "value": "▲27.02%", "trend": "up"},
+    {"ticker": "FLEX", "name": "Flex Ltd.", "value": "▲25.24%", "trend": "up"},
+    {"ticker": "ORCL", "name": "Oracle", "value": "▲23.96%", "trend": "up"},
+    {"ticker": "DDOG", "name": "Datadog", "value": "▲22.84%", "trend": "up"}],
+   "narration": "ทั้งสัปดาห์ จาบิลบวกสามสิบสี่เปอร์เซ็นต์ เฟล็กซ์ยี่สิบห้า ออราเคิลยี่สิบสี่ แดตาด็อกยี่สิบสาม ล้วนเกี่ยวกับเอไอ"},
+  {"type": "chain", "title": "โดมิโนงบเอไอ", "from": {"label": "งบเอไอเกินคาด", "note": "ยกเป้าปีหน้า"}, "nodes": [
+    {"ticker": "JBL", "value": "▲34.3%", "trend": "up", "note": "ผลิตอุปกรณ์"},
+    {"ticker": "FLEX", "value": "▲25.2%", "trend": "up", "note": "ศูนย์ข้อมูล"},
+    {"ticker": "ORCL", "value": "▲24.0%", "trend": "up", "note": "คลาวด์เอไอ"}],
+   "narration": "แต่ที่น่าสนใจคือโดมิโน เมื่อบริษัทหนึ่งรายงานว่าอุปกรณ์ศูนย์ข้อมูลเอไอยังขายดี ความกลัวว่าเอไอฟองสบู่ก็คลายลง เฟล็กซ์เองก็รายงานงบดี และยกเป้าทั้งปีเช่นกัน ส่วนออราเคิลรายได้ไตรมาสล่าสุดโตสามสิบแปดเปอร์เซ็นต์ ตามรายงาน"},
+  {"type": "news", "headline": "เลนนาร์งบแย่ กลุ่มสร้างบ้านร่วง", "bullets": ["กำไรต่อหุ้นปรับ $0.79 ต่ำกว่าคาด $1.43", "คาดส่งมอบบ้านปีหน้าน้อยลง", "ความเชื่อมั่นผู้สร้างบ้านต่ำสุดตั้งแต่ปี 2011"], "source": "24/7 Wall St. / Journal Arta",
+   "narration": "แต่ไม่ใช่ทุกคนที่ยิ้ม เลนนาร์ ผู้สร้างบ้านรายใหญ่ ประกาศกำไรต่อหุ้นต่ำกว่าที่นักวิเคราะห์คาดมาก และคาดว่าปีหน้าจะส่งมอบบ้านน้อยลง ขณะที่ดัชนีความเชื่อมั่นผู้สร้างบ้านต่ำสุดตั้งแต่ปีสองพันห้าร้อยห้าสิบสี่"},
+  {"type": "list", "title": "ร่วงหนักสุดของสัปดาห์", "items": [
+    {"ticker": "LEN", "name": "Lennar", "value": "▼15.66%", "trend": "down"},
+    {"ticker": "CMG", "name": "Chipotle", "value": "▼10.7%", "trend": "down"},
+    {"ticker": "TTWO", "name": "Take-Two", "value": "▼9.46%", "trend": "down"},
+    {"ticker": "DHI", "name": "D.R. Horton", "value": "▼9.1%", "trend": "down"},
+    {"ticker": "NVR", "name": "NVR", "value": "▼8.68%", "trend": "down"}],
+   "narration": "เลนนาร์ร่วงสิบห้าจุดเจ็ดเปอร์เซ็นต์ ดีอาร์ฮอร์ตันกับเอ็นวีอาร์ ซึ่งสร้างบ้านเหมือนกัน ก็ร่วงราวเก้าเปอร์เซ็นต์"},
+  {"type": "outro", "cta": "กดติดตาม", "narration": "สัปดาห์หน้ามาดูกันว่าเอไอจะไปต่อไหม กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดทุกเช้า"}
+ ]
+}
