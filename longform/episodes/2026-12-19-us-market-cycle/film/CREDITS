@@ -1,0 +1,7 @@
+ภาพรวมหุ้นอเมริกา 2026 — body film (Data Storytelling style)
+- Style grammar and drawing engine: lemo-opuscar "dataviz" style (MIT, github.com/lemomo-ai/lemo-opuscar);
+  engine.js and lib.js copied from the style's demo and core (Thai grapheme handling added); marks, film and chapters written for this episode.
+- Colour ramp: ColorBrewer RdBu family (Cynthia Brewer, Apache License 2.0), via the style's engine.
+- Fonts: Mitr (SIL OFL 1.1), Caveat 600 and IBM Plex Mono 400/500 (SIL OFL 1.1, licence texts in fonts/), from Google Fonts.
+- No logos, photos or generated images; every number drawn comes from data.json (sources in ที่มา.md).
+  Index lines join only the dated closes listed there (no invented daily path).

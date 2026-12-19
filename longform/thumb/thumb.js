@@ -57,6 +57,9 @@
     if (spec.change) h += `<div class="chg" style="background:${/^[▲+]/.test(spec.change) ? '#14a85a' : accent}">${spec.change}</div>`;
     L.innerHTML = h;
     if (tick) { const el = document.createElement('div'); el.className = 'tile bt'; const img = document.createElement('img'); img.src = `logos/${tick}.png`; el.appendChild(img); L.appendChild(el); }
+    // a long ticker or price would push the badge off the frame: shrink the whole row to fit its box
+    const fit = () => { L.style.transform = ''; const w = L.scrollWidth; if (w > 1184) { L.style.transformOrigin = 'left center'; L.style.transform = `scale(${(1184 / w).toFixed(3)})`; } };
+    fit(); document.fonts.ready.then(fit);
   } else if (domino) {
     // a chain of dominoes falling left to right, each leaning on the next: the first (accent, labelled) starts it.
     // logos: tickers, or built-in icons "@house" / "@bank" (drawn here, no file)
