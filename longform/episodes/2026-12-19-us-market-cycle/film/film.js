@@ -125,7 +125,7 @@ function pencil(g, c, t, tips, cam) {
       }
     }
   }
-  E.drawPencil(g, { tip, s: clamp(cam.zoom * .58, .42, .95), lift, flip, alpha });
+  E.drawPencil(g, { tip, s: clamp(cam.zoom * .72, .55, 1.05), lift, flip, alpha });
 }
 const ei2 = x => x * x * x;
 

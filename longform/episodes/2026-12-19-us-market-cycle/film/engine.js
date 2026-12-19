@@ -260,23 +260,29 @@ export function dashedCell(g, x0, y0, x1, y1, o = {}) {
 // Screen-space. tip = screen point, s = scale (≈ camera zoom), lift 0..1 (height above paper), flip 0..1 (blue→red end),
 // blur = extra defocus (foreground), ang = direction the body extends from the tip (screen radians, 0.62 = down-right).
 let _pc = null, _pb = null;
-function pencilBody(g, s, end, axisScale) {
-  // local frame: tip at (0,0), body along +x
-  const Lg = 16, Lw = 58, Wd = 24;
-  const len = 1400;
-  g.save(); g.scale(axisScale, 1);
-  // painted hex body: two tones + facet highlights
-  const cA = end === 'red' ? P.red : P.blue, cB = end === 'red' ? P.blue : P.red;
-  g.fillStyle = cA; g.fillRect(Lg + Lw - 2, -Wd / 2, len * .5, Wd);
-  g.fillStyle = cB; g.fillRect(Lg + Lw - 2 + len * .5, -Wd / 2, len * .5, Wd);
-  g.fillStyle = 'rgba(255,255,255,.18)'; g.fillRect(Lg + Lw - 2, -Wd / 2 + 3, len, 5);
-  g.fillStyle = 'rgba(0,0,0,.16)'; g.fillRect(Lg + Lw - 2, Wd / 2 - 6, len, 6);
-  // sharpened wood cone with scalloped paint edge
+// A real red–blue pencil: ~26 times as long as it is thick, sharpened at both ends (blue lead at one, red at
+// the other), so the whole pencil sits on the page like one in a hand. (The style's demo draws an endless body.)
+const PEN = { Lg: 16, Lw: 58, Wd: 24, BL: 440 };
+export const PEN_LEN = PEN.Lg * 2 + PEN.Lw * 2 + PEN.BL;
+function penCone(g, lead) {                       // sharpened end, tip at (0,0), wood toward +x
+  const { Lg, Lw, Wd } = PEN;
   g.fillStyle = P.wood; g.beginPath(); g.moveTo(Lg * .9, -3.2); g.lineTo(Lg + Lw, -Wd / 2);
   for (let i = 0; i <= 6; i++) g.lineTo(Lg + Lw + (i % 2 ? 5 : 0), -Wd / 2 + Wd * i / 6); g.lineTo(Lg * .9, 3.2); g.closePath(); g.fill();
   g.fillStyle = 'rgba(150,110,60,.25)'; g.beginPath(); g.moveTo(Lg * .9, 1); g.lineTo(Lg + Lw, Wd / 2 - 2); g.lineTo(Lg + Lw, Wd / 2); g.lineTo(Lg * .9, 3.2); g.fill();
-  // graphite (tinted by the lead colour)
-  g.fillStyle = end === 'red' ? '#8E2232' : '#274E75'; g.beginPath(); g.moveTo(0, 0); g.lineTo(Lg, -3.6); g.lineTo(Lg, 3.6); g.closePath(); g.fill();
+  g.fillStyle = lead; g.beginPath(); g.moveTo(0, 0); g.lineTo(Lg, -3.6); g.lineTo(Lg, 3.6); g.closePath(); g.fill();
+}
+function pencilBody(g, s, end, axisScale) {
+  const { Lg, Lw, Wd, BL } = PEN;
+  g.save(); g.scale(axisScale, 1);
+  const cA = end === 'red' ? P.red : P.blue, cB = end === 'red' ? P.blue : P.red;
+  const x0 = Lg + Lw - 2, x1 = Lg + Lw + BL + 2, mid = (x0 + x1) / 2;
+  // painted hex body: the near half in the near lead's colour, the far half in the other
+  g.fillStyle = cA; g.fillRect(x0, -Wd / 2, mid - x0 + 1, Wd);
+  g.fillStyle = cB; g.fillRect(mid, -Wd / 2, x1 - mid, Wd);
+  g.fillStyle = 'rgba(255,255,255,.18)'; g.fillRect(x0, -Wd / 2 + 3, x1 - x0, 5);
+  g.fillStyle = 'rgba(0,0,0,.16)'; g.fillRect(x0, Wd / 2 - 6, x1 - x0, 6);
+  penCone(g, end === 'red' ? '#8E2232' : '#274E75');
+  g.save(); g.translate(PEN_LEN, 0); g.scale(-1, 1); penCone(g, end === 'red' ? '#274E75' : '#8E2232'); g.restore();
   g.restore();
 }
 export function drawPencil(g, o) {
@@ -289,7 +295,7 @@ export function drawPencil(g, o) {
     const q = c.getContext('2d'); q.setTransform(1, 0, 0, 1, 0, 0); q.clearRect(0, 0, W, H);
     q.translate(tip[0], tip[1]); q.rotate(ang); q.scale(s * lz, s * lz);
     // pivot for end-over-end flip is ~180px up the body
-    q.translate(180 * (1 - as), 0);
+    q.translate(PEN_LEN / 2 * (1 - as), 0);           // flips end over end about its middle
     if (col) { q.fillStyle = col; q.globalCompositeOperation = 'source-over'; }
     pencilBody(q, s, end, as);
     if (col) { q.globalCompositeOperation = 'source-in'; q.setTransform(1, 0, 0, 1, 0, 0); q.fillStyle = col; q.fillRect(0, 0, W, H); }
