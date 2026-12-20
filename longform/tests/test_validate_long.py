@@ -135,6 +135,20 @@ def test_thumbnail_episode_logo(tmp_path):
     assert check(s, data(), tmp_path) == []
 
 
+def test_thumbnail_photo_layout(tmp_path):
+    (tmp_path / "film").mkdir()
+    (tmp_path / "film" / "thumb_bg.jpg").write_bytes(b"x")
+    s = script()
+    s["thumbnail"] = {"text": ["a"], "layout": "photo", "bg": "film/thumb_bg.jpg", "badge": "70 ปี", "badge_label": "ขึ้นติดกัน"}
+    assert check(s, data(), tmp_path) == []
+    s["thumbnail"]["bg"] = "film/missing.jpg"
+    assert any("background" in e for e in check(s, data(), tmp_path))
+    s["thumbnail"]["bg"] = "../x.jpg"
+    assert any("thumbnail.bg" in e for e in check(s, data(), tmp_path))
+    s["thumbnail"] = {"text": ["a"], "layout": "photo", "bg": "film/thumb_bg.jpg", "logos": ["NVDA"]}
+    assert any("logos" in e for e in check(s, data(), tmp_path))
+
+
 def test_music_field_must_name_an_existing_track():
     import json
     from pathlib import Path

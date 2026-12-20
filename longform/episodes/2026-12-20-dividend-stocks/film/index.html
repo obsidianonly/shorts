@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><title>หุ้นปันผลอเมริกา: body film (Data Physicalization)</title>
+<style>
+@font-face{font-family:'Kanit';font-weight:700;src:url('lf/fonts/Kanit-Bold.ttf')}
+@font-face{font-family:'Kanit';font-weight:500;src:url('lf/fonts/Kanit-Medium.ttf')}
+@font-face{font-family:'Mitr';font-weight:500;src:url('lf/fonts/Mitr-Medium.ttf')}
+@font-face{font-family:'Mitr';font-weight:700;src:url('lf/fonts/Mitr-Bold.ttf')}
+@font-face{font-family:'IBM Plex Mono';font-weight:600;src:url('lf/fonts/IBMPlexMono-SemiBold.ttf')}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#c9c2b6}
+#s{position:relative;width:1920px;height:1080px}#stage,#ov{position:absolute;left:0;top:0}canvas{display:block}
+</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head>
+<body><div id="s"><div id="stage"></div><canvas id="ov" width="1920" height="1080"></canvas></div>
+<script src="lf/subs.js"></script>
+<script type="module">
+window.CUEWARN = [];
+const Q = new URLSearchParams(location.search), ch = parseInt(Q.get('ch') || '1', 10);
+// ?cam=px,py,pz,tx,ty,tz&clean=1: a fixed camera with no type and no captions (the thumbnail background)
+if (Q.get('cam')) window.CAMOVR = Q.get('cam').split(',').map(Number);
+const tm = await (await fetch('lf/timings.json')).json();
+const seg = tm.segments['ch' + ch];
+const data = await (await fetch('lf/data.json')).json();
+// captions: a paper plate with an ink rule, bottom centre (the film's verdicts live top-left)
+const subs = LF.mountSubs(document.getElementById('s'));
+Object.assign(subs.style, { bottom: '46px', borderRadius: '6px', background: 'rgba(239,235,228,.92)', color: '#1c1d20',
+  borderLeft: '6px solid #d4521c', padding: '8px 30px 12px', font: "500 44px/1.32 'Mitr',sans-serif" });
+await Promise.all(['700 40px Kanit', '500 40px Kanit', '500 40px Mitr', '700 40px Mitr', '600 20px "IBM Plex Mono"']
+  .map(f => document.fonts.load(f, f.includes('Mono') ? 'A1' : 'กข1')));
+const { init, frame, texts, BEATS } = await import('./film.js');
+await init(data, tm, ch);
+window.DUR = seg.total;
+window.BEATS = BEATS;
+window.render = t => { window.__t = t; frame(t); LF.drawSubs(subs, seg.subs, t); };
+window.TEXTS = t => { window.render(t); return texts(); };
+if (Q.get('clean')) { document.getElementById('ov').style.display = 'none'; subs.style.visibility = 'hidden'; }
+window.render(0); window.READY = true;
+</script></body></html>

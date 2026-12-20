@@ -24,14 +24,11 @@
    "หุ้นปันผล",
    "เงินงอกทุกปี"
   ],
-  "accent": "green",
-  "layout": "board",
-  "ticker": "P&G",
-  "price": "70 ปี",
-  "change": "▲ปันผล",
-  "logos": [
-   "PG"
-  ]
+  "accent": "yellow",
+  "layout": "photo",
+  "bg": "film/thumb_bg.jpg",
+  "badge": "70 ปี",
+  "badge_label": "P&G ขึ้นปันผลติดกัน"
  },
  "pronounce": {
   "S&P 500": "เอสแอนด์พี ห้าร้อย",

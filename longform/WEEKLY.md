@@ -37,6 +37,10 @@ simple Thai, one question at a time. Never touch the Shorts pipeline (`pipeline/
      use `"layout": "web"` with up to 10 logos linked as a network (the pilot's final thumbnail:
      `{"text": ["แผนที่หุ้นเทค", "ใครพึ่งใคร?"], "mood": "talk", "accent": "yellow", "layout": "web", "logos": [10 tickers]}`).
      Avoid `mood: happy` on thumbnails (its raised-finger pose can read as rude when small).
+     `"layout": "photo"` (no host, no logos): a still of the episode's own film as the background — render one with
+     the film's fixed-camera mode (`film/index.html?ch=N&clean=1&cam=px,py,pz,tx,ty,tz`, if the film supports it),
+     save it as `film/thumb_bg.jpg` (1280x720) and set `"bg": "film/thumb_bg.jpg"`; optional `"badge"` (≤ 10 chars,
+     big, accent) with `"badge_label"` (≤ 24 chars) bottom left. Example: 2026-12-20-dividend-stocks.
    - `music` (optional): background track file name from `longform/music/` (upbeat tracks for the long videos;
      the owner found the slow ambient track in the pilot sleepy). Pick a lively one that fits the story; without
      the field a random track from `longform/music/` is used.

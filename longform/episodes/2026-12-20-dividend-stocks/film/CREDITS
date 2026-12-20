@@ -1,0 +1,9 @@
+หุ้นปันผลอเมริกา — body film (Data Physicalization style)
+- Style grammar: lemo-opuscar "data-physical" style (MIT, github.com/lemomo-ai/lemo-opuscar): one unit = one
+  object, a heavier ruler piece every 10th, growth by pieces landing, readings pinned to objects, studio light.
+  engine.js, overlay.js, chapters.js and film.js were written for this episode (three.js 0.170, MIT, served
+  from the library's node_modules; RoomEnvironment lighting, no HDRI).
+- Table texture: Poly Haven "american_walnut_veneer" (CC0), served from the library's core/assets/polyhaven.
+- Fonts: Kanit 700/500, Mitr 700/500 and IBM Plex Mono 600 (SIL OFL 1.1), copied at render time from assets/fonts.
+- No logos, photos or generated images in the film; every object is built in code. Every number shown comes from
+  data.json (sources in ที่มา.md). thumb_bg.jpg is a still of chapter 2 rendered from this film (fixed camera, no type).

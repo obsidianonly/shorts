@@ -74,6 +74,12 @@ def build(ep, out):
             copy_logo(p, work / "logos" / f"{t}.png")
         else:
             print(f"::warning::thumbnail logo {t} not found")
+    if spec.get("layout") == "photo":
+        bg = ep / spec.get("bg", "")
+        if bg.is_file():
+            shutil.copy(bg, work / "bg.jpg")
+        else:
+            print(f"::warning::thumbnail background {bg} not found")
     write_json(work / "spec.json", spec)
     shots = work / "shots"
     subprocess.run(["node", str(LIB / "core" / "render" / "still.mjs"), str(work), "0", "--size", "1280x720",

@@ -2,7 +2,9 @@
 // {"text": ["line 1", "line 2"], "mood": "talk|happy|worried", "logos": ["NVDA", ...], "accent": "red|green|yellow",
 //  "layout": "fan" (default, <= 6 logos) | "web" (<= 10 logos linked as a network)
 //  | "domino" (no host: a red FED domino falling into <= 4 logo dominoes; optional "first": label on the red one)
-//  | "board" (no host: a news-desk price board for one stock: ticker plate, split-flap "price", a "change" badge, <= 1 logo)}
+//  | "board" (no host: a news-desk price board for one stock: ticker plate, split-flap "price", a "change" badge, <= 1 logo)
+//  | "photo" (no host, no logos: a still from the episode's own film as the background, "bg" = path inside the episode,
+//    copied to bg.jpg; an optional "badge" (big, accent) with a small "badge_label" above it, bottom left)}
 (async function () {
   const spec = await (await fetch('spec.json')).json();
   const ACC = { red: '#ff3b3b', green: '#2bff88', yellow: '#ffd21f' };
@@ -18,6 +20,7 @@
   const col = up ? '#2bff88' : '#ff3b3b';
   const pts = up ? [[0, 640], [150, 600], [260, 620], [420, 520], [560, 540], [740, 400], [900, 430], [1080, 250], [1280, 120]]
                  : [[0, 150], [160, 190], [300, 170], [470, 290], [620, 270], [800, 420], [960, 400], [1120, 560], [1280, 640]];
+  const photo = spec.layout === 'photo';
   let g = '';
   for (let y = 60; y < 720; y += 90) g += `<line x1="0" x2="1280" y1="${y}" y2="${y}" stroke="#fff" stroke-opacity=".05" stroke-width="2"/>`;
   const d = pts.map((p, i) => (i ? 'L' : 'M') + p[0] + ' ' + p[1]).join(' ');
@@ -27,11 +30,19 @@
   const ang = Math.atan2(e[1] - b[1], e[0] - b[0]);
   g += `<g transform="translate(${e[0] - 40} ${e[1] + (up ? 40 : -40)}) rotate(${ang * 180 / Math.PI})" opacity=".55"><polygon points="40,0 -26,-34 -26,34" fill="${col}"/></g>`;
   bg.innerHTML = g;
+  if (photo) {
+    // the film still fills the frame; a dark wash from the left keeps the type readable
+    $('stage').style.background = '#000 url(bg.jpg) center/cover no-repeat';
+    bg.innerHTML = '<defs><linearGradient id="wash" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#05070f" stop-opacity=".62"/>' +
+      '<stop offset=".5" stop-color="#05070f" stop-opacity=".18"/><stop offset=".75" stop-color="#05070f" stop-opacity="0"/></linearGradient></defs>' +
+      '<rect width="1280" height="720" fill="url(#wash)"/>';
+  }
 
   const domino = spec.layout === 'domino', board = spec.layout === 'board';
-  if (domino || board) $('host').remove();
+  if (domino || board || photo) $('host').remove();
   else $('host').innerHTML = hostSVG(mood, mood === 'worried' ? 3 : mood === 'talk' ? 2 : 0, false);
   if (domino || board) $('text').classList.add('wide');
+  if (photo) $('text').classList.add('photo');
 
   // text lines: Thai chunks never break (nowrap), each line shrinks to fit the text column
   const lines = (spec.text || []).slice(0, 2);
@@ -52,7 +63,9 @@
     const L = $('logos'); L.classList.add('board');
     const tick = (spec.logos || [])[0] || '';
     let h = `<div class="plate"><b>${spec.ticker || tick || '?'}</b></div><div class="flaps">`;
-    for (const ch of String(spec.price || '')) h += `<span class="flap"><i>${ch}</i></span>`;
+    // one flap per grapheme, so a Thai vowel stays with its consonant ("ปี" is one flap, not two)
+    const gr = new Intl.Segmenter('th', { granularity: 'grapheme' });
+    for (const ch of [...gr.segment(String(spec.price || ''))].map(x => x.segment)) h += `<span class="flap"><i>${ch}</i></span>`;
     h += '</div>';
     if (spec.change) h += `<div class="chg" style="background:${/^[▲+]/.test(spec.change) ? '#14a85a' : accent}">${spec.change}</div>`;
     L.innerHTML = h;
@@ -60,6 +73,9 @@
     // a long ticker or price would push the badge off the frame: shrink the whole row to fit its box
     const fit = () => { L.style.transform = ''; const w = L.scrollWidth; if (w > 1184) { L.style.transformOrigin = 'left center'; L.style.transform = `scale(${(1184 / w).toFixed(3)})`; } };
     fit(); document.fonts.ready.then(fit);
+  } else if (photo) {
+    const L = $('logos'); L.classList.add('photo');
+    if (spec.badge) L.innerHTML = `<div class="badge">${spec.badge_label ? `<small>${spec.badge_label}</small>` : ''}<b style="color:${accent}">${spec.badge}</b></div>`;
   } else if (domino) {
     // a chain of dominoes falling left to right, each leaning on the next: the first (accent, labelled) starts it.
     // logos: tickers, or built-in icons "@house" / "@bank" (drawn here, no file)
@@ -128,7 +144,7 @@
   await document.fonts.load('700 100px Mitr');
   await document.fonts.ready;
   await Promise.all([...document.images].filter(i => i.src).map(i => i.decode().catch(() => {})));
-  const colW = domino || board ? 1180 : web ? 800 : 760, maxPx = domino ? 150 : board ? 165 : web ? 132 : 170, minPx = 60;
+  const colW = domino || board ? 1180 : web ? 800 : photo ? 700 : 760, maxPx = domino ? 150 : board ? 165 : web ? 132 : photo ? 150 : 170, minPx = 60;
   box.querySelectorAll('.line').forEach(el => {
     el.style.fontSize = maxPx + 'px';
     const w = el.getBoundingClientRect().width;
