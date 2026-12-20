@@ -1,0 +1,438 @@
+{
+ "asof": "2026-12-18",
+ "topic": "วิเคราะห์ตลาดหุ้นอเมริกาปี 2026 ทั้งภาพ: กลุ่มไหนพุ่ง/ร่วง เพราะอะไร วัฏจักรตลาดอยู่ช่วงไหน แนวโน้มปี 2027 และปัจจัยที่ต้องติดตามเพื่อการลงทุนระยะยาว",
+ "companies": {},
+ "facts": {
+  "sp_years": {
+   "text": "S&P 500 รายปี (ราคาปิดสิ้นปี): 2023 +24.2% (3,839.50 -> 4,769.83), 2024 +23.3% (-> 5,881.63), 2025 +16.4% (-> 6,845.50); ปิด 11 ธ.ค. 2026 ที่ 7,066.17",
+   "numbers": [
+    "6,845.50",
+    "2025",
+    "6,845",
+    "500"
+   ],
+   "source": {
+    "name": "FRED: S&P 500 (SP500), คำนวณจากราคาปิดสิ้นปี",
+    "url": "https://fred.stlouisfed.org/series/SP500",
+    "date": "2026-12-11"
+   }
+  },
+  "record_oct6": {
+   "text": "S&P 500 ปิดสูงสุดเป็นประวัติการณ์ 7,818.93 จุด วันที่ 6 ต.ค. 2026 จากนั้นลงราว 11.6% ถึงจุดต่ำวันที่ 20 พ.ย. (ช่วงแรกของการปรับฐาน) นักวิเคราะห์โยงการเทขายกับความกังวลเรื่องการใช้จ่ายด้าน AI ; ปิดวันที่ 4 ธ.ค. ที่ 7,297.07",
+   "numbers": [
+    "7,818.93",
+    "6",
+    "11.6%",
+    "20",
+    "7,819",
+    "500"
+   ],
+   "source": {
+    "name": "Gotrade: S&P 500 Still Up 6.6% for 2026 After an 11.6% Correction",
+    "url": "https://www.heygotrade.com/en/news/sp-500-still-up-after-correction/",
+    "date": "2026-12-04"
+   }
+  },
+  "corr_dec15": {
+   "text": "15 ธ.ค. 2026 S&P 500 ลง 1.30% ปิดที่ 6,893.46 ต่ำกว่าสถิติ 6 ต.ค. 11.8% (กลับเข้าเขตปรับฐานรอบสอง) หุ้น Nvidia และหุ้นเทคขนาดใหญ่ถ่วงตลาด",
+   "numbers": [
+    "6,893.46",
+    "11.8%",
+    "15",
+    "500"
+   ],
+   "source": {
+    "name": "Benzinga: Dow Erases 2026 Gains, S&P 500 Down 11.8% From October Highs",
+    "url": "https://www.benzinga.com/opinion/26/12/64197082/dow-erases-2026-gains-s-and-p-500-down-sharply-from-october-highs",
+    "date": "2026-12-15"
+   }
+  },
+  "close_dec18": {
+   "text": "18 ธ.ค. 2026 S&P 500 ปิด 7,301.33 (+1.46%) ขึ้น 3 วันติด ทั้งสัปดาห์ +3.3% จาก 7,066.17; เทียบสิ้นปี 2025 ที่ 6,845.50 = +6.66% (ราว 7%, คำนวณเอง); ต่ำกว่าสถิติ 7,818.93 อยู่ 6.6%",
+   "numbers": [
+    "7,301.33",
+    "18",
+    "7%",
+    "6.7%",
+    "7,301",
+    "500"
+   ],
+   "source": {
+    "name": "Yahoo Finance: Stock market today, Friday December 18 (Dow, S&P 500, Nasdaq extend gains for third day)",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+    "date": "2026-12-18"
+   }
+  },
+  "factset_eps": {
+   "text": "FactSet (4 ธ.ค. 2026): กำไรต่อหุ้นของบริษัทใน S&P 500 ปี 2026 คาดโต 34.4% รายได้โต 13.7% และ P/E ล่วงหน้า 12 เดือนอยู่ที่ 17.5 เท่า",
+   "numbers": [
+    "34.4%",
+    "34%",
+    "13.7%",
+    "17.5",
+    "500"
+   ],
+   "source": {
+    "name": "FactSet Earnings Insight, December 4, 2026",
+    "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf",
+    "date": "2026-12-04"
+   }
+  },
+  "ytd_nov11": {
+   "text": "ผลตอบแทนตั้งแต่ต้นปี 2026 ของ ETF รายกลุ่ม (บทความวันที่ 11 พ.ย.): XLE พลังงาน 43.6% XLV สุขภาพ 22.7% XLK เทค 22.6% (เคยขึ้นถึง 40.8% วันที่ 6 ต.ค. แล้วลงจากจุดสูงสุด 12.9%) XLP สินค้าจำเป็น 18.9% S&P 500 12.5% XLC สื่อสาร -6.9%",
+   "numbers": [
+    "43.6%",
+    "22.7%",
+    "22.6%",
+    "40.8%",
+    "12.9%",
+    "18.9%",
+    "12.5%",
+    "6.9%",
+    "11",
+    "40%",
+    "500"
+   ],
+   "source": {
+    "name": "etf.com (Sumit Roy): In the Year of AI, Tech Isn't the Top Sector",
+    "url": "https://www.etf.com/sections/features/year-ai-tech-isnt-top-sector",
+    "date": "2026-11-11"
+   }
+  },
+  "nov_sectors": {
+   "text": "ผลตอบแทนเดือนพฤศจิกายน 2026 ของกลุ่มใน S&P 500: เทคโนโลยี -9.66% พลังงาน -11.33% สินค้าจำเป็น +2.45% สื่อสาร +5.92% สินค้าฟุ่มเฟือย +5.19% สุขภาพ -0.82% ดัชนี S&P 500 -3.00%",
+   "numbers": [
+    "9.66%",
+    "11.33%",
+    "2.45%",
+    "5.92%",
+    "5.19%",
+    "0.82%",
+    "3.00%",
+    "3%",
+    "9.7%",
+    "11.3%",
+    "5.9%"
+   ],
+   "source": {
+    "name": "YCharts: Monthly Market Wrap November 2026",
+    "url": "https://get.ycharts.com/resources/blog/monthly-market-wrap/",
+    "date": "2026-12-03"
+   }
+  },
+  "oil_2026": {
+   "text": "มี.ค. 2026 ราคาน้ำมันดิบเบรนท์ขึ้นเกิน 102 ดอลลาร์ต่อบาร์เรล ขณะที่ความขัดแย้งกับอิหร่านและการปิดล้อมช่องแคบฮอร์มุซกระทบราว 20% ของพลังงานที่ขนส่งทั่วโลกต่อวัน; 18 ธ.ค. 2026 เบรนท์ปิด 90.02 ดอลลาร์ (11 ธ.ค. ลงไปถึง 84.77 จากความหวังหยุดยิง)",
+   "numbers": [
+    "102",
+    "20%",
+    "90",
+    "84.77",
+    "18",
+    "11"
+   ],
+   "source": {
+    "name": "Trading Economics: Brent Crude Tops $102 (Mar 2026); The National: Oil prices post 5 per cent weekly gain as Iran escalates Hormuz attacks (19 Dec 2026)",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
+    "date": "2026-12-19"
+   }
+  },
+  "cpi_nov": {
+   "text": "CPI สหรัฐเดือน พ.ย. 2026 เพิ่มขึ้น 3.7% เทียบปีก่อน (เดือนนี้ราคาลดลง 0.1% เพราะน้ำมันเบนซินลง 8.6%) เงินเฟ้อพื้นฐาน 2.9%",
+   "numbers": [
+    "3.7%",
+    "2.9%",
+    "8.6%"
+   ],
+   "source": {
+    "name": "Al Jazeera: US inflation eases to 3.7 percent in November, but stays stubbornly high",
+    "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high",
+    "date": "2026-12-10"
+   }
+  },
+  "fed_dec2026": {
+   "text": "FOMC ขึ้นกรอบดอกเบี้ยนโยบาย 1/4 จุด เป็น 4 ถึง 4-1/4% (มติ 12-0) แถลงการณ์: Inflation remains elevated ... return of inflation to the Committee's 2 percent goal (ขึ้นครั้งที่ 2 ของปี 2026 ต่อจากเดือนกันยายน ตามข้อมูล FRED DFEDTARU; ช่วงปี 2024-2025 Fed ลดดอกเบี้ย)",
+   "numbers": [
+    "4.25%",
+    "4%",
+    "2%"
+   ],
+   "source": {
+    "name": "Federal Reserve: FOMC statement, December 9, 2026",
+    "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+    "date": "2026-12-09"
+   }
+  },
+  "ten_year": {
+   "text": "ผลตอบแทนพันธบัตรรัฐบาลสหรัฐ 10 ปี (DGS10): 1.52% (31 ธ.ค. 2021), 3.88% (30 ธ.ค. 2022), 4.93% (10 ธ.ค. 2026)",
+   "numbers": [
+    "4.93%",
+    "4.9%"
+   ],
+   "source": {
+    "name": "FRED: Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity (DGS10)",
+    "url": "https://fred.stlouisfed.org/series/DGS10",
+    "date": "2026-12-10"
+   }
+  },
+  "dec10_selloff": {
+   "text": "10 ธ.ค. 2026: S&P 500 ลง 2.91% Nasdaq ลง 3.03% ครบทั้ง 11 กลุ่มปิดลบ กลุ่มเทคโนโลยีลง 3.8% ส่วนสินค้าจำเป็นและพลังงานลงน้อยที่สุดที่ 1.6% Nvidia ลง 5.5% หลังเตือนว่าพันธมิตรศูนย์ข้อมูลหาเงินทุน ที่ดิน และไฟฟ้าได้ยากขึ้น",
+   "numbers": [
+    "2.91%",
+    "3.03%",
+    "11",
+    "3.8%",
+    "1.6%",
+    "5.5%",
+    "10",
+    "3%"
+   ],
+   "source": {
+    "name": "Reuters via Yahoo Finance: Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+    "date": "2026-12-10"
+   }
+  },
+  "ai_capex": {
+   "text": "หลัง Alphabet ประกาศเพิ่มงบลงทุน หุ้น Amazon, Meta และ Microsoft ร่วงตาม แม้ธุรกิจคลาวด์ของ Google โตเร่งขึ้น นักลงทุนเริ่มสงสัยว่าเงินลงทุนด้าน AI ก้อนมหาศาลจะคุ้มค่าหรือไม่",
+   "numbers": [],
+   "source": {
+    "name": "CNBC: Amazon, Meta and Microsoft face skeptical investors this week after Google report sparked sell-off",
+    "url": "https://www.cnbc.com/2026/07/28/hyperscalers-face-higher-capex-scrutiny-after-alphabet-report-panned.html",
+    "date": "2026-07-28"
+   }
+  },
+  "health_why": {
+   "text": "หุ้นประกันสุขภาพ แล็บตรวจ และยา กลายเป็นที่หลบภัยของนักลงทุนที่กังวลเรื่อง AI หลายตัวขึ้นอย่างน้อย 29% ในปีนี้ (Gilead และ Merck ราว 41%); Axios ระบุว่าหุ้นสุขภาพได้แรงหนุนจากการเป็นหุ้นปลอดภัย (defensive) และความคาดหวังเรื่องการเลือกตั้งกลางเทอม",
+   "numbers": [
+    "29%",
+    "41%"
+   ],
+   "source": {
+    "name": "MarketWatch via Morningstar: The big winners of the tech wreck are biopharma stocks; Axios: Why health care stocks are rallying",
+    "url": "https://www.morningstar.com/news/marketwatch/20261030155/the-big-winners-of-the-tech-wreck-are-biopharma-stocks",
+    "date": "2026-10-30"
+   }
+  },
+  "rotation_reasons": {
+   "text": "Yahoo Finance อธิบายเหตุผลของการหมุนเงินเข้าสินค้าจำเป็น: นักลงทุนหนีการเทขายหุ้นเทคและ AI, กองทุนสถาบันปรับพอร์ตออกจากหุ้นโมเมนตัมที่คนถือแน่นเกินไป, เงินเฟ้อและต้นทุนกู้ยืมสูงกดดันงบครัวเรือนจนเลือกซื้อของจำเป็นก่อน, และบริษัทอย่าง Costco, P&G (Procter and Gamble), Coca-Cola มีกระแสเงินสดมั่นคง อำนาจตั้งราคา และปันผลสม่ำเสมอ",
+   "numbers": [],
+   "source": {
+    "name": "Yahoo Finance (Brian Sozzi): Consumer staples stocks benefiting from a powerful rotation as tech gets slammed",
+    "url": "https://www.aol.com/articles/consumer-staples-stocks-benefiting-powerful-173929000.html",
+    "date": "2026-11-17"
+   }
+  },
+  "fidelity_cycle": {
+   "text": "Fidelity แบ่งวัฏจักรเศรษฐกิจเป็น 4 ช่วง ช่วงฟื้นตัวกลุ่มการเงินและสินค้าฟุ่มเฟือยมักนำ ช่วงกลางวัฏจักรเทคโนโลยีมักทำได้ดี ช่วงปลายวัฏจักรพลังงานและกลุ่มป้องกันอย่างสุขภาพ สินค้าจำเป็น สาธารณูปโภคมีโอกาสชนะ และในช่วงเศรษฐกิจถดถอย ตลาดโดยรวมลดลงเฉลี่ยปีละ 15% ขณะที่กลุ่มสินค้าจำเป็นชนะตลาดในทุกช่วงถดถอย",
+   "numbers": [
+    "4",
+    "15%"
+   ],
+   "source": {
+    "name": "Fidelity Learning Center: The business cycle and its investing implications (page shows no date; accessed 2026-12-11)",
+    "url": "https://www.fidelity.com/learning-center/trading-investing/markets-sectors/business-cycle-investing",
+    "date": "2026-12-11"
+   }
+  },
+  "first_trust_2022": {
+   "text": "ผลตอบแทนรวมปี 2022: พลังงาน +65.43% สาธารณูปโภค +1.56% สินค้าจำเป็น -0.62% เทคโนโลยี -28.19% สินค้าฟุ่มเฟือย -37.03% สื่อสาร -39.89% S&P 500 -18.13%",
+   "numbers": [
+    "65.43%",
+    "65%",
+    "28.19%",
+    "28%",
+    "2022"
+   ],
+   "source": {
+    "name": "First Trust Advisors: The Only Constant Is Change",
+    "url": "https://www.ftportfolios.com/Blogs/MarketBlog/2023/1/3/the-only-constant-is-change",
+    "date": "2023-01-03"
+   }
+  },
+  "hartford_bear": {
+   "text": "ตั้งแต่ปี 1928 ดัชนี S&P 500 เจอตลาดหมี 27 ครั้ง ลงเฉลี่ย 35% และยาวเฉลี่ย 289 วัน (ราว 9.6 เดือน) ขณะที่ตลาดกระทิงยาวเฉลี่ย 988 วัน หรือ 2.7 ปี และขึ้นเฉลี่ย 112% ตลาดหมีเกิดเฉลี่ยทุก 3.5 ปี และหุ้นอยู่ในขาขึ้น 78% ของเวลา",
+   "numbers": [
+    "27",
+    "35%",
+    "289",
+    "988",
+    "2.7",
+    "112%",
+    "3.5",
+    "78%"
+   ],
+   "source": {
+    "name": "Hartford Funds: 10 Things You Should Know About Bear Markets (Ned Davis Research data)",
+    "url": "https://www.hartfordfunds.com/practice-management/client-conversations/managing-volatility/bear-markets.html",
+    "date": "2025-03-31"
+   }
+  },
+  "crash_2022": {
+   "text": "ปี 2022 เงินเฟ้อและดอกเบี้ยขาขึ้น: S&P 500 ลง 25.4% ใช้เวลา 282 วัน (3 ม.ค. ถึง 12 ต.ค. 2022) หนึ่งปีหลังจุดต่ำสุดขึ้น 21.6% และกลับไปทำจุดสูงสุดใหม่ในเดือนมกราคม 2024 (คำนวณจากราคาปิด)",
+   "numbers": [
+    "25.4%",
+    "12"
+   ],
+   "source": {
+    "name": "FRED, Federal Reserve Bank of St. Louis: S&P 500 (SP500) daily close, S&P Dow Jones Indices",
+    "url": "https://fred.stlouisfed.org/series/SP500",
+    "date": "2026-12-07"
+   }
+  },
+  "bull_age": {
+   "text": "ตลาดกระทิงรอบนี้นับจากจุดต่ำสุด 12 ต.ค. 2022 ถึง 18 ธ.ค. 2026 = 1528 วัน หรือราว 4.2 ปี (คำนวณเอง; การร่วงปี 2025 ที่ 18.9% และปี 2026 ที่ 11.8% ยังไม่ถึงเกณฑ์ตลาดหมี 20%)",
+   "numbers": [
+    "4.2",
+    "4",
+    "12",
+    "2022",
+    "18.9%",
+    "11.8%",
+    "20%"
+   ],
+   "source": {
+    "name": "คำนวณเองจากวันที่ของ FRED SP500 (crash_2022, crash_2025) และ Benzinga (corr_dec15)",
+    "url": "https://fred.stlouisfed.org/series/SP500",
+    "date": "2026-12-18"
+   }
+  },
+  "hartford_def": {
+   "text": "ตลาดหมีคือดัชนีปิดต่ำกว่าจุดสูงสุดล่าสุดอย่างน้อย 20% ส่วนการปรับฐานคือการลง 10% ถึง 19.9%",
+   "numbers": [
+    "20%",
+    "10%",
+    "19.9%"
+   ],
+   "source": {
+    "name": "Hartford Funds: 10 Things You Should Know About Bear Markets (Ned Davis Research data)",
+    "url": "https://www.hartfordfunds.com/practice-management/client-conversations/managing-volatility/bear-markets.html",
+    "date": "2025-03-31"
+   }
+  },
+  "jpm_intrayear": {
+   "text": "โดยเฉลี่ยตลาดหุ้นอเมริการ่วงระหว่างปีราว 14% แต่ผลตอบแทนทั้งปีเป็นบวก 35 จาก 46 ปีหลังสุด",
+   "numbers": [
+    "14%",
+    "35",
+    "46"
+   ],
+   "source": {
+    "name": "J.P. Morgan Asset Management: Navigating market volatility (Guide to Retirement)",
+    "url": "https://am.jpmorgan.com/us/en/asset-management/per/insights/retirement-insights/navigating-market-volatility-retirement-guide/",
+    "date": "2026-11-24"
+   }
+  },
+  "fed_sep_dec": {
+   "text": "ประมาณการของ Fed (ธ.ค. 2026, ค่ากลาง): GDP จริงปี 2026 โต 2.9% ปี 2027 โต 2.5%; อัตราว่างงานสิ้นปี 2027 4.2%; เงินเฟ้อ PCE ปี 2026 3.7% ปี 2027 2.4%; ดอกเบี้ยนโยบายสิ้นปี 2026 4.1% สิ้นปี 2027 4.6% (เดือนกันยายนเคยคาด 4.1%)",
+   "numbers": [
+    "2.9%",
+    "2.5%",
+    "4.2%",
+    "3.7%",
+    "2.4%",
+    "4.1%",
+    "4.6%",
+    "2027"
+   ],
+   "source": {
+    "name": "Federal Reserve: Summary of Economic Projections, December 9, 2026 (Table 1)",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+    "date": "2026-12-09"
+   }
+  },
+  "strategists_2027": {
+   "text": "ผลสำรวจนักกลยุทธ์ 13 รายของ CNBC: ค่ากลางเป้า S&P 500 สิ้นปี 2027 = 8,550; ช่วงเป้าหมายตั้งแต่ 7,700 (JPMorgan ซึ่งเพิ่งลดจาก 8,200) ถึง 9,000 (Deutsche Bank); คาดกำไรต่อหุ้นปี 2027 โต 16% (ชะลอจาก 34% ปีนี้); 8,550 เทียบ 7,301.33 = +17% (คำนวณเอง) ; เป้าสูงสุดกับต่ำสุดห่างกัน 1,300 จุด (คำนวณเอง)",
+   "numbers": [
+    "8,550",
+    "7,700",
+    "8,200",
+    "9,000",
+    "16%",
+    "17%",
+    "13",
+    "1,300",
+    "500",
+    "34%"
+   ],
+   "source": {
+    "name": "CNBC: S&P 500 2027 outlook: Wall Street strategists see 21% upside; CNBC: Two Wall Street strategists are already getting cold feet on their 2027 targets",
+    "url": "https://www.cnbc.com/2026/12/15/sp-500-2027-wall-street-strategist-survey-ai-outlook.html",
+    "date": "2026-12-15"
+   }
+  },
+  "schwab_ratings": {
+   "text": "Schwab (มุมมอง 6-12 เดือน ณ 30 พ.ย. 2026) อัปเกรดกลุ่มสุขภาพเป็น Most Favored โดยอ้าง FactSet ว่ากำไรปี 2027 ของกลุ่มสุขภาพคาดโต 22.4% เทียบ S&P 500 ที่ 16.4% ส่วนเทคโนโลยีและสินค้าจำเป็นให้ Neutral เพราะเทคราคาถูกลงหลังร่วงในเดือนพ.ย. ส่วนสินค้าจำเป็นความได้เปรียบด้านราคาแคบลงหลังขึ้นมาแรง",
+   "numbers": [
+    "22.4%",
+    "16.4%",
+    "2027"
+   ],
+   "source": {
+    "name": "Charles Schwab: Schwab Sector Views (Monthly Stock Sector Outlook)",
+    "url": "https://www.schwab.com/learn/story/stock-sector-outlook",
+    "date": "2026-12-04"
+   }
+  },
+  "hartford_missing": {
+   "text": "76% ของวันที่ตลาดขึ้นแรงที่สุดเกิดในตลาดหมีหรือ 2 เดือนแรกของตลาดกระทิง ถ้าพลาด 10 วันที่ดีที่สุดในช่วง 30 ปี (1996-2025) ผลตอบแทนจะหายไปครึ่งหนึ่ง และถ้าพลาด 30 วันที่ดีที่สุด ผลตอบแทนจะลดลง 84%",
+   "numbers": [
+    "10",
+    "30",
+    "84%"
+   ],
+   "source": {
+    "name": "Hartford Funds: Timing the Market Is Impossible (Ned Davis Research, Morningstar data 1996-2025)",
+    "url": "https://www.hartfordfunds.com/practice-management/client-conversations/managing-volatility/timing-the-market-is-impossible.html",
+    "date": "2026-03-31"
+   }
+  },
+  "dec9_etf": {
+   "text": "ตัวติดตามผลตอบแทน ETF รายกลุ่ม ณ 9 ธ.ค. 2026 (ราคา ไม่รวมปันผล): XLE พลังงาน +39.75% ตั้งแต่ต้นปี เทียบ S&P 500 (SPY) +5.57% และกลุ่มสื่อสาร (XLC) รั้งท้ายที่ -5.73% ของ 11 กลุ่ม",
+   "numbers": [
+    "39.75%",
+    "40%",
+    "5.57%",
+    "5.73%",
+    "6%",
+    "9",
+    "11"
+   ],
+   "source": {
+    "name": "InsiderFinance: Sector Performance (sector ETF tracker), via web search",
+    "url": "https://www.insiderfinance.io/sector-performance",
+    "date": "2026-12-09"
+   }
+  },
+  "fed_sep2026": {
+   "text": "FOMC ขึ้นกรอบดอกเบี้ยเป็น 3.75 ถึง 4% ในการประชุม 15-16 กันยายน 2026 (ขึ้นครั้งแรกของปี 2026)",
+   "numbers": [
+    "3.75%",
+    "4%"
+   ],
+   "source": {
+    "name": "Federal Reserve: FOMC Minutes, September 15-16, 2026",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+    "date": "2026-10-07"
+   }
+  },
+  "fed_path": {
+   "text": "เพดานกรอบดอกเบี้ยนโยบาย (DFEDTARU): 0.25% ตั้งแต่ 16 มี.ค. 2020; ขึ้น 11 ครั้ง 17 มี.ค. 2022 ถึง 27 ก.ค. 2023 จนกรอบ 5.25-5.5%; ลดตั้งแต่ 19 ก.ย. 2024 จนกรอบ 3.5-3.75% วันที่ 11 ธ.ค. 2025; ขึ้นเป็น 4% (17 ก.ย. 2026) และ 4.25% (10 ธ.ค. 2026)",
+   "numbers": [
+    "0%",
+    "0.25%",
+    "11",
+    "5.25%",
+    "5.5%",
+    "3.5%",
+    "3.75%",
+    "4%",
+    "4.25%"
+   ],
+   "source": {
+    "name": "FRED: Federal Funds Target Range - Upper/Lower Limit (DFEDTARU, DFEDTARL)",
+    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+    "date": "2026-12-12"
+   }
+  }
+ }
+}
