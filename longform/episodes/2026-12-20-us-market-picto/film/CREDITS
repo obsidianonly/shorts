@@ -1,0 +1,7 @@
+ภาพรวมหุ้นอเมริกา 2026 — body film, re-cut (Pictogram Motion style)
+- Style grammar and engine: lemo-opuscar "pictogram-motion" style (MIT, github.com/lemomo-ai/lemo-opuscar);
+  engine.js adapted from the style's demo engine (pattern motifs, mask type, grid transitions); pictograms,
+  card kinds, chapters and film written for this episode.
+- Fonts: Kanit 900/700/500, Mitr 500 and IBM Plex Mono 600 (SIL OFL 1.1), copied at render time from assets/fonts.
+- No logos, photos or generated images; every pictogram is drawn in code. Every number shown comes from
+  data.json (sources in ที่มา.md); same script and voice as 2026-12-19-us-market-cycle.
