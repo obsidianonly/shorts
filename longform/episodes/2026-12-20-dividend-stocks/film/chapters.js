@@ -373,8 +373,8 @@ export const CHAPTERS = {
     cut(0, view(2.5, 1.45, 10));
     T(tA, tF, 'กับดักที่ 1', 'เลือกหุ้นที่อัตราปันผลสูงที่สุด');
     L(tF, tQ, '1 แผ่น = 1 ดอลลาร์ · 1 เหรียญ = 1 ดอลลาร์');
-    R(tF, t50 + .3, at(price), { value: '100', unit: 'ดอลลาร์', label: 'ราคาหุ้น', mat: 'alu', side: -1 });
-    R(t50 + 1.8, tQ, at(price), { value: '50', unit: 'ดอลลาร์', label: 'ราคาร่วง', mat: 'alu', side: -1, accent: true });
+    R(tF, t50 + .3, at(price), { value: '100', unit: 'ดอลลาร์', label: 'ราคาหุ้น', mat: 'alu', side: 1, lift: 40 });
+    R(t50 + 1.8, tQ, at(price), { value: '50', unit: 'ดอลลาร์', label: 'ราคาร่วง', mat: 'alu', side: 1, lift: 40, accent: true });
     R(tF + .6, tQ, at(div), { value: '3', unit: 'ดอลลาร์ / ปี', label: 'ปันผลเท่าเดิม', mat: 'brass', side: 1, lift: 40 });
     V(tF + 2.6, t6, 'อัตราปันผล 3%', null, 300);
     V(t6, tPr, 'อัตราปันผล 6%', 'เพราะราคาร่วง ไม่ใช่เพราะปันผลเพิ่ม', 300);
