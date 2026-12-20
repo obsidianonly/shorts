@@ -1,8 +1,10 @@
 """Render a long-form episode: frame + body segments -> concat -> voice + music -> master.
 
-Usage: python longform/tools/render_long.py longform/episodes/<dir> [--silent] [--only ch1,closing] [--stills ch1:5,ch1:40]
+Usage: python longform/tools/render_long.py longform/episodes/<dir> [--silent] [--only ch1,closing] [--reuse] [--stills ch1:5,ch1:40]
   --silent   render without voice (timings from a silent voice run)
   --only     render just these segments to build/<id>.mp4 (no final video)
+  --reuse    keep a build/<id>.mp4 that already has the right length instead of rendering it again
+             (L2 renders the parts on parallel machines with --only, then assembles with --reuse)
   --stills   only write review stills (build/stills/<id>_<t>.jpg) and a contact sheet build/preview.jpg
 Env: LEMO_LIB (default ~/lemo-opuscar), LEMO_ANGLE (passed through to the lemo renderer).
 """
@@ -249,6 +251,11 @@ def main():
         cuecheck(ep, fatal=True)
     for seg in tm["segments"]:
         if only and seg["id"] not in only:
+            continue
+        done = work / f"{seg['id']}.mp4"
+        if "--reuse" in args and done.exists() and abs(duration(done) - seg["total"]) <= 0.5:
+            print("reuse:", done.name)
+            parts.append(done)
             continue
         parts.append(render_segment(ep, seg, tm, script, work, silent))
     if only:

@@ -104,6 +104,7 @@ script.json `"music"` picks one file. Mixed at 10 % under the voice; the master 
 - Body films must call `render(0)` / set READY only after Thai fonts load (`document.fonts.load(...)`), because the subtitle layer measures text.
 - Run `python3 longform/tools/render_long.py <ep> --stills ...` once to create `film/lf/timings.json` before writing the film against it.
 - The final mux needs ffmpeg 7: GitHub L2 downloads it; the cloud session can't, so full renders happen on GitHub only (`--only` and `--stills` work locally).
+- L2 renders in parallel: job `plan` splits the episode (all frame pages = one part, each body chapter = one part), each part renders on its own GitHub machine (`render_long.py --only`), then job `render` downloads the parts and joins them with `--reuse` (+ voice, music, thumbnail, upload). Needed because 3D/WebGL films run ~6x slower on GitHub than in the cloud session (a 3D chapter of ~100 s takes about 1.5 h on one GitHub machine).
 - L1 pushes a `voice:` commit back to the branch: `git pull --no-rebase` before pushing again.
 
 ## Local commands

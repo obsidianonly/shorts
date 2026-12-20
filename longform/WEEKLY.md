@@ -77,4 +77,5 @@ again and the approved voice is re-recorded).
 When the owner says ผ่าน: first make sure the `voice:` commit after your LAST script change has landed (`git pull`; L2 stops with "voice is stale" otherwise), then write `<ep>/approved.json` = `{"approved_by": "owner", "date": "<today>"}`, commit, push →
 L2 renders and uploads private (the final mux needs ffmpeg 7, which GitHub L2 downloads; the cloud session can't, so full
 renders happen on GitHub only; `--only` and `--stills` work locally). Tell the owner: when it finishes, open YouTube Studio → Content → make it Public.
+L2 renders each body chapter on its own machine in parallel, then joins them (jobs `plan` → `part …` → `render`; the `UPLOADED:` line is in the `render` job's log).
 After pushing, watch the L2 run (`gh api "repos/obsidianonly/shorts/actions/runs?branch=<branch>&per_page=3"`, check every few minutes, or use a background wait) and report to the owner in Thai: the YouTube link from the log (`UPLOADED:` line) or the failure.
