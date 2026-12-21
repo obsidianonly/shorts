@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-21",
+  "date_th": "21 ธ.ค. 2569",
+  "day_type": "trading",
+  "pattern": "mystery",
+  "title": "AST SpaceMobile พุ่ง 16% เพราะ AT&T–Verizon–T-Mobile เลือก! 🛰️ #shorts",
+  "description": "AST SpaceMobile (ASTS) พุ่ง 16.75% หลังบริษัทร่วมทุนของ AT&T, Verizon และ T-Mobile เลือกเป็นพันธมิตรดาวเทียมรายแรก\nแต่ดีลยังเป็นแค่ข้อตกลงเบื้องต้น และบริษัทยังขาดทุนหนัก\nมาดูกันว่าข่าวนี้ใหญ่แค่ไหน และอะไรที่ยังต้องรอ",
+  "tags": ["หุ้นอเมริกา", "หุ้นสหรัฐ", "ASTS", "ASTSpaceMobile", "ดาวเทียม", "ATT", "Verizon", "shorts"],
+  "sources": [
+    {"name": "T-Mobile Newsroom", "title": "AT&T, T-Mobile, and Verizon Joint Venture Selects AST SpaceMobile as First Strategic Direct-to-Device Satellite Partner to Help End Dead Zones", "url": "https://www.t-mobile.com/news/business/att-t-mobile-and-verizon-jv-selects-ast-spacemobile"},
+    {"name": "Light Reading", "title": "Big Three D2D JV taps AST SpaceMobile as Starlink hedge", "url": "https://lightreading.com/satellite/at-t-t-mobile-verizon-jv-picks-ast-spacemobile-as-first-d2d-partner"},
+    {"name": "Yahoo Finance", "title": "AST SpaceMobile shares leap on AT&T, T-Mobile, Verizon satellite partnership", "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-shares-leap-t-144340455.html"},
+    {"name": "Benzinga", "title": "AST SpaceMobile Stock Soars Monday: Here's Why", "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64341602/ast-spacemobile-stock-soars-monday-heres-why"}
+  ],
+  "scenes": [
+    {"type": "hook", "ticker": "ASTS", "name": "AST SpaceMobile · เอเอสที สเปซโมบายล์", "change_pct": 16.75, "headline": "ขาดทุนหนัก แต่หุ้นพุ่ง?",
+     "narration": "ขาดทุนหนัก แต่หุ้นพุ่ง! เอเอสที สเปซโมบายล์ ขึ้นไปสิบหกจุดเจ็ดห้าเปอร์เซ็นต์ในวันเดียว ทั้งที่ยังไม่เปิดให้บริการเต็มรูปแบบ เกิดอะไรขึ้น?"},
+    {"type": "business", "ticker": "ASTS", "title": "เอเอสทีทำอะไร?",
+     "items": [
+       {"icon": "phone", "label": "เน็ตจากอวกาศ", "sub": "มือถือธรรมดาต่อดาวเทียมได้ตรงๆ"},
+       {"icon": "factory", "label": "สร้างดาวเทียม BlueBird", "sub": "ยิงขึ้นฟ้าเป็นเสาสัญญาณ"},
+       {"icon": "building", "label": "ขายให้ค่ายมือถือ", "sub": "ลูกค้าคือค่าย ไม่ใช่คนทั่วไป"}
+     ],
+     "fact": {"label": "รายได้ไตรมาสล่าสุด", "value": "$42.3M"},
+     "narration": "บริษัทนี้สร้างดาวเทียมชื่อ บลูเบิร์ด ให้ทำหน้าที่เหมือนเสาสัญญาณมือถือบนฟ้า ให้มือถือเครื่องเดิมต่อสัญญาณได้แม้ในที่ไร้เสา ลูกค้าหลักคือบริษัทมือถือ"},
+    {"type": "stats", "title": "ตัวเลขที่น่าห่วง",
+     "items": [
+       {"label": "ราคาหุ้น", "value": "$32.83", "sub": "วันนี้", "trend": "up"},
+       {"label": "จุดสูงสุด 52 สัปดาห์", "value": "$133.86", "sub": "ยังห่างมาก", "trend": "down"},
+       {"label": "ขาดทุนไตรมาสล่าสุด", "value": "-$132M", "sub": "รายได้ $42.3M", "trend": "down"}
+     ],
+     "narration": "ราคาตอนนี้ราวสามสิบสามดอลลาร์ ห่างจากจุดสูงสุดในรอบปี ที่ร้อยสามสิบสามดอลลาร์มาก ไตรมาสล่าสุดรายได้สี่สิบสองล้าน แต่ขาดทุนหนึ่งร้อยสามสิบสองล้านดอลลาร์"},
+    {"type": "news", "headline": "ค่ายมือถือยักษ์ใหญ่เลือกเอเอสที", "bullets": ["AT&T + Verizon + T-Mobile ตั้งบริษัทร่วมทุน", "เลือกเป็นพันธมิตรดาวเทียมรายแรก", "ประกาศ 21 ธ.ค. 2026"], "source": "T-Mobile Newsroom", "ticker": "ASTS",
+     "narration": "ปริศนาเฉลยแล้ว! วันนี้บริษัทร่วมทุนของสามค่ายมือถือยักษ์ใหญ่สหรัฐฯ คือเอทีแอนด์ที เวอไรซอน และทีโมบายล์ ประกาศเลือกเอเอสที เป็นพันธมิตรดาวเทียมรายแรก เพื่อกำจัดจุดอับสัญญาณ"},
+    {"type": "news", "headline": "แต่ดีลยังไม่เสร็จ", "bullets": ["เป็นแค่ข้อตกลงเบื้องต้น ยังไม่ใช่สัญญาจริง", "ไม่ผูกขาด: รายอื่นเข้าร่วมได้", "เริ่มบริการปี 2027 ถ้ายิงดาวเทียมและขออนุมัติผ่าน"], "source": "Light Reading / Benzinga", "ticker": "ASTS",
+     "narration": "แต่ที่น่าสนใจกว่านั้นคือ ดีลนี้ยังเป็นข้อตกลงเบื้องต้น ต้องเซ็นสัญญาจริงอีกครั้ง และไม่ผูกขาด รายอื่นเข้ามาได้ด้วย บริการเริ่มปีสองพันห้าร้อยยี่สิบเจ็ด หากยิงดาวเทียมและได้รับอนุมัติตามกำหนด"},
+    {"type": "news", "headline": "ทำไมตลาดตื่นเต้น?", "bullets": ["ค่ายใหญ่ต้องการทางเลือกนอกจาก Starlink", "ราคาหุ้นยังต่ำกว่าช่วงพีคมาก", "หุ้นค่ายมือถือแทบไม่ขยับ"], "source": "Light Reading", "ticker": "ASTS",
+     "narration": "ตลาดตื่นเต้น เพราะค่ายใหญ่ต้องการทางเลือก นอกจากสตาร์ลิงก์ของสเปซเอ็กซ์ ส่วนหุ้นค่ายมือถือแทบไม่ขยับ เพราะข่าวนี้สำคัญกับเอเอสทีมากกว่า ต้องดูว่าเซ็นสัญญาจริงเมื่อไหร่"},
+    {"type": "outro", "narration": "ข่าวดีใหญ่ แต่ยังต้องพิสูจน์ กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดทุกเช้า"}
+  ]
+}
