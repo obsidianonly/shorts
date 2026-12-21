@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-21",
+  "date_th": "21 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-21T22:07:18.217902+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 731.48,
+      "last_date": "2026-12-21",
+      "day_change_pct": 0.56,
+      "week_change_pct": 0.56
+    },
+    "QQQ": {
+      "last_close": 677.99,
+      "last_date": "2026-12-21",
+      "day_change_pct": 0.01,
+      "week_change_pct": 0.01
+    },
+    "DIA": {
+      "last_close": 497.38,
+      "last_date": "2026-12-21",
+      "day_change_pct": 0.41,
+      "week_change_pct": 0.41
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile",
+      "change_pct": 16.75
+    },
+    {
+      "ticker": "CSGP",
+      "name": "CoStar Group",
+      "change_pct": 8.77
+    },
+    {
+      "ticker": "GM",
+      "name": "General Motors",
+      "change_pct": 7.44
+    },
+    {
+      "ticker": "HAS",
+      "name": "Hasbro",
+      "change_pct": -6.5
+    },
+    {
+      "ticker": "VST",
+      "name": "Vistra Corp.",
+      "change_pct": 6.46
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "change_pct": -6.4
+    },
+    {
+      "ticker": "RBRK",
+      "name": "Rubrik",
+      "change_pct": 6.21
+    },
+    {
+      "ticker": "TWLO",
+      "name": "Twilio",
+      "change_pct": 5.58
+    },
+    {
+      "ticker": "F",
+      "name": "Ford Motor Company",
+      "change_pct": 5.4
+    },
+    {
+      "ticker": "RDDT",
+      "name": "Reddit",
+      "change_pct": 5.19
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "ASTS",
+      "pct": 16.75,
+      "relvol": 3.47,
+      "dollar_vol": 1791083231.92,
+      "dv_pctile": 0.92,
+      "score": 77.45,
+      "why": [
+        "favorite"
+      ],
+      "name": "AST SpaceMobile"
+    },
+    {
+      "ticker": "RBRK",
+      "pct": 6.21,
+      "relvol": 1.11,
+      "dollar_vol": 739381889.03,
+      "dv_pctile": 0.77,
+      "score": 15.31,
+      "why": [
+        "favorite"
+      ],
+      "name": "Rubrik"
+    },
+    {
+      "ticker": "VST",
+      "pct": 6.46,
+      "relvol": 1.82,
+      "dollar_vol": 1321166715.24,
+      "dv_pctile": 0.88,
+      "score": 13.32,
+      "why": [],
+      "name": "Vistra Corp."
+    },
+    {
+      "ticker": "GM",
+      "pct": 7.44,
+      "relvol": 1.35,
+      "dollar_vol": 1262205143.0,
+      "dv_pctile": 0.87,
+      "score": 13.16,
+      "why": [],
+      "name": "General Motors"
+    },
+    {
+      "ticker": "NBIS",
+      "pct": -6.4,
+      "relvol": 0.68,
+      "dollar_vol": 1856831746.75,
+      "dv_pctile": 0.93,
+      "score": 13.14,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nebius Group"
+    },
+    {
+      "ticker": "HAS",
+      "pct": -6.5,
+      "relvol": 1.73,
+      "dollar_vol": 502749651.68,
+      "dv_pctile": 0.63,
+      "score": 11.76,
+      "why": [],
+      "name": "Hasbro"
+    },
+    {
+      "ticker": "CSGP",
+      "pct": 8.77,
+      "relvol": 1.2,
+      "dollar_vol": 204819837.51,
+      "dv_pctile": 0.25,
+      "score": 11.07,
+      "why": [],
+      "name": "CoStar Group"
+    },
+    {
+      "ticker": "TWLO",
+      "pct": 5.58,
+      "relvol": 1.66,
+      "dollar_vol": 637389232.5,
+      "dv_pctile": 0.73,
+      "score": 10.31,
+      "why": [],
+      "name": "Twilio"
+    },
+    {
+      "ticker": "F",
+      "pct": 5.4,
+      "relvol": 1.15,
+      "dollar_vol": 844462262.5,
+      "dv_pctile": 0.8,
+      "score": 8.56,
+      "why": [],
+      "name": "Ford Motor Company"
+    },
+    {
+      "ticker": "RDDT",
+      "pct": 5.19,
+      "relvol": 1.27,
+      "dollar_vol": 633598827.88,
+      "dv_pctile": 0.72,
+      "score": 8.4,
+      "why": [],
+      "name": "Reddit"
+    },
+    {
+      "ticker": "TGT",
+      "pct": -4.58,
+      "relvol": 1.05,
+      "dollar_vol": 719445844.07,
+      "dv_pctile": 0.76,
+      "score": 6.85,
+      "why": [],
+      "name": "Target Corporation"
+    },
+    {
+      "ticker": "GOOGL",
+      "pct": 2.72,
+      "relvol": 0.98,
+      "dollar_vol": 10916038408.57,
+      "dv_pctile": 0.98,
+      "score": 6.84,
+      "why": [
+        "favorite"
+      ],
+      "name": "Alphabet Inc. (Class A)"
+    }
+  ],
+  "earnings_today": [],
+  "primary": {
+    "ticker": "ASTS",
+    "reason": "mover",
+    "change_pct": 16.75,
+    "name": "AST SpaceMobile",
+    "sector": "Other",
+    "price": 32.83,
+    "market_cap_usd": 10221614438.438507,
+    "forwardPE": -21.635979,
+    "dividendYield": 0.0,
+    "fiftyTwoWeekHigh": 133.86,
+    "fiftyTwoWeekLow": 21.742,
+    "longBusinessSummary": "AST SpaceMobile, Inc., together with its subsidiaries, designs and develops the constellation of BlueBird satellites in the United States. The company provides a cellular broadband network in space to be accessible directly by smartphones for commercial use and other applications, as well as for government use. Its SpaceMobile service provides cellular broadband services to end-users who are out of terrestrial cellular coverage. The company was founded in 2017 and is headquartered in Midland, Te",
+    "quarters": {
+      "period_end": [
+        "2025-09-30",
+        "2025-12-31",
+        "2026-03-31",
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "revenue": [
+        14739000.0,
+        54305000.0,
+        14735000.0,
+        31520000.0,
+        42321000.0
+      ],
+      "net_income": [
+        -122874000.0,
+        -73966000.0,
+        -191012000.0,
+        -230909000.0,
+        -132380000.0
+      ],
+      "eps_diluted": [
+        -0.45,
+        -0.26,
+        -0.66,
+        -0.77,
+        -0.44
+      ],
+      "revenue_check": "sec_not_found"
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "sec_not_found"
+    },
+    "news": [
+      {
+        "headline": "2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Through 2030.",
+        "summary": "Both stocks have lost more than half their value since May, and each has one thing to prove in 2027.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=bed64009f77c7b0d5eef364eceb4565db27e308c8302a86ed13facbacfe30168",
+        "time": "2026-12-20T19:43:01+00:00"
+      },
+      {
+        "headline": "How to Play AST SpaceMobile Stock on a Key Step for Its Public Safety Readiness Program",
+        "summary": "AST SpaceMobile scores a public safety breakthrough, but is ASTS stock ready for a comeback?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=482043aaebb74d5337e51899460423c197f7cd5488882c707c32b2ba8a776294",
+        "time": "2026-12-20T15:43:24+00:00"
+      },
+      {
+        "headline": "Prediction: This Will Be the Best-Performing Space Stock of 2027",
+        "summary": "Only one rocket stock may be profitable and free cash flow positive in 2027. You should probably buy it.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=cf3de8c9428e378bf3b2fe4d6df47b1adb2d4cb699beed6ec20aa97d20cfa597",
+        "time": "2026-12-20T13:49:01+00:00"
+      },
+      {
+        "headline": "Intuitive Machines Is Down 33% in 2026: Dead Money, or Due for a Bounce?",
+        "summary": "Key TakeawaysIntuitive Machines stock is down 33% in 2026 and 77% from its May high, even after a record $269 million third quarter and a $1. 9 billion backlog.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=236a6740c133b83cfe21c64aca89c0bed9b770da2ef3cf3c3af78bb8bceb6378",
+        "time": "2026-12-19T19:07:10+00:00"
+      },
+      {
+        "headline": "Should Data Breach Settlement Require Action From AT&T (T) Investors?",
+        "summary": "AT&T resolved an FCC investigation into a large customer data breach with a US$15 million payment and at least US$75 million committed to data security upgrades, while also reporting progress on seamless terrestrial to satellite connectivity with AST SpaceMobile for both FirstNet public safety users and consumers. The combination of major compliance spending on privacy controls and technical advances in satellite supported coverage shows AT&T balancing regulatory pressure with network...",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=1ff8026b5a2d1ee75dc073f938c5505be5a86de157818e24240c6c70721a32a4",
+        "time": "2026-12-19T10:08:30+00:00"
+      },
+      {
+        "headline": "AST SpaceMobile: Launch Ambitions Supported By Sovereign Connectivity Strategy",
+        "summary": "The bull case for AST SpaceMobile: sovereign connectivity demand may endure, and FY2027 EV/Sales is 8.67x amid deployment delays.",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=ce9dbad9a2b212cfb1fbd63a42fb3b428ed104f09b59e5f594f388bfa9077f08",
+        "time": "2026-12-19T09:00:00+00:00"
+      },
+      {
+        "headline": "Gogo (GOGO) Stock Gets Fair Value Trim As Analysts Weigh SpaceX Competition",
+        "summary": "Gogo is back in focus after a major firm cut its price target on the stock to US$5, while some analysts still see room for higher equity value if spectrum assets are fully appreciated. This split view on Gogo reflects a debate between concerns over execution and competition from SpaceX and optimism around spectrum optionality, tower deals, and new connectivity agreements. Ahead, you will see how to track these shifting assumptions so you can follow the evolving narrative around Gogo with more...",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=a4a117dfa3cb6d890205d0f18b2f7e261a3f256a585311a529890562f06c21ff",
+        "time": "2026-12-19T01:12:28+00:00"
+      },
+      {
+        "headline": "SpaceX Plans Ten Starship Launch Pads in Louisiana, Says SpaceX’s President. Ten Pads Could Unclog Starship’s Flight Rate",
+        "summary": "Key TakeawaysSpaceX President Gwynne Shotwell laid out plans for 10 Starship launch pads and at least 3,000 permanent jobs in Vermilion Parish, Louisiana. More pads matter because Starship’s flight rate sets how fast SpaceX can add Starlink capacity and, eventually, data centers in orbit.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=697f6f6507bf76407633421fe164acc42861ab0c3678fe080089917c8cadeaec",
+        "time": "2026-12-18T17:26:19+00:00"
+      },
+      {
+        "headline": "Hold AST SpaceMobile Near $26: Why 670% Trailing Growth Still Faces a $628M Reality Check",
+        "summary": "AST SpaceMobile's revenue is exploding while its losses grow even faster, and Wall Street's price targets suggest the stock should double. Two numbers, one in orbit and one leaving the bank account, will decide whether that optimism holds.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=31c728aefc75c6080e747a29d45a1bc19b6001492eab175ded32211ccf1dfc61",
+        "time": "2026-12-18T15:38:00+00:00"
+      },
+      {
+        "headline": "Cathie Wood’s Flagship Fund Holds More SpaceX Than Anything but Tesla. The Stock Is Up 9% This Week Ahead of Starship’s Double-Catch Attempt",
+        "summary": "Starship is about to attempt something SpaceX has never pulled off, and one famous fund manager has already placed a huge bet on the outcome. A missed catch could turn a strong week into a painful one.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=b647f2a942973b5203767c72bfe031655fbc508af39c698e01e0a4960c448607",
+        "time": "2026-12-18T14:47:35+00:00"
+      },
+      {
+        "headline": "SPCX Outruns PL And RKLB But Can’t Catch ASTS In This Week’s Space Race — YSS Trails By A Mile",
+        "summary": "Rocket Lab completed its $8 billion Iridium acquisition months ahead of schedule and secured a $591 million satellite contract.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=f2775a05c37b94849853bc049c1352298461f46d3a172d4ad6e6fafb80200d3a",
+        "time": "2026-12-18T06:10:54+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "ASTS",
+        "period": "2026-12-01",
+        "strongBuy": 2,
+        "buy": 9,
+        "hold": 10,
+        "sell": 1,
+        "strongSell": 0
+      },
+      {
+        "symbol": "ASTS",
+        "period": "2026-11-01",
+        "strongBuy": 2,
+        "buy": 9,
+        "hold": 9,
+        "sell": 2,
+        "strongSell": 0
+      }
+    ],
+    "selection_score": 77.447,
+    "selection_reason": [
+      "favorite"
+    ],
+    "relative_volume": 3.47,
+    "peers_today": [
+      {
+        "ticker": "SPCX",
+        "name": "SpaceX",
+        "change_pct": -1.45
+      }
+    ]
+  },
+  "backups": [
+    {
+      "ticker": "RBRK",
+      "reason": "mover",
+      "change_pct": 6.21,
+      "name": "Rubrik",
+      "sector": "Other",
+      "price": 139.4,
+      "market_cap_usd": 29158821146.104675,
+      "forwardPE": 160.43826,
+      "dividendYield": 0.0,
+      "fiftyTwoWeekHigh": 139.92,
+      "fiftyTwoWeekLow": 42.25,
+      "longBusinessSummary": "Rubrik, Inc. provides data security solutions to individuals and businesses worldwide. The company offers enterprise data protection, unstructured data protection, cloud data protection, SaaS data protection solutions, and identity provider services protection; data threat analytics; data security posture; identity recovery and resilience services; and cyber recovery solutions. It also provides RUBY, an AI agent for cyber resilience designed to scale data security operations through automation; ",
+      "quarters": {
+        "period_end": [
+          "2025-10-31",
+          "2026-01-31",
+          "2026-04-30",
+          "2026-07-31",
+          "2026-10-31"
+        ],
+        "revenue": [
+          350166000.0,
+          377684000.0,
+          387068000.0,
+          427260000.0,
+          461514000.0
+        ],
+        "net_income": [
+          -63829000.0,
+          -86966000.0,
+          -41853000.0,
+          -61777000.0,
+          null
+        ],
+        "eps_diluted": [
+          -0.32,
+          -0.43,
+          -0.21,
+          -0.3,
+          -0.23
+        ],
+        "revenue_check": "ok",
+        "revenue_sec_latest": 461514000
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "ok"
+      },
+      "news": [
+        {
+          "headline": "Rubrik (RBRK) Virtual Vault Launch Keeps Valuation Questions In Play",
+          "summary": "Rubrik stock reaction to index removal and new cyber resilience product Rubrik (RBRK) has had an eventful December, with the stock removed from several Russell 2500 benchmarks shortly after the launch of its Rubrik Virtual Vault cyber resilience offering for software defined environments. Across 2026, Rubrik has traded with strong positive momentum, with a year to date share price return of 73.91% and a 1 year total shareholder return of 67.88% that sits alongside a 7 day share price gain of...",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=dd653b3964fe062733cc53d7540a76654f7062c10d8d405fba8ae081345aef42",
+          "time": "2026-12-20T08:09:47+00:00"
+        },
+        {
+          "headline": "Rubrik (RBRK) Stock May Be Near Fair Value As Cybersecurity Demand Lifts",
+          "summary": "Rubrik has rallied hard in 2026, and with the stock now around US$131, the key issue for investors is whether that price lines up with the cash the business can generate over time. A sharp move like this puts the focus squarely on what the company’s underlying cash flows can realistically support. Rubrik is up 73.9% year to date, which puts a lot of future cash flow expectations into today’s valuation debate. Recent headlines around new cyber resilience partnerships and product launches may...",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=7f703d5de2c5c965600a57cc5deab325229f7c5978364e985a5bef907902eebd",
+          "time": "2026-12-20T06:12:13+00:00"
+        },
+        {
+          "headline": "Rubrik (RBRK) Launched Rubrik Virtual Vault For Software Defined Environments",
+          "summary": "Rubrik (NYSE:RBRK) introduced Rubrik Virtual Vault, or RVV, expanding its Zero Trust security model to software-defined environments. The new RVV release brings S3 Object Lock support and dual-layer verified immutability for backup and recovery workflows. Rubrik Virtual Vault also adds rapid virtual recovery and managed security defaults aimed at enterprise customers facing growing cyberattack risks. The Rubrik Virtual Vault launch is only one part of the wider story investors need to weigh...",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=749c359f1409409a7c0247627c1f2fe20e7b135c31fea4844325e23aafedf6da",
+          "time": "2026-12-19T21:07:20+00:00"
+        },
+        {
+          "headline": "IPO Stock Of The Week: Cybersecurity Leader Rubrik Hits Early Buy Point As Market Strengthens",
+          "summary": "Cybersecurity leader Rubrik stock is hitting a new buy point Friday, as the stock market rally continues to strengthen.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=69c63d94c6ec979c132abf356971ab85ca0473969d2341674612aefc2c4e0bb1",
+          "time": "2026-12-18T20:22:14+00:00"
+        },
+        {
+          "headline": "Fortinet Stock Nears 52-Week High Amid Cybersecurity Rally",
+          "summary": "Fortinet stock rose 7% as cyber breaches intensifies; Wells Fargo raised its target to $145, while Fortinet launched AI workspace FortiAgent.",
+          "source": "Benzinga",
+          "url": "https://finnhub.io/api/news?id=b22c9aff0ee7e01e823c3679490d44740c353505c2078579a4300a7bb304b2bb",
+          "time": "2026-12-18T14:02:55+00:00"
+        },
+        {
+          "headline": "Palo Alto Networks Stock Hits Record High As Cybersecurity Rally Accelerates",
+          "summary": "Palo Alto Networks shares are hitting an all-time high Friday, fueled by a cybersecurity rally and renewed buying momentum.",
+          "source": "Benzinga",
+          "url": "https://finnhub.io/api/news?id=5bf98dd496fa88f35a50565a4afec0d6649754e169680f95ce72b26b337ccdfa",
+          "time": "2026-12-18T12:27:01+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "RBRK",
+          "period": "2026-12-01",
+          "strongBuy": 12,
+          "buy": 23,
+          "hold": 1,
+          "sell": 0,
+          "strongSell": 0
+        },
+        {
+          "symbol": "RBRK",
+          "period": "2026-11-01",
+          "strongBuy": 13,
+          "buy": 22,
+          "hold": 1,
+          "sell": 0,
+          "strongSell": 0
+        }
+      ],
+      "selection_score": 15.314,
+      "selection_reason": [
+        "favorite"
+      ],
+      "relative_volume": 1.11,
+      "peers_today": [
+        {
+          "ticker": "ORCL",
+          "name": "Oracle Corporation",
+          "change_pct": 0.43
+        },
+        {
+          "ticker": "CRWD",
+          "name": "CrowdStrike",
+          "change_pct": 0.38
+        },
+        {
+          "ticker": "FTNT",
+          "name": "Fortinet",
+          "change_pct": 2.8
+        },
+        {
+          "ticker": "NOW",
+          "name": "ServiceNow",
+          "change_pct": -1.13
+        },
+        {
+          "ticker": "FFIV",
+          "name": "F5, Inc.",
+          "change_pct": -0.08
+        },
+        {
+          "ticker": "GEN",
+          "name": "Gen Digital",
+          "change_pct": 0.81
+        }
+      ]
+    }
+  ],
+  "notes": []
+}
