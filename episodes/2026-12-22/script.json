@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-22",
+  "date_th": "22 ธ.ค. 2569",
+  "day_type": "trading",
+  "pattern": "domino",
+  "title": "Cadence ร่วงหนักสุดตั้งแต่ปี 2008 เพราะกฎหมายคุมชิปจีน 📉 #shorts",
+  "description": "สภาคองเกรสสหรัฐฯ ผ่านร่างกฎหมายคุมการส่งออกชิปไปจีน หุ้นชิปร่วงเป็นแถว\nCadence ที่ขายซอฟต์แวร์ออกแบบชิป ร่วง 13.86% หนักสุดในกลุ่ม\nSynopsys และ Coherent ก็ร่วงตามแรงไม่แพ้กัน\nคลิปนี้เล่าเพื่อให้ความรู้ ไม่ใช่คำแนะนำการลงทุน",
+  "tags": ["หุ้นอเมริกา","หุ้นสหรัฐ","CDNS","Cadence","SNPS","หุ้นชิป","ส่งออกชิป","shorts"],
+  "sources": [
+    {"name": "CNBC", "title": "Chip stocks fall after House passes bill tightening AI export controls", "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"},
+    {"name": "Motley Fool", "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"},
+    {"name": "StockTitan", "title": "Stock Market Today Live, December 22, 2026: Congress Passes a Bill to Restrict AI Chip Sales to China", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"}
+  ],
+  "scenes": [
+    {"type": "hook", "ticker": "CDNS", "name": "Cadence · เคเดนซ์", "change_pct": -13.86, "headline": "หุ้นร่วงหนักสุดตั้งแต่ปี 2008", "narration": "ร่วงหนักสุดรอบสิบแปดปี! เคเดนซ์ ดิ่งสิบสามจุดแปดหกเปอร์เซ็นต์ ในวันเดียว ทั้งที่ไม่มีข่าวร้ายของบริษัทเลย เกิดอะไรขึ้น?"},
+    {"type": "news", "ticker": "CDNS", "source": "CNBC", "headline": "สภาคองเกรสผ่านกฎหมายคุมส่งออกชิปไปจีน", "bullets": ["ให้กระทรวงพาณิชย์ห้ามส่งของให้โรงงานชิปจีนบางแห่ง", "รอประธานาธิบดีทรัมป์ลงนาม"], "narration": "โดมิโนตัวแรกคือวอชิงตัน สภาคองเกรสสหรัฐฯ ผ่านร่างกฎหมาย คุมการส่งออกชิปเอไอ และเครื่องจักรผลิตชิป ไปจีน ตอนนี้รอประธานาธิบดีทรัมป์ลงนาม"},
+    {"type": "chain", "title": "โดมิโนล้มทั้งแถว", "from": {"label": "กฎหมายคุมชิปจีน", "note": "สภาคองเกรสผ่านร่าง"}, "nodes": [{"ticker": "SNPS", "value": "▼10.7%", "trend": "down", "note": "คู่แข่งตรงของเคเดนซ์"}, {"ticker": "COHR", "value": "▼12.6%", "trend": "down", "note": "ชิ้นส่วนแสง"}, {"ticker": "MRVL", "value": "▼7.6%", "trend": "down", "note": "ชิปเอไอ"}], "narration": "หุ้นกลุ่มชิปร่วงเป็นแถว ซินอปซิส คู่แข่งตรงของเคเดนซ์ ร่วงสิบจุดเจ็ดเปอร์เซ็นต์ โคเฮอเรนต์ ร่วงสิบสองจุดหก และมาร์เวลล์ ร่วงเจ็ดจุดหกเปอร์เซ็นต์"},
+    {"type": "business", "ticker": "CDNS", "title": "เคเดนซ์ทำอะไร?", "items": [{"icon": "chip", "label": "ซอฟต์แวร์ออกแบบชิป", "sub": "วิศวกรใช้วาดวงจรก่อนผลิตจริง"}, {"icon": "factory", "label": "เครื่องจำลองและทดสอบ", "sub": "เช็กชิปว่าใช้งานได้ก่อนผลิต"}, {"icon": "building", "label": "ลูกค้าคือบริษัทชิป", "sub": "ทั้งในและนอกสหรัฐฯ"}], "fact": {"label": "รายได้ไตรมาสล่าสุด", "value": "$1.63B"}, "narration": "แล้วเคเดนซ์ทำอะไร? ไม่ได้ผลิตชิป แต่ขายซอฟต์แวร์ ที่บริษัทชิปทั่วโลกใช้ออกแบบชิป ถ้าธุรกิจชิปสะดุด ลูกค้าของเคเดนซ์ก็สะดุดตามไปด้วย"},
+    {"type": "stats", "title": "ราคาวันนี้", "items": [{"label": "ราคาหุ้น", "value": "$277.71", "sub": "▼13.86%", "trend": "down"}, {"label": "สูงสุดรอบปี", "value": "$416.69", "sub": "52 สัปดาห์", "trend": ""}, {"label": "ต่ำสุดรอบปี", "value": "$262.75", "sub": "52 สัปดาห์", "trend": ""}], "narration": "ราคาหุ้นเหลือสองร้อยเจ็ดสิบเจ็ดดอลลาร์ ห่างจากจุดสูงสุดของปีที่สี่ร้อยสิบหกดอลลาร์ ค่อนข้างมาก แต่ยังเหนือจุดต่ำสุดของปีอยู่นิดหน่อย"},
+    {"type": "news", "ticker": "CDNS", "source": "TECHi", "headline": "ที่น่าสนใจคือ หุ้นที่โดนหนักพึ่งจีนไม่มาก", "bullets": ["รายงานว่าแต่ละบริษัทมีรายได้จากจีนไม่เกิน 13%", "ไม่มีข่าวเฉพาะของเคเดนซ์"], "narration": "แต่ที่น่าสนใจกว่านั้นคือ มีรายงานว่าบริษัทที่โดนหนักสุดสามตัว มีรายได้จากจีนไม่ถึงสิบสามเปอร์เซ็นต์ นั่นแปลว่าตลาดกลัวภาพใหญ่ ว่าธุรกิจชิปทั้งวงจรจะโดนกระทบ ไม่ใช่เฉพาะเคเดนซ์ แต่เป็นทั้งกลุ่ม"},
+    {"type": "news", "ticker": "CDNS", "source": "CNBC", "headline": "ต้องจับตา: ทรัมป์จะลงนามหรือไม่", "bullets": ["จีนขู่ตอบโต้", "กระทรวงพาณิชย์ต้องเขียนกฎรายละเอียด"], "narration": "สิ่งที่ต้องจับตาต่อไป คือประธานาธิบดีทรัมป์จะลงนามเมื่อไร กระทรวงพาณิชย์จะเขียนกฎรายละเอียดอย่างไร และจีนจะตอบโต้แค่ไหน เพราะปักกิ่งขู่ใช้มาตรการตอบโต้แล้ว"},
+    {"type": "outro", "cta": "กดติดตาม", "narration": "กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดทุกเช้า"}
+  ]
+}
