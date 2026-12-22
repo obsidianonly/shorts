@@ -1,0 +1,546 @@
+{
+  "date": "2026-12-22",
+  "date_th": "22 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-22T22:11:50.577467+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 728.7,
+      "last_date": "2026-12-22",
+      "day_change_pct": -0.38,
+      "week_change_pct": 0.18
+    },
+    "QQQ": {
+      "last_close": 669.19,
+      "last_date": "2026-12-22",
+      "day_change_pct": -1.3,
+      "week_change_pct": -1.28
+    },
+    "DIA": {
+      "last_close": 497.12,
+      "last_date": "2026-12-22",
+      "day_change_pct": -0.05,
+      "week_change_pct": 0.36
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "CDNS",
+      "name": "Cadence Design Systems",
+      "change_pct": -13.86
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "change_pct": -12.62
+    },
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys",
+      "change_pct": -10.68
+    },
+    {
+      "ticker": "TER",
+      "name": "Teradyne",
+      "change_pct": -8.35
+    },
+    {
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile",
+      "change_pct": -8.25
+    },
+    {
+      "ticker": "LITE",
+      "name": "Lumentum",
+      "change_pct": -8.12
+    },
+    {
+      "ticker": "RKLB",
+      "name": "Rocket Lab",
+      "change_pct": -7.98
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "change_pct": -7.64
+    },
+    {
+      "ticker": "MPWR",
+      "name": "Monolithic Power Systems",
+      "change_pct": -7.46
+    },
+    {
+      "ticker": "CIEN",
+      "name": "Ciena",
+      "change_pct": -7.36
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "CDNS",
+      "pct": -13.86,
+      "relvol": 1.62,
+      "dollar_vol": 1084735782.04,
+      "dv_pctile": 0.87,
+      "score": 26.89,
+      "why": [],
+      "name": "Cadence Design Systems"
+    },
+    {
+      "ticker": "COHR",
+      "pct": -12.62,
+      "relvol": 1.59,
+      "dollar_vol": 3074029555.73,
+      "dv_pctile": 0.96,
+      "score": 25.16,
+      "why": [],
+      "name": "Coherent Corp."
+    },
+    {
+      "ticker": "SNPS",
+      "pct": -10.68,
+      "relvol": 1.37,
+      "dollar_vol": 1270019141.46,
+      "dv_pctile": 0.89,
+      "score": 19.15,
+      "why": [],
+      "name": "Synopsys"
+    },
+    {
+      "ticker": "RKLB",
+      "pct": -7.98,
+      "relvol": 0.97,
+      "dollar_vol": 942927235.58,
+      "dv_pctile": 0.84,
+      "score": 18.98,
+      "why": [
+        "favorite"
+      ],
+      "name": "Rocket Lab"
+    },
+    {
+      "ticker": "VRT",
+      "pct": -6.85,
+      "relvol": 1.01,
+      "dollar_vol": 1065566195.5,
+      "dv_pctile": 0.87,
+      "score": 16.74,
+      "why": [
+        "favorite"
+      ],
+      "name": "Vertiv"
+    },
+    {
+      "ticker": "SNDK",
+      "pct": -6.0,
+      "relvol": 0.72,
+      "dollar_vol": 7176546132.29,
+      "dv_pctile": 0.98,
+      "score": 12.93,
+      "why": [
+        "favorite"
+      ],
+      "name": "Sandisk"
+    },
+    {
+      "ticker": "TER",
+      "pct": -8.35,
+      "relvol": 1.05,
+      "dollar_vol": 818735483.3,
+      "dv_pctile": 0.82,
+      "score": 12.73,
+      "why": [],
+      "name": "Teradyne"
+    },
+    {
+      "ticker": "LITE",
+      "pct": -8.12,
+      "relvol": 0.94,
+      "dollar_vol": 2507558127.52,
+      "dv_pctile": 0.96,
+      "score": 12.41,
+      "why": [],
+      "name": "Lumentum"
+    },
+    {
+      "ticker": "NBIS",
+      "pct": -6.38,
+      "relvol": 0.56,
+      "dollar_vol": 1362877667.31,
+      "dv_pctile": 0.89,
+      "score": 11.79,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nebius Group"
+    },
+    {
+      "ticker": "MPWR",
+      "pct": -7.46,
+      "relvol": 1.01,
+      "dollar_vol": 1260114090.86,
+      "dv_pctile": 0.88,
+      "score": 11.46,
+      "why": [],
+      "name": "Monolithic Power Systems"
+    },
+    {
+      "ticker": "MRVL",
+      "pct": -7.64,
+      "relvol": 0.9,
+      "dollar_vol": 4083597739.81,
+      "dv_pctile": 0.97,
+      "score": 11.45,
+      "why": [],
+      "name": "Marvell Technology"
+    },
+    {
+      "ticker": "ASML",
+      "pct": -4.16,
+      "relvol": 0.8,
+      "dollar_vol": 1915674300.0,
+      "dv_pctile": 0.94,
+      "score": 9.32,
+      "why": [
+        "favorite"
+      ],
+      "name": "ASML Holding"
+    }
+  ],
+  "earnings_today": [],
+  "primary": {
+    "ticker": "CDNS",
+    "reason": "mover",
+    "change_pct": -13.86,
+    "name": "Cadence Design Systems",
+    "sector": "Information Technology",
+    "price": 277.71,
+    "market_cap_usd": 76197789745.45288,
+    "trailingPE": 55.21073,
+    "forwardPE": 28.168543,
+    "dividendYield": 0.0,
+    "fiftyTwoWeekHigh": 416.69,
+    "fiftyTwoWeekLow": 262.75,
+    "longBusinessSummary": "Cadence Design Systems, Inc. develops computational, AI-driven software, hardware, and silicon intellectual property products and solutions. The company offers functional verification services, such as Jasper, a formal verification platform; Xcelium, a parallel logic simulation platform; Verisium, a generative AI solution; Palladium, an enterprise emulation platform; and Protium, a prototyping platform for chip verification, as well as digital IC design and sign off products, including Innovus p",
+    "quarters": {
+      "period_end": [
+        "2025-09-30",
+        "2025-12-31",
+        "2026-03-31",
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "revenue": [
+        1338838000.0,
+        1440114000.0,
+        1474220000.0,
+        1584451000.0,
+        1633311000.0
+      ],
+      "net_income": [
+        287122000.0,
+        388136000.0,
+        335660000.0,
+        367076000.0,
+        289747000.0
+      ],
+      "eps_diluted": [
+        1.05,
+        1.42,
+        1.23,
+        1.33,
+        1.05
+      ],
+      "revenue_check": "ok",
+      "revenue_sec_latest": 1633311000
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "ok"
+    },
+    "news": [
+      {
+        "headline": "Nebius Sinks 7% as Chip Export Curbs Overshadow $778 Million Israel Deal: “Critical Milestone”",
+        "summary": "Key TakeawaysNebius fell 7% today as AI stocks sold off on new China chip export curbs. The drop overshadowed its six-year, $778 million AI compute deal with Israel’s government.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=873b135c6423142f5d831ef619b6b383661f0eca42d6b50ef7030a93e2a9697d",
+        "time": "2026-12-22T17:35:11+00:00"
+      },
+      {
+        "headline": "CleanSpark Sinks 7% as KBW Cuts Target on Quantum Fears: “Cryptographic Uncertainty Keeps Us Sidelined”",
+        "summary": "Key TakeawaysCleanSpark fell 7% after Keefe, Bruyette & Woods cut its price target to $7. 50 from $9.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=911d20352855c10ce2353eff01924a5eb01a5b23f2d6c99a8089afa6e3d51a62",
+        "time": "2026-12-22T16:12:27+00:00"
+      },
+      {
+        "headline": "Top Wide-Moat Stocks to Invest in for Sustainable Growth",
+        "summary": "TER, EL, DIS and CDNS use strong moats to fend off rivals and deliver consistent returns amid market shifts.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=ac52bef093030e88f4877bc6bf9e0bdbc3040412036540b04c16ee9f2c114dbb",
+        "time": "2026-12-22T13:04:00+00:00"
+      },
+      {
+        "headline": "Cadence's Margin Pressure: Can AI Revenue Offset Rising Investments?",
+        "summary": "CDNS sees agentic AI monetization and improving Hexagon D&E profitability supporting future margin expansion despite ongoing investments.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=990b64a143e91f01f4e4ab62e05f9a9fe0607cda07ac6d037b005839176c769d",
+        "time": "2026-12-22T12:00:00+00:00"
+      },
+      {
+        "headline": "Cadence: AI Isn't Hurting Demand, But The Price Already Reflects It",
+        "summary": "Cadence's approximately 18% growth, excluding Hexagon D&E, contrasts with Q3's adjusted margin falling to 44.1% and AI's long-term seat-based licensing risk.",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=2d3043382936c5ab907847168493cc1f242f5959a27832203aa6e666523448f7",
+        "time": "2026-12-22T08:22:38+00:00"
+      },
+      {
+        "headline": "The Open Question Under Synopsys Stock's Price",
+        "summary": "Synopsys starts its new fiscal year with a record backlog of signed contracts for its chip-design software and the chip building blocks it licenses. How much of it turns into sales soon is not settled, since management has kept the revenue targets for the year it set out in September.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=cca125d16b282053943752cd68c2d5798309c1e43ed83c09cb432069a11040d0",
+        "time": "2026-12-21T17:20:04+00:00"
+      },
+      {
+        "headline": "How Has Synopsys's Growth Story Changed?",
+        "summary": "Synopsys stock costs about 9 times the company's sales over the past year, against about 3 times for the S&P 500, so it pays to know what you are buying. In September 2025, management said its IP business had held back results. On its December 8, 2026 call, management made the case for that same business as a source of growth. So has IP really turned, and how much of Synopsys does it account for.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=8b5db69ebb684fbfca31259e77a0e960fdb7198fd45ed99e566cad5e86210318",
+        "time": "2026-12-21T15:20:10+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "CDNS",
+        "period": "2026-12-01",
+        "strongBuy": 8,
+        "buy": 20,
+        "hold": 2,
+        "sell": 0,
+        "strongSell": 0
+      },
+      {
+        "symbol": "CDNS",
+        "period": "2026-11-01",
+        "strongBuy": 8,
+        "buy": 20,
+        "hold": 2,
+        "sell": 0,
+        "strongSell": 0
+      }
+    ],
+    "selection_score": 26.89,
+    "selection_reason": [],
+    "relative_volume": 1.62,
+    "peers_today": [
+      {
+        "ticker": "PLTR",
+        "name": "Palantir Technologies",
+        "change_pct": -0.62
+      },
+      {
+        "ticker": "CRM",
+        "name": "Salesforce",
+        "change_pct": -0.42
+      },
+      {
+        "ticker": "SNPS",
+        "name": "Synopsys",
+        "change_pct": -10.68
+      },
+      {
+        "ticker": "ADBE",
+        "name": "Adobe Inc.",
+        "change_pct": 1.62
+      },
+      {
+        "ticker": "DDOG",
+        "name": "Datadog",
+        "change_pct": -3.77
+      },
+      {
+        "ticker": "INTU",
+        "name": "Intuit",
+        "change_pct": 0.56
+      }
+    ],
+    "sector_avg_change_pct": -2.13
+  },
+  "backups": [
+    {
+      "ticker": "COHR",
+      "reason": "mover",
+      "change_pct": -12.62,
+      "name": "Coherent Corp.",
+      "sector": "Information Technology",
+      "price": 248.63,
+      "market_cap_usd": 48969834835.18225,
+      "trailingPE": 51.476192,
+      "forwardPE": 15.747908,
+      "dividendYield": 0.0,
+      "fiftyTwoWeekHigh": 440.0,
+      "fiftyTwoWeekLow": 160.23,
+      "longBusinessSummary": "Coherent Corp. develops, manufactures, and markets lasers, transceivers, other optical and optoelectronic devices, modules, and systems worldwide. Its products include critical components consisting of detectors, passive optics, thermal solutions, and PICS; silicon photonics and other advanced optical technologies; and coherent transmission components, transport products, optical amplifiers, passive optical components, optical line systems, and multi-rail platform. The company's Datacenter and C",
+      "quarters": {
+        "period_end": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "revenue": [
+          1581378000.0,
+          1685629000.0,
+          1805641000.0,
+          2045533000.0,
+          2370324000.0
+        ],
+        "net_income": [
+          226349000.0,
+          146717000.0,
+          191402000.0,
+          240530000.0,
+          384673000.0
+        ],
+        "eps_diluted": [
+          1.19,
+          0.76,
+          0.97,
+          1.19,
+          1.9
+        ],
+        "revenue_check": "ok",
+        "revenue_sec_latest": 2370324000
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "ok"
+      },
+      "news": [
+        {
+          "headline": "Coherent Sinks 13%, Astera Labs Down 7% as House Unanimously Passes Chip Export Curbs",
+          "summary": "Key TakeawaysCoherent fell 13% today after the House voted 331-0 to send chip-export curbs to President Trump, and Astera Labs and Applied Optoelectronics fell with it. The bill covers the most powerful AI chips and chipmaking tools.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=e2d52f96aa4a4c2853236f70d81dea99170635d2ffd12dab97995a754bc577a2",
+          "time": "2026-12-22T19:11:29+00:00"
+        },
+        {
+          "headline": "CFO Stefan Murry Sold About $147,000 of Applied Optoelectronics Stock This Month. Today It’s Sinking 10% as China Chip Curbs Hit Optical Stocks",
+          "summary": "A modest insider sale now looks awkward as new export legislation jolts the AI optics trade. With plants in China and rivals still sitting on big gains, one optical name faces a test the others may dodge.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=08e71cbc6aa9c2b570cb95bc87611a63147f291a8dc5da7c483ad7c7ba179b09",
+          "time": "2026-12-22T18:53:27+00:00"
+        },
+        {
+          "headline": "AXT Is Down 76% From Its May High, Even Though Demand Is “Outpacing Supply.” Time to Buy?",
+          "summary": "Key TakeawaysAXT stock is down 76% from its May 26 high as AI optical stocks such as Applied Optoelectronics, Lumentum and Coherent sold off. AXT’s business went the other way, with third-quarter revenue up 162% to a record $73.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=7768761f0c6d7f626418d56eb7c5684f4762a691524ec7d3709e317805a8ac29",
+          "time": "2026-12-22T17:36:22+00:00"
+        },
+        {
+          "headline": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall",
+          "summary": "Optical-networking and AI infrastructure stocks sold off after Congress approved legislation tightening U.S. semiconductor export controls.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f53c94cbdefeeb84c5695c750b2d97e70d21ccda8448e879dc833527333a9c32",
+          "time": "2026-12-22T17:19:44+00:00"
+        },
+        {
+          "headline": "China Chip Crackdown Sends Coherent Stock Tumbling",
+          "summary": "Coherent Shares Sink as AI Hardware Selloff Strikes",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=09d1635edd9ad05917b3896d9d8710f6e078cd8dfcba19dd886c08d68f29124f",
+          "time": "2026-12-22T16:38:39+00:00"
+        },
+        {
+          "headline": "Credo Is Down 29.6% in 2026 While Marvell Nearly Doubled. Is It Time to Sell, or Load Up?",
+          "summary": "Key TakeawaysCredo stock is down 29. 6% in 2026, while Marvell Technology is up 96% and Coherent is up 46.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=0da9e9b23983e66a13c31f629096bada87de72771c0094bf96a4f5568ad967d2",
+          "time": "2026-12-22T15:51:15+00:00"
+        },
+        {
+          "headline": "Lumentum Is Up 79% in 2026 as Amazon Backs a New Laser Rival: Take Profits, or Buy More?",
+          "summary": "Key TakeawaysLumentum stock is up 79% in 2026, yet it sits about 40% below its 52-week high and now trades largely on Marvell’s shares. STMicroelectronics signed a multibillion-dollar deal to supply Amazon with indium phosphide lasers, the same scarce chips Lumentum and Coherent sell.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=0cd677d6f9aaff08888153716cf873a4b2a0ff30fd18e9333acf6fbcce4a5751",
+          "time": "2026-12-22T15:36:48+00:00"
+        },
+        {
+          "headline": "BofA’s Vivek Arya Upgraded Coherent to Buy With a $325 Target Last Week. Today It’s Tumbling 12% as Chip Stocks Sell Off on China Curbs",
+          "summary": "A fresh Buy call promised booked capacity through 2027, then Washington and Beijing crashed the party. Coherent now falls harder than its closest optical rivals, and one disclosed risk could turn from fine print into a live threat.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=d7e09187e8f0b5d9f5bca01098a6ad5ddaf835a6fa875eaf76b0c028a2418951",
+          "time": "2026-12-22T15:03:26+00:00"
+        },
+        {
+          "headline": "S&P 500 Premarket Movers: Gilead and Energy Stocks Rise, Chip Equipment Shares Fall",
+          "summary": "Premarket S&P 500 movers include Gilead Sciences and energy stocks advancing, while semiconductor equipment and optical shares decline.",
+          "source": "ChartMill",
+          "url": "https://finnhub.io/api/news?id=974b8d68eef80022ce4fdc6f1db6be73b4827ca3d231d4148dfdd1a8a24917ad",
+          "time": "2026-12-22T13:36:16+00:00"
+        },
+        {
+          "headline": "RF Industries, PowerFleet And Other Big Stocks Moving Lower In Tuesday’s Pre-Market Session",
+          "summary": "U.S. stock futures were mixed as RF Industries fell 14.5% after results, while HEPS and other tech stocks dropped in premarket trading.",
+          "source": "Benzinga",
+          "url": "https://finnhub.io/api/news?id=4fa6c6832e20be2dd8ea224854b7f5d260c92c8267cd7f61e8a1ff89ed413ec9",
+          "time": "2026-12-22T09:04:05+00:00"
+        },
+        {
+          "headline": "Coherent Is Up 46% in 2026 as BofA Turns Bullish: Take Profits, or Buy More?",
+          "summary": "Key TakeawaysCoherent stock is up 46. 4% in 2026 after a Bank of America upgrade, though Lumentum has gained 79% over the same stretch.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=c149e044fabd5f16e2b6b88adb3043fddcb3b3088d5afd21aa422f67c2eef5dc",
+          "time": "2026-12-22T05:19:33+00:00"
+        },
+        {
+          "headline": "3 AI Infrastructure Stocks Facing A Critical Test In Cloud And Data Centers",
+          "summary": "AI optimism has pulled cloud, cybersecurity, and data‑center tech back into the spotlight, just as earnings strength and higher rates are pushing investors to pick sides. That mix of excitement and pressure is creating sharp contrasts between potential winners and companies that may simply be along for the ride. This article walks through 3 stocks from our AI infrastructure enablers screener that look especially exposed to the latest news shock. The three stocks below are just a first cut...",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f54fc7b7c5b26355e11ae4e42697c312c5a1e1647c69847da81482712130fb71",
+          "time": "2026-12-22T05:11:08+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "COHR",
+          "period": "2026-12-01",
+          "strongBuy": 9,
+          "buy": 18,
+          "hold": 5,
+          "sell": 0,
+          "strongSell": 0
+        },
+        {
+          "symbol": "COHR",
+          "period": "2026-11-01",
+          "strongBuy": 8,
+          "buy": 18,
+          "hold": 6,
+          "sell": 0,
+          "strongSell": 0
+        }
+      ],
+      "selection_score": 25.164,
+      "selection_reason": [],
+      "relative_volume": 1.59,
+      "peers_today": [
+        {
+          "ticker": "APH",
+          "name": "Amphenol",
+          "change_pct": -2.16
+        },
+        {
+          "ticker": "GLW",
+          "name": "Corning Inc.",
+          "change_pct": -3.38
+        }
+      ],
+      "sector_avg_change_pct": -2.13
+    }
+  ],
+  "notes": []
+}
