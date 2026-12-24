@@ -1,0 +1,510 @@
+{
+  "date": "2026-12-24",
+  "date_th": "24 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-24T22:07:04.127382+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 740.23,
+      "last_date": "2026-12-24",
+      "day_change_pct": 0.79,
+      "week_change_pct": 1.77
+    },
+    "QQQ": {
+      "last_close": 680.84,
+      "last_date": "2026-12-24",
+      "day_change_pct": 0.53,
+      "week_change_pct": 0.43
+    },
+    "DIA": {
+      "last_close": 504.53,
+      "last_date": "2026-12-24",
+      "day_change_pct": 0.87,
+      "week_change_pct": 1.86
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "GNRC",
+      "name": "Generac",
+      "change_pct": 6.41
+    },
+    {
+      "ticker": "TPR",
+      "name": "Tapestry, Inc.",
+      "change_pct": 5.79
+    },
+    {
+      "ticker": "LVS",
+      "name": "Las Vegas Sands",
+      "change_pct": 3.98
+    },
+    {
+      "ticker": "AXON",
+      "name": "Axon Enterprise",
+      "change_pct": 3.92
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "change_pct": 3.55
+    },
+    {
+      "ticker": "SKYD",
+      "name": "Skydance",
+      "change_pct": 3.42
+    },
+    {
+      "ticker": "TRMB",
+      "name": "Trimble Inc.",
+      "change_pct": 3.31
+    },
+    {
+      "ticker": "TSCO",
+      "name": "Tractor Supply",
+      "change_pct": 3.31
+    },
+    {
+      "ticker": "CHTR",
+      "name": "Charter Communications",
+      "change_pct": 2.95
+    },
+    {
+      "ticker": "HPQ",
+      "name": "HP Inc.",
+      "change_pct": 2.87
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "GNRC",
+      "pct": 6.41,
+      "relvol": 1.36,
+      "dollar_vol": 285394363.99,
+      "dv_pctile": 0.79,
+      "score": 11.04,
+      "why": [],
+      "name": "Generac"
+    },
+    {
+      "ticker": "TPR",
+      "pct": 5.79,
+      "relvol": 0.9,
+      "dollar_vol": 308011758.33,
+      "dv_pctile": 0.81,
+      "score": 8.19,
+      "why": [],
+      "name": "Tapestry, Inc."
+    },
+    {
+      "ticker": "LVS",
+      "pct": 3.98,
+      "relvol": 0.68,
+      "dollar_vol": 181990033.7,
+      "dv_pctile": 0.67,
+      "score": 4.59,
+      "why": [],
+      "name": "Las Vegas Sands"
+    },
+    {
+      "ticker": "CRWV",
+      "pct": 2.35,
+      "relvol": 0.5,
+      "dollar_vol": 1536640873.7,
+      "dv_pctile": 0.97,
+      "score": 4.21,
+      "why": [
+        "favorite"
+      ],
+      "name": "CoreWeave"
+    },
+    {
+      "ticker": "AXON",
+      "pct": 3.92,
+      "relvol": 0.51,
+      "dollar_vol": 339006776.85,
+      "dv_pctile": 0.83,
+      "score": 4.2,
+      "why": [],
+      "name": "Axon Enterprise"
+    },
+    {
+      "ticker": "COIN",
+      "pct": 3.55,
+      "relvol": 0.56,
+      "dollar_vol": 591978161.86,
+      "dv_pctile": 0.91,
+      "score": 4.11,
+      "why": [],
+      "name": "Coinbase"
+    },
+    {
+      "ticker": "GRAB",
+      "pct": 2.61,
+      "relvol": 0.45,
+      "dollar_vol": 87680131.0,
+      "dv_pctile": 0.33,
+      "score": 3.54,
+      "why": [
+        "favorite"
+      ],
+      "name": "Grab Holdings"
+    },
+    {
+      "ticker": "ORCL",
+      "pct": 1.88,
+      "relvol": 0.24,
+      "dollar_vol": 1097892330.53,
+      "dv_pctile": 0.96,
+      "score": 3.35,
+      "why": [
+        "favorite"
+      ],
+      "name": "Oracle Corporation"
+    },
+    {
+      "ticker": "TSCO",
+      "pct": 3.31,
+      "relvol": 0.41,
+      "dollar_vol": 137990134.3,
+      "dv_pctile": 0.57,
+      "score": 3.13,
+      "why": [],
+      "name": "Tractor Supply"
+    },
+    {
+      "ticker": "NOW",
+      "pct": 2.79,
+      "relvol": 0.35,
+      "dollar_vol": 550477029.37,
+      "dv_pctile": 0.9,
+      "score": 3.04,
+      "why": [],
+      "name": "ServiceNow"
+    },
+    {
+      "ticker": "CHTR",
+      "pct": 2.95,
+      "relvol": 0.29,
+      "dollar_vol": 177992890.54,
+      "dv_pctile": 0.65,
+      "score": 2.91,
+      "why": [],
+      "name": "Charter Communications"
+    },
+    {
+      "ticker": "HPQ",
+      "pct": 2.87,
+      "relvol": 0.44,
+      "dollar_vol": 211767133.67,
+      "dv_pctile": 0.71,
+      "score": 2.89,
+      "why": [],
+      "name": "HP Inc."
+    }
+  ],
+  "earnings_today": [],
+  "primary": {
+    "ticker": "GNRC",
+    "reason": "mover",
+    "change_pct": 6.41,
+    "name": "Generac",
+    "sector": "Industrials",
+    "price": 239.55,
+    "market_cap_usd": 14130810818.120087,
+    "trailingPE": 46.245174,
+    "forwardPE": 16.971716,
+    "dividendYield": 0.0,
+    "fiftyTwoWeekHigh": 296.44,
+    "fiftyTwoWeekLow": 136.25,
+    "longBusinessSummary": "Generac Holdings Inc. designs, manufactures, and distributes energy technology products and solutions worldwide. The company offers residential automatic standby generators, automatic transfer switch, air-cooled engine home standby generators, and liquid-cooled engine generators; Mobile Link, a remote monitoring system for home standby generators; propane tank monitoring solution; and smart home solutions, such as smart thermostats and a suite of home monitoring products. It also provides smart ",
+    "quarters": {
+      "period_end": [
+        "2025-09-30",
+        "2025-12-31",
+        "2026-03-31",
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "revenue": [
+        1114353000.0,
+        1091504000.0,
+        1059365000.0,
+        1173510000.0,
+        1294779000.0
+      ],
+      "net_income": [
+        66161000.0,
+        -24463000.0,
+        73253000.0,
+        143244000.0,
+        109224000.0
+      ],
+      "eps_diluted": [
+        1.12,
+        -0.42,
+        1.24,
+        2.4,
+        1.83
+      ],
+      "revenue_check": "ok",
+      "revenue_sec_latest": 1294779000
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "ok"
+    },
+    "news": [
+      {
+        "headline": "US Equity Indexes End Higher After US Trade Truce With China",
+        "summary": "US equity indexes ended higher Thursday after President Trump said the US plans to \"avoid further es",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=03aa35c0685e0bb75d3c5a931394234e7f385a8696102a432a6de48559e3a5f5",
+        "time": "2026-12-24T18:02:24+00:00"
+      },
+      {
+        "headline": "Generac’s ‘Bulk Power Overhang Is Over,’ Says Jefferies After DOE’s Power Grid Security Proposal — GNRC Stock Tracks Best Day In A Month",
+        "summary": "Jefferies noted that the DOE proposal excludes backup generators and other equipment used solely for on-site power needs without directly supporting the bulk-power system.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=edcdf843877cec4d9c07c4d8b48c5ff15fabbc2b2cb1c6ad4017189519d7a66f",
+        "time": "2026-12-24T17:59:31+00:00"
+      },
+      {
+        "headline": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
+        "summary": "On Dec. 24, 2026, stocks extend gains as the broader market pushes higher before the holiday break.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=c62771a3027ad7793cdb708b74a3b4051072d9e1c7630b3b109a4c6bc695f4f8",
+        "time": "2026-12-24T17:40:05+00:00"
+      },
+      {
+        "headline": "Piper Sandler Calls Grid Rule Milder Than Feared as Generac Stock Jumps 6.4%",
+        "summary": "The proposal reviews foreign-made grid equipment case by case and stops short of an outright ban.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=765b05708fa5796479351a08f16fe4d73da6437285bcb44791e3f576d1183bee",
+        "time": "2026-12-24T17:26:40+00:00"
+      },
+      {
+        "headline": "European Central Bank Endorses Cash for Emergencies; Integrated Quantum Technologies (CSE:VEIL) Files SIFER Patent for Data Security",
+        "summary": "TORONTO, Ontario — December 22, 2026 — Leads & Copy — The European Central Bank (ECB) has endorsed the use of physical cash for household emergency preparedness, a move that echoes similar advice from Canada and the United Kingdom. Supervisory Board member Anneli Tuominen stated in a December 21...",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=66fe5dbd1b79b6ed36bda88a1dd86d41c8a4edec8959fd6bb73027a5a8da2709",
+        "time": "2026-12-22T18:30:05+00:00"
+      },
+      {
+        "headline": "If You Ran Generac, What Would You Do?",
+        "summary": "Generac, the maker of home standby generators, earned about $300 million over the twelve months to September 2026. Its stock is still about a third below where it stood five years ago, counting total return, while the S&P 500 returned about 66% over the same stretch. A rise of about 61% over the past year narrowed that gap but did not close it.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=cc55a197bbabfedb1e03d75b1d6d4d6d8895fe93867ae246b5faa3422ea3a724",
+        "time": "2026-12-21T16:50:08+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "GNRC",
+        "period": "2026-12-01",
+        "strongBuy": 9,
+        "buy": 14,
+        "hold": 6,
+        "sell": 0,
+        "strongSell": 0
+      },
+      {
+        "symbol": "GNRC",
+        "period": "2026-11-01",
+        "strongBuy": 10,
+        "buy": 13,
+        "hold": 6,
+        "sell": 0,
+        "strongSell": 0
+      }
+    ],
+    "selection_score": 11.045,
+    "selection_reason": [],
+    "relative_volume": 1.36,
+    "peers_today": [
+      {
+        "ticker": "EMR",
+        "name": "Emerson Electric",
+        "change_pct": -0.01
+      },
+      {
+        "ticker": "VRT",
+        "name": "Vertiv",
+        "change_pct": -0.76
+      },
+      {
+        "ticker": "AME",
+        "name": "Ametek",
+        "change_pct": 0.16
+      },
+      {
+        "ticker": "ROK",
+        "name": "Rockwell Automation",
+        "change_pct": 0.36
+      },
+      {
+        "ticker": "HUBB",
+        "name": "Hubbell Incorporated",
+        "change_pct": 0.4
+      }
+    ],
+    "sector_avg_change_pct": 0.7
+  },
+  "backups": [
+    {
+      "ticker": "TPR",
+      "reason": "mover",
+      "change_pct": 5.79,
+      "name": "Tapestry, Inc.",
+      "sector": "Consumer Discretionary",
+      "price": 129.87,
+      "market_cap_usd": 25521596375.966797,
+      "trailingPE": 16.6928,
+      "forwardPE": 14.031914,
+      "dividendYield": 1.56,
+      "fiftyTwoWeekHigh": 164.8,
+      "fiftyTwoWeekLow": 109.13,
+      "longBusinessSummary": "Tapestry, Inc. provides accessories and lifestyle brand products in North America, Greater China, rest of Asia, and internationally. The company operates in two segments, Coach and Kate Spade. It offers handbags, fashion designs, business cases, computer bags, messenger style bags, backpacks, travel bags, and totes; accessories, such as small leather goods which includes mini and micro handbags, money pieces, wristlets, pouches, and cosmetic cases, as well as novelty accessories, including addre",
+      "quarters": {
+        "period_end": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "revenue": [
+          1705000000.0,
+          2502400000.0,
+          1920600000.0,
+          1876600000.0,
+          1894000000.0
+        ],
+        "net_income": [
+          275000000.0,
+          561300000.0,
+          343800000.0,
+          347800000.0,
+          360000000.0
+        ],
+        "eps_diluted": [
+          1.28,
+          2.68,
+          1.65,
+          1.68,
+          1.76
+        ],
+        "revenue_check": "sec_not_found"
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "sec_not_found"
+      },
+      "news": [
+        {
+          "headline": "Is Tapestry Stock Underperforming the Dow?",
+          "summary": "While Tapestry has lagged behind the Dow over the past year, analysts remain bullish about the stock’s prospects.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=ef19703d76ef926f502dce35a4922993ec626e9387841baba149c3eed13f11cf",
+          "time": "2026-12-24T13:47:12+00:00"
+        },
+        {
+          "headline": "FIGS Stock Soars 70% in Three Months: Should You Stay Invested?",
+          "summary": "FIGS stock surges nearly 70% in three months, backed by customer growth, global expansion and a raised 2026 outlook. Can the rally continue?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=5a27065bf9dacb9909570204c27c1122fdddd66004be641583f3d611a52b451e",
+          "time": "2026-12-24T13:40:00+00:00"
+        },
+        {
+          "headline": "Is Nike Stock Still Worth Holding?",
+          "summary": "Many people who own Nike have held it for years, some since they earned the shares at work. Today the share price is about $33, roughly half of what it was in mid-January. We think Nike is still a good company, but waiting on it has cost owners a lot. That cost matters most if you will soon live on this money.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=0d6019eeaf09d1626dac71cf3f65a5215325b43a033cd2e17d4fc17051e70abe",
+          "time": "2026-12-23T20:00:06+00:00"
+        },
+        {
+          "headline": "4 Retail Stocks to Ride the Brand-Driven Growth Wave in 2027",
+          "summary": "ANF, TPR, FOSL and FIGS are leveraging brand strength, product innovation and customer engagement to unlock growth opportunities in 2027.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=33a0effd8a2b2d3a984f0db2fdabad24f4c60da3fa038065b8a675f00baa2023",
+          "time": "2026-12-23T13:59:00+00:00"
+        },
+        {
+          "headline": "Ross Stores' Comps Rise 8% in Q3: Can the Momentum Continue?",
+          "summary": "ROST's Q3 comps climb 8% on strong customer traffic and enhanced merchandise offerings. Can its value-focused strategy sustain the growth momentum?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=8231304c6ac4d6e6d296e0720703a6ec5850b9bc711f35e3c8fae5737ae4b553",
+          "time": "2026-12-22T15:44:00+00:00"
+        },
+        {
+          "headline": "AEO's Denim Refresh: Can Baggy & Wide-Leg Fits Fuel Growth?",
+          "summary": "American Eagle refreshes its denim lineup with trend-driven fits as women's demand improves, supported by stronger merchandising and a planned 2027 denim relaunch.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=26a6b886b7cf4552d6fa82911ed04ca07a6895b118f962c895d19a8a1d022805",
+          "time": "2026-12-22T12:32:00+00:00"
+        },
+        {
+          "headline": "Tapestry's DTC Momentum Builds on Strong Customer Acquisition",
+          "summary": "TPR's DTC revenues jump 9% as strong customer acquisition, growing Gen Z engagement and enhanced retail experiences support its growth strategy.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=e4760da726c0949fb3611b371e8cb95d7e6b5506475da9b8b183bfa4ee9455d2",
+          "time": "2026-12-22T11:17:00+00:00"
+        },
+        {
+          "headline": "Best Income Stocks to Buy for December 22nd",
+          "summary": "FCBC, STBA and TPR made it to the Zacks Rank #1 (Strong Buy) income stocks list on December 22, 2026.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=6179d122fe1f16a9efdd03e23fc8817aeacd72253acb1ff379f8e83c4f6a2acb",
+          "time": "2026-12-22T10:20:00+00:00"
+        },
+        {
+          "headline": "New Strong Buy Stocks for December 22nd",
+          "summary": "ATLC, COHU, CIEN, XPO and TPR have been added to the Zacks Rank #1 (Strong Buy) List on December 22, 2026.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=406287e9e1c0b5637ea1acdd1206915736c9d0dab38b68ce14f24786b3a7785c",
+          "time": "2026-12-22T09:24:00+00:00"
+        },
+        {
+          "headline": "Deckers Rides Wholesale Strength as HOKA & UGG Demand Holds Firm",
+          "summary": "DECK leans on resilient HOKA and UGG wholesale demand and disciplined full-price selling to sustain revenue growth and strengthen its fiscal 2027 outlook.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=56a1870e4b6deb8c4ba7c54a23a83bb885fa9e3067deecfb9c8c4ef418097af9",
+          "time": "2026-12-21T15:52:00+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "TPR",
+          "period": "2026-12-01",
+          "strongBuy": 6,
+          "buy": 15,
+          "hold": 5,
+          "sell": 1,
+          "strongSell": 0
+        },
+        {
+          "symbol": "TPR",
+          "period": "2026-11-01",
+          "strongBuy": 6,
+          "buy": 14,
+          "hold": 5,
+          "sell": 1,
+          "strongSell": 0
+        }
+      ],
+      "selection_score": 8.19,
+      "selection_reason": [],
+      "relative_volume": 0.9,
+      "peers_today": [
+        {
+          "ticker": "RL",
+          "name": "Ralph Lauren Corporation",
+          "change_pct": 0.46
+        }
+      ],
+      "sector_avg_change_pct": 0.93
+    }
+  ],
+  "notes": []
+}
