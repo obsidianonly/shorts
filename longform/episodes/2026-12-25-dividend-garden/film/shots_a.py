@@ -161,7 +161,7 @@ def card(n):
             d = pop(t, .05, .55)
             s.rotation_euler = (-1.35 * (1 - d), 0, 0)
             k = out(t, .7, .5)
-            f.root.location.z = -.4 + 1.84 * k
+            f.root.location.z = -.4 + 1.98 * k
             f.pose(L=(-.24, -.3, .52), R=(.24, -.3, .52 + .16 * k * (1 + math.sin(t * 9)) * .6), mood=mood, blink=blink_at(t), tilt=(0, .09 * math.sin(t * 4.5), 0))
             w = .05 if sk == "storm" else .015
             tr.breathe(t, w, (0, .1 if sk == "storm" else 0))
@@ -283,10 +283,12 @@ def c1_jnj(c):
     tot = big("5.36", 1.05, "gold", (2.3, -.45, 1.25))
     un2 = big("ดอลลาร์ต่อหุ้น ต่อปี", .30, "white", (2.3, -.5, .62), maxw=3.0)
     a, b = c.at("จ่ายไตรมาสละ"), c.at("รวมทั้งปี")
+    rn = Rain(14, (2.2, .9), 3.4, .06, .19, 9, 2.4, centre=(-2.0, .1))
     simple_cam((0, -8.1, 1.75), (0, 0, 1.62), 43, .7, (0, -.4, 1))
 
     def anim(t):
         tr.breathe(t)
+        rn.at(t, c.t0 + .3)
         scale(sg, pop(t, c.t0 + .5))
         m = ease(t, b, .4)
         for i, x in enumerate(q):
@@ -395,9 +397,13 @@ def c1_formula(c):
     pc = big("? %", 1.0, "gold", (2.95, .05, .62))
     yl = big("dividend yield", .30, "white", (2.95, .1, 1.72))
     a, b, d = c.at("ให้ดูอัตรา"), c.at("เอาปันผลทั้งปี"), c.at("หารด้วย")
+    f = Gardener((-.9, .0, .22), -.1, 1.1)
 
     def anim(t):
         tr.breathe(t)
+        k = ease(t, a, .4)
+        f.pose(L=(-.3, -.15, .05), R=(.20, -.34, .52 - .42 * k), look=-.15 + .75 * k, tilt=(-.05, .14 * (1 - k) + .04 * math.sin(t * 2.2), 0), mood="oh" if t < a else "happy", blink=blink_at(t))
+        scale(f.root, 1.1 * (1 - ease(t, b - .45, .35)))
         for i, o in enumerate(cs):
             scale(o, .42 * pop(t, b + i * .12))
         scale(l1, pop(t, b))
@@ -417,19 +423,26 @@ def c1_yield(c):
     a, b, d, m = c.at("ต้นราคา"), c.at("ออกผลปีละ"), c.at("ก็คือ 3%"), c.at("ส่วนค่ากลาง")
     n = big("2.83%", 1.0, "gold", (0, -1.4, 2.05))
     n2 = big("ค่ากลางตลาดหุ้นอเมริกา ปี 1960–2025", .3, "white", (0, -1.45, 1.6), maxw=5.4)
+    q_ = big("? %", 1.0, "gold", (0, -1.4, 2.05))
+    f = Gardener((0, .0, .22), 0, 1.0)
+    m2 = c.at("2.83%")
 
     def anim(t):
         tr.breathe(t)
-        k = ease(t, m, .5)
+        k = ease(t, m - .1, .4)
         for i, o in enumerate(cs):
-            scale(o, .42 * pop(t, b + i * .12))
-        scale(l1, pop(t, b))
-        scale(tr.root, .66 * pop(t, a))
-        scale(l2, pop(t, a + .1))
+            scale(o, .42 * pop(t, b + i * .12) * (1 - k))
+        scale(l1, pop(t, b) * (1 - k))
+        scale(tr.root, .66 * pop(t, a) * (1 - k))
+        scale(l2, pop(t, a + .1) * (1 - k))
+        scale(q_, pop(t, m + .5) * (1 - ease(t, m2 - .3, .2)) * (1 + .05 * math.sin(t * 5)))
+        scale(f.root, pop(t, m + .3))
+        j = ease(t, m2, .3)
+        f.pose(L=(-.32, -.15, .05 + .55 * j), R=(.20 + .12 * j, -.34 + .16 * j, .50 + .10 * j), mood="happy" if t > m2 else "oh", blink=blink_at(t), tilt=(-.22, .10 * math.sin(t * 1.8) * (1 - j), 0), bob=.06 * j * abs(math.sin(t * 6)))
         scale(dv, pop(t, b + .3) * (1 - k))
         scale(eq, pop(t, d - .2) * (1 - k))
         scale(pc, pop(t, d) * (1 - k))
-        scale(l3, pop(t, d + .1))
+        scale(l3, pop(t, d + .1) * (1 - k))
         scale(n, pop(t, c.at("2.83%") - .1))
         scale(n2, pop(t, m + .2))
     return anim
