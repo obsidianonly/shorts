@@ -110,7 +110,9 @@ jobs:
           python longform/blender/film.py "$D" manifest
           cmp /tmp/plates.json "$D/film/plates.json" || { echo "::error::film/plates.json is out of date: run film.py manifest and commit it"; exit 1; }
       - name: Render the pictures of machine ${{ matrix.k }}
-        run: python longform/blender/film.py "$D" render --part "$K/16" --out "$D/film/plates" | grep -vE '^(Fra:|Saved|Time)' || exit "${PIPESTATUS[0]}"
+        run: |
+          set -o pipefail
+          python longform/blender/film.py "$D" render --part "$K/16" --out "$D/film/plates" 2>&1 | grep -E --line-buffered '^FRAME|built in|Error|File "'
       - uses: actions/upload-artifact@v4
         with:
           name: plates-${{ matrix.k }}

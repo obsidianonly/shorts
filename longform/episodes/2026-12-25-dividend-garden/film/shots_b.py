@@ -450,13 +450,17 @@ def c4_decade(c):
     s2 = sign("ปันผล", (2.5, -.4, 0), -.08, 2.0, .6, .38, .25)
     ar = arrow((-4.0, -.3, 1.75), .75, "red")
     n1 = big("ติดลบ", .75, "red", (-2.25, -.3, 1.35), maxw=2.6)
-    n2 = big("+1.8% ต่อปี", .75, "gold", (2.5, -.3, 1.35), maxw=3.5)
+    n2 = big("+1.8% ต่อปี", .7, "gold", (2.6, -.3, 1.35), maxw=3.0)
     a, b, d = c.at("ที่ผลตอบแทนรวม"), c.at("ติดลบ"), c.at("1.8%")
     cs = [coin(None, (0, 0, -9), (0, 0, i), .16) for i in range(20)]
+    f = Gardener((-.1, .1, 0), 0, .9)
+    um = umbrella(f.hip, (.30, -.24, .34), 1.05)
     simple_cam((0, -8.9, 1.9), (0, 0, 1.6), 41, .8, (0, -.4, 1))
 
     def anim(t):
         rain(t)
+        um.rotation_euler = (0, .06 * math.sin(t * 3), 0)
+        f.pose(L=(-.30, -.2, .05 + .45 * ease(t, d, .4)), R=(.30, -.24, .32), mood="sad" if b < t < d else "happy" if t >= d else "oh", look=-.3 * ease(t, b, .4) + .6 * ease(t, d, .4), blink=blink_at(t), tilt=(.06, 0, 0))
         scale(y, pop(t, c.t0 + .2))
         scale(s1, pop(t, a))
         scale(n1, pop(t, b))
@@ -513,7 +517,7 @@ def c4_spire(c):
     n = big("17,375", .95, "gold", (-1.75, .4, 20.5), maxw=4.2)
     n2 = big("ดอลลาร์ ในปี 2025", .4, "white", (-1.75, .35, 19.9), maxw=3.6)
     f = Gardener((3.55, -.5, 0), -.4, 1.05)
-    cl = [cloud(p, s, i) for i, (p, s) in enumerate((((-5, 9, 11), 1.3), ((7, 8, 14), 1.4), ((-6, 11, 18.5), 1.5), ((6, 10, 21), 1.4)))]
+    cl = [cloud(p, s, i) for i, (p, s) in enumerate((((-5, 9, 11), 1.3), ((7, 8, 14), 1.4), ((-11, 14, 23.5), 1.5), ((8.5, 10, 20.5), 1.3)))]
     del cl
     cam = camera(42)
     H = 174 * h
@@ -529,7 +533,7 @@ def c4_spire(c):
             o.location.z = zt + max(0., h * i - top + .12) * 2 if on else zt
         zc = max(0., top - 1.4)
         aim(cam, (0, -9.6, 1.9 + zc * .985), (0, 0, 1.65 + zc), (1.6, .3, 1.2 + zc), 1.)
-        scale(s2, pop(t, c.at("ถ้าอยู่ในกลุ่ม")))
+        scale(s2, pop(t, a - .2))
         scale(n0, pop(t, a) * (1 - ease(t, b, .3)))
         scale(n, pop(t, d))
         scale(n2, pop(t, d + .5))
@@ -543,7 +547,7 @@ def c4_wide(c):
     a, b, d = c.at("888"), c.at("แต่อย่าลืม"), c.at("และบางช่วง")
     n1 = big("888 ดอลลาร์", 1.9, "red", (-9.2, -.3, 4.4), maxw=11.5)
     n1b = big("ไม่จ่ายปันผล", 1.15, "white", (-9.2, -.35, 2.6), maxw=9)
-    n2 = big("17,375 ดอลลาร์", 1.9, "gold", (10.2, .2, 17.6), maxw=12.5)
+    n2 = big("17,375 ดอลลาร์", 2.1, "gold", (10.8, .2, 17.6), maxw=13.6)
     n2b = big("ขึ้นปันผลทุกปี", 1.15, "white", (10.2, .15, 15.8), maxw=9)
     s = sign("อดีต ไม่ได้รับประกันอนาคต", (9.6, -1.5, 0), 0, 11.0, 2.4, 1.02, 1.6)
     for i in range(174):
@@ -551,7 +555,7 @@ def c4_wide(c):
         A[i].location.z = .35 + h * (.5 + i)
     for o in B:
         o.scale = (.8, .8, r)
-    for i, (p, q) in enumerate((((-13, 14, 12), 2.2), ((13, 16, 21), 2.4), ((-9, 15, 20), 2.0))):
+    for i, (p, q) in enumerate((((-13, 14, 12), 2.2), ((19, 16, 12.5), 2.2), ((-10, 15, 20), 2.0))):
         cloud(p, q, i)
     simple_cam((0, -42, 10.6), (0, 0, 11.4), 42, 6, (0, 0, 4))
 
@@ -722,7 +726,7 @@ def c5_wba(c):
             o.rotation_euler = (5 * u, 3 * u, i)
             scale(o, .38 * pop(t, c.t0 + .3 + i * .02, .3) * (1 - ease(t, q + .4, .3)))
         k = ease(t, b - .4, .3)
-        scale(n1, pop(t, c.at("48%")) * (1 - k))
+        scale(n1, pop(t, c.at("48%")) * (1 - ease(t, c.at("ต้นปี 2025") - .35, .3)))
         scale(l1, pop(t, c.at("ต้นปี 2024")) * (1 - ease(t, c.at("ต้นปี 2025") - .35, .3)))
         scale(l2, pop(t, c.at("ต้นปี 2025")))
         scale(n2, pop(t, b))
@@ -819,8 +823,8 @@ def c5_payout(c):
         tr.breathe(t)
         scale(rt, pop(t, b))
         for i, o in enumerate(cs):
-            scale(o, .15 * pop(t, b + .2 + (i % 10 + i // 10) * .05, .3))
-            o.location.z = .035 + .15 * .12 + .10 * max(0., math.sin((t - b - 1.6) * 3 - (i % 10) * .4)) * ease(t, b + 1.6, .4)
+            scale(o, .13 * pop(t, b + .2 + (i % 10 + i // 10) * .05, .3))
+            o.location.z = .035 + .13 * .12 + .10 * max(0., math.sin((t - b - 1.6) * 3 - (i % 10) * .4)) * ease(t, b + 1.6, .4)
         scale(n, pop(t, a))
         scale(lb, pop(t, c.at("กี่เปอร์เซ็นต์") - .6))
         mg.location.x = -.35 + .12 * math.sin(t * 1.6)
@@ -846,7 +850,6 @@ def c5_trays(c):
         k = i % 100
         if (i < 100 and k >= 72) or (i >= 100 and k >= 49):
             o.material_slots[0].link = "OBJECT"
-            o.material_slots[0].material = gr
     simple_cam((0, -9.7, 2.3), (0, 0, 1.85), 41, .9, (0, 0, 1.5))
 
     def anim(t):
@@ -857,6 +860,8 @@ def c5_trays(c):
             left = i < 100
             m = 72 if left else 49
             q = (a if left else b) - .9 + k * .012
+            if k >= m:                                   # what the company keeps turns green once the share is said
+                o.material_slots[0].material = gr if t > q else M("gold")
             up = ease(t, q, .35) if k < m else 0
             o.location.z = .035 + .165 * .12 + .13 * up
             base = pop(t, c.t0 + (0 if left else .3) + (k % 10 + k // 10) * .03, .3)
@@ -876,7 +881,7 @@ def c5_winner(c):
     b_ = Tree((-3.1, 1.0, .33), .95, kind="twisted", pal="poison", seed=5, fruit=46, r=.2)
     fc = face(b_, 1.2, .95, -.38)
     cr = crown((0, 0, 3.5), 1.1, a_.sway)
-    f = Gardener((2.6, -.4, 0), -.4, 1.1)
+    f = Gardener((3.55, -.4, 0), -.4, 1.1)
     n = big("ชนะตลาดบ่อยที่สุด", .48, "gold", (0, -1.7, 1.14), maxw=4.4)
     n2 = big("ผลดกที่สุด ≠ ต้นดีที่สุด", .40, "white", (0, -1.75, .42), maxw=5.6, back="#c4302b")
     a, b = c.at("ที่ชนะตลาด"), c.at("ผลดกที่สุด")
@@ -1127,9 +1132,9 @@ def c6_garden(c):
     for p, q in (((-5.4, -1.4), (5.4, -1.4)), ((-5.4, -1.4), (-5.4, 5.6)), ((5.4, -1.4), (5.4, 5.6))):
         fence(p, q, g)
     a, b = c.at("ต้นไหนล้ม"), c.at("เหมาะกับคน")
-    n = big("แบบที่ 2: ซื้อทั้งสวน", .62, "gold", (0, -2.6, .55), maxw=5.6)
-    n2 = big("กองทุน ETF ปันผล", .42, "white", (0, -2.65, .06), maxw=4.6)
-    v = 11
+    n = big("แบบที่ 2: ซื้อทั้งสวน", .62, "gold", (0, -3.7, .74), maxw=5.6)
+    n2 = big("กองทุน ETF ปันผล", .42, "white", (0, -3.75, .24), maxw=4.6)
+    v = 7                                            # the front right tree falls over the fence
     simple_cam((0, -11.6, 6.2), (0, .5, .75), 41, 1.6, (0, 0, .5))
 
     def anim(t):
@@ -1137,7 +1142,7 @@ def c6_garden(c):
             scale(x.root, .5 * pop(t, c.t0 - .2 + (i % 8 + i // 8) * .07, .4))
             x.breathe(t)
         k = clamp((t - a - .3) / .7)
-        ts[v].sway.rotation_euler = (math.radians(82) * k * k, 0, 0)
+        ts[v].sway.rotation_euler = (0, math.radians(80) * k * k, 0)
         scale(n, pop(t, c.t0 + .2))
         scale(n2, pop(t, c.at("กองทุน ETF")))
     return anim
@@ -1289,8 +1294,8 @@ def cl_cta(c):
         sp.breathe(t, .03)
         k = ease(t, c.t0, .6)
         w = ease(t, e - .2, .3)
-        pot.location = (-.05 * w, -.40 - .08 * k, -.06 + .08 * k)
-        f.pose(L=(-.17, -.42, .02 + .08 * k), R=(.17 + .23 * w, -.42 + .22 * w, .02 + .08 * k + (.58 + .07 * math.sin(t * 10)) * w), blink=blink_at(t), tilt=(-.05, .07 * math.sin(t * 2.4), 0), bob=.025 * abs(math.sin(t * 3)))
+        pot.location = (-.40, -.30, -.02 + .06 * k)
+        f.pose(L=(-.38, -.24, .02 + .06 * k), R=(.32 + .08 * w, -.16, .02 + .08 * k + (.58 + .07 * math.sin(t * 10)) * w), blink=blink_at(t), tilt=(-.05, .07 * math.sin(t * 2.4), 0), bob=.025 * abs(math.sin(t * 3)))
         scale(n, pop(t, c.t0 + .4))
         scale(n2, pop(t, a))
         scale(n3, pop(t, b))
