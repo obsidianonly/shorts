@@ -421,10 +421,10 @@ def c1_yield(c):
     g, cs, tr, dv, eq, l1, l2, l3 = _formula(c, True)
     pc = big("3%", 1.15, "gold", (2.95, .05, .55))
     a, b, d, m = c.at("ต้นราคา"), c.at("ออกผลปีละ"), c.at("ก็คือ 3%"), c.at("ส่วนค่ากลาง")
-    n = big("2.83%", 1.0, "gold", (0, -1.4, 2.05))
-    n2 = big("ค่ากลางตลาดหุ้นอเมริกา ปี 1960–2025", .3, "white", (0, -1.45, 1.6), maxw=5.4)
-    q_ = big("? %", 1.0, "gold", (0, -1.4, 2.05))
-    f = Gardener((0, .0, .22), 0, 1.0)
+    n = big("2.83%", .88, "gold", (0, -1.4, 2.2))
+    n2 = big("ค่ากลางตลาดหุ้นอเมริกา ปี 1960–2025", .3, "white", (0, -1.45, 1.78), maxw=5.4)
+    q_ = big("? %", .88, "gold", (0, -1.4, 2.2))
+    f = Gardener((0, -.1, .22), 0, .92)
     m2 = c.at("2.83%")
 
     def anim(t):
@@ -436,7 +436,7 @@ def c1_yield(c):
         scale(tr.root, .66 * pop(t, a) * (1 - k))
         scale(l2, pop(t, a + .1) * (1 - k))
         scale(q_, pop(t, m + .5) * (1 - ease(t, m2 - .3, .2)) * (1 + .05 * math.sin(t * 5)))
-        scale(f.root, pop(t, m + .3))
+        scale(f.root, .92 * pop(t, m + .3))
         j = ease(t, m2, .3)
         f.pose(L=(-.32, -.15, .05 + .55 * j), R=(.20 + .12 * j, -.34 + .16 * j, .50 + .10 * j), mood="happy" if t > m2 else "oh", blink=blink_at(t), tilt=(-.22, .10 * math.sin(t * 1.8) * (1 - j), 0), bob=.06 * j * abs(math.sin(t * 6)))
         scale(dv, pop(t, b + .3) * (1 - k))
@@ -528,12 +528,18 @@ def c2_history(c):
         obj(ball("vt", .055, mat("virt", "#e2574c", rough=.5), sub=2), vir, d * .57)
     A = [c.at(w) for w in ("สงคราม", "น้ำมันแพง", "ฟองสบู่แตก", "โรคระบาด")]
     end = c.at("แต่ผลก็ยัง")
-    lb = [big(x, .30, "white", (px, -1.1, pz)) for x, px, pz in (("สงคราม", -3.05, .75), ("น้ำมันแพง", -1.25, 1.75), ("ฟองสบู่แตก", 1.3, 2.35), ("โรคระบาด", 3.0, 1.9))]
+    f = Gardener((-2.6, -.2, 0), .15, 1.0)
+    y70 = big("70 ปีที่ผ่านมา", .55, "gold", (.85, -1.5, .5), maxw=3.7)
+    lb = [big(x, .30, "white", (px, -1.1, pz)) for x, px, pz in (("สงคราม", -3.05, 1.72), ("น้ำมันแพง", -1.25, 1.75), ("ฟองสบู่แตก", 1.3, 2.35), ("โรคระบาด", 3.0, 1.9))]
     r = Rain(30, (3.0, 1.4), 4.4, .06, .22, 5, 2.0, centre=(0, 1.4))
     simple_cam((0, -8.9, 1.75), (0, 0, 2.05), 39, .8, (0, -.4, 1))
 
     def anim(t):
         go = 1 - ease(t, end, .5)
+        scale(y70, pop(t, c.t0 + .35) * (1 - ease(t, A[0] - .4, .25)))
+        w = ease(t, A[0], .3) * go
+        j = ease(t, end + .3, .4)
+        f.pose(L=(-.30, -.2, .05 + .70 * w + .5 * j), R=(.30, -.2, .05 + .70 * w + .5 * j), mood="oh" if w > .5 else "happy", tilt=(.10 * w, .05 * math.sin(t * 8) * w, 0), bob=.06 * j * abs(math.sin(t * 6)), blink=blink_at(t))
         tr.breathe(t, .006 + .012 * go * ease(t, A[0], .3))
         scale(cl, .62 * pop(t, A[0] - .15) * go)
         scale(bolt, 1.2 * (1 if A[0] + .3 < t < A[0] + .5 or A[0] + .7 < t < A[0] + .8 else 0))
@@ -650,8 +656,8 @@ def c2_roots(c):
     hole = mat("hole", "#f7dfa8", rough=.8, emit=.9)
     it, lb = [], []
     for (x, z), f, nm in zip(tips, mk, names):
-        obj(ball("ho", .56, hole, squash=(1, .10, .82)), None, (x, yb + .02, z - .36))
-        it.append(f((x, yb - .28, z - .66 + (.0 if f is not toothbrush else -.05)), .62 if f is not toothbrush else .68))
+        obj(ball("ho", .62, hole, squash=(1, .10, .82)), None, (x, yb + .02, z - .36))
+        it.append(f((x, yb - .28, z - .74), .78))
         lb.append(big(nm, .28, "ink", (x, yb - .5, z - 1.06)))
     dr = [[obj(ball("wdr", .055, mat("wdr", "#5fd0ff", rough=.1, coat=1, emit=.9), sub=3, squash=(1, 1, 1.25)), None) for _ in range(5)] for _ in paths]
     simple_cam((0, -13.6, -.75), (0, 0, -.65), 42, 1.8, (0, yb, 0))
@@ -660,7 +666,7 @@ def c2_roots(c):
         tr.breathe(t)
         for i in range(5):
             k = pop(t, say[i] - .15)
-            scale(it[i], (.62 if i else .68) * (.55 * pop(t, c.t0 + .8 + i * .12) + .45 * k))
+            scale(it[i], .78 * pop(t, c.t0 + .5 + i * .22) * (.8 + .2 * k))
             scale(lb[i], k)
             for j, d in enumerate(dr[i]):
                 u = ((t - say[i]) * .45 + j / 5) % 1
@@ -733,7 +739,7 @@ def c2_etf(c):
     obj(rbox("cr2", (6.0, 3.3, .1), M("soil"), .04), tb, (0, 0, .57))
     obj(rbox("cr3", (5.95, 3.25, .08), mat("turf", "#84bd4a", rough=.95, bump=.6, bscale=9), .03), tb, (0, 0, .62))
     ts = [Tree((-2.6 + (i % 8) * .743, -1.2 + (i // 8) * .62, .64), .27, seed=2 + i % 4, pal=("green", "deep", "olive", "autumn", "blossom")[(i * 7) % 5], fruit=9, r=.34, parent=tb) for i in range(40)]
-    K.text("กองทุน ETF", .32, M("ink"), "Kanit-Bold", depth=.12, bevel=.014, parent=tb, loc=(0, -1.83, .17))
+    K.text("กองทุน ETF", .27, M("ink"), "Kanit-Bold", depth=.12, bevel=.014, parent=tb, loc=(0, -1.83, .27))
     f = Gardener((3.95, -.7, 0), -.55, 1.1)
     n = big("40 บริษัทขึ้นไป", .58, "gold", (0, .9, 2.16))
     n2 = big("ซื้อครั้งเดียว ได้ทั้งสวน", .32, "white", (0, .85, 1.7))

@@ -298,9 +298,9 @@ def c3_lesson(c):
     for i in range(4):
         a_ = TAU * i / 4 + .78
         obj(tube("hp", [(.55 * math.cos(a_), .55 * math.sin(a_), .1), (.55 * math.cos(a_), .55 * math.sin(a_), 2.0)], .045, wd), hg)
-    glass = mat("glass", "#dff4ff", rough=.03, alpha=.22, coat=1.)
+    glass = mat("glassh", "#dff4ff", rough=.03, alpha=.10, coat=.6)
     obj(lathe("hgl", [(.02, .14), (.42, .16), (.48, .42), (.36, .78), (.06, 1.06), (.36, 1.34), (.48, 1.70), (.42, 1.96), (.02, 1.98)], glass, cap=False), hg)
-    top = [coin(hg, (.24 * math.cos(i * 2.4) * (i / 20) ** .5, .24 * math.sin(i * 2.4) * (i / 20) ** .5, 1.32 + i * .018), (.3 * math.sin(i), .3 * math.cos(i), i), .10) for i in range(22)]
+    top = [coin(hg, (.24 * math.cos(i * 2.4) * (i / 20) ** .5, .24 * math.sin(i * 2.4) * (i / 20) ** .5, 1.32 + i * .018), (.3 * math.sin(i), .3 * math.cos(i), i), .135) for i in range(22)]
     a, b = c.at("ให้ดูว่าผลดกขึ้น"), c.at("แล้วให้เวลา")
     n = big("เวลา", .7, "gold", (2.3, -.5, 2.45))
     simple_cam((0, -8.7, 1.8), (0, 0, 1.65), 42, .8, (0, -.3, 1))
