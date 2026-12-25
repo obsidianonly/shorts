@@ -26,7 +26,7 @@ def op_giant(c):
     cam = camera(38)
 
     def anim(t):
-        k = ease(t, -1.5, 9.5)
+        k = ease(t, -1.6, 7.6)
         aim(cam, mixv((-2.6, -3.0, 1.0), (.2, -10.0, 2.5), k), mixv((.5, 2.5, 2.5), (.3, 0, 2.45), k), (.2, 0, 1.2), .8)
         tr.breathe(t)
         r.at(t + 3)
@@ -90,6 +90,7 @@ def op_gate(c):
                                       (5, 9, 1.3, "deep"), (-1.6, 13, 1.3, "green"), (3, 14.5, 1.4, "olive"), (-6.5, 1.8, 1.1, "deep"), (7, 2.5, 1.15, "green"), (9, 7, 1.3, "olive"), (-10, 6, 1.3, "green")]):
         ts.append(Tree((x, y, g.z(x, y)), q, seed=2 + i % 4, pal=p, fruit=24, r=.18, yaw=i))
     f = Gardener((.2, -1.6, 0), 0, 1.)
+    light((.3, -4.6, 2.0), (.2, -1.6, .9), 1.0, 45, "#fff0dc")
     cam = camera(34)
     a = c.t0
 
