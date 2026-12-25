@@ -31,10 +31,11 @@
   g += `<g transform="translate(${e[0] - 40} ${e[1] + (up ? 40 : -40)}) rotate(${ang * 180 / Math.PI})" opacity=".55"><polygon points="40,0 -26,-34 -26,34" fill="${col}"/></g>`;
   bg.innerHTML = g;
   if (photo) {
-    // the film still fills the frame; a dark wash from the left keeps the type readable
+    // the film still fills the frame; a dark wash from the left keeps the type readable ("wash" 0-1, lighter for bright pictures)
+    const wash = Number.isFinite(spec.wash) ? spec.wash : .62;
     $('stage').style.background = '#000 url(bg.jpg) center/cover no-repeat';
-    bg.innerHTML = '<defs><linearGradient id="wash" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#05070f" stop-opacity=".62"/>' +
-      '<stop offset=".5" stop-color="#05070f" stop-opacity=".18"/><stop offset=".75" stop-color="#05070f" stop-opacity="0"/></linearGradient></defs>' +
+    bg.innerHTML = '<defs><linearGradient id="wash" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#05070f" stop-opacity="' + wash + '"/>' +
+      '<stop offset=".5" stop-color="#05070f" stop-opacity="' + wash * .3 + '"/><stop offset=".75" stop-color="#05070f" stop-opacity="0"/></linearGradient></defs>' +
       '<rect width="1280" height="720" fill="url(#wash)"/>';
   }
 

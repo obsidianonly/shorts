@@ -1,7 +1,7 @@
 // Cue check: does every beat of a body film find its spoken phrase?
 // Usage: node longform/tools/cuecheck.mjs <episode_dir>      (env LEMO_LIB, default ~/lemo-opuscar)
 // Needs <episode>/film/lf/timings.json (render_long.py creates it, also with --stills).
-// Opens film/index.html?ch=N for every body chapter, renders a few times and collects window.CUEWARN
+// Opens film/index.html?ch=N for every body chapter (?seg=<id> for every segment of a full_film episode), renders a few times and collects window.CUEWARN
 // (if the film defines it) plus console messages starting with "[CUEWARN]". Exit 1 if there is any.
 import fs from 'fs'; import os from 'os'; import path from 'path'; import { pathToFileURL } from 'url';
 const lib = process.env.LEMO_LIB || path.join(os.homedir(), 'lemo-opuscar');
@@ -15,7 +15,7 @@ const segs = Object.values(JSON.parse(fs.readFileSync(tf, 'utf8')).segments);
 const found = [], seen = new Set();
 let defined = false;
 for (const seg of segs) {
-  const { browser, page } = await openDemo(film, { q: `ch=${seg.n}` });
+  const { browser, page } = await openDemo(film, { q: seg.q || `ch=${seg.n}` });
   const msgs = [];
   page.on('console', m => { if (m.text().startsWith('[CUEWARN]')) msgs.push(m.text()); });
   const dur = seg.total || (await page.evaluate(() => window.DUR));
@@ -23,7 +23,7 @@ for (const seg of segs) {
   const arr = await page.evaluate(() => Array.isArray(window.CUEWARN) ? window.CUEWARN.slice() : null);
   if (arr) defined = true;
   for (const w of [...(arr || []).map(w => `[CUEWARN] ${w}`), ...msgs]) {
-    const k = w.replace(/^\[CUEWARN\]\s*/, ''); if (!seen.has(k)) { seen.add(k); found.push(`ch${seg.n}: ${k}`); }
+    const k = w.replace(/^\[CUEWARN\]\s*/, ''); if (!seen.has(k)) { seen.add(k); found.push(`${seg.q || 'ch' + seg.n}: ${k}`); }
   }
   await browser.close();
 }

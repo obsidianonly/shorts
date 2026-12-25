@@ -1,7 +1,9 @@
+import json
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import render_long  # noqa: E402
 from render_long import offsets, page_seg, shifted, yt_chapters  # noqa: E402
 
 TM = {"lead": 0.25, "segments": [
@@ -88,3 +90,43 @@ def test_pick_music_prefers_longform_folder_and_named_track(tmp_path):
     assert rl.pick_music({**s, "music": "slow.mp3"}, lng, shared).name == "slow.mp3"
     with pytest.raises(SystemExit):
         rl.pick_music({**s, "music": "missing.mp3"}, lng, shared)
+
+
+# ---------- full_film episodes and pre-rendered 3D pictures ----------
+def _plates_ep(tmp_path, shots):
+    (tmp_path / "film" / "plates").mkdir(parents=True)
+    (tmp_path / "film" / "plates.json").write_text(json.dumps(shots), encoding="utf-8")
+    tm = {"lead": 0.25, "segments": [{"id": "opening", "kind": "frame", "n": 0, "total": 2.0}, {"id": "ch1", "kind": "body", "n": 1, "total": 3.0}]}
+    return tmp_path, tm
+
+
+def _shot(id_, seg, t0, t1, fps=12):
+    return {"id": id_, "seg": seg, "t0": t0, "t1": t1, "fps": fps, "n": round((t1 - t0) * fps)}
+
+
+def test_full_film_draws_every_segment():
+    fr, body = {"id": "opening", "kind": "frame", "n": 0}, {"id": "ch2", "kind": "body", "n": 2}
+    assert not render_long.in_film({}, fr) and render_long.in_film({}, body)
+    assert render_long.in_film({"full_film": True}, fr)
+    assert render_long.film_query({}, body) == "ch=2"
+    assert render_long.film_query({"full_film": True}, fr) == "seg=opening"
+
+
+def test_check_plates_wants_no_gap_and_every_picture(tmp_path):
+    good = [_shot("a", "opening", 0, 2.0), _shot("b", "ch1", 0, 1.5), _shot("c", "ch1", 1.5, 3.0)]
+    ep, tm = _plates_ep(tmp_path, good)
+    full = {"full_film": True}
+    assert render_long.check_plates(ep, tm, full) == []
+    bad = render_long.check_plates(ep, tm, full, ["ch1"])
+    assert len(bad) == 2 and "18 of 18 pictures missing" in bad[0]
+    for x in good[1:]:
+        for i in range(x["n"]):
+            (ep / "film" / "plates" / f"{x['id']}_{i:04d}.jpg").write_bytes(b"x")
+    assert render_long.check_plates(ep, tm, full, ["ch1"]) == []
+
+
+def test_check_plates_sees_a_changed_voice(tmp_path):
+    ep, tm = _plates_ep(tmp_path, [_shot("a", "opening", 0, 2.0), _shot("b", "ch1", 0, 1.5), _shot("c", "ch1", 1.7, 2.6)])
+    bad = render_long.check_plates(ep, tm, {"full_film": True})
+    assert any("starts at 1.7" in b for b in bad) and any("shots end at 2.60" in b for b in bad)
+    assert render_long.check_plates(tmp_path / "nothing", tm, {}) == []

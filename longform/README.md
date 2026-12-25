@@ -83,6 +83,10 @@ Segment ids, in order: `opening`, then per chapter i (1-based) `interlude{i}` (k
 
 **Body film contract** (`film/index.html`, written per episode): lemo page contract (`window.READY`, `window.render(t)`, `window.DUR`, optional `window.TEXTS`), reads chapter number from `new URLSearchParams(location.search).get('ch')`, loads `lf/timings.json` (render_long copies it in, subtitle times already shifted by `lead`), sets `DUR` to that chapter's `total`, reads numbers from `lf/data.json` (copy of the episode's data.json), draws subtitles with `LF.drawSubs` from `lf/subs.js`, Thai fonts from `lf/fonts/` (`Mitr-Medium.ttf`, `Mitr-Bold.ttf`, `Itim-Regular.ttf`).
 
+**Films that draw everything** (`"full_film": true` in script.json): the opening, chapter cards and closing are drawn by the
+episode's film too, not by `frame/`. The page is opened with `?seg=<segment id>` instead of `?ch=N`, and `lf/timings.json`
+holds every segment. **3D films made in Blender** (`film/plates.json` present): see `blender/README.md`.
+
 **Word-synced visuals.** In `lf/timings.json` (body) and the frame page's `seg.json`, each segment also carries
 `text` and `ct` when the voice has them (voice v2), with `ct` already shifted by `lead`: the same clock as
 `render(t)` and the subtitle cues. Key every visual to the moment its subject is *spoken* with
@@ -104,7 +108,7 @@ script.json `"music"` picks one file. Mixed at 10 % under the voice; the master 
 - Body films must call `render(0)` / set READY only after Thai fonts load (`document.fonts.load(...)`), because the subtitle layer measures text.
 - Run `python3 longform/tools/render_long.py <ep> --stills ...` once to create `film/lf/timings.json` before writing the film against it.
 - The final mux needs ffmpeg 7: GitHub L2 downloads it; the cloud session can't, so full renders happen on GitHub only (`--only` and `--stills` work locally).
-- L2 renders in parallel: job `plan` splits the episode (all frame pages = one part, each body chapter = one part), each part renders on its own GitHub machine (`render_long.py --only`), then job `render` downloads the parts and joins them with `--reuse` (+ voice, music, thumbnail, upload). Needed because 3D/WebGL films run ~6x slower on GitHub than in the cloud session (a 3D chapter of ~100 s takes about 1.5 h on one GitHub machine).
+- L2 renders in parallel: job `plan` splits the episode (all frame pages = one part, each body chapter = one part), each part renders on its own GitHub machine (`render_long.py --only`), then job `render` downloads the parts and joins them with `--reuse` (+ voice, music, thumbnail, upload). Needed because 3D/WebGL films run ~6x slower on GitHub than in the cloud session (a 3D chapter of ~100 s takes about 1.5 h on one GitHub machine). A Blender film gets a `plates` stage first: 16 machines, ~3-4 h.
 - L1 pushes a `voice:` commit back to the branch: `git pull --no-rebase` before pushing again.
 
 ## Local commands

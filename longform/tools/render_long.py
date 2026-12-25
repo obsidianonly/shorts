@@ -123,7 +123,43 @@ def render_frame(ep, seg, tm, script, work, silent):
     return d, ""
 
 
-def prepare_body(ep, tm):
+def in_film(script, seg):
+    """Is this segment drawn by the episode's own film? Body chapters always; every segment with script "full_film"."""
+    return seg["kind"] == "body" or bool(script.get("full_film"))
+
+
+def film_query(script, seg):
+    return f"seg={seg['id']}" if script.get("full_film") else f"ch={seg['n']}"
+
+
+def check_plates(ep, tm, script, files_for=()):
+    """A film of pre-rendered 3D pictures (film/plates.json, see longform/blender/README.md): the shot list must cover every
+    segment it draws without a gap, and each picture of the segments in files_for must be there. Returns the problems."""
+    f = ep / "film" / "plates.json"
+    if not f.exists():
+        return []
+    shots, bad = read_json(f), []
+    for seg in tm["segments"]:
+        if not in_film(script, seg):
+            continue
+        t = 0.0
+        for x in (x for x in shots if x["seg"] == seg["id"]):
+            if abs(x["t0"] - t) > 0.02:
+                bad.append(f"{x['id']}: starts at {x['t0']}, expected {t:.2f}")
+            if x["n"] < (x["t1"] - x["t0"]) * x["fps"] - 1:
+                bad.append(f"{x['id']}: {x['n']} pictures are too few for {x['t1'] - x['t0']:.2f} s")
+            t = x["t1"]
+            if seg["id"] in files_for:
+                miss = [i for i in range(x["n"]) if not (ep / "film" / "plates" / f"{x['id']}_{i:04d}.jpg").exists()]
+                if miss:
+                    bad.append(f"{x['id']}: {len(miss)} of {x['n']} pictures missing (first: {miss[0]})")
+        if abs(t - seg["total"]) > 0.1:
+            bad.append(f"{seg['id']}: shots end at {t:.2f} s, the voice at {seg['total']:.2f} s")
+    return bad
+
+
+def prepare_body(ep, tm, script=None):
+    script = script or {}
     film = ep / "film"
     if not (film / "index.html").exists():
         raise SystemExit(f"missing {film}/index.html (the body film)")
@@ -134,7 +170,10 @@ def prepare_body(ep, tm):
     for f in FONTS:
         shutil.copy(f, lf / "fonts")
     body = {s["id"]: {**{k: v for k, v in s.items() if k not in ("text", "ct")}, **page_seg(s, tm["lead"])}
-            for s in tm["segments"] if s["kind"] == "body"}
+            for s in tm["segments"] if in_film(script, s)}
+    for s in tm["segments"]:
+        if s["id"] in body:
+            body[s["id"]]["q"] = film_query(script, s)
     write_json(lf / "timings.json", {"lead": tm["lead"], "segments": body})
     return film
 
@@ -152,10 +191,10 @@ def cuecheck(ep, fatal):
 
 
 def render_segment(ep, seg, tm, script, work, silent):
-    if seg["kind"] == "frame":
-        page, q = render_frame(ep, seg, tm, script, work, silent)
+    if in_film(script, seg):
+        page, q = prepare_body(ep, tm, script), film_query(script, seg)
     else:
-        page, q = prepare_body(ep, tm), f"ch={seg['n']}"
+        page, q = render_frame(ep, seg, tm, script, work, silent)
     out = work / f"{seg['id']}.mp4"
     cmd = ["node", str(LIB / "core" / "render" / "video.mjs"), str(page), "--fps", str(FPS), "--out", str(out)]
     if q:
@@ -175,10 +214,10 @@ def stills(ep, tm, script, work, spec, silent):
     for item in spec.split(","):
         sid, t = item.split(":")
         seg = by_id[sid]
-        if seg["kind"] == "frame":
-            page, q = render_frame(ep, seg, tm, script, work, silent)
+        if in_film(script, seg):
+            page, q = prepare_body(ep, tm, script), film_query(script, seg)
         else:
-            page, q = prepare_body(ep, tm), f"ch={seg['n']}"
+            page, q = render_frame(ep, seg, tm, script, work, silent)
         cmd = ["node", str(LIB / "core" / "render" / "still.mjs"), str(page), t, "--out", str(sdir), "--prefix", f"{sid}_"]
         if q:
             cmd += ["--q", q]
@@ -186,7 +225,8 @@ def stills(ep, tm, script, work, spec, silent):
         shots.append(sdir / f"{sid}_{t}.jpg")
     py = LIB / ".venv" / "bin" / "python"
     run([str(py), str(LIB / "core" / "render" / "sheet.py"), str(work / "preview.jpg"), *map(str, shots), "--cols", "3"], cwd=LIB)
-    cuecheck(ep, fatal=False)
+    if not (ep / "film" / "plates.json").exists():   # a plate film finds its phrases while the pictures are made
+        cuecheck(ep, fatal=False)
     print("preview:", work / "preview.jpg")
 
 
@@ -246,8 +286,13 @@ def main():
                          + " | ".join(x["text"][:60] for x in tm["skipped"]))
     only = set(opt("--only").split(",")) if opt("--only") else None
     parts = []
-    if not only and any(s["kind"] == "body" for s in tm["segments"]):
-        prepare_body(ep, tm)
+    todo = [s["id"] for s in tm["segments"] if in_film(script, s) and (not only or s["id"] in only)
+            and not ("--reuse" in args and (work / f"{s['id']}.mp4").exists())]
+    bad = check_plates(ep, tm, script, todo)
+    if bad:
+        raise SystemExit("film/plates do not match the voice:\n  " + "\n  ".join(bad))
+    if not only and any(in_film(script, s) for s in tm["segments"]) and not (ep / "film" / "plates.json").exists():
+        prepare_body(ep, tm, script)
         cuecheck(ep, fatal=True)
     for seg in tm["segments"]:
         if only and seg["id"] not in only:

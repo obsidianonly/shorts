@@ -34,6 +34,7 @@ jobs:
       dir: ${{ steps.ep.outputs.dir }}
       upload: ${{ steps.ep.outputs.upload }}
       parts: ${{ steps.parts.outputs.parts }}
+      plates: ${{ steps.parts.outputs.plates }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -71,12 +72,55 @@ jobs:
               segs = []   # no voice yet: one part, whose check step stops with the reason
           frames = ",".join(s["id"] for s in segs if s["kind"] != "body")
           parts = ([frames] if frames else []) + [s["id"] for s in segs if s["kind"] == "body"]
+          # a film of Blender pictures (film/plates.json): the pictures are made first on many machines, playing them is quick
+          blender = os.path.exists(f"{d}/film/plates.json")
+          if blender and segs:
+              ids = [s["id"] for s in segs]
+              parts = [",".join(ids[k::3]) for k in range(3)]
           print("parts=" + json.dumps(parts or ["all"]))
+          print("plates=" + json.dumps(list(range(16)) if blender else []))   # 16 of the 20 machines a free account gets
           PY
           cat "$GITHUB_OUTPUT"
-  parts:
+  # Blender pictures (longform/blender/): machine k renders every 16th picture, so all finish at about the same time.
+  plates:
     needs: plan
-    if: needs.plan.outputs.dir != ''
+    if: needs.plan.outputs.dir != '' && needs.plan.outputs.plates != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    name: 3D pictures ${{ matrix.k }}
+    strategy:
+      fail-fast: false
+      matrix:
+        k: ${{ fromJSON(needs.plan.outputs.plates) }}
+    env:
+      D: ${{ needs.plan.outputs.dir }}
+      K: ${{ matrix.k }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install Blender (as a Python package)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libice6 libgl1 libegl1
+          pip install -q -r longform/blender/requirements.txt
+      - name: The shot list still matches the voice
+        run: |
+          cp "$D/film/plates.json" /tmp/plates.json
+          python longform/blender/film.py "$D" manifest
+          cmp /tmp/plates.json "$D/film/plates.json" || { echo "::error::film/plates.json is out of date: run film.py manifest and commit it"; exit 1; }
+      - name: Render the pictures of machine ${{ matrix.k }}
+        run: python longform/blender/film.py "$D" render --part "$K/16" --out "$D/film/plates" | grep -vE '^(Fra:|Saved|Time)' || exit "${PIPESTATUS[0]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plates-${{ matrix.k }}
+          path: ${{ needs.plan.outputs.dir }}/film/plates/*.jpg
+          compression-level: 0
+          retention-days: 5
+          if-no-files-found: error
+  parts:
+    needs: [plan, plates]
+    if: ${{ !cancelled() && needs.plan.outputs.dir != '' && (needs.plates.result == 'success' || needs.plates.result == 'skipped') }}
     runs-on: ubuntu-latest
     timeout-minutes: 340
     name: part ${{ matrix.part }}
@@ -112,6 +156,13 @@ jobs:
           python longform/tools/validate_long.py "$D"
           test -f "$D/voice/timings.json" || { echo "::error::no voice yet - run L1 first"; exit 1; }
           test -f "$D/film/index.html" || { echo "::error::no body film in $D/film"; exit 1; }
+      - name: Collect the 3D pictures
+        if: needs.plan.outputs.plates != '[]'
+        uses: actions/download-artifact@v4
+        with:
+          pattern: plates-*
+          merge-multiple: true
+          path: ${{ needs.plan.outputs.dir }}/film/plates
       - name: Render this part
         run: |
           if python -c "import json,sys; sys.exit(0 if json.load(open('$D/voice/timings.json'))['silent'] else 1)"; then S=--silent; else S=; fi
@@ -126,7 +177,7 @@ jobs:
           retention-days: 3
   render:
     needs: [plan, parts]
-    if: needs.plan.outputs.dir != ''
+    if: ${{ !cancelled() && needs.plan.outputs.dir != '' && needs.parts.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
@@ -201,7 +252,7 @@ jobs:
           git config user.name "shorts-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # build/ and film/lf/ are big generated files (ignored only on the work branch): never commit them
-          rm -rf "$D/build" "$D/film/lf"
+          rm -rf "$D/build" "$D/film/lf" "$D/film/plates"
           git stash -u -q || true
           git fetch -q origin main && git checkout -q -B main origin/main
           mkdir -p "$D" && cp /tmp/ep/* "$D/"

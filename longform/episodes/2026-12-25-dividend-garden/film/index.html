@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><title>สวนปันผลอเมริกา: full film (3D garden diorama)</title>
+<style>
+@font-face{font-family:'Mitr';font-weight:500;src:url('lf/fonts/Mitr-Medium.ttf')}
+@font-face{font-family:'Mitr';font-weight:700;src:url('lf/fonts/Mitr-Bold.ttf')}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#7fb5d8}
+#s{position:relative;width:1920px;height:1080px}canvas{position:absolute;left:0;top:0;display:block}
+#src{position:absolute;left:44px;top:30px;font:500 25px/1.3 'Mitr',sans-serif;color:#fff;text-shadow:0 1px 3px rgba(20,40,60,.85),0 0 10px rgba(20,40,60,.55)}
+</style></head>
+<body><div id="s"><canvas id="c" width="1920" height="1080"></canvas><div id="src"></div></div>
+<script src="lf/subs.js"></script>
+<script type="module">
+// The pictures are made in Blender (shots_a.py, shots_b.py) as film/plates/<shot>_<frame>.jpg; this page plays them on the
+// voice clock, adds the slow push-in at full frame rate, a soft glow, the source line and the captions. ?seg=<segment id>
+const Q = new URLSearchParams(location.search), id = Q.get('seg') || 'ch' + (Q.get('ch') || '1');
+const seg = (await (await fetch('lf/timings.json')).json()).segments[id];
+const shots = (await (await fetch('plates.json')).json()).filter(x => x.seg === id);
+const g = document.getElementById('c').getContext('2d'), src = document.getElementById('src');
+g.imageSmoothingQuality = 'high';
+const soft = new OffscreenCanvas(480, 270), sg = soft.getContext('2d');
+const subs = LF.mountSubs(document.getElementById('s'));
+Object.assign(subs.style, { bottom: '42px', borderRadius: '26px', background: 'rgba(255,251,240,.95)', color: '#26343d',
+  padding: '8px 38px 12px', font: "700 46px/1.35 'Mitr',sans-serif", boxShadow: '0 5px 0 rgba(60,45,25,.28)' });
+await Promise.all(['500 40px Mitr', '700 40px Mitr'].map(f => document.fonts.load(f, 'กข1')));
+
+const cache = new Map();
+function load(name) {
+  if (!cache.has(name)) {
+    const im = new Image(); im.src = `plates/${name}.jpg`;
+    cache.set(name, im.decode().then(() => im));
+    if (cache.size > 6) cache.delete(cache.keys().next().value);
+  }
+  return cache.get(name);
+}
+const plate = (x, t) => `${x.id}_${String(Math.max(0, Math.min(x.n - 1, Math.floor((t - x.t0) * x.fps + 1e-4)))).padStart(4, '0')}`;
+window.CUEWARN = [];
+window.DUR = seg.total;
+window.BEATS = shots.map(x => ({ t: x.t0, id: x.id }));
+window.render = async t => {
+  window.__t = t;
+  const x = shots.find(q => t < q.t1) || shots[shots.length - 1];
+  const im = await load(plate(x, t));
+  const u = Math.max(0, Math.min(1, (t - x.t0) / (x.t1 - x.t0)));
+  const z = x.push[0] + (x.push[1] - x.push[0]) * u, [ax, ay] = x.at;
+  const w = 1920 * z, h = 1080 * z, X = -(w - 1920) * ax, Y = -(h - 1080) * ay;
+  g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
+  g.drawImage(im, X, Y, w, h);
+  sg.filter = 'blur(5px) brightness(.92) contrast(1.25)'; sg.drawImage(im, X / 4, Y / 4, w / 4, h / 4);
+  g.globalCompositeOperation = 'screen'; g.globalAlpha = .13; g.drawImage(soft, 0, 0, 1920, 1080);
+  g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
+  src.textContent = x.src || '';
+  LF.drawSubs(subs, seg.subs, t);
+};
+window.TEXTS = async t => { await window.render(t); return [src.textContent, subs.textContent].filter(Boolean); };
+await window.render(0); window.READY = true;
+</script></body></html>

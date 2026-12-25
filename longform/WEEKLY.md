@@ -40,7 +40,8 @@ simple Thai, one question at a time. Never touch the Shorts pipeline (`pipeline/
      `"layout": "photo"` (no host, no logos): a still of the episode's own film as the background — render one with
      the film's fixed-camera mode (`film/index.html?ch=N&clean=1&cam=px,py,pz,tx,ty,tz`, if the film supports it),
      save it as `film/thumb_bg.jpg` (1280x720) and set `"bg": "film/thumb_bg.jpg"`; optional `"badge"` (≤ 10 chars,
-     big, accent) with `"badge_label"` (≤ 24 chars) bottom left. Example: 2026-12-20-dividend-stocks.
+     big, accent) with `"badge_label"` (≤ 24 chars) bottom left, and `"wash"` 0–1 (dark wash behind the type, default .62;
+     ~.1 for a bright picture). Examples: 2026-12-20-dividend-stocks, 2026-12-25-dividend-garden.
    - `music` (optional): background track file name from `longform/music/` (upbeat tracks for the long videos;
      the owner found the slow ambient track in the pilot sleepy). Pick a lively one that fits the story; without
      the field a random track from `longform/music/` is used.
@@ -59,6 +60,8 @@ simple Thai, one question at a time. Never touch the Shorts pipeline (`pipeline/
 1. Library: `sh ~/lemo-opuscar/plugin/skills/lemo-opuscar/scripts/setup.sh` (clone/update) and `… setup.sh deps`; then pin the library: `git -C ~/lemo-opuscar checkout 439b98af08b04400f8fd8a8dd19cd773c0c96532` (same commit L2 uses).
    Follow `~/lemo-opuscar/AGENTS.md` and `DIRECTOR.md`: write `film/TREATMENT.md` (3 structures + choice) before
    opening the style's demo; then `setup.sh demo <slug>` to learn techniques only.
+   For a 3D storybook look made in Blender instead of a lemo style (the owner asked for prettier pictures on 2026-12-25), use
+   `longform/blender/` (README there; example 2026-12-25-dividend-garden, `"full_film": true`).
 2. Write `film/index.html` (+ any js) to the body film contract in `longform/README.md`, timed to
    `film/lf/timings.json` (created by `render_long.py`; run `python3 longform/tools/render_long.py <ep> --stills ...` once BEFORE writing the film
    to generate it). The film must call `render(0)` / set READY only after Thai fonts load (`document.fonts.load(...)`),
