@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-26",
+  "date_th": "26 ธ.ค. 2569",
+  "day_type": "saturday",
+  "generated_at": "2026-12-26T22:14:18.502595+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 740.23,
+      "last_date": "2026-12-24",
+      "day_change_pct": 0.79,
+      "week_change_pct": 1.77
+    },
+    "QQQ": {
+      "last_close": 680.84,
+      "last_date": "2026-12-24",
+      "day_change_pct": 0.53,
+      "week_change_pct": 0.43
+    },
+    "DIA": {
+      "last_close": 504.53,
+      "last_date": "2026-12-24",
+      "day_change_pct": 0.87,
+      "week_change_pct": 1.86
+    }
+  },
+  "week": {
+    "from_close": "2026-12-18",
+    "to_close": "2026-12-24",
+    "gainers": [
+      {
+        "ticker": "HPQ",
+        "name": "HP Inc.",
+        "week_change_pct": 10.35
+      },
+      {
+        "ticker": "COIN",
+        "name": "Coinbase",
+        "week_change_pct": 8.59
+      },
+      {
+        "ticker": "FOXA",
+        "name": "Fox Corporation (Class A)",
+        "week_change_pct": 8.35
+      },
+      {
+        "ticker": "FOX",
+        "name": "Fox Corporation (Class B)",
+        "week_change_pct": 8.21
+      },
+      {
+        "ticker": "GM",
+        "name": "General Motors",
+        "week_change_pct": 7.72
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "CDNS",
+        "name": "Cadence Design Systems",
+        "week_change_pct": -13.79
+      },
+      {
+        "ticker": "COHR",
+        "name": "Coherent Corp.",
+        "week_change_pct": -12.25
+      },
+      {
+        "ticker": "SNPS",
+        "name": "Synopsys",
+        "week_change_pct": -11.47
+      },
+      {
+        "ticker": "TER",
+        "name": "Teradyne",
+        "week_change_pct": -10.24
+      },
+      {
+        "ticker": "AMAT",
+        "name": "Applied Materials",
+        "week_change_pct": -9.36
+      }
+    ]
+  },
+  "market_news": [
+    {
+      "headline": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights - Reuters",
+      "summary": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
+      "time": "2026-12-26T21:05:45+00:00"
+    },
+    {
+      "headline": "Israeli military says it struck Hezbollah's chief of staff - Reuters",
+      "summary": "Israeli military says it struck Hezbollah's chief of staff  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+      "time": "2026-12-26T20:59:51+00:00"
+    },
+    {
+      "headline": "Iraq puts security forces on highest alert after militia threat - Reuters",
+      "summary": "Iraq puts security forces on highest alert after militia threat  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+      "time": "2026-12-26T19:41:40+00:00"
+    },
+    {
+      "headline": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
+      "summary": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
+      "time": "2026-12-26T17:11:21+00:00"
+    },
+    {
+      "headline": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
+      "summary": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
+      "time": "2026-12-26T15:16:36+00:00"
+    },
+    {
+      "headline": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats - Reuters",
+      "summary": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWg5RkZ5b0hKQnZaYUtNeE0zSHR1WTVDRElMWGltNkVscUtxaW5mYlRTTEFXcjJpOXFFTk9UNjdINUlDbENRY2ZYZFFhdEVTdUFzR3lLZVI0Zkt6UmNpWW5rd3BRdmdDSnpjYk40OE8wdzI4bk44dmZwSzhpWTlnbGZBdTVzanZJOXludU1oZTdDVFRHVHR0UXkwY3p5SEdMd2Myb0Z2Z1o4a2U3bjBzbXFjTkV6ZTV3SWs5RGE2T1BGQ1lKT2c?oc=5",
+      "time": "2026-12-26T14:06:09+00:00"
+    },
+    {
+      "headline": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers - Reuters",
+      "summary": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQjVBdTU3OVZtT25seW9ReFEzRnA5OTFwb1RFVklPc05oUC1RekRkZXhiY2thUkg1VHc4SlpScXNsOWJsZ3Rja1Z6R0pHVnY2UUNtMlZyalppNDd3N2E3LUE1NEhrcnFIS1ZHakJhUFRSZ3dVZ2IyWEowTDlUdGFaS19YUWV1a0plaVRnMnBjWHlNNGN6S280c24tYTZmbS1pZTBmN3VTRFh4R2tNODlGV01fZVR2eE93TXk4d1B5Z3N4Zw?oc=5",
+      "time": "2026-12-26T11:35:15+00:00"
+    },
+    {
+      "headline": "Boko Haram attack kills 56 Chadian soldiers, army statement says - Reuters",
+      "summary": "Boko Haram attack kills 56 Chadian soldiers, army statement says  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+      "time": "2026-12-26T09:04:52+00:00"
+    },
+    {
+      "headline": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
+      "summary": "South Korea says suspected AI hack exposes data of 860,000 travellers  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+      "time": "2026-12-26T05:01:53+00:00"
+    },
+    {
+      "headline": "Myanmar's military-backed leader to visit China ahead of peace conference - Reuters",
+      "summary": "Myanmar's military-backed leader to visit China ahead of peace conference  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5",
+      "time": "2026-12-26T02:04:58+00:00"
+    }
+  ],
+  "notes": []
+}
