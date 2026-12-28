@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-28",
+  "date_th": "28 ธ.ค. 2569",
+  "day_type": "trading",
+  "pattern": "twist",
+  "title": "ข่าวดีแท้ๆ ทำไม AST SpaceMobile ยังร่วง? 🛰️ #shorts",
+  "description": "AST SpaceMobile (ASTS) ร่วงราวสี่จุดแปดเปอร์เซ็นต์ ทั้งที่สัปดาห์ก่อนเพิ่งได้ข่าวดีจากกลุ่มบริษัทมือถือยักษ์ใหญ่สามเจ้าของสหรัฐฯ\nเพราะหุ้นอวกาศทั้งกลุ่มถูกขายพร้อมกันช่วงปลายปี ไม่ใช่ข่าวร้ายของบริษัทเอง\nมาดูว่าบริษัทนี้ทำอะไร และอะไรที่ต้องจับตาต่อ",
+  "tags": ["หุ้นอเมริกา","หุ้นสหรัฐ","ASTS","AST SpaceMobile","หุ้นอวกาศ","ดาวเทียม","shorts"],
+  "sources": [
+    {"name": "SatNews", "title": "AT&T, T-Mobile and Verizon Joint Venture Names AST SpaceMobile First Strategic D2D Satellite Partner", "url": "https://satnews.com/2026/12/22/att-t-mobile-and-verizon-joint-venture-names-ast-spacemobile-first-strategic-d2d-satellite-partner/"},
+    {"name": "SDxCentral", "title": "AT&T, Verizon, and T-Mobile US tap AST SpaceMobile as first satellite JV partner", "url": "https://www.sdxcentral.com/news/att-verizon-and-t-mobile-us-tap-ast-spacemobile-as-first-satellite-jv-partner/"},
+    {"name": "24/7 Wall St.", "title": "AST SpaceMobile Is Down 7% Today and 58% This Year Despite a Big Three Wireless Carrier Win", "url": "https://247wallst.com/investing/2026/12/22/ast-spacemobile-is-down-7-today-and-58-this-year-despite-a-big-three-wireless-carrier-win-can-asts-hit-53-by-2028/"},
+    {"name": "24/7 Wall St.", "title": "Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide", "url": "https://247wallst.com/investing/2026/12/22/rocket-lab-is-down-8-today-and-19-this-year-as-space-stocks-slide-what-will-it-take-to-get-rklb-stock-back-to-70/"}
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile · เอเอสที สเปซโมบายล์",
+      "change_pct": -4.78,
+      "headline": "ข่าวดีแท้ๆ หุ้นยังร่วง",
+      "narration": "ข่าวดีแท้ๆ ทำไมหุ้นร่วง? เอเอสที สเปซโมบายล์ เพิ่งได้ชื่อว่าเป็นคู่ค้าดาวเทียมรายแรกของสามค่ายมือถือยักษ์ใหญ่สหรัฐฯ แต่วันนี้หุ้นกลับร่วงเกือบห้าเปอร์เซ็นต์"
+    },
+    {
+      "type": "business",
+      "ticker": "ASTS",
+      "title": "เอเอสทีทำอะไร?",
+      "items": [
+        {"icon": "factory", "label": "สร้างดาวเทียมบลูเบิร์ด", "sub": "ดาวเทียมดวงใหญ่ส่งขึ้นอวกาศ"},
+        {"icon": "phone", "label": "สัญญาณมือถือจากอวกาศ", "sub": "ใช้มือถือธรรมดา ไม่ต้องมีจาน"},
+        {"icon": "people", "label": "ลูกค้าคือค่ายมือถือ", "sub": "ขายบริการผ่านบริษัทโทรคมนาคม"}
+      ],
+      "fact": {"label": "มูลค่าตลาด", "value": "$8.25B"},
+      "narration": "บริษัทนี้สร้างดาวเทียมบลูเบิร์ด ส่งสัญญาณมือถือตรงจากอวกาศ ให้โทรศัพท์ธรรมดาใช้ได้แม้อยู่นอกพื้นที่สัญญาณ รายได้มาจากการขายบริการให้ค่ายมือถือ"
+    },
+    {
+      "type": "news",
+      "ticker": "ASTS",
+      "headline": "สามค่ายมือถือเลือก AST เป็นพันธมิตรแรก",
+      "bullets": [
+        "AT&T, Verizon, T-Mobile รวมกิจการร่วมทุน",
+        "เลือก AST เป็นพันธมิตรดาวเทียมรายแรก",
+        "ยังต้องเจรจาสัญญาฉบับจริงอีกครั้ง"
+      ],
+      "source": "SatNews / SDxCentral",
+      "narration": "ข่าวดีคือวันที่ยี่สิบเอ็ดธันวาคม เอทีแอนด์ที เวอไรซัน และทีโมบายล์ ประกาศเลือกบริษัทนี้เป็นพันธมิตรดาวเทียมรายแรก แต่ข้อตกลงยังเป็นหลักการ ต้องรอเซ็นสัญญาจริงอีกที"
+    },
+    {
+      "type": "stats",
+      "title": "ASTS วันนี้",
+      "items": [
+        {"label": "ราคาหุ้น", "value": "$26.50", "sub": "วันนี้ ▼4.78%", "trend": "down"},
+        {"label": "สูงสุด 52 สัปดาห์", "value": "$133.86", "sub": "ห่างไกลมาก", "trend": "down"},
+        {"label": "รายได้ล่าสุด", "value": "$42.3M", "sub": "ขาดทุนสุทธิ $132M", "trend": ""}
+      ],
+      "narration": "แต่ที่น่าสนใจกว่านั้นคือตัวเลข ราคาตอนนี้ยี่สิบหกจุดห้าดอลลาร์ ห่างจากจุดสูงสุดในรอบปีมาก และบริษัทยังขาดทุนต่อเนื่อง"
+    },
+    {
+      "type": "chain",
+      "title": "หุ้นอวกาศร่วงทั้งกลุ่ม",
+      "from": {"label": "แรงขายหุ้นอวกาศ", "note": "ปลายปี ไร้ข่าวใหม่"},
+      "nodes": [
+        {"ticker": "ACHR", "value": "▼5.02%", "trend": "down", "note": "แท็กซี่บิน"},
+        {"ticker": "ASTS", "value": "▼4.78%", "trend": "down", "note": "ดาวเทียมมือถือ"},
+        {"ticker": "RKLB", "value": "▼3.96%", "trend": "down", "note": "จรวดและดาวเทียม"}
+      ],
+      "narration": "คำตอบคือไม่ได้ร่วงตัวเดียว อาร์เชอร์ลงห้าเปอร์เซ็นต์ ร็อกเก็ตแล็บลงเกือบสี่เปอร์เซ็นต์ รายงานระบุว่าเป็นการขายทั้งกลุ่มช่วงปลายปี โดยไม่มีข่าวใหม่มารองรับ"
+    },
+    {
+      "type": "news",
+      "headline": "ข่าวดี แต่ตลาดยังไม่เชื่อ",
+      "bullets": [
+        "ไม่มีข่าวร้ายเฉพาะตัวของ ASTS วันนี้",
+        "หุ้นกลุ่มนี้ผันผวนสูง ราคาสูงเทียบรายได้",
+        "สำนักข่าวระบุว่าหุ้นลงมาก่อนแล้วตลอดปี"
+      ],
+      "source": "24/7 Wall St.",
+      "narration": "สรุปคือร่วงทั้งกลุ่ม ไม่ใช่ข่าวร้ายของบริษัท หุ้นอวกาศผันผวนแรงอยู่แล้ว และข่าวดียังเป็นแค่ข้อตกลงเบื้องต้น"
+    },
+    {
+      "type": "news",
+      "headline": "จับตาต่อ: สัญญาฉบับจริง",
+      "bullets": [
+        "การเซ็นสัญญาฉบับจริงกับสามค่าย",
+        "จำนวนดาวเทียมที่ส่งขึ้นเพิ่มในปี 2027"
+      ],
+      "source": "SatNews",
+      "narration": "สิ่งที่ต้องจับตาคือการเซ็นสัญญาฉบับจริงกับสามค่าย และการส่งดาวเทียมเพิ่ม เพราะจะบอกว่าข่าวดีกลายเป็นรายได้จริงไหม"
+    },
+    {
+      "type": "outro",
+      "cta": "กดติดตาม",
+      "narration": "กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดเรื่องหุ้นทุกเช้า"
+    }
+  ]
+}
