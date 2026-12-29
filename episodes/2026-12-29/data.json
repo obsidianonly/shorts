@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-29",
+  "date_th": "29 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-29T22:22:20.122529+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 736.27,
+      "last_date": "2026-12-29",
+      "day_change_pct": -0.31,
+      "week_change_pct": -0.53
+    },
+    "QQQ": {
+      "last_close": 674.72,
+      "last_date": "2026-12-29",
+      "day_change_pct": -0.58,
+      "week_change_pct": -0.9
+    },
+    "DIA": {
+      "last_close": 503.8,
+      "last_date": "2026-12-29",
+      "day_change_pct": -0.06,
+      "week_change_pct": -0.14
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "change_pct": 6.89
+    },
+    {
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "change_pct": 4.99
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "change_pct": -4.54
+    },
+    {
+      "ticker": "AKAM",
+      "name": "Akamai Technologies",
+      "change_pct": 4.02
+    },
+    {
+      "ticker": "RBRK",
+      "name": "Rubrik",
+      "change_pct": 3.96
+    },
+    {
+      "ticker": "RDDT",
+      "name": "Reddit",
+      "change_pct": -3.93
+    },
+    {
+      "ticker": "TER",
+      "name": "Teradyne",
+      "change_pct": -3.4
+    },
+    {
+      "ticker": "UBER",
+      "name": "Uber",
+      "change_pct": -3.29
+    },
+    {
+      "ticker": "VLO",
+      "name": "Valero Energy",
+      "change_pct": 3.18
+    },
+    {
+      "ticker": "PSX",
+      "name": "Phillips 66",
+      "change_pct": 3.11
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "MRNA",
+      "pct": 6.89,
+      "relvol": 0.77,
+      "dollar_vol": 2102694519.0,
+      "dv_pctile": 0.96,
+      "score": 9.57,
+      "why": [],
+      "name": "Moderna"
+    },
+    {
+      "ticker": "RBRK",
+      "pct": 3.96,
+      "relvol": 0.76,
+      "dollar_vol": 559810241.24,
+      "dv_pctile": 0.82,
+      "score": 8.22,
+      "why": [
+        "favorite"
+      ],
+      "name": "Rubrik"
+    },
+    {
+      "ticker": "UBER",
+      "pct": -3.29,
+      "relvol": 0.94,
+      "dollar_vol": 1232776684.26,
+      "dv_pctile": 0.92,
+      "score": 7.93,
+      "why": [
+        "favorite"
+      ],
+      "name": "Uber"
+    },
+    {
+      "ticker": "RDDT",
+      "pct": -3.93,
+      "relvol": 1.21,
+      "dollar_vol": 557755139.27,
+      "dv_pctile": 0.82,
+      "score": 6.44,
+      "why": [],
+      "name": "Reddit"
+    },
+    {
+      "ticker": "OKTA",
+      "pct": 4.99,
+      "relvol": 0.71,
+      "dollar_vol": 651203437.5,
+      "dv_pctile": 0.84,
+      "score": 6.32,
+      "why": [],
+      "name": "Okta, Inc."
+    },
+    {
+      "ticker": "MU",
+      "pct": -4.54,
+      "relvol": 0.76,
+      "dollar_vol": 20268350673.0,
+      "dv_pctile": 1.0,
+      "score": 6.32,
+      "why": [],
+      "name": "Micron Technology"
+    },
+    {
+      "ticker": "SOFI",
+      "pct": -2.81,
+      "relvol": 0.76,
+      "dollar_vol": 525890867.39,
+      "dv_pctile": 0.8,
+      "score": 5.82,
+      "why": [
+        "favorite"
+      ],
+      "name": "SoFi Technologies"
+    },
+    {
+      "ticker": "NBIS",
+      "pct": -2.93,
+      "relvol": 0.51,
+      "dollar_vol": 989142828.21,
+      "dv_pctile": 0.9,
+      "score": 5.17,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nebius Group"
+    },
+    {
+      "ticker": "ANT",
+      "pct": -2.48,
+      "relvol": 0.63,
+      "dollar_vol": 16663843953.13,
+      "dv_pctile": 1.0,
+      "score": 5.05,
+      "why": [
+        "favorite"
+      ],
+      "name": "Anthropic"
+    },
+    {
+      "ticker": "CRWV",
+      "pct": -2.3,
+      "relvol": 0.68,
+      "dollar_vol": 1968260497.08,
+      "dv_pctile": 0.96,
+      "score": 4.8,
+      "why": [
+        "favorite"
+      ],
+      "name": "CoreWeave"
+    },
+    {
+      "ticker": "AKAM",
+      "pct": 4.02,
+      "relvol": 0.67,
+      "dollar_vol": 466444186.0,
+      "dv_pctile": 0.77,
+      "score": 4.79,
+      "why": [],
+      "name": "Akamai Technologies"
+    },
+    {
+      "ticker": "TER",
+      "pct": -3.4,
+      "relvol": 0.84,
+      "dollar_vol": 588080526.4,
+      "dv_pctile": 0.83,
+      "score": 4.67,
+      "why": [],
+      "name": "Teradyne"
+    }
+  ],
+  "earnings_today": [],
+  "primary": {
+    "ticker": "MRNA",
+    "reason": "mover",
+    "change_pct": 6.89,
+    "name": "Moderna",
+    "sector": "Health Care",
+    "price": 251.0,
+    "market_cap_usd": 101559864725.0,
+    "forwardPE": -61.7202,
+    "dividendYield": 0.0,
+    "fiftyTwoWeekHigh": 282.5,
+    "fiftyTwoWeekLow": 29.06,
+    "longBusinessSummary": "Moderna, Inc., a biotechnology company, provides messenger RNA medicines in the United States, Europe, and internationally. The company's respiratory vaccines include spikevax, mNEXSPIKE, mRESVIA, COVID, RSV, seasonal influenza, combination, and pandemic influenza vaccine; latent vaccines comprise cytomegalovirus, epstein-barr virus, and human immunodeficiency virus vaccines; enteric viruses include norovirus; public health vaccines consist of Zika, Nipah, and Mpox vaccines; and bacterial diseas",
+    "quarters": {
+      "period_end": [
+        "2025-09-30",
+        "2025-12-31",
+        "2026-03-31",
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "revenue": [
+        1016000000.0,
+        678000000.0,
+        389000000.0,
+        145000000.0,
+        1313000000.0
+      ],
+      "net_income": [
+        -200000000.0,
+        -826000000.0,
+        -1343000000.0,
+        -782000000.0,
+        162000000.0
+      ],
+      "eps_diluted": [
+        -0.51,
+        -2.11,
+        -3.4,
+        -1.97,
+        0.38
+      ],
+      "revenue_check": "ok",
+      "revenue_sec_latest": 1313000000
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "ok"
+    },
+    "news": [
+      {
+        "headline": "US Equity Indexes End Lower as Mega-Cap Chipmakers Decline Amid Thin Trading, Bond Yields Rise",
+        "summary": "US equity indexes ended lower Tuesday as mega-cap chipmakers declined amid thin trading volumes whil",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=84f1add1600e4c3539748b6cbde40a6217c808fe12df23dccfc779a709a0685c",
+        "time": "2026-12-29T21:29:16+00:00"
+      },
+      {
+        "headline": "Arbutus Biopharma and Genevant Sciences Provide Update on Federal Circuit Decision in Moderna Litigation",
+        "summary": "WARMINSTER, Pa., Dec. 29, 2026 (GLOBE NEWSWIRE) -- Arbutus Biopharma Corporation (Nasdaq: ABUS) and Genevant Sciences, a Roivant (Nasdaq: ROIV) company, today provided an update on today’s decision by the U.S. Court of Appeals for the Federal Circuit in Moderna’s appeal of the U.S. District Court’s ruling concerning its government contractor defense under 28 U.S.C. § 1498 (Section 1498). The Federal Circuit reversed the District Court’s ruling and held that Section 1498 applies to Arbutus’ and G",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=a8bb16d6c6d06845cf5df518d50bd1adaaafb812b47074e1e9575380a4a35a35",
+        "time": "2026-12-29T21:15:00+00:00"
+      },
+      {
+        "headline": "Sector Update: Healthcare Stocks Higher Late Afternoon",
+        "summary": "Healthcare stocks edged up late Tuesday afternoon, with the NYSE Healthcare Index gaining 0.1% and t",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=013f658d49ca38ab80cd8d69d1166cad0baede9f8695dc37c6fc691be57d3ba6",
+        "time": "2026-12-29T20:53:26+00:00"
+      },
+      {
+        "headline": "Sector Update: Healthcare Stocks Mixed in Afternoon Trading",
+        "summary": "Healthcare stocks were mixed Tuesday afternoon, with the NYSE Healthcare Index decreasing 0.2% and t",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=0535622e4608382fc1ff5def513228da611e977cbb76160653c7b856626e8a1b",
+        "time": "2026-12-29T18:50:54+00:00"
+      },
+      {
+        "headline": "Don't Judge Your Moderna Stock By One Bad Day",
+        "summary": "Moderna stock fell 6.4% on Monday, December 28, while the S&P 500 slipped 0.2%. If you own it, a one-day drop that size can feel like a warning. For this stock it's close to routine, because Moderna has moved at least that much, up or down, on 41 days over the past year. What deserves more of your attention is the price you're paying, which we think only makes sense if its newer medicines grow into a much bigger business.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=b786edfd30821e06742a3e86fe682243d6b0d243d3e0cf1c62cc68ab034291f3",
+        "time": "2026-12-29T18:20:03+00:00"
+      },
+      {
+        "headline": "Moderna Prevails in Federal Circuit Appeal in Arbutus/Genevant Patent Litigation",
+        "summary": "Federal Circuit reverses district court ruling, affirming Moderna's government-contractor defense under Section 1498CAMBRIDGE, MA / ACCESS Newswire / December 29, 2026 / (NASDAQ:MRNA) today announced that the United States Court of Appeals for the Federal Circuit ruled in Moderna's favor in its appeal related to patent litigation with Arbutus Biopharma Corporation and Genevant Sciences GmbH.The Federal Circuit reversed the U.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=aa8e9339546cce83b784fdcd742e791996de667444e7fe7b300fcff18a81a1b1",
+        "time": "2026-12-29T18:00:00+00:00"
+      },
+      {
+        "headline": "Moderna Is Having the Best Year of Any S&P 500 Stock This Century",
+        "summary": "Moderna shares surged more than 6% Tuesday after a federal appeals court handed the company a major legal win, putting its 750% annual rally back on record pace.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=b253b72c59e0ced2a01be3b635a000283f0722ce82812b748f8dfee586514be1",
+        "time": "2026-12-29T17:51:14+00:00"
+      },
+      {
+        "headline": "ABUS Stock On Track For Worst Day In Over 6 Years While MRNA Gains: Court Win Spares Moderna $1.3B Contingent Payment",
+        "summary": "The decision overturns a Delaware federal district court ruling and prevents Moderna from owing an additional $1.3 billion under a prior settlement.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=04592d58fbec5ea6f12403ca7ef7da637c0655f437618ae3ffa83c6cfc56527e",
+        "time": "2026-12-29T17:34:19+00:00"
+      },
+      {
+        "headline": "Moderna stock jumps 7% after court ruling spares $1.3B patent payout",
+        "summary": "Investing.com -- Moderna Inc (NASDAQ:MRNA) shares rose 7% in Tuesday trading after a federal appeals court ruled that the company is immune from patent infringement claims tied to its government-contracted COVID-19 vaccine doses, sparing the drugmaker a $1.3 billion settlement payment. The decision from the U.S. Court of Appeals for the Federal Circuit overturns a February 2026 Delaware district court ruling that had allowed the high-stakes litigation brought by Arbutus Biopharma Corporation and",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=406bd1e9469bd38687cc3692f798a5b6c14b050c1d2c08cb9b9ffc7918418f0e",
+        "time": "2026-12-29T17:27:25+00:00"
+      },
+      {
+        "headline": "Moderna Soars 7% as Appeals Court Spares It $1.3 Billion COVID Vaccine Patent Payment",
+        "summary": "Key TakeawaysModerna shares rose 7% after a federal appeals court ruled it doesn’t owe Arbutus and Genevant an extra $1. 3 billion over COVID vaccines sold to the US government.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=199098d93e4cbeeb9d88ce5d331310b52101ee938253a8056986da4b6340348f",
+        "time": "2026-12-29T16:54:09+00:00"
+      },
+      {
+        "headline": "The biggest stock winners of 2026",
+        "summary": "Roundhill Investments chief investment strategist Drew Pettit joins Jake Conley and Brooke DiPalma on The 8:30 to discuss one of the biggest stock winners of 2026.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=8bb137df676a3fc19f58020524fc0381208f8cb0cd975ab5e46f8a6845f63436",
+        "time": "2026-12-29T14:09:32+00:00"
+      },
+      {
+        "headline": "US Stock Market Today: S&P 500 Futures Edge Lower As Higher Rates Tighten Screws",
+        "summary": "The Morning Bull - US Market Morning Update Tuesday, Dec, 29 2026 US futures point slightly lower as investors center on rates, not headlines. The mood is cautious. The latest 25 basis point Fed hike and an explicit signal of more tightening in 2027 are setting the tone before the open. The 10 year Treasury yield sits at 5.04%, alongside a 30 year mortgage rate of 7.21%. Those levels, combined with markets pricing an 89% probability of another rate increase in January, keep the focus firmly...",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=c1eee308d7b4fa77a53b53e69168bca2b900c42d594f681ee432222f55c82ecd",
+        "time": "2026-12-29T13:07:26+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "MRNA",
+        "period": "2026-12-01",
+        "strongBuy": 1,
+        "buy": 4,
+        "hold": 17,
+        "sell": 5,
+        "strongSell": 3
+      },
+      {
+        "symbol": "MRNA",
+        "period": "2026-11-01",
+        "strongBuy": 3,
+        "buy": 7,
+        "hold": 17,
+        "sell": 3,
+        "strongSell": 1
+      }
+    ],
+    "selection_score": 9.566,
+    "selection_reason": [],
+    "relative_volume": 0.77,
+    "peers_today": [
+      {
+        "ticker": "AMGN",
+        "name": "Amgen",
+        "change_pct": 0.37
+      },
+      {
+        "ticker": "GILD",
+        "name": "Gilead Sciences",
+        "change_pct": 0.18
+      },
+      {
+        "ticker": "VRTX",
+        "name": "Vertex Pharmaceuticals",
+        "change_pct": -0.05
+      },
+      {
+        "ticker": "REGN",
+        "name": "Regeneron Pharmaceuticals",
+        "change_pct": 0.77
+      },
+      {
+        "ticker": "BIIB",
+        "name": "Biogen",
+        "change_pct": 0.74
+      }
+    ],
+    "sector_avg_change_pct": 0.0
+  },
+  "backups": [
+    {
+      "ticker": "RBRK",
+      "reason": "mover",
+      "change_pct": 3.96,
+      "name": "Rubrik",
+      "sector": "Other",
+      "price": 149.42,
+      "market_cap_usd": 31254743135.031403,
+      "forwardPE": 171.97049,
+      "dividendYield": 0.0,
+      "fiftyTwoWeekHigh": 150.64,
+      "fiftyTwoWeekLow": 42.25,
+      "longBusinessSummary": "Rubrik, Inc. provides data security solutions to individuals and businesses worldwide. The company offers enterprise data protection, unstructured data protection, cloud data protection, SaaS data protection solutions, and identity provider services protection; data threat analytics; data security posture; identity recovery and resilience services; and cyber recovery solutions. It also provides RUBY, an AI agent for cyber resilience designed to scale data security operations through automation; ",
+      "quarters": {
+        "period_end": [
+          "2025-10-31",
+          "2026-01-31",
+          "2026-04-30",
+          "2026-07-31",
+          "2026-10-31"
+        ],
+        "revenue": [
+          350166000.0,
+          377684000.0,
+          387068000.0,
+          427260000.0,
+          461514000.0
+        ],
+        "net_income": [
+          -63829000.0,
+          -86966000.0,
+          -41853000.0,
+          -61777000.0,
+          null
+        ],
+        "eps_diluted": [
+          -0.32,
+          -0.43,
+          -0.21,
+          -0.3,
+          -0.23
+        ],
+        "revenue_check": "ok",
+        "revenue_sec_latest": 461514000
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "ok"
+      },
+      "news": [
+        {
+          "headline": "Why Is Cloudflare Stock Gaining Tuesday?",
+          "summary": "Cloudflare stock climbs near a 52-week high on strong momentum, an $8.6B AI deal, raised 2026 guidance and growing cybersecurity demand.",
+          "source": "Benzinga",
+          "url": "https://finnhub.io/api/news?id=befe6210d035e31934efd67d4c426a6ddf77b5b364c5058889223c99a2c9032c",
+          "time": "2026-12-29T10:06:23+00:00"
+        },
+        {
+          "headline": "Rubrik Stock Hits 52-Week High — What's Going On?",
+          "summary": "Rubrik climbs above its 52-week high as growing AI-driven cyber threats, bullish analyst commentary and technical momentum fuel optimism.",
+          "source": "Benzinga",
+          "url": "https://finnhub.io/api/news?id=0fa9899cd24b7748fb3bdecaa54033984174e1c92e53b5f8b5715f9398b096f4",
+          "time": "2026-12-29T08:47:50+00:00"
+        },
+        {
+          "headline": "AvePoint Can Find Your AI Agents, Getting Paid For Them Is The Hard Part",
+          "summary": "AvePoint's Q3 ARR rose 27%, but adjusted operating margin fell to 16.8% from 22%, while paid AI licensing remains unproven.",
+          "source": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=6639f629c444b47a212a2949bdaf91d229c7fd9396c6167e7dcc5ea6a3dcd5d7",
+          "time": "2026-12-28T03:30:52+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "RBRK",
+          "period": "2026-12-01",
+          "strongBuy": 12,
+          "buy": 23,
+          "hold": 1,
+          "sell": 0,
+          "strongSell": 0
+        },
+        {
+          "symbol": "RBRK",
+          "period": "2026-11-01",
+          "strongBuy": 13,
+          "buy": 22,
+          "hold": 1,
+          "sell": 0,
+          "strongSell": 0
+        }
+      ],
+      "selection_score": 8.217,
+      "selection_reason": [
+        "favorite"
+      ],
+      "relative_volume": 0.76,
+      "peers_today": [
+        {
+          "ticker": "ORCL",
+          "name": "Oracle Corporation",
+          "change_pct": -2.08
+        },
+        {
+          "ticker": "CRWD",
+          "name": "CrowdStrike",
+          "change_pct": 1.48
+        },
+        {
+          "ticker": "FTNT",
+          "name": "Fortinet",
+          "change_pct": 2.57
+        },
+        {
+          "ticker": "NOW",
+          "name": "ServiceNow",
+          "change_pct": 0.79
+        },
+        {
+          "ticker": "FFIV",
+          "name": "F5, Inc.",
+          "change_pct": 1.83
+        },
+        {
+          "ticker": "GEN",
+          "name": "Gen Digital",
+          "change_pct": 2.36
+        }
+      ]
+    }
+  ],
+  "notes": []
+}
