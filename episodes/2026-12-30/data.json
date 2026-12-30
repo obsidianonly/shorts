@@ -1,0 +1,553 @@
+{
+  "date": "2026-12-30",
+  "date_th": "30 ธ.ค. 2569",
+  "day_type": "trading",
+  "generated_at": "2026-12-30T22:06:52.165176+00:00",
+  "finnhub_available": true,
+  "indexes": {
+    "SPY": {
+      "last_close": 729.61,
+      "last_date": "2026-12-30",
+      "day_change_pct": -0.9,
+      "week_change_pct": -1.43
+    },
+    "QQQ": {
+      "last_close": 669.63,
+      "last_date": "2026-12-30",
+      "day_change_pct": -0.75,
+      "week_change_pct": -1.65
+    },
+    "DIA": {
+      "last_close": 498.8,
+      "last_date": "2026-12-30",
+      "day_change_pct": -0.99,
+      "week_change_pct": -1.14
+    }
+  },
+  "top_movers": [
+    {
+      "ticker": "RBRK",
+      "name": "Rubrik",
+      "change_pct": 10.17
+    },
+    {
+      "ticker": "SKYD",
+      "name": "Skydance",
+      "change_pct": -6.34
+    },
+    {
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile",
+      "change_pct": -4.84
+    },
+    {
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "change_pct": 4.76
+    },
+    {
+      "ticker": "TMDX",
+      "name": "TransMedics Group",
+      "change_pct": -4.76
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave",
+      "change_pct": -4.68
+    },
+    {
+      "ticker": "GEN",
+      "name": "Gen Digital",
+      "change_pct": 4.59
+    },
+    {
+      "ticker": "ACHR",
+      "name": "Archer Aviation",
+      "change_pct": -4.55
+    },
+    {
+      "ticker": "LEN",
+      "name": "Lennar",
+      "change_pct": -4.2
+    },
+    {
+      "ticker": "ABT",
+      "name": "Abbott Laboratories",
+      "change_pct": 4.17
+    }
+  ],
+  "selection": [
+    {
+      "ticker": "RBRK",
+      "pct": 10.17,
+      "relvol": 1.57,
+      "dollar_vol": 1205999499.43,
+      "dv_pctile": 0.92,
+      "score": 31.57,
+      "why": [
+        "favorite"
+      ],
+      "name": "Rubrik"
+    },
+    {
+      "ticker": "CRWV",
+      "pct": -4.68,
+      "relvol": 0.71,
+      "dollar_vol": 1878240380.91,
+      "dv_pctile": 0.96,
+      "score": 9.91,
+      "why": [
+        "favorite"
+      ],
+      "name": "CoreWeave"
+    },
+    {
+      "ticker": "OKTA",
+      "pct": 4.76,
+      "relvol": 1.59,
+      "dollar_vol": 1472333836.14,
+      "dv_pctile": 0.94,
+      "score": 9.39,
+      "why": [],
+      "name": "Okta, Inc."
+    },
+    {
+      "ticker": "SKYD",
+      "pct": -6.34,
+      "relvol": 1.21,
+      "dollar_vol": 227281429.55,
+      "dv_pctile": 0.51,
+      "score": 9.09,
+      "why": [],
+      "name": "Skydance"
+    },
+    {
+      "ticker": "ACHR",
+      "pct": -4.55,
+      "relvol": 1.34,
+      "dollar_vol": 82870985.14,
+      "dv_pctile": 0.07,
+      "score": 8.78,
+      "why": [
+        "favorite"
+      ],
+      "name": "Archer Aviation"
+    },
+    {
+      "ticker": "CRWD",
+      "pct": 3.41,
+      "relvol": 1.03,
+      "dollar_vol": 2931753216.06,
+      "dv_pctile": 0.97,
+      "score": 8.75,
+      "why": [
+        "favorite"
+      ],
+      "name": "CrowdStrike"
+    },
+    {
+      "ticker": "TMDX",
+      "pct": -4.76,
+      "relvol": 1.06,
+      "dollar_vol": 62767227.17,
+      "dv_pctile": 0.03,
+      "score": 8.01,
+      "why": [
+        "favorite"
+      ],
+      "name": "TransMedics Group"
+    },
+    {
+      "ticker": "GEN",
+      "pct": 4.59,
+      "relvol": 1.45,
+      "dollar_vol": 356092012.85,
+      "dv_pctile": 0.69,
+      "score": 7.82,
+      "why": [],
+      "name": "Gen Digital"
+    },
+    {
+      "ticker": "ABT",
+      "pct": 4.17,
+      "relvol": 1.46,
+      "dollar_vol": 1107482163.38,
+      "dv_pctile": 0.91,
+      "score": 7.78,
+      "why": [],
+      "name": "Abbott Laboratories"
+    },
+    {
+      "ticker": "PANW",
+      "pct": 3.0,
+      "relvol": 1.02,
+      "dollar_vol": 4160824626.62,
+      "dv_pctile": 0.97,
+      "score": 7.67,
+      "why": [
+        "favorite"
+      ],
+      "name": "Palo Alto Networks"
+    },
+    {
+      "ticker": "NBIS",
+      "pct": -3.19,
+      "relvol": 0.55,
+      "dollar_vol": 990040643.94,
+      "dv_pctile": 0.9,
+      "score": 5.87,
+      "why": [
+        "favorite"
+      ],
+      "name": "Nebius Group"
+    },
+    {
+      "ticker": "FICO",
+      "pct": -3.97,
+      "relvol": 0.48,
+      "dollar_vol": 171722148.9,
+      "dv_pctile": 0.37,
+      "score": 5.48,
+      "why": [
+        "favorite"
+      ],
+      "name": "Fair Isaac"
+    }
+  ],
+  "earnings_today": [],
+  "primary": {
+    "ticker": "RBRK",
+    "reason": "mover",
+    "change_pct": 10.17,
+    "name": "Rubrik",
+    "sector": "Other",
+    "price": 164.62,
+    "market_cap_usd": 34434183679.08374,
+    "forwardPE": 189.46446,
+    "dividendYield": 0.0,
+    "fiftyTwoWeekHigh": 167.1,
+    "fiftyTwoWeekLow": 42.25,
+    "longBusinessSummary": "Rubrik, Inc. provides data security solutions to individuals and businesses worldwide. The company offers enterprise data protection, unstructured data protection, cloud data protection, SaaS data protection solutions, and identity provider services protection; data threat analytics; data security posture; identity recovery and resilience services; and cyber recovery solutions. It also provides RUBY, an AI agent for cyber resilience designed to scale data security operations through automation; ",
+    "quarters": {
+      "period_end": [
+        "2025-10-31",
+        "2026-01-31",
+        "2026-04-30",
+        "2026-07-31",
+        "2026-10-31"
+      ],
+      "revenue": [
+        350166000.0,
+        377684000.0,
+        387068000.0,
+        427260000.0,
+        461514000.0
+      ],
+      "net_income": [
+        -63829000.0,
+        -86966000.0,
+        -41853000.0,
+        -61777000.0,
+        null
+      ],
+      "eps_diluted": [
+        -0.32,
+        -0.43,
+        -0.21,
+        -0.3,
+        -0.23
+      ],
+      "revenue_check": "ok",
+      "revenue_sec_latest": 461514000
+    },
+    "checks": {
+      "price_change": "ok (yahoo+finnhub)",
+      "quarterly_revenue": "ok"
+    },
+    "news": [
+      {
+        "headline": "Rubrik (NYSE:RBRK): Minervini Trend Strength Meets High-Growth Momentum",
+        "summary": "RUBRIK (RBRK) clears Minervini trend and high-growth filters with top relative strength, but volatile price action signals wait for a better entry.",
+        "source": "ChartMill",
+        "url": "https://finnhub.io/api/news?id=928c70357c17626dc56bcea4a4a820a6753115725f3086f366ee7b25b74dc59d",
+        "time": "2026-12-30T13:50:37+00:00"
+      },
+      {
+        "headline": "Stock Market Today: Alphabet Hack (GOOGL), Micron Slide (MU) and a Death Cross (SPY) Weigh on Wall Street",
+        "summary": "Wall Street fell for a second day on December 29. Alphabet disclosed a hack of its Gemini code, Micron lost ground for a seventh session and a weak Treasury auction pushed yields up. Moderna and cybersecurity stocks went the other way.",
+        "source": "ChartMill",
+        "url": "https://finnhub.io/api/news?id=137b794b5498ae9d03f45dc452f2bb44c8fa280913db1cb9fdc1b10256b64bee",
+        "time": "2026-12-30T10:52:33+00:00"
+      },
+      {
+        "headline": "Why Is Cloudflare Stock Gaining Tuesday?",
+        "summary": "Cloudflare stock climbs near a 52-week high on strong momentum, an $8.6B AI deal, raised 2026 guidance and growing cybersecurity demand.",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=befe6210d035e31934efd67d4c426a6ddf77b5b364c5058889223c99a2c9032c",
+        "time": "2026-12-29T10:06:23+00:00"
+      },
+      {
+        "headline": "Rubrik Stock Hits 52-Week High — What's Going On?",
+        "summary": "Rubrik climbs above its 52-week high as growing AI-driven cyber threats, bullish analyst commentary and technical momentum fuel optimism.",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=0fa9899cd24b7748fb3bdecaa54033984174e1c92e53b5f8b5715f9398b096f4",
+        "time": "2026-12-29T08:47:50+00:00"
+      },
+      {
+        "headline": "AvePoint Can Find Your AI Agents, Getting Paid For Them Is The Hard Part",
+        "summary": "AvePoint's Q3 ARR rose 27%, but adjusted operating margin fell to 16.8% from 22%, while paid AI licensing remains unproven.",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=6639f629c444b47a212a2949bdaf91d229c7fd9396c6167e7dcc5ea6a3dcd5d7",
+        "time": "2026-12-28T03:30:52+00:00"
+      }
+    ],
+    "analyst_recommendations": [
+      {
+        "symbol": "RBRK",
+        "period": "2026-12-01",
+        "strongBuy": 12,
+        "buy": 23,
+        "hold": 1,
+        "sell": 0,
+        "strongSell": 0
+      },
+      {
+        "symbol": "RBRK",
+        "period": "2026-11-01",
+        "strongBuy": 13,
+        "buy": 22,
+        "hold": 1,
+        "sell": 0,
+        "strongSell": 0
+      }
+    ],
+    "selection_score": 31.574,
+    "selection_reason": [
+      "favorite"
+    ],
+    "relative_volume": 1.57,
+    "peers_today": [
+      {
+        "ticker": "ORCL",
+        "name": "Oracle Corporation",
+        "change_pct": -1.6
+      },
+      {
+        "ticker": "CRWD",
+        "name": "CrowdStrike",
+        "change_pct": 3.41
+      },
+      {
+        "ticker": "FTNT",
+        "name": "Fortinet",
+        "change_pct": 3.27
+      },
+      {
+        "ticker": "NOW",
+        "name": "ServiceNow",
+        "change_pct": 0.96
+      },
+      {
+        "ticker": "FFIV",
+        "name": "F5, Inc.",
+        "change_pct": 1.94
+      },
+      {
+        "ticker": "GEN",
+        "name": "Gen Digital",
+        "change_pct": 4.59
+      }
+    ]
+  },
+  "backups": [
+    {
+      "ticker": "CRWV",
+      "reason": "mover",
+      "change_pct": -4.68,
+      "name": "CoreWeave",
+      "sector": "Other",
+      "price": 53.82,
+      "market_cap_usd": 30307426293.827667,
+      "forwardPE": -33.15509,
+      "dividendYield": 0.0,
+      "fiftyTwoWeekHigh": 138.25,
+      "fiftyTwoWeekLow": 37.4,
+      "longBusinessSummary": "CoreWeave, Inc. operates as a cloud infrastructure technology company in the United States, Denmark, Middle East and Asia Pacific. The company offers CoreWeave Cloud platform that comprises proprietary software and cloud services that deliver the automation and efficiency needed to manage complex artificial intelligence (AI) infrastructure at scale. It also offers data and storage solutions, such as Local Object Transport Accelerator; infrastructure control solutions, including CoreWeave Kuberne",
+      "quarters": {
+        "period_end": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "revenue": [
+          1365000000.0,
+          1572000000.0,
+          2078000000.0,
+          2575000000.0,
+          3661000000.0
+        ],
+        "net_income": [
+          -110000000.0,
+          -451726000.0,
+          -740000000.0,
+          -626000000.0,
+          -709000000.0
+        ],
+        "eps_diluted": [
+          -0.22,
+          -0.89,
+          -1.4,
+          -1.14,
+          -1.27
+        ],
+        "revenue_check": "ok",
+        "revenue_sec_latest": 3661000000
+      },
+      "checks": {
+        "price_change": "ok (yahoo+finnhub)",
+        "quarterly_revenue": "ok"
+      },
+      "news": [
+        {
+          "headline": "Opinion: Renting Chips Is “Actually Positive for the Nvidia Model,” per Dan Ives. CoreWeave Holders Should Hope He’s Wrong",
+          "summary": "Key TakeawaysNvidia (NVDA) could generate recurring revenue by renting Vera Rubin systems rather than selling them to regional cloud providers. CoreWeave (CRWV) reported $207 million in third-quarter operating income against $846 million in net interest expense.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=54a41e59b301ca56b0e6d74c6bb22699a669da7750b9b21d426e3b7c9aad73c4",
+          "time": "2026-12-29T21:54:11+00:00"
+        },
+        {
+          "headline": "Can Oracle survive its massive AI bet?",
+          "summary": "Yahoo Finance's Brian Sozzi and his panel of experts take a deep dive into Oracle's (ORCL) balance sheet to assess the company's financial health and whether it can deliver on its AI ambitions or is headed for serious financial trouble. Today's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=7fa5a03b326ea829ee6d80f94fd940bc51e79bc084f3e1280891597698d99aa9",
+          "time": "2026-12-29T18:43:09+00:00"
+        },
+        {
+          "headline": "CoreWeave Stock Wins a Fresh Vote of Confidence from Altimeter",
+          "summary": "Brad Gerstner says Altimeter is back in CoreWeave stock. Here is what sparked the rebound, how the AI cloud firm plans to pay its bills, and what to watch.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=501687f106ed2b87a7dc6e62b2e4a0f68a2ae998c5585175c0142c815cd13740",
+          "time": "2026-12-29T17:57:00+00:00"
+        },
+        {
+          "headline": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In?",
+          "summary": "Cathie Wood and Jim Cramer are both putting money into Anthropic, PBC (NASDAQ:ANT) after a sharp opening run. ARK's disclosed fund holdings show that Wood's ARK Space and Defense Innovation ETF held 83,696 Anthropic shares as of December 28. Those shares are worth $12,996,315 at the current price, and the fund held none as of […]",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=477e404a765be68f11cfded2e110c9b61816078e5c1383400149587e362dfdf4",
+          "time": "2026-12-29T17:52:53+00:00"
+        },
+        {
+          "headline": "Neoclouds That Can’t Finance Their Builds Could “Go to Zero.” That’s a Big Risk for CoreWeave",
+          "summary": "Key TakeawaysCoreWeave fell in premarket trading Monday after the Financial Times reported that OpenAI missed internal fourth-quarter targets and burned $13. 5 billion of cash in a quarter.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=3262c2495dae8c476e9a1aeb86153ea3c612742b5add193c5b09620ffd94a504",
+          "time": "2026-12-29T16:51:25+00:00"
+        },
+        {
+          "headline": "OpenAI Is Reportedly Missing Its Targets, and CoreWeave Stock Shrugged It Off",
+          "summary": "A bad OpenAI headline sent CoreWeave sliding before the bell, then the stock turned around by the close. Behind the rebound sits an interest bill that outruns operating profit, and one test that could prove the bears wrong.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=da1d7c66216bae6ffa4641f7607681fe59e850ba3110885e783a217d9a862e5f",
+          "time": "2026-12-29T16:27:38+00:00"
+        },
+        {
+          "headline": "Investors who panicked in November may be kicking themselves in 2027",
+          "summary": "You may enter the new investing year with a little regret.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a4d36f8d7935429628886caad583608c3a1b2a5d249690bf96d3441213d25624",
+          "time": "2026-12-29T15:43:41+00:00"
+        },
+        {
+          "headline": "OpenAI Reportedly Burned $13.5 Billion and “They Need the Money.” Arm Is SoftBank’s Collateral",
+          "summary": "Key TakeawaysOpenAI reportedly burned $13. 5 billion in cash last quarter and missed its own fourth-quarter revenue target, which raises funding questions for suppliers like AMD (AMD:NASDAQ).",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=03fe92b0e39a94b7c6dc8a0aea392fedd44b25a5bcddcf9e5b2fdeb8431c1435",
+          "time": "2026-12-29T15:37:05+00:00"
+        },
+        {
+          "headline": "Applied Digital Is Down 77% From Its May High. What Will It Take to Get Back to $50?",
+          "summary": "Key TakeawaysApplied Digital is down 77% from its May high, along with its tenant CoreWeave and its peers Galaxy Digital and IREN, even though new leases lifted its contracted base-term revenue above $41 billion. Financing is the problem: in the quarter to Aug.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=1ac89bf711b0e4b2c9be1eae31385ed634fdb17653cb50942ff3cc4846ed1fe1",
+          "time": "2026-12-29T15:21:57+00:00"
+        },
+        {
+          "headline": "The stock market's geopolitical blind spot may cost it a year-end rally",
+          "summary": "Yahoo Finance Executive Editor Brian Sozzi makes the case for why investors shouldn't act surprised when the blowback of geopolitical events — US airstrikes on Cuba, growing trade tensions with China over chip export controls — comes back to haunt the market's year-end rally (^DJI, ^IXIC, ^GSPC).",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=1253f1368b861306f21c33d918b4f3c5e4a6732a8833cc55be1485bd3106c1b1",
+          "time": "2026-12-29T14:45:40+00:00"
+        },
+        {
+          "headline": "‘At Least Four Neocloud Acquisitions Next Year,’ Says SemiAnalysis’ Abhilash Jain. IREN Has Plunged 63% This Year. Is It a Target or a Buyer?",
+          "summary": "A SemiAnalysis consultant expects a wave of GPU cloud takeovers, and one beaten-down stock fits the profile better than any other. Contracts with Microsoft and NVIDIA complicate the picture, and a February deadline may settle which side of the deal IREN lands on.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=3ef3987e791ebd659d3f81dca5bd4f57beda3c9a6f74656afe0315a76da8c4e6",
+          "time": "2026-12-29T14:12:38+00:00"
+        },
+        {
+          "headline": "Jefferies: SpaceX Adding 37% of New US Data Center Capacity. “Where the AI Trade Goes Next Year Hinges on SpaceX”",
+          "summary": "Key TakeawaysJefferies estimates SpaceX could add 10 gigawatts of data center capacity in 2027, about 37% of the 27 gigawatts expected across the US. For now, the evidence suggests SpaceX can keep renting at a premium, which matters for Nvidia, Anthropic, CoreWeave and IREN too.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=f3b1381ab92e5ab668874b58f76b160bdc51494dbbea5a65fa5b3da2188b18e4",
+          "time": "2026-12-29T13:51:18+00:00"
+        }
+      ],
+      "analyst_recommendations": [
+        {
+          "symbol": "CRWV",
+          "period": "2026-12-01",
+          "strongBuy": 11,
+          "buy": 26,
+          "hold": 13,
+          "sell": 1,
+          "strongSell": 1
+        },
+        {
+          "symbol": "CRWV",
+          "period": "2026-11-01",
+          "strongBuy": 11,
+          "buy": 26,
+          "hold": 13,
+          "sell": 1,
+          "strongSell": 1
+        }
+      ],
+      "selection_score": 9.914,
+      "selection_reason": [
+        "favorite"
+      ],
+      "relative_volume": 0.71,
+      "peers_today": [
+        {
+          "ticker": "OKTA",
+          "name": "Okta, Inc.",
+          "change_pct": 4.76
+        },
+        {
+          "ticker": "VRSN",
+          "name": "Verisign",
+          "change_pct": 0.66
+        },
+        {
+          "ticker": "TWLO",
+          "name": "Twilio",
+          "change_pct": 0.89
+        },
+        {
+          "ticker": "AKAM",
+          "name": "Akamai Technologies",
+          "change_pct": 2.72
+        },
+        {
+          "ticker": "GDDY",
+          "name": "GoDaddy",
+          "change_pct": 0.09
+        }
+      ]
+    }
+  ],
+  "notes": []
+}
