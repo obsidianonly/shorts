@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-30",
+  "date_th": "30 ธ.ค. 2569",
+  "day_type": "trading",
+  "pattern": "domino",
+  "title": "ตลาดร่วง แต่หุ้นไซเบอร์พุ่ง! Rubrik ▲10% 🔐 #shorts",
+  "description": "ตลาดสหรัฐฯ ปรับลง แต่ Rubrik (RBRK) พุ่ง 10.17% ขึ้นนำกลุ่มความปลอดภัยไซเบอร์\nมีรายงานว่าข่าวโค้ด Gemini ของ Alphabet ถูกขโมย และรัฐไวโอมิงประกาศภาวะฉุกเฉินจากการโจมตีไซเบอร์ ทำให้นักลงทุนหันมามองหุ้นกลุ่มนี้\nCrowdStrike, Okta, Fortinet ก็บวกด้วย",
+  "tags": ["หุ้นอเมริกา","หุ้นสหรัฐ","RBRK","Rubrik","ไซเบอร์","CrowdStrike","shorts"],
+  "sources": [
+    {"name": "Unusual Whales", "title": "SPY falls 0.9% on day Fed minutes point to more hikes; cybersecurity stocks rally", "url": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"},
+    {"name": "Startup Fortune", "title": "Cybersecurity Stocks Jump Again as Google Code Theft Feeds AI Fear", "url": "https://startupfortune.com/cybersecurity-stocks-jump-again-as-google-code-theft-feeds-ai-fear/"},
+    {"name": "Cowboy State Daily", "title": "Wyoming Governor Declares Cyberattack Emergency, Puts National Guard On Call", "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"}
+  ],
+  "scenes": [
+    {"type": "hook", "ticker": "RBRK", "name": "Rubrik · รูบริก", "change_pct": 10.17, "headline": "ตลาดร่วง แต่หุ้นนี้พุ่ง",
+     "narration": "ตลาดร่วง แต่หุ้นนี้พุ่ง! รูบริกบวกสิบจุดหนึ่งเจ็ดเปอร์เซ็นต์ ในวันที่ดัชนีเอสแอนด์พีลงเกือบหนึ่งเปอร์เซ็นต์ เกิดอะไรขึ้นกับหุ้นกลุ่มนี้?"},
+    {"type": "news", "ticker": "RBRK", "headline": "ข่าวแฮกทำให้คนหันมาดูไซเบอร์", "bullets": ["มีรายงานว่าโค้ด Gemini ของ Alphabet ถูกขโมย", "ไวโอมิงประกาศภาวะฉุกเฉินจากการโจมตี", "หุ้นไซเบอร์ถูกซื้อเพิ่มทั้งกลุ่ม"], "source": "Startup Fortune / Cowboy State Daily",
+     "narration": "ต้นเหตุคือข่าวแฮก มีรายงานว่าผู้บุกรุกเข้าระบบทดสอบของอัลฟาเบท และคัดลอกโค้ดโมเดลเจมินี ขณะที่รัฐไวโอมิงประกาศภาวะฉุกเฉินจากการโจมตีไซเบอร์ นักลงทุนจึงแห่ซื้อหุ้นป้องกันภัยไซเบอร์"},
+    {"type": "chain", "title": "โดมิโนไซเบอร์ล้มทั้งแถว", "from": {"label": "ข่าวแฮก Gemini", "note": "และไวโอมิงฉุกเฉิน"},
+     "nodes": [
+       {"ticker": "OKTA", "value": "▲4.76%", "trend": "up", "note": "ระบบยืนยันตัวตน"},
+       {"ticker": "CRWD", "value": "▲3.41%", "trend": "up", "note": "ป้องกันเครื่องลูกข่าย"},
+       {"ticker": "FTNT", "value": "▲3.27%", "trend": "up", "note": "ไฟร์วอลล์"}
+     ],
+     "narration": "หุ้นไซเบอร์จึงขึ้นทั้งแถว โอคตาบวกสี่จุดเจ็ดหกเปอร์เซ็นต์ คราวด์สไตรค์บวกสามจุดสี่หนึ่ง ฟอร์ติเน็ตบวกสามจุดสองเจ็ด แปลว่าเป็นการขยับทั้งกลุ่ม ไม่ใช่ข่าวเฉพาะของรูบริก"},
+    {"type": "business", "ticker": "RBRK", "title": "รูบริกทำอะไร?",
+     "items": [
+       {"icon": "cloud", "label": "สำรองข้อมูลบริษัท", "sub": "เก็บสำเนาไว้กู้คืนได้"},
+       {"icon": "building", "label": "กู้ระบบหลังโดนโจมตี", "sub": "ให้องค์กรกลับมาทำงานเร็ว"},
+       {"icon": "chip", "label": "ตัวช่วย AI", "sub": "ตรวจจับและตอบโต้ภัยคุกคาม"}
+     ],
+     "fact": {"label": "มูลค่าบริษัท", "value": "$34.4B"},
+     "narration": "แล้วรูบริกทำอะไร? บริษัทขายซอฟต์แวร์สำรองและกู้คืนข้อมูลให้องค์กร ถ้าโดนแฮกหรือโดนเรียกค่าไถ่ ก็ใช้สำเนาที่เก็บไว้กู้ระบบกลับมาได้"},
+    {"type": "bars", "title": "รายได้รายไตรมาส", "unit": "พันล้านดอลลาร์", "labels": ["ต.ค.68","ม.ค.69","เม.ย.69","ก.ค.69","ต.ค.69"], "values": [0.35, 0.38, 0.39, 0.43, 0.46], "value_labels": ["$0.35B","$0.38B","$0.39B","$0.43B","$0.46B"],
+     "narration": "แต่ที่น่าสนใจกว่านั้นคือ ธุรกิจโตจริงด้วย รายได้รายไตรมาสไต่ขึ้นทุกไตรมาส จากสามร้อยห้าสิบล้านดอลลาร์ เป็นสี่ร้อยหกสิบเอ็ดล้านดอลลาร์ในไตรมาสล่าสุด"},
+    {"type": "stats", "title": "RBRK วันนี้",
+     "items": [
+       {"label": "เปลี่ยนแปลงวันนี้", "value": "▲10.17%", "sub": "S&P ลง 0.9%", "trend": "up"},
+       {"label": "ราคาหุ้น", "value": "$164.62", "sub": "สูงสุดรอบปี $167.10", "trend": ""},
+       {"label": "มูลค่าบริษัท", "value": "$34.4B", "sub": "", "trend": ""}
+     ],
+     "narration": "ราคาหุ้นอยู่ที่หนึ่งร้อยหกสิบสี่ดอลลาร์ ใกล้จุดสูงสุดของปีที่หนึ่งร้อยหกสิบเจ็ดดอลลาร์ และนักวิเคราะห์ส่วนใหญ่ยังให้มุมมองเชิงบวก"},
+    {"type": "news", "ticker": "RBRK", "headline": "ต้องจับตาต่อ", "bullets": ["ข่าวแฮกใหม่ ๆ ยังออกมาเรื่อย ๆ", "บริษัทจะรายงานงบไตรมาสถัดไป", "ดูว่ากระแสนี้ยืนได้นานแค่ไหน"], "source": "สรุปจากข่าวข้างต้น",
+     "narration": "สิ่งที่ต้องจับตาคือข่าวแฮกรอบใหม่ และงบไตรมาสถัดไปของรูบริก ว่าความกังวลเรื่องภัยไซเบอร์จะกลายเป็นยอดขายจริงหรือไม่"},
+    {"type": "outro", "cta": "กดติดตาม", "narration": "กดติดตามช่อง หุ้นอเมริกา ไว้ ไม่พลาดทุกเช้า"}
+  ]
+}
